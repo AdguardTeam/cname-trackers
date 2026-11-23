@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793888525868        ; Serial
+           1795438894340        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -19,6 +19,7 @@ a1.api.bbc.co.uk CNAME .
 a1.api.bbc.com CNAME .
 abncx.amv.fr CNAME .
 adl.national-lottery.co.uk CNAME .
+aletheia.blick.de CNAME .
 ana.tv5unis.ca CNAME .
 arrietty.nrj.fr CNAME .
 at.badische-zeitung.de CNAME .
@@ -91,6 +92,7 @@ orchestre.macif.fr CNAME .
 pa.belantis.de CNAME .
 pa.bellewaerde.be CNAME .
 pa.centrefrance.com CNAME .
+pa.centrefrance.com.cdn.cloudflare.net CNAME .
 pa.familypark.at CNAME .
 pa.franceminiature.fr CNAME .
 pa.futuroscope.com CNAME .
@@ -108,6 +110,7 @@ pa.lyonne.fr CNAME .
 pa.ouik-serrechevalier.ski CNAME .
 pa.parcasterix.fr CNAME .
 pa.serrechevalier-pass.com CNAME .
+pa.skialacarte.fr CNAME .
 pa.skipass-grand-massif.com CNAME .
 pa.skipass-laplagne.com CNAME .
 pa.skipass-lesmenuires.com CNAME .
@@ -123,7 +126,9 @@ pfhub.petitfute.co.uk CNAME .
 pfhub.petitfute.com CNAME .
 pfhub.petitfute.de CNAME .
 pfhub.petitfute.es CNAME .
+piano.n7data.fr CNAME .
 piatra.clickandboat.com CNAME .
+piatra.clickandboat.dev CNAME .
 piatra.nautal.com CNAME .
 piatra.oceans-evasion.com CNAME .
 piatra.oceans-evasion.dev CNAME .
@@ -132,6 +137,7 @@ piatra.scansail.dev CNAME .
 pilau.oddo-bhf.com CNAME .
 ponyo.cheriefm.fr CNAME .
 protys.protys.fr CNAME .
+qjznxy.perfectdraft.com CNAME .
 res.elle.fr CNAME .
 res.femina.fr CNAME .
 res.franc-tireur.fr CNAME .

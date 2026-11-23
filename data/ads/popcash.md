@@ -24,6 +24,7 @@
 * cdn-plausible-poweredby-soy.b-cdn.net
 * unibotscdn.b-cdn.net
 * popupads.b-cdn.net
+* prepr-tracking.b-cdn.net
 * consent.b-cdn.net
 * b-cdn.net
 
@@ -41,7 +42,9 @@
 | cdn.affiliatable.io | affiliatable1.b-cdn.net |
 | stat.guidebot.org | analytics-s6kcy.b-cdn.net |
 | cdn-analytics.sprkly.me | analytics-sprkly.b-cdn.net |
+| g4p6b0.k3rv9.com | app-file.b-cdn.net |
 | mp2y3.sm20j.xyz | app-file.b-cdn.net |
+| n2w6h8.k3rv9.com | app-file.b-cdn.net |
 | ompe2.7u6h8.xyz | app-file.b-cdn.net |
 | contact-gloss-production.accelerator.net | b-cdn.net |
 | assets.diagomics.com | bannieres.b-cdn.net |
@@ -178,7 +181,6 @@
 | aphid.smartjournal.no | deprecated-custom-domains.b-cdn.net |
 | aphid.thyself.me | deprecated-custom-domains.b-cdn.net |
 | armadillo.axeneo7.qc.ca | deprecated-custom-domains.b-cdn.net |
-| armadillo.oceandecadenortheastpacific.org | deprecated-custom-domains.b-cdn.net |
 | armadillo.superpeak.dk | deprecated-custom-domains.b-cdn.net |
 | asp.ashesashes.org | deprecated-custom-domains.b-cdn.net |
 | asp.brightmachine.uk | deprecated-custom-domains.b-cdn.net |
@@ -199,7 +201,6 @@
 | barracuda.verto.exchange | deprecated-custom-domains.b-cdn.net |
 | basilisk.community-arts.net | deprecated-custom-domains.b-cdn.net |
 | basilisk.laosima.com | deprecated-custom-domains.b-cdn.net |
-| bass.alfrednerstu.com | deprecated-custom-domains.b-cdn.net |
 | bass.goulet.dev | deprecated-custom-domains.b-cdn.net |
 | bat.heelix.be | deprecated-custom-domains.b-cdn.net |
 | bear.datingrelationshipsadvice.com | deprecated-custom-domains.b-cdn.net |
@@ -303,7 +304,6 @@
 | cougar.augmentedmindapp.com | deprecated-custom-domains.b-cdn.net |
 | cougar.wzulfikar.com | deprecated-custom-domains.b-cdn.net |
 | coyote.gnx.cloud | deprecated-custom-domains.b-cdn.net |
-| coyote.nickgurney.com | deprecated-custom-domains.b-cdn.net |
 | coyote.pbnbuilds.com | deprecated-custom-domains.b-cdn.net |
 | coyote.txet.ch | deprecated-custom-domains.b-cdn.net |
 | crab.dunkeldbutchers.co.uk | deprecated-custom-domains.b-cdn.net |
@@ -409,7 +409,6 @@
 | gerbil.downtown-mafia.com | deprecated-custom-domains.b-cdn.net |
 | gerbil.lespetitsbots.com | deprecated-custom-domains.b-cdn.net |
 | gerbil.meenit.com | deprecated-custom-domains.b-cdn.net |
-| gibbon.711.st | deprecated-custom-domains.b-cdn.net |
 | giraffe.viatorci.com | deprecated-custom-domains.b-cdn.net |
 | goat.kunalslab.com | deprecated-custom-domains.b-cdn.net |
 | goat.lymedocs.com | deprecated-custom-domains.b-cdn.net |
@@ -422,7 +421,6 @@
 | goose.surfboardpayments.com | deprecated-custom-domains.b-cdn.net |
 | gopher.mina.ca | deprecated-custom-domains.b-cdn.net |
 | gorilla.celcyon.com | deprecated-custom-domains.b-cdn.net |
-| gorilla.hakai.org | deprecated-custom-domains.b-cdn.net |
 | gorilla.physio-soft.com | deprecated-custom-domains.b-cdn.net |
 | grouse.i21.co | deprecated-custom-domains.b-cdn.net |
 | grouse.textile.io | deprecated-custom-domains.b-cdn.net |
@@ -480,7 +478,6 @@
 | hyena.wearegray.co | deprecated-custom-domains.b-cdn.net |
 | i5ixiwch2f.themakersmob.com | deprecated-custom-domains.b-cdn.net |
 | iguana.delbaoliveira.com | deprecated-custom-domains.b-cdn.net |
-| iguana.indigospot.com | deprecated-custom-domains.b-cdn.net |
 | ijogkae.churchserviceplanner.co.uk | deprecated-custom-domains.b-cdn.net |
 | impala.kenleyar.ai | deprecated-custom-domains.b-cdn.net |
 | impala.vnv.nl | deprecated-custom-domains.b-cdn.net |
@@ -588,7 +585,6 @@
 | mole.bteam.co | deprecated-custom-domains.b-cdn.net |
 | mole.dansksejlunion.dk | deprecated-custom-domains.b-cdn.net |
 | mole.getfamealy.com | deprecated-custom-domains.b-cdn.net |
-| mole.gostartupco.com | deprecated-custom-domains.b-cdn.net |
 | mole.venturini.dev | deprecated-custom-domains.b-cdn.net |
 | mollusk.working.actor | deprecated-custom-domains.b-cdn.net |
 | mongoose.cse-algolia.fr | deprecated-custom-domains.b-cdn.net |
@@ -897,9 +893,12 @@
 | yak.auclantis.com | deprecated-custom-domains.b-cdn.net |
 | yak.gregsullivan.com | deprecated-custom-domains.b-cdn.net |
 | yak.juicydevils.gr | deprecated-custom-domains.b-cdn.net |
+| load.sstrk.green-acres.ae | ga-sgtm.b-cdn.net |
+| load.sstrk.green-acres.co.il | ga-sgtm.b-cdn.net |
 | load.sstrk.green-acres.co.uk | ga-sgtm.b-cdn.net |
 | load.sstrk.green-acres.com | ga-sgtm.b-cdn.net |
 | load.sstrk.green-acres.gr | ga-sgtm.b-cdn.net |
+| load.sstrk.green-acres.hr | ga-sgtm.b-cdn.net |
 | icon.eu.admndx.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.afmndx.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.agmndx.com | impressions-ico-eu.b-cdn.net |
@@ -920,9 +919,11 @@
 | icon.eu.ofmndx.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.plmndw.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.ptmnd.com | impressions-ico-eu.b-cdn.net |
+| icon.eu.qumnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.rfxmnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.twrmnd.com | impressions-ico-eu.b-cdn.net |
 | media.masque.com | masque-ads.b-cdn.net |
+| matomo.ramsalt.com | matomo-k8s.b-cdn.net |
 | a.nanoq.org | matomo.b-cdn.net |
 | matomo-cdn-bunny.ramsalt.com | matomo.b-cdn.net |
 | metrics.aspose.com | metrics-aspose-com.b-cdn.net |
@@ -930,6 +931,7 @@
 | pa.firefox.com | mozilla-analytics.b-cdn.net |
 | cache.myth.dev | mythdev.b-cdn.net |
 | cdn.myth.dev | mythdev.b-cdn.net |
+| matomo.netrange.com | nr-matomo.b-cdn.net |
 | log.ads-m.net | pixel-track.b-cdn.net |
 | cdn.adevbom.com | popcashjs.b-cdn.net |
 | cdn.afwpc.com | popcashjs.b-cdn.net |
@@ -981,19 +983,15 @@
 | cdn.hjklq.com | popcashjs.b-cdn.net |
 | cdn.hogmc.net | popcashjs.b-cdn.net |
 | cdn.holenhw.com | popcashjs.b-cdn.net |
-| cdn.htkcm.com | popcashjs.b-cdn.net |
 | cdn.iople.com | popcashjs.b-cdn.net |
 | cdn.isgost.com | popcashjs.b-cdn.net |
 | cdn.jandaqwe.com | popcashjs.b-cdn.net |
-| cdn.jbtul.com | popcashjs.b-cdn.net |
 | cdn.jeckear.com | popcashjs.b-cdn.net |
 | cdn.jhkfd.com | popcashjs.b-cdn.net |
-| cdn.jhoncj.com | popcashjs.b-cdn.net |
 | cdn.jitanvlw.com | popcashjs.b-cdn.net |
 | cdn.jklpy.com | popcashjs.b-cdn.net |
 | cdn.jkpes.com | popcashjs.b-cdn.net |
 | cdn.jwalf.com | popcashjs.b-cdn.net |
-| cdn.karpatzi.com | popcashjs.b-cdn.net |
 | cdn.keajs.com | popcashjs.b-cdn.net |
 | cdn.kfjhd.com | popcashjs.b-cdn.net |
 | cdn.kizan.cloud | popcashjs.b-cdn.net |
@@ -1051,7 +1049,6 @@
 | cdn.vonkol.com | popcashjs.b-cdn.net |
 | cdn.wurqaz.com | popcashjs.b-cdn.net |
 | cdn.wwfx.xyz | popcashjs.b-cdn.net |
-| cdn.xbcpcn.com | popcashjs.b-cdn.net |
 | cdn.xipteq.com | popcashjs.b-cdn.net |
 | cdn.xwqea.com | popcashjs.b-cdn.net |
 | cdn.ytihp.com | popcashjs.b-cdn.net |
@@ -1063,6 +1060,9 @@
 | cdn.shrtfly.vip | popupads.b-cdn.net |
 | ua.daito.io | prd-global-cdn-daito-umami.b-cdn.net |
 | cdn-b.notsy.io | prebid.b-cdn.net |
+| cdn.membrana.media | prebid.b-cdn.net |
+| cdn.videoplayerbabel.media | prebid.b-cdn.net |
+| cdn.tracking.prepr.io | prepr-tracking.b-cdn.net |
 | dntcl.qualaroo.com | qualdnt.b-cdn.net |
 | sp.lenspk.com | spixel.b-cdn.net |
 | sp.theladyshop.pk | spixel.b-cdn.net |
@@ -1073,7 +1073,10 @@
 | ss.nwmnd.com | ss-mndsrv.b-cdn.net |
 | sudoku24.rumbleapp.gg | sudoku-ads2.b-cdn.net |
 | sudoku25.rumbleapp.gg | sudoku-ads2.b-cdn.net |
+| sudoku30.rumbleapp.gg | sudoku-ads2.b-cdn.net |
+| sudoku34.rumbleapp.gg | sudoku-ads2.b-cdn.net |
 | a.th.gl | thgl-analytics.b-cdn.net |
+| matomo.turkifsahub.com | turkifsahub-matomo.b-cdn.net |
 | cdn.responsiq.com | unibotscdn.b-cdn.net |
 | cdn.stoic-media.com | unibotscdn.b-cdn.net |
 | cdn.unibotscdn.com | unibotscdn.b-cdn.net |

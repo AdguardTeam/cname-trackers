@@ -12,13 +12,11 @@
 | Disguise | Tracker |
 | ---- | ---- |
 | cdn.laim.tv | cdn.stat-rock.com |
-| cdn1.digita.media | cdn.stat-rock.com |
 | player.resonance.pk | cdn.stat-rock.com |
 | dashboard.adopsify.com | dashboard.stat-rock.com |
 | dashboard.alcancemg.com | dashboard.stat-rock.com |
 | dashboard.andbeyond.media | dashboard.stat-rock.com |
 | dashboard.ausdoc.com.au | dashboard.stat-rock.com |
-| dashboard.digita.media | dashboard.stat-rock.com |
 | dashboard.entravision.com | dashboard.stat-rock.com |
 | dashboard.evonixtech.com | dashboard.stat-rock.com |
 | dashboard.grapemedia.cz | dashboard.stat-rock.com |
@@ -30,6 +28,7 @@
 | dashboard.xqubemedia.com | dashboard.stat-rock.com |
 | video.profitsence.com | dashboard.stat-rock.com |
 | video.waardex.com | dashboard.stat-rock.com |
+| videodash.zeeker.com | dashboard.stat-rock.com |
 | ad-serving.iocreate.cloud | serving.stat-rock.com |
 | adserving.menatech.net | serving.stat-rock.com |
 | cdn33.protagcdn.com | serving.stat-rock.com |

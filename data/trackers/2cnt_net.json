@@ -64,6 +64,7 @@
   "ssl-ksta.met.vgwort.de": "slb-vgwort-de-pool03.vgwort-de.2cnt.net",
   "ssl-merkur.met.vgwort.de": "slb-vgwort-de-pool03.vgwort-de.2cnt.net",
   "ssl-mopo.met.vgwort.de": "slb-vgwort-de-pool01.vgwort-de.2cnt.net",
+  "ssl-n-tv.met.vgwort.de": "slb-vgwort-de-pool02.vgwort-de.2cnt.net",
   "ssl-nwb.met.vgwort.de": "slb-vgwort-de-pool03.vgwort-de.2cnt.net",
   "ssl-rp-online.met.vgwort.de": "slb-vgwort-de-pool02.vgwort-de.2cnt.net",
   "ssl-spiegel.met.vgwort.de": "slb-vgwort-de-pool02.vgwort-de.2cnt.net",

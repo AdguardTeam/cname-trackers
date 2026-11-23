@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793888525868        ; Serial
+           1795441370000        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -32,6 +32,7 @@ tr.actiflip.devisdirect.com CNAME .
 tr.activeprospects.info CNAME .
 tr.actu-companeo.com CNAME .
 tr.actu.bricodepot.com CNAME .
+tr.actu.imaprotect.eu CNAME .
 tr.actu.infopro-digital-media.fr CNAME .
 tr.actu.reunica.com CNAME .
 tr.actu.rmcbfmplay.com CNAME .
@@ -215,6 +216,7 @@ tr.cdiscount.3wregie.com CNAME .
 tr.ceeregion.moethennessy.com CNAME .
 tr.cgpme.medef-gironde.fr CNAME .
 tr.chapsdata.chapsvision.com CNAME .
+tr.chapsvision.net CNAME .
 tr.christmas.petit-bateau.com CNAME .
 tr.chronodrive.com CNAME .
 tr.cifa.espmp-nifr.net CNAME .
@@ -392,7 +394,6 @@ tr.email.pointfranchise.co.uk CNAME .
 tr.email.renaultbank.fr CNAME .
 tr.email.rs-fr.com CNAME .
 tr.email.securite-routiere.gouv.fr CNAME .
-tr.email.solocal.com CNAME .
 tr.email.thelem-assurances.fr CNAME .
 tr.email.toute-la-franchise.com CNAME .
 tr.email.videofutur.fr CNAME .
@@ -500,6 +501,7 @@ tr.info-jeux.paris.fr CNAME .
 tr.info-mairie8.paris.fr CNAME .
 tr.info-pro.promoneuve.fr CNAME .
 tr.info-strategie.fr CNAME .
+tr.info.a65-alienor.fr CNAME .
 tr.info.actionlogement.fr CNAME .
 tr.info.ag2rlamondiale.fr CNAME .
 tr.info.aliae.com CNAME .
@@ -603,6 +605,7 @@ tr.infos.lisez.com CNAME .
 tr.infos.mnt.fr CNAME .
 tr.infos.odalys-vacances.com CNAME .
 tr.infos.resilier.com CNAME .
+tr.infos.shlmr.fr CNAME .
 tr.inspiration.culture-data.fr CNAME .
 tr.interieur.cotemaison.fr CNAME .
 tr.interviews-mediametrie.fr CNAME .
@@ -864,6 +867,7 @@ tr.news.mdbp.fr CNAME .
 tr.news.mediametrie.fr CNAME .
 tr.news.meillandrichardier.com CNAME .
 tr.news.mi-oferta.es CNAME .
+tr.news.mind.argonos.in CNAME .
 tr.news.moethennessy.com CNAME .
 tr.news.mon-horoscope.info CNAME .
 tr.news.monvoyant.fr CNAME .
@@ -921,6 +925,7 @@ tr.newsletter.ecig-privee.fr CNAME .
 tr.newsletter.erenumerique.fr CNAME .
 tr.newsletter.glenmorangie.co.uk CNAME .
 tr.newsletter.huilesdolive.fr CNAME .
+tr.newsletter.krug.com CNAME .
 tr.newsletter.lafrancaisedescircuits.com CNAME .
 tr.newsletter.leocare.eu CNAME .
 tr.newsletter.location.boulanger.com CNAME .
@@ -962,6 +967,7 @@ tr.notification.np6.com CNAME .
 tr.np6.com CNAME .
 tr.np6.fr CNAME .
 tr.np6.orange.fr CNAME .
+tr.np6.pcronline.com CNAME .
 tr.observatoire.musee-orangerie.fr CNAME .
 tr.observatoire.musee-orsay.fr CNAME .
 tr.oferta-firmy.pl CNAME .
@@ -1227,4 +1233,5 @@ s.lgch.mp CNAME .
 s.np6.com CNAME .
 www.lgch.mp CNAME .
 tr.communication.jardindacclimatation.fr CNAME .
+tr.email.solocal.com CNAME .
 www.jeu.heliades.fr CNAME .

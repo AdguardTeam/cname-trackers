@@ -61,7 +61,6 @@ activate.vagazette.com
 activate.vivelohoy.com
 activate1.fmr.com
 agility.cartoonnetwork.com
-agility.citizensbank.com
 agility.cnn.com
 agility.cnvrm.com
 agility.nba.com

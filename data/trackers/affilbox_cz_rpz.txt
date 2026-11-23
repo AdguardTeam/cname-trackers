@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793890329314        ; Serial
+           1795432014308        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -48,6 +48,7 @@ affil.fit-pro.cz CNAME .
 affil.gamlery.cz CNAME .
 affil.gastrofans.cz CNAME .
 affil.hifimarket.cz CNAME .
+affil.hledejceny.cz CNAME .
 affil.hobbytec.cz CNAME .
 affil.jobsik.cz CNAME .
 affil.kralovstvi-tiande.cz CNAME .
@@ -132,6 +133,7 @@ affiliate.compik.cz CNAME .
 affiliate.craftholsters.com CNAME .
 affiliate.cryptokingdom.cz CNAME .
 affiliate.czc.cz CNAME .
+affiliate.danielajelinkova.cz CNAME .
 affiliate.dekovacka.cz CNAME .
 affiliate.deltareisen.cz CNAME .
 affiliate.designovynabytek.cz CNAME .
@@ -243,7 +245,6 @@ affiliate.stibio.cz CNAME .
 affiliate.studio51.team CNAME .
 affiliate.susene-maso.cz CNAME .
 affiliate.svarecky-obchod.cz CNAME .
-affiliate.svetbot.cz CNAME .
 affiliate.t6power.cz CNAME .
 affiliate.tajomstvozenskejprosperity.sk CNAME .
 affiliate.talkey.com CNAME .
@@ -264,12 +265,7 @@ affiliates.adinternet.cz CNAME .
 affilpartner.descanti.com CNAME .
 affilpartneri.affilbusiness.cz CNAME .
 afill.e-potisk.cz CNAME .
-ambasador.montessorikurz.cz CNAME .
-ambasador.montessorispolecne.cz CNAME .
 ambasadorky.zenyzenam.cz CNAME .
-ambassadors.childhoodpotential.club CNAME .
-ambassadors.childhoodpotential.com CNAME .
-ambassadors.guideandgrow.com CNAME .
 analytics.algomoneo.com CNAME .
 api.algomoneo.com CNAME .
 app.axl.cz CNAME .
@@ -413,6 +409,7 @@ partner.aeriumshop.hr CNAME .
 partner.aeriumshop.nl CNAME .
 partner.aeriumshop.pl CNAME .
 partner.affilbox.com CNAME .
+partner.affilkit.sk CNAME .
 partner.airbobags.com CNAME .
 partner.alesio.cz CNAME .
 partner.ammu.cz CNAME .
@@ -442,7 +439,6 @@ partner.bio-nehty.cz CNAME .
 partner.biomag.cz CNAME .
 partner.birne.com CNAME .
 partner.bitcoinmat.org CNAME .
-partner.bitcoinzmenaren.sk CNAME .
 partner.bloominds.cz CNAME .
 partner.bohempia.com CNAME .
 partner.bomtonbeauty.cz CNAME .
@@ -527,6 +523,7 @@ partner.essenz-austria.sk CNAME .
 partner.evolutionhub.cz CNAME .
 partner.excaliburshop.com CNAME .
 partner.exitshop.cz CNAME .
+partner.expres-menu.sk CNAME .
 partner.expresmenu.com CNAME .
 partner.expresmenu.cz CNAME .
 partner.expresmenu.pl CNAME .
@@ -650,10 +647,10 @@ partner.nanotech-europe.cz CNAME .
 partner.naplne.cz CNAME .
 partner.naslouchamesrdcem.cz CNAME .
 partner.natubea.cz CNAME .
-partner.naturinka.cz CNAME .
 partner.ne-io.com CNAME .
 partner.nejlepsi-darecky.cz CNAME .
 partner.neviditelnepradlo.cz CNAME .
+partner.newplace.cz CNAME .
 partner.nextprobio.cz CNAME .
 partner.nextwood.cz CNAME .
 partner.oblicejovajoga.cz CNAME .
@@ -672,6 +669,7 @@ partner.ozogan.cz CNAME .
 partner.palstorm.cz CNAME .
 partner.patchworkparty.cz CNAME .
 partner.patchworkparty.sk CNAME .
+partner.patentoid.cz CNAME .
 partner.patizon.com CNAME .
 partner.patrondeti.cz CNAME .
 partner.perfect-dress.eu CNAME .
@@ -905,7 +903,6 @@ partneri.sviicka.cz CNAME .
 partneri.tanahavlickova.cz CNAME .
 partneri.tentino.cz CNAME .
 partneri.toothy.cz CNAME .
-partneri.tradicne-feng-shui.sk CNAME .
 partneri.trenink-vyjednavani.cz CNAME .
 partneri.tvorboshop.cz CNAME .
 partneri.umenibytzdrav.cz CNAME .
@@ -929,14 +926,17 @@ partners.pocitarna.cz CNAME .
 partners.puravidashop.cz CNAME .
 partners.spiritradar.com CNAME .
 partners.zlatoproradost.cz CNAME .
+partnerstvi.tvorboshop.cz CNAME .
 partnerzy.styrcon.pl CNAME .
 plus.bezvavlasy.cz CNAME .
 plus.mameradivlasy.cz CNAME .
+pop.algomoneo.com CNAME .
 promo.smskouc.cz CNAME .
 provize.3dfitness.cz CNAME .
 provize.brilas.cz CNAME .
 provize.dzumdzum.cz CNAME .
 provize.hopsej.cz CNAME .
+provize.jidlojakoradost.cz CNAME .
 provize.mimulo.cz CNAME .
 provize.pracenasobe.cz CNAME .
 provize.radynacestu.cz CNAME .

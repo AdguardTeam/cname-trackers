@@ -43,7 +43,6 @@
 ||api.elliehuxtable.com^
 ||api.fuck.education^
 ||api.ryanyao.design^
-||app-stats.supernotes.app^
 ||artistchristinacarmel.ericksonbuilt.com^
 ||assets.garron.blog^
 ||aux.lansator.ro^
@@ -148,7 +147,6 @@
 ||plausible.external.sine.foundation^
 ||plausible.factly.in^
 ||plausible.flowcv.io^
-||plausible.giveatip.io^
 ||plausible.golfbreaks.com^
 ||plausible.gryka.net^
 ||plausible.help.exploreandcreate.com^
@@ -225,7 +223,6 @@
 ||server.japanbyrivercruise.com^
 ||server.olliehorn.com^
 ||server.olliehorncooks.com^
-||site-stats.supernotes.app^
 ||sp.ballsdigroup.com^
 ||sp.gameomatic.fr^
 ||sp.jrklein.com^
@@ -289,7 +286,6 @@
 ||stats.booncon.com^
 ||stats.breathly.app^
 ||stats.brennholzauktion.com^
-||stats.briskoda.net^
 ||stats.bruskowski.design^
 ||stats.buddiy.net^
 ||stats.bungeefit.co.uk^
@@ -462,7 +458,6 @@
 ||stats.lauracpa.ca^
 ||stats.leaguestats.gg^
 ||stats.leahcollection.com^
-||stats.learnlinux.tv^
 ||stats.leavetrackapp.com^
 ||stats.lefthoek.com^
 ||stats.leoloso.com^

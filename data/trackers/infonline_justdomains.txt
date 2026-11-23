@@ -3,6 +3,7 @@
 0186141170.apps.iocnt.de
 39db8b138f.apps.iocnt.de
 5bf0fdacd2.apps.iocnt.de
+acksrc.chip.de
 at_w_atexxpressdata-c3a3188a23.exxpress.at
 boa.apps.iocnt.de
 c4b720ded1.apps.iocnt.de
@@ -154,6 +155,7 @@ data-143ac31e30.radio-brocken.com
 data-143ac31e30.radio-brocken.de
 data-143ac31e30.radiobrocken.com
 data-1444ead958.kabeleinsdoku.at
+data-15374d3e40.mein-schoener-garten.de
 data-15fb556696.laendlejob.at
 data-162d89b6ce.haufe.de
 data-165185f38f.elektro.at
@@ -311,7 +313,6 @@ data-28e246ff03.esquire.de
 data-2902e73d5d.ntz.de
 data-29fb12b42c.prosiebensat1puls4.com
 data-2a012df8d7.alpenverein.de
-data-2af9963ee4.computerbild.de
 data-2af9963ee4.wieistmeineip.de
 data-2b120c98f2.azonline.de
 data-2b76ef50e8.zdf.de
@@ -525,6 +526,7 @@ data-47ee1b0882.kino-center-husum.de
 data-47ee1b0882.kino-dinslaken.de
 data-47ee1b0882.kino-groitzsch.de
 data-47ee1b0882.kino-holzminden.de
+data-47ee1b0882.kino-kelkheim.de
 data-47ee1b0882.kino-meinerzhagen.de
 data-47ee1b0882.kino-meldorf.de
 data-47ee1b0882.kino-movieworld.de
@@ -553,6 +555,7 @@ data-47ee1b0882.movie-kino.de
 data-47ee1b0882.movieplexx.de
 data-47ee1b0882.movietown-eichsfeld.de
 data-47ee1b0882.movietown-openair.de
+data-47ee1b0882.movietown.eu
 data-47ee1b0882.neue-filmbuehne.de
 data-47ee1b0882.nickel-odeon.de
 data-47ee1b0882.osnabrueck.hall-of-fame.online
@@ -561,6 +564,7 @@ data-47ee1b0882.ostseekino-kuehlungsborn.de
 data-47ee1b0882.roxy-kino.de
 data-47ee1b0882.saarfilm.net
 data-47ee1b0882.schanzenkino.de
+data-47ee1b0882.schanzenkino73.de
 data-47ee1b0882.spreekino.de
 data-47ee1b0882.stadtsaal-kinos.de
 data-47ee1b0882.uc-kino-ruegen.de
@@ -606,6 +610,7 @@ data-4b48d22435.kommune21.de
 data-4be83b69ca.kka-online.info
 data-4c15807c3d.geb-info.de
 data-4c21d26235.apps.iocnt.de
+data-4c427f4621.frankenpost.de
 data-4c63bfe8f2.apps.iocnt.de
 data-4cb57634de.apps.iocnt.de
 data-4cc3ddd1b2.puls24.at
@@ -620,7 +625,6 @@ data-4cf73e282f.fleischwirtschaft.de
 data-4d32f71c16.stadtbuecherei-nuertingen.de
 data-4d33656d8f.watson.de
 data-4d5c7c2be6.boden-wand-decke.de
-data-4e9ff460f2.autobild.de
 data-4e9ff460f2.bike-bild.de
 data-4e9ff460f2.clever-tanken.de
 data-4eb828715f.apps.iocnt.de
@@ -674,7 +678,6 @@ data-557fc65a33.womenshealth.de
 data-5587ca71ff.bauhandwerk.de
 data-5598eaf2a3.apps.iocnt.de
 data-5617a90665.apps.iocnt.de
-data-56b1bc19e7.autobild.de
 data-56b1bc19e7.clever-tanken.de
 data-56def2f6bc.vol.at
 data-572c83e731.motorsport-total.com
@@ -692,6 +695,7 @@ data-577c2406e4.lvz.de
 data-577c2406e4.maz-online.de
 data-577c2406e4.ndz.de
 data-577c2406e4.neuepresse.de
+data-577c2406e4.nwzonline.de
 data-577c2406e4.op-marburg.de
 data-577c2406e4.ostsee-zeitung.de
 data-577c2406e4.paz-online.de
@@ -827,6 +831,7 @@ data-631fe157dc.gesund.at
 data-63224ea7ba.apps.iocnt.de
 data-6345746ba5.nwzonline.de
 data-6357c1903a.k-aktuell.de
+data-6357c1903a.plasteurope.com
 data-63659a24a7.apps.iocnt.de
 data-638190bf02.galileo.tv
 data-639ebd97e3.transport-online.de
@@ -837,6 +842,11 @@ data-64f191ee43.eurotransport.de
 data-650d8068ef.ka-news.de
 data-658024863f.industriemagazin.at
 data-661a70098f.muehlacker-tagblatt.de
+data-662f2e3383.campaigngermany.de
+data-662f2e3383.kress.de
+data-662f2e3383.meedia.de
+data-662f2e3383.newsroom.de
+data-662f2e3383.turi2.de
 data-663387616d.idcdn.de
 data-664e19af6d.11freunde.de
 data-66584305d5.mainpost.de
@@ -932,6 +942,7 @@ data-71ad7acf77.apps.iocnt.de
 data-723489657f.ndz.de
 data-7393daff1b.focus-mobility.de
 data-73b18cc776.radioherford.de
+data-73b18cc776.radioherfordhilft.de
 data-73e5a82398.plasticker.de
 data-73e5a82398.plasticker.eu
 data-73e5a82398.recybase.de
@@ -1043,7 +1054,6 @@ data-855289ee2d.apps.iocnt.de
 data-85ca53d898.apps.iocnt.de
 data-85dba8a916.fupa.net
 data-85dba8a916.schwaebische.de
-data-861bbf2127.bild.de
 data-861bbf2127.stylebook.de
 data-8629f7a423.4players.de
 data-86943486de.laendleauto.at
@@ -1107,6 +1117,7 @@ data-8fc521096f.monat.at
 data-90725c51d9.gn-online.de
 data-9090cf2efa.impulse.de
 data-90d810b1e7.bbradio.de
+data-90ff79c6e8.domradio.de
 data-9118f4b584.apps.iocnt.de
 data-917f6e673e.apps.iocnt.de
 data-919542b810.kma-online.de
@@ -1115,6 +1126,7 @@ data-91d77b307e.apps.iocnt.de
 data-91f69542bd.radiolippe.de
 data-924def9ef0.apps.iocnt.de
 data-9265b7c6dd.computer-automation.de
+data-927768f668.pharmastellen.jobs
 data-927768f668.pharmazeutische-zeitung.de
 data-927768f668.schaffrath-neuemedien.de
 data-92cc871c16.glaswelt.de
@@ -1127,12 +1139,14 @@ data-93d127a033.tele.at
 data-93d70fad98.apps.iocnt.de
 data-9439f4400c.apps.iocnt.de
 data-9453f66230.bergischgladbach.de
+data-9453f66230.stadtbuecherei-gl.de
 data-948e8266cd.zuhausewohnen.de
 data-94a50e073d.leistungslust.de
 data-94d154970c.boersenblatt.net
 data-94db24a6dd.motorrad-magazin.at
 data-951da6b717.detail.de
 data-9599593609.biotech-europe.de
+data-9599593609.labjobs.de
 data-9599593609.laborjournal.de
 data-95c8053841.pirsch.de
 data-95fff71409.boersennews.de
@@ -1185,6 +1199,7 @@ data-9c12ed8b3c.echtemamas.de
 data-9cea99829d.apps.iocnt.de
 data-9d5c2cfc8c.baustoff-partner.de
 data-9dc3fcd9b4.bunte.de
+data-9dc3fcd9b4.burdadigitalhealth.de
 data-9dc3fcd9b4.chip.de
 data-9dc3fcd9b4.fitforfun.de
 data-9dc3fcd9b4.focus.de
@@ -1451,7 +1466,6 @@ data-ba5075b88b.apps.iocnt.de
 data-ba652c7ba3.springerpflege.de
 data-bab9a31794.shz.de
 data-bae5a0a55a.apps.iocnt.de
-data-bb21a2f11b.bild.de
 data-bb21a2f11b.fitbook-magazine.com
 data-bb21a2f11b.myhomebook-magazine.com
 data-bb21a2f11b.petbook-magazine.com
@@ -1491,6 +1505,7 @@ data-c062efa4b8.arboe.at
 data-c0856a82d9.aerzteblatt.de
 data-c08b160129.theviennareview.at
 data-c0cce5983f.business-wissen.de
+data-c1144703ec.news-stadt.de
 data-c1195dc135.landundforst.de
 data-c128cec8f4.wnoz.de
 data-c14a6b9c37.1000ps.de
@@ -1679,6 +1694,7 @@ data-dae559c4b7.ejz.de
 data-db0ecef264.trafikantenzeitung.at
 data-db3e9abc5d.muensterschezeitung.de
 data-db4b387c99.heizungsjournal.de
+data-db4b387c99.waermepumpe-fussbodenheizung-einfamilienhaus.de
 data-db94e113ef.apps.iocnt.de
 data-db9a1c2da1.konstanz.de
 data-db9f015784.connect-living.de
@@ -1731,6 +1747,7 @@ data-e3d4300b49.teleboerse.de
 data-e44d38afc3.apps.iocnt.de
 data-e4689287ec.derpatriot.com
 data-e4689287ec.derpatriot.de
+data-e4689287ec.derpatriot.info
 data-e47ac57521.jobs26.de
 data-e47ac57521.lokal26.de
 data-e4997adf31.bilanz.de
@@ -1912,6 +1929,7 @@ data-fa2d848059.aachener-zeitung.de
 data-fa2d848059.fupa.net
 data-fa3432c50a.donaukurier.de
 data-fa3432c50a.ingolstadt-today.de
+data-fa59f9f6b5.capitol-kappeln.de
 data-fa59f9f6b5.capitol-kornwestheim.de
 data-fa59f9f6b5.central-dorsten.de
 data-fa59f9f6b5.cinema-badsaarow.de
@@ -1946,6 +1964,7 @@ data-fa59f9f6b5.movieplexx.de
 data-fa59f9f6b5.neue-filmbuehne.de
 data-fa59f9f6b5.ostseekino-kuehlungsborn.de
 data-fa59f9f6b5.saarfilm.net
+data-fa59f9f6b5.stadtsaal-kinos.de
 data-fa59f9f6b5.uc-kino-ruegen.de
 data-fa59f9f6b5.wied-scala.de
 data-fa59f9f6b5.zinema-city.de
@@ -2034,10 +2053,12 @@ pool4.ioam.de
 pool5.ioam.de
 report.oewa.at
 source-ed91a21bf0.dastelefonbuch.de
+stage2.apps.iocnt.de
+storefront-api-gateway-market-dev.apps.iocnt.de
+trident.apps.iocnt.de
 vorausweisung.report.oewa.at
 vote.apps.iocnt.de
 www.apps.iocnt.de
 www2.dk-online.de
 xnasldata-63224ea7ba.apps.iocnt.de
-acksrc.chip.de
 source-66584305d5.mainpost.de

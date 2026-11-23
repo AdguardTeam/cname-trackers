@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793885533569        ; Serial
+           1795441370000        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -54,6 +54,7 @@ ctd.domusweb.it CNAME .
 ctd.dueruote.it CNAME .
 ctd.edidomus.it CNAME .
 ctd.montagna.tv CNAME .
+ctd.pista-asc.it CNAME .
 ctd.quattroruote.it CNAME .
 ctd.shoped.it CNAME .
 ctdfm.ilgiornale.it CNAME .
@@ -248,7 +249,6 @@ web.bankofscotland.de CNAME .
 web.campaign.jaked.com CNAME .
 web.campaign.miriade.com CNAME .
 web.campaign.v73.it CNAME .
-web.collisionservices.com CNAME .
 web.comunicaciones.toysrus.pt CNAME .
 web.comunicazioni.iol.it CNAME .
 web.diebayerische.de CNAME .
@@ -274,7 +274,6 @@ web.email.umbro.co.uk CNAME .
 web.enews.greatlittlebreaks.com CNAME .
 web.enews.lenotre.fr CNAME .
 web.engagetest.swaindestinations.com CNAME .
-web.hello.petspyjamas.com CNAME .
 web.ideaautorepair.com CNAME .
 web.info.bodybuildingwarehouse.co.uk CNAME .
 web.info.bodybuildingwarehouse.com CNAME .
@@ -300,7 +299,6 @@ web.mapp.tretti.se CNAME .
 web.mapp.whiteaway.com CNAME .
 web.mapp.whiteaway.no CNAME .
 web.mapp.whiteaway.se CNAME .
-web.marketing.jellybelly.com CNAME .
 web.mytoys.de CNAME .
 web.news.absurdbeauty.com CNAME .
 web.news.bottegaverde.com CNAME .
@@ -397,3 +395,4 @@ wttd.madeleine.de CNAME .
 wttd.madeleine.fr CNAME .
 wttd.madeleine.gr CNAME .
 www.a.jaz-hotel.com CNAME .
+web.marketing.jellybelly.com CNAME .

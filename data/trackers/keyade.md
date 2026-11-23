@@ -19,7 +19,6 @@
 | k.brandalley.fr | k.keyade.com |
 | k.calledelregalo.es | k.keyade.com |
 | k.clubmed.co.za | k.keyade.com |
-| k.flynas.com | k.keyade.com |
 | k.hofmann.es | k.keyade.com |
 | k.laredoute.ch | k.keyade.com |
 | k.laredoute.co.uk | k.keyade.com |

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793886555940        ; Serial
+           1795432008232        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -14,12 +14,14 @@ $TTL 300
 324zerb3.gaststaettenunterrichtung-bw.de CNAME .
 4590bertn12.wir-gastfreunde.de CNAME .
 a.trowow.de CNAME .
+ads.onofficeom.com CNAME .
 analyse.hs-furtwangen.de CNAME .
 analyse.united-cloud.com CNAME .
 analyse.united-hoster.de CNAME .
 analytics.coachy.net CNAME .
 analytics.freiraumakustik.de CNAME .
 analytics.gerstacker-weinkellerei.de CNAME .
+analytics.ki-stuttgart.de CNAME .
 analytics.kist-escherich.com CNAME .
 analytics.knowb.io CNAME .
 analytics.meygeneralbau.de CNAME .
@@ -38,6 +40,7 @@ click.easycosmetic.be CNAME .
 click.easycosmetic.ch CNAME .
 click.easycosmetic.de CNAME .
 click.easycosmetic.nl CNAME .
+community.onofficeom.com CNAME .
 connect.exportarts.io CNAME .
 connect.glowtox.de CNAME .
 connect.peter-bringts.de CNAME .
@@ -62,6 +65,7 @@ data.uk.kutchenhaus.com CNAME .
 debug.onofficeom.com CNAME .
 defabc.black-label-coffee.de CNAME .
 dev.schmutte.com CNAME .
+docker.onofficeom.com CNAME .
 dts.suchmeisterei.de CNAME .
 dzt.germany.travel CNAME .
 e.buechnerbarella.de CNAME .
@@ -71,7 +75,6 @@ e.medikamente-per-klick.de CNAME .
 e.pflegecampus.de CNAME .
 e.preisapo.de CNAME .
 e.vector.com CNAME .
-eanalytics.linqi.de CNAME .
 eck.brettspieleck.de CNAME .
 ecm.agravis.de CNAME .
 ect.ensmann.com CNAME .
@@ -184,7 +187,9 @@ gruenten.wahl-reitsport.com CNAME .
 gtm.dje.de CNAME .
 gus.corinnavondermuehlen.de CNAME .
 gus.ihlenfeldt.de CNAME .
+gw.onofficeom.com CNAME .
 insides.honic.eu CNAME .
+insights.aiautomates.business CNAME .
 insights.bertelsmann-stiftung.de CNAME .
 js.edingershops.de CNAME .
 kkanalytics.crystalyx.de CNAME .
@@ -226,8 +231,10 @@ metrics.greatvita.de CNAME .
 metrics.gutskueche.de CNAME .
 metrics.gutsteinbach.de CNAME .
 metrics.heulnichtrum.de CNAME .
+metrics.ibis-budget-bremen.com CNAME .
 metrics.ibis-styles-nagold.com CNAME .
 metrics.iqcheck24.de CNAME .
+metrics.it-planungsbuero.de CNAME .
 metrics.konapp.de CNAME .
 metrics.leimer.de CNAME .
 metrics.maiss.de CNAME .
@@ -235,6 +242,7 @@ metrics.meineversicherungswelt.de CNAME .
 metrics.moderade.com CNAME .
 metrics.muehle-glashuette.de CNAME .
 metrics.ostseeresort-damp.de CNAME .
+metrics.panaceo.com CNAME .
 metrics.park.aero CNAME .
 metrics.schroeder-data-solutions.de CNAME .
 metrics.senior-bett.de CNAME .
@@ -242,10 +250,8 @@ metrics.shop.verpackung.de CNAME .
 metrics.soellund.farm CNAME .
 metrics.soelring-hof.de CNAME .
 metrics.stadtwerke-hamm.de CNAME .
-metrics.stilvol.de CNAME .
 metrics.taw.de CNAME .
 metrics.terra-saar.com CNAME .
-metrics.thegoodshit.store CNAME .
 metrics.thomasipunkt.de CNAME .
 metrics.treudelberg-resort.com CNAME .
 metrics.ultra-med.de CNAME .
@@ -265,7 +271,9 @@ plugin.gartivo-living.de CNAME .
 pse.gabor.com CNAME .
 ric.arrive-im-herzogpark.de CNAME .
 ric.riedel-immobilien.de CNAME .
+ric.riedel-than.de CNAME .
 ric.seeleben-starnbergersee.de CNAME .
+router.onofficeom.com CNAME .
 s.hamburg.de CNAME .
 s.lotto-hessen.de CNAME .
 s.materna.de CNAME .
@@ -373,6 +381,7 @@ trckng.handysecure.de CNAME .
 trckng.ideenverwirklicher-wuerzburger.com CNAME .
 trckng.jahresreiseversicherung.org CNAME .
 trckng.travelsecure.de CNAME .
+trckng.travelsecure4students.de CNAME .
 trckng.wuerzburger.com CNAME .
 trckngrchnr.travelsecure.de CNAME .
 trkker.wearelean.com CNAME .
@@ -384,9 +393,11 @@ umerf.fernerblick.at CNAME .
 umerf.reisprinzen.de CNAME .
 vault.derby.de CNAME .
 vault.derbymed.eu CNAME .
+vault.galopp.de CNAME .
 vault.graeub-shop.ch CNAME .
 vault.hoeveler.com CNAME .
 vault.livisto-shop.de CNAME .
+vault.naturesbest-pferd.de CNAME .
 vault.raiffeisen-bio-brennstoffe.de CNAME .
 vault.raiffeisenmarkt.de CNAME .
 wa.heimatlinse.de CNAME .
@@ -422,6 +433,7 @@ webcon.tomphillipzenker.de CNAME .
 webcont.zorge.com CNAME .
 webcontr-erbe.mein-erbe-tut-gutes.de CNAME .
 webcontr-magazin.mein-erbe-tut-gutes.de CNAME .
+webcontr.1a-neuware.de CNAME .
 webcontr.4fighter.com CNAME .
 webcontr.4pace.com CNAME .
 webcontr.algamar.de CNAME .
@@ -440,12 +452,15 @@ webcontr.chairgo.de CNAME .
 webcontr.chiptuning.com CNAME .
 webcontr.coolinato.de CNAME .
 webcontr.crazy-heels.com CNAME .
+webcontr.crm.justrelate.com CNAME .
 webcontr.derzweig.de CNAME .
 webcontr.distrebution.com CNAME .
 webcontr.domondo.es CNAME .
 webcontr.domondo.fr CNAME .
 webcontr.domondo.it CNAME .
 webcontr.domondo.pl CNAME .
+webcontr.dr-kuerten.de CNAME .
+webcontr.edit.neoletter.com CNAME .
 webcontr.emperordivers.com CNAME .
 webcontr.epig-media.de CNAME .
 webcontr.fsj-digital-bw.de CNAME .
@@ -456,7 +471,6 @@ webcontr.goodbean.coffee CNAME .
 webcontr.haferloewe.de CNAME .
 webcontr.holzgestein.com CNAME .
 webcontr.horsch.com CNAME .
-webcontr.ib-kc.de CNAME .
 webcontr.in-akustik.de CNAME .
 webcontr.institut-fuer-achtsamkeit.de CNAME .
 webcontr.jalousiescout.at CNAME .
@@ -488,6 +502,7 @@ webcontr.parax.de CNAME .
 webcontr.pedalbox.com CNAME .
 webcontr.pegasus-actuators.com CNAME .
 webcontr.prokon.energy CNAME .
+webcontr.purpix.de CNAME .
 webcontr.reisprinzen.de CNAME .
 webcontr.renovaid.de CNAME .
 webcontr.rheinenergie-trading.com CNAME .
@@ -512,13 +527,16 @@ webcontr.taxando.de CNAME .
 webcontr.thechefsstories.de CNAME .
 webcontr.tuul.zone CNAME .
 webcontr.tuulzone.ch CNAME .
+webcontr.vbkraichgau-heimatverbunden.de CNAME .
 webcontr.verpoorten-shop.de CNAME .
 webcontr.verpoorten.de CNAME .
 webcontr.vetter-pharma.com CNAME .
 webcontr.vov.eu CNAME .
+webcontr.warenhaus-ebeling.de CNAME .
 webcontr.wemag-metall.de CNAME .
 webcontr.wemag.de CNAME .
 webcontr.werbewulf.de CNAME .
+webcontr.werkzeuge4u.de CNAME .
 webcontr.wgv.de CNAME .
 webcontr.wnxe.de CNAME .
 webcontr.wolkenlosundheiter.de CNAME .
@@ -603,6 +621,7 @@ webstt0096.onofficeom.com CNAME .
 webstt0100.onofficeom.com CNAME .
 webstt0102.onofficeom.com CNAME .
 webstt0103.onofficeom.com CNAME .
+webstt0109.onofficeom.com CNAME .
 webstt0111.onofficeom.com CNAME .
 webstt0113.onofficeom.com CNAME .
 webstt0114.onofficeom.com CNAME .

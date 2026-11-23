@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793888525868        ; Serial
+           1795441370000        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -61,19 +61,15 @@ cdn.hhmako.cloud CNAME .
 cdn.hjklq.com CNAME .
 cdn.hogmc.net CNAME .
 cdn.holenhw.com CNAME .
-cdn.htkcm.com CNAME .
 cdn.iople.com CNAME .
 cdn.isgost.com CNAME .
 cdn.jandaqwe.com CNAME .
-cdn.jbtul.com CNAME .
 cdn.jeckear.com CNAME .
 cdn.jhkfd.com CNAME .
-cdn.jhoncj.com CNAME .
 cdn.jitanvlw.com CNAME .
 cdn.jklpy.com CNAME .
 cdn.jkpes.com CNAME .
 cdn.jwalf.com CNAME .
-cdn.karpatzi.com CNAME .
 cdn.keajs.com CNAME .
 cdn.kfjhd.com CNAME .
 cdn.kizan.cloud CNAME .
@@ -131,7 +127,6 @@ cdn.viowrel.com CNAME .
 cdn.vonkol.com CNAME .
 cdn.wurqaz.com CNAME .
 cdn.wwfx.xyz CNAME .
-cdn.xbcpcn.com CNAME .
 cdn.xipteq.com CNAME .
 cdn.xwqea.com CNAME .
 cdn.ytihp.com CNAME .
@@ -199,7 +194,6 @@ aphid.polarcop.com CNAME .
 aphid.smartjournal.no CNAME .
 aphid.thyself.me CNAME .
 armadillo.axeneo7.qc.ca CNAME .
-armadillo.oceandecadenortheastpacific.org CNAME .
 armadillo.superpeak.dk CNAME .
 asp.ashesashes.org CNAME .
 asp.brightmachine.uk CNAME .
@@ -220,7 +214,6 @@ barracuda.civicdatalibrary.org CNAME .
 barracuda.verto.exchange CNAME .
 basilisk.community-arts.net CNAME .
 basilisk.laosima.com CNAME .
-bass.alfrednerstu.com CNAME .
 bass.goulet.dev CNAME .
 bat.heelix.be CNAME .
 bear.datingrelationshipsadvice.com CNAME .
@@ -324,7 +317,6 @@ coral.defygravity.co CNAME .
 cougar.augmentedmindapp.com CNAME .
 cougar.wzulfikar.com CNAME .
 coyote.gnx.cloud CNAME .
-coyote.nickgurney.com CNAME .
 coyote.pbnbuilds.com CNAME .
 coyote.txet.ch CNAME .
 crab.dunkeldbutchers.co.uk CNAME .
@@ -430,7 +422,6 @@ gerbil.clapsaddleart.com CNAME .
 gerbil.downtown-mafia.com CNAME .
 gerbil.lespetitsbots.com CNAME .
 gerbil.meenit.com CNAME .
-gibbon.711.st CNAME .
 giraffe.viatorci.com CNAME .
 goat.kunalslab.com CNAME .
 goat.lymedocs.com CNAME .
@@ -443,7 +434,6 @@ goose.markerchase.com CNAME .
 goose.surfboardpayments.com CNAME .
 gopher.mina.ca CNAME .
 gorilla.celcyon.com CNAME .
-gorilla.hakai.org CNAME .
 gorilla.physio-soft.com CNAME .
 grouse.i21.co CNAME .
 grouse.textile.io CNAME .
@@ -501,7 +491,6 @@ hyena.m1guelpf.blog CNAME .
 hyena.wearegray.co CNAME .
 i5ixiwch2f.themakersmob.com CNAME .
 iguana.delbaoliveira.com CNAME .
-iguana.indigospot.com CNAME .
 ijogkae.churchserviceplanner.co.uk CNAME .
 impala.kenleyar.ai CNAME .
 impala.vnv.nl CNAME .
@@ -609,7 +598,6 @@ mite.tetrameros.com CNAME .
 mole.bteam.co CNAME .
 mole.dansksejlunion.dk CNAME .
 mole.getfamealy.com CNAME .
-mole.gostartupco.com CNAME .
 mole.venturini.dev CNAME .
 mollusk.working.actor CNAME .
 mongoose.cse-algolia.fr CNAME .
@@ -999,6 +987,8 @@ cache.myth.dev CNAME .
 cdn.myth.dev CNAME .
 cdn-analytics.sprkly.me CNAME .
 cdn-b.notsy.io CNAME .
+cdn.membrana.media CNAME .
+cdn.videoplayerbabel.media CNAME .
 cdn.admatic.com.tr CNAME .
 cdn.adsninja.ca CNAME .
 cdn.sentinelp.com CNAME .
@@ -1009,10 +999,12 @@ cdn.stoic-media.com CNAME .
 cdn.unibotscdn.com CNAME .
 ucdn.adgebra.co CNAME .
 cdn.shrtfly.vip CNAME .
+cdn.tracking.prepr.io CNAME .
 consent.cookiefirst.com CNAME .
 contact-gloss-production.accelerator.net CNAME .
 creative-bunny.bidease.com CNAME .
 dntcl.qualaroo.com CNAME .
+g4p6b0.k3rv9.com CNAME .
 icon.eu.admndx.com CNAME .
 icon.eu.afmndx.com CNAME .
 icon.eu.agmndx.com CNAME .
@@ -1033,18 +1025,26 @@ icon.eu.nwmnd.com CNAME .
 icon.eu.ofmndx.com CNAME .
 icon.eu.plmndw.com CNAME .
 icon.eu.ptmnd.com CNAME .
+icon.eu.qumnd.com CNAME .
 icon.eu.rfxmnd.com CNAME .
 icon.eu.twrmnd.com CNAME .
 live-tag.creatopy.net CNAME .
+load.sstrk.green-acres.ae CNAME .
+load.sstrk.green-acres.co.il CNAME .
 load.sstrk.green-acres.co.uk CNAME .
 load.sstrk.green-acres.com CNAME .
 load.sstrk.green-acres.gr CNAME .
+load.sstrk.green-acres.hr CNAME .
 log.ads-m.net CNAME .
+matomo.netrange.com CNAME .
+matomo.ramsalt.com CNAME .
+matomo.turkifsahub.com CNAME .
 media.masque.com CNAME .
 metrics.aspose.com CNAME .
 metrics.groupdocs.com CNAME .
 mp2y3.sm20j.xyz CNAME .
 msrvt.net CNAME .
+n2w6h8.k3rv9.com CNAME .
 ompe2.7u6h8.xyz CNAME .
 p.vanderplanki.com CNAME .
 pa.firefox.com CNAME .
@@ -1058,6 +1058,8 @@ stat.guidebot.org CNAME .
 stats.yootheme.com CNAME .
 sudoku24.rumbleapp.gg CNAME .
 sudoku25.rumbleapp.gg CNAME .
+sudoku30.rumbleapp.gg CNAME .
+sudoku34.rumbleapp.gg CNAME .
 thirty-good.lugg.com CNAME .
 ua.daito.io CNAME .
 video.adsninja.ca CNAME .

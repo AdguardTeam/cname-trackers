@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793885533569        ; Serial
+           1795438894340        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -16,7 +16,6 @@ clk.ubi.com CNAME .
 k.brandalley.fr CNAME .
 k.calledelregalo.es CNAME .
 k.clubmed.co.za CNAME .
-k.flynas.com CNAME .
 k.hofmann.es CNAME .
 k.laredoute.ch CNAME .
 k.laredoute.co.uk CNAME .

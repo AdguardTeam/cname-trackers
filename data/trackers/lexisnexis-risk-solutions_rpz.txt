@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793882711520        ; Serial
+           1795441370000        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -151,6 +151,7 @@ appscore.credilike.me CNAME .
 argospay-tmx-content.argos.co.uk CNAME .
 asanalytics.booking.com CNAME .
 assessment.nj.betmgm.com CNAME .
+asset.gt-starmf.jp CNAME .
 asset.nomura.co.jp CNAME .
 asset.uat.gt-starmf.jp CNAME .
 assets.harlandclarke.com CNAME .
@@ -413,6 +414,7 @@ content.gapcanada.ca CNAME .
 content.gapfactory.ca CNAME .
 content.gapfactory.com CNAME .
 content.gaptechol.com CNAME .
+content.gofundme-services.com CNAME .
 content.goodsamrvinsurance.com CNAME .
 content.govidentityportal.lexisnexisrisk.com CNAME .
 content.happen.com CNAME .
@@ -429,6 +431,7 @@ content.interaconline.com CNAME .
 content.ip4y.com.br CNAME .
 content.jackpotcity.ca CNAME .
 content.jackpotcitycasino.ca CNAME .
+content.joracredit.com CNAME .
 content.knetbooks.com CNAME .
 content.koalafi.com CNAME .
 content.kylottery.com CNAME .
@@ -488,6 +491,7 @@ content.prev.connexion.monespace.bnpparibas CNAME .
 content.prev.connexion.monespace.hellobank.fr CNAME .
 content.primesports.com CNAME .
 content.qudosbank.com.au CNAME .
+content.quickcredit.com CNAME .
 content.quicken.com CNAME .
 content.readiness.consumercardaccess.com CNAME .
 content.readiness.familyprepaiddebit.com CNAME .
@@ -500,6 +504,7 @@ content.rubyfortune.ca CNAME .
 content.rubyfortunecasino.ca CNAME .
 content.rytbank.my CNAME .
 content.sb.lt CNAME .
+content.sequrapi.com CNAME .
 content.sfbli.com CNAME .
 content.sheerid.com CNAME .
 content.shop.post.ch CNAME .
@@ -670,7 +675,7 @@ dt.extrakarte.com CNAME .
 dti.klar.mx CNAME .
 dtrust.atratopago.com CNAME .
 dvc0271.play.jackpocket.com CNAME .
-eaf.uat.mille-services.pl CNAME .
+eaf.mille-services.pl CNAME .
 ebcontent.mcbankny.com CNAME .
 ecomm.thegiftcardshop.com CNAME .
 edge.privacy.com.br CNAME .
@@ -862,6 +867,7 @@ ln.kohls.com CNAME .
 ln.lavishluck.net CNAME .
 ln.luckymoney.vip CNAME .
 ln.meudigio.com.br CNAME .
+ln.mintpull.net CNAME .
 ln.moonprizecasino.com CNAME .
 ln.spinsorcery.net CNAME .
 ln.tangluck.com CNAME .
@@ -907,10 +913,12 @@ matrix.cpg.org CNAME .
 mbrstat.mywoodmen.org CNAME .
 meiodepagamento.campanhaporto.com.br CNAME .
 membership-device.secured-igaming-services.com CNAME .
+membership-device.secured-igaming-usa.com CNAME .
 meox.alliancebizsmart.com.my CNAME .
 meox.allianceonline.com.my CNAME .
 metrics.boatsgroup.com CNAME .
 metrix.ancestry.com CNAME .
+metrix.ancestrystage.com CNAME .
 metrix.motosport.com CNAME .
 metrix.us.ovhcloud.com CNAME .
 mnconnect.fiservapis.com CNAME .
@@ -1188,6 +1196,7 @@ sfp.intuit.com CNAME .
 sg-payment.cydf.hoyoverse.com CNAME .
 shield.boostbusiness.my CNAME .
 shield.legalzoom.com CNAME .
+shield.smileapi.io CNAME .
 skw.eve.account.sony.com CNAME .
 solstice.ibotta.com CNAME .
 spp.noxauth.com CNAME .
@@ -1376,6 +1385,7 @@ tm.telecharge.com CNAME .
 tm.thescore.bet CNAME .
 tm.uship.com CNAME .
 tm4.debsdemo.com CNAME .
+tmboi.365online.com CNAME .
 tmboi.bol-na.bankofirelanddigital.com CNAME .
 tmcdn.7sultanscasino.com CNAME .
 tmcdn.alljackpotscasino.com CNAME .
@@ -1415,7 +1425,6 @@ tmcdn.vegaspalmscasino.com CNAME .
 tmck.milestonegoldcard.com CNAME .
 tmcontent.imvu.com CNAME .
 tmcontent.meridiancu.ca CNAME .
-tmcontent.motusbank.ca CNAME .
 tmcontent.sixt.com CNAME .
 tmcontent.zoom.com CNAME .
 tmcontent.zoom.us CNAME .
@@ -1551,6 +1560,7 @@ www.content.prev.connexion-mabanque.bnpparibas CNAME .
 www.content.prev.connexion.hellobank.fr CNAME .
 www.df.thumbtack.com CNAME .
 www.tag.findmassmoney.gov CNAME .
+xerap.dhs.dc.gov CNAME .
 xfp.intuit.com CNAME .
 xmt.paze.com CNAME .
 xmt.wallet.cat.earlywarning.io CNAME .

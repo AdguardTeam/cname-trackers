@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793882711520        ; Serial
+           1795432008232        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -920,7 +920,6 @@ collect.rbcroyalbank.com CNAME .
 rbcroyalbank.fp.collect.igodigital.com CNAME .
 collector-eu-west-1.cdp.cnn.com CNAME .
 collector-internal-eu-west-1.cdp-dev.cnn.com CNAME .
-collector.global.xdome.claroty.com CNAME .
 collector.moreamora.com.br CNAME .
 dap.slurrp.com CNAME .
 data.guardianbikes.com CNAME .
@@ -941,17 +940,13 @@ www.mobirix.com CNAME .
 nm-mb-snowplow.nearmap.com CNAME .
 origin-ad-manager.teads.com CNAME .
 p.faspox.com CNAME .
-p.ftwpcn.com CNAME .
 p.juslxp.com CNAME .
-p.karpatzi.com CNAME .
 p.npcta.xyz CNAME .
 p.ptomw.com CNAME .
 p.rukanw.com CNAME .
-p.xbcpcn.com CNAME .
 partner.versemedia.net CNAME .
 presentationtracking.eu-west-1.internal.dradis.netflix.com CNAME .
 promo.yahoo-mbga.jp CNAME .
-r.dochaseadx.com CNAME .
 rum-collector.pingdom.net CNAME .
 snowplow-production.fooda.com CNAME .
 snowplow.wral.com CNAME .

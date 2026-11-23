@@ -58,7 +58,6 @@
     * 204422683381944.wt-eu02.net
     * 209191871910909.wt-eu02.net
     * 215973748390194.wt-eu02.net
-    * 227633596530844.wt-eu02.net
     * 228171111835997.wt-eu02.net
     * 237317037194698.wt-eu02.net
     * 243341177383246.wt-eu02.net
@@ -110,7 +109,6 @@
     * 484879729086450.wt-eu02.net
     * 487143832382979.wt-eu02.net
     * 492778793747615.wt-eu02.net
-    * 495967780350059.wt-eu02.net
     * 516595732855224.wt-eu02.net
     * 545460378195639.wt-eu02.net
     * 547882457626880.wt-eu02.net
@@ -155,7 +153,6 @@
     * 752542050590835.wt-eu02.net
     * 752828619977374.wt-eu02.net
     * 757421535252818.wt-eu02.net
-    * 759654606550505.wt-eu02.net
     * 761489887718050.wt-eu02.net
     * 769396664005295.wt-eu02.net
     * 778835614863159.wt-eu02.net
@@ -291,7 +288,6 @@
 | data.babista.nl | 204422683381944.wt-eu02.net |
 | web.usautosupply.com | 209191871910909.wt-eu02.net |
 | web.comunicazioni.iol.it | 215973748390194.wt-eu02.net |
-| web.collisionservices.com | 227633596530844.wt-eu02.net |
 | web.news.boxeurdesrues.com | 228171111835997.wt-eu02.net |
 | startrekk.flaconi.dk | 237317037194698.wt-eu02.net |
 | web.info.yeppon.it | 243341177383246.wt-eu02.net |
@@ -364,7 +360,6 @@
 | mapp.jysk.dk | 484879729086450.wt-eu02.net |
 | web.news.coccinelle.com | 487143832382979.wt-eu02.net |
 | web.news.absurdbeauty.com | 492778793747615.wt-eu02.net |
-| web.marketing.jellybelly.com | 495967780350059.wt-eu02.net |
 | web2.updates.ditano.com | 516595732855224.wt-eu02.net |
 | startrekk.flaconi.fr | 545460378195639.wt-eu02.net |
 | website-usage.knorr-bremse.com | 547882457626880.wt-eu02.net |
@@ -411,7 +406,6 @@
 | wt.generalihealthsolutions.de | 752542050590835.wt-eu02.net |
 | wbtrkk.teufel.ch | 752828619977374.wt-eu02.net |
 | web.sidsavage.com | 757421535252818.wt-eu02.net |
-| web.hello.petspyjamas.com | 759654606550505.wt-eu02.net |
 | web.update.sandiego.org | 761489887718050.wt-eu02.net |
 | t.mediaset.it | 769396664005295.wt-eu02.net |
 | ctd.cucchiaio.it | 778835614863159.wt-eu02.net |
@@ -419,6 +413,7 @@
 | ctd.dueruote.it | 778835614863159.wt-eu02.net |
 | ctd.edidomus.it | 778835614863159.wt-eu02.net |
 | ctd.montagna.tv | 778835614863159.wt-eu02.net |
+| ctd.pista-asc.it | 778835614863159.wt-eu02.net |
 | ctd.quattroruote.it | 778835614863159.wt-eu02.net |
 | ctd.shoped.it | 778835614863159.wt-eu02.net |
 | web.mail.koganpage.com | 786480128044234.wt-eu02.net |

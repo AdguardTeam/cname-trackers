@@ -3,13 +3,11 @@
 ad-serving.iocreate.cloud
 adserving.menatech.net
 cdn.laim.tv
-cdn1.digita.media
 cdn33.protagcdn.com
 dashboard.adopsify.com
 dashboard.alcancemg.com
 dashboard.andbeyond.media
 dashboard.ausdoc.com.au
-dashboard.digita.media
 dashboard.entravision.com
 dashboard.evonixtech.com
 dashboard.grapemedia.cz
@@ -41,4 +39,5 @@ serving.webtradingspot.com
 stream.kolorowey.com
 video.profitsence.com
 video.waardex.com
+videodash.zeeker.com
 vidops.zeeker.com

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793890329314        ; Serial
+           1795432014308        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -56,7 +56,6 @@ am.belambra.co.uk CNAME .
 am.belambra.com CNAME .
 anz7.allianz-voyage.fr CNAME .
 aoea4eo8.eulerian.io CNAME .
-ar.allrun.fr CNAME .
 ar.i-run.fr CNAME .
 ar1.atchoumrock.com CNAME .
 avlr.pincettemtl.com CNAME .
@@ -91,6 +90,7 @@ ch0p.darty.com CNAME .
 cls2.clubsoda.ca CNAME .
 cm8.co-motion.ca CNAME .
 co8386c3.eulerian.io CNAME .
+cp2.cinemapublic.ca CNAME .
 cpgo.avatacar.com CNAME .
 cq1.contequebec.ca CNAME .
 cs4.cultureshawinigan.ca CNAME .
@@ -104,7 +104,6 @@ ct6.chansontadoussac.com CNAME .
 ctr5.culture3r.com CNAME .
 cvi6.destinia.qa CNAME .
 cyf9.destinia.cl CNAME .
-d0f.le-dauphin.com CNAME .
 d62e9cfa.eulerian.io CNAME .
 da3.delicesdautomne.com CNAME .
 da85edd2.eulerian.io CNAME .
@@ -114,6 +113,7 @@ deut2.fdj.fr CNAME .
 deut3.fdj.fr CNAME .
 dev.devred.com CNAME .
 dgj2.palladiumhotelgroup.com CNAME .
+dila.ent.et-gv.fr CNAME .
 dknd.cocottebistro.com CNAME .
 dlc9.destinia.ae CNAME .
 doa3a792.eulerian.io CNAME .
@@ -124,7 +124,6 @@ dxe2.heip.fr CNAME .
 e64oac2b.eulerian.io CNAME .
 ea.armandthiery.fr CNAME .
 ea.assuronline.com CNAME .
-ea.auchantelecom.fr CNAME .
 ea.audika.com CNAME .
 ea.auvergne-direct.fr CNAME .
 ea.bcassurance.fr CNAME .
@@ -203,7 +202,6 @@ ef.futuroscope.mobi CNAME .
 efbdcd3b.eulerian.io CNAME .
 eit3.destinia.nl CNAME .
 ek8.voyage-prive.com CNAME .
-erb.tremblant.ca CNAME .
 erdev-next.eulerian.io CNAME .
 erdev1.eulerian.io CNAME .
 erdev3.eulerian.io CNAME .
@@ -223,10 +221,13 @@ eule4.pmu.fr CNAME .
 eule5.pmu.fr CNAME .
 euler.pmu.fr CNAME .
 eulerian.belambra.fr CNAME .
+eulerian.boamp.fr CNAME .
+eulerian.bodacc.fr CNAME .
 eulerian.canal-plus.com CNAME .
 eulerian.eidershop.com CNAME .
 eulerian.eveiletjeux.com CNAME .
 eulerian.homebox-suisse.ch CNAME .
+eulerian.journal-officiel.gouv.fr CNAME .
 eulerian.look-voyages.fr CNAME .
 eulerian.maison-facile.com CNAME .
 eulerian.malakoffmederic.com CNAME .
@@ -305,15 +306,17 @@ iu6t.consobaby.it CNAME .
 j2i0.mathon.fr CNAME .
 jaodao9j.eulerian.io CNAME .
 jbe6aa2e.eulerian.io CNAME .
+jcmm.service-public.fr CNAME .
+jcmm.service-public.gouv.fr CNAME .
 jfp6.destinia.de CNAME .
 jj2.festivalquebecjazzenjuin.com CNAME .
 kc47c6fa.eulerian.io CNAME .
 kep6.destinia.ie CNAME .
 kwsjy9.oui.sncf CNAME .
-l2i.qualityinnlevis.com CNAME .
 lbc.lesbonscommerces.fr CNAME .
 lbu3.labibleurbaine.com CNAME .
 lc5.leschutes.ca CNAME .
+lc6.lacaserne.ca CNAME .
 lca3.lecanalauditif.ca CNAME .
 leo1.leon-de-bruxelles.fr CNAME .
 let1.devialet.com CNAME .
@@ -386,6 +389,7 @@ pcnphysio-com.ca-eulerian.net CNAME .
 pda7.placedesarts.com CNAME .
 pdv2.lepointdevente.com CNAME .
 pgt1.voyage-prive.es CNAME .
+phve.dila.gouv.fr CNAME .
 pi2.pieuvre.ca CNAME .
 piq4.inseec.education CNAME .
 pj9.pauline-julien.com CNAME .
@@ -424,9 +428,11 @@ rdc.rachatdecredit.net CNAME .
 rh1a.granions.fr CNAME .
 rjg2.destinia.ly CNAME .
 rmp4.destinia.uy CNAME .
+rnmb.legifrance.gouv.fr CNAME .
 rqnn.funjet.com CNAME .
 rup5.destinia.ru CNAME .
 rvz9.destinia.co.ro CNAME .
+rwl.tremblant.ca CNAME .
 rxzz.metcalfehotel.com CNAME .
 s4e8.cascades.com CNAME .
 sa.lesselectionsskoda.fr CNAME .
@@ -520,13 +526,13 @@ www.master-tag.fr CNAME .
 www.mastertag.fr CNAME .
 www.tag-master.fr CNAME .
 www.tagmaster.fr CNAME .
+wzzn.vie-publique.fr CNAME .
 xay5o.toscane-boutique.fr CNAME .
 xgtv.atuvu.ca CNAME .
 xifj.applevacations.com CNAME .
 xjq5.belambra.be CNAME .
 xya4.groupefsc.com CNAME .
 yacq.carletto-ottawa.com CNAME .
-yf5.voyage-prive.at CNAME .
 yoc.younited-credit.com CNAME .
 ysl3.destinia.ec CNAME .
 yyi7.consobaby.de CNAME .
@@ -543,10 +549,12 @@ zyq2.destinia.sk CNAME .
 5fm.985fm.ca CNAME .
 c0i.ckoi.com CNAME .
 c0p.cepsum.umontreal.ca CNAME .
+d0f.le-dauphin.com CNAME .
 d2u.dauphinquebec.com CNAME .
 eat9.thebeat925.ca CNAME .
+erb.tremblant.ca CNAME .
 hk2d.tourismemauricie.com CNAME .
-rwl.tremblant.ca CNAME .
+l2i.qualityinnlevis.com CNAME .
 ry0.rythmefm.com CNAME .
 su1.les-suites.ca CNAME .
 www.mis.tourisme-montreal.org CNAME .

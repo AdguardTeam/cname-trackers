@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793882711520        ; Serial
+           1795432008232        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -18,6 +18,7 @@ api.h24.news CNAME .
 app.h24.news CNAME .
 apps.h24.news CNAME .
 at.h24.news CNAME .
+au.h24.news CNAME .
 barracuda.h24.news CNAME .
 bo.h24.news CNAME .
 br.h24.news CNAME .
@@ -87,6 +88,7 @@ l.automobile-magazine.fr CNAME .
 l.autonews.fr CNAME .
 l.autoplus.fr CNAME .
 l.basketeurope.com CNAME .
+l.basketusa.com CNAME .
 l.be.com CNAME .
 l.beaute-test.com CNAME .
 l.beauxarts.com CNAME .
@@ -205,6 +207,7 @@ l.lacremedugaming.fr CNAME .
 l.ladepeche.fr CNAME .
 l.ladepechedubassin.fr CNAME .
 l.lagazettefrance.fr CNAME .
+l.lakersbrasil.com CNAME .
 l.lalettre.fr CNAME .
 l.lamanchelibre.fr CNAME .
 l.lamontagne.fr CNAME .
@@ -376,6 +379,7 @@ l.tribunedelyon.fr CNAME .
 l.tudogostoso.com.br CNAME .
 l.turbo.fr CNAME .
 l.tvauquotidien.com CNAME .
+l.umdoisesportes.com.br CNAME .
 l.uppercutmma.com CNAME .
 l.valeursactuelles.com CNAME .
 l.varmatin.com CNAME .
@@ -397,6 +401,7 @@ mobile.h24.news CNAME .
 mx3.h24.news CNAME .
 new.h24.news CNAME .
 nexus.h24.news CNAME .
+ni.h24.news CNAME .
 nr.lanouvellerepublique.fr CNAME .
 on.qobuz.com CNAME .
 panel.h24.news CNAME .
@@ -410,12 +415,14 @@ prod-1.moarty.com CNAME .
 prod-2.moarty.com CNAME .
 prod-3.moarty.com CNAME .
 prod-4.moarty.com CNAME .
+py.h24.news CNAME .
 relay.h24.news CNAME .
 remote.h24.news CNAME .
 server1.h24.news CNAME .
 signup.h24.news CNAME .
 smtp.mail.h24.news CNAME .
 smtp2.h24.news CNAME .
+sneakers.h24.news CNAME .
 social.agrodistribution.fr CNAME .
 social.eleveur-laitier.fr CNAME .
 social.lafranceagricole.fr CNAME .
@@ -432,8 +439,10 @@ uk.h24.news CNAME .
 us.h24.news CNAME .
 uy.h24.news CNAME .
 ve.h24.news CNAME .
+webdisk.h24.news CNAME .
 www.20min.fr CNAME .
 www.altereco.media CNAME .
+www.gamesforhumans.net CNAME .
 www.h24.news CNAME .
 www.moarty.com CNAME .
 www.verso.news CNAME .

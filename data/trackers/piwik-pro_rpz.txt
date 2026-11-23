@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793890329314        ; Serial
+           1795432014308        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -46,6 +46,7 @@ p-k.kuka.com CNAME .
 p-pan.triodos.com CNAME .
 p.klett-vorschau.de CNAME .
 p.klett.de CNAME .
+p.staub.com CNAME .
 p.zwilling.com CNAME .
 piwik.com-online.com CNAME .
 piwik.eib.org CNAME .
@@ -62,10 +63,12 @@ statistics.ind.nl CNAME .
 statistiek.rechtspraak.nl CNAME .
 statistiek.rijksoverheid.nl CNAME .
 statistiek.rvo.nl CNAME .
+statistiek.werkenbijderechtspraak.nl CNAME .
 statistieken.ns-epublisher.com CNAME .
 stats.arinet.com CNAME .
 stats.manz.at CNAME .
 stats.netdriven.com CNAME .
+stats.tcstire.com CNAME .
 t-pan.triodos.com CNAME .
 tag.aumago.com CNAME .
 tag2.uwv.nl CNAME .

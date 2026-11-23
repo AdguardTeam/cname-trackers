@@ -140,6 +140,7 @@
 ||argospay-tmx-content.argos.co.uk^
 ||asanalytics.booking.com^
 ||assessment.nj.betmgm.com^
+||asset.gt-starmf.jp^
 ||asset.nomura.co.jp^
 ||asset.uat.gt-starmf.jp^
 ||assets.harlandclarke.com^
@@ -402,6 +403,7 @@
 ||content.gapfactory.ca^
 ||content.gapfactory.com^
 ||content.gaptechol.com^
+||content.gofundme-services.com^
 ||content.goodsamrvinsurance.com^
 ||content.govidentityportal.lexisnexisrisk.com^
 ||content.happen.com^
@@ -418,6 +420,7 @@
 ||content.ip4y.com.br^
 ||content.jackpotcity.ca^
 ||content.jackpotcitycasino.ca^
+||content.joracredit.com^
 ||content.knetbooks.com^
 ||content.koalafi.com^
 ||content.kylottery.com^
@@ -477,6 +480,7 @@
 ||content.prev.connexion.monespace.hellobank.fr^
 ||content.primesports.com^
 ||content.qudosbank.com.au^
+||content.quickcredit.com^
 ||content.quicken.com^
 ||content.readiness.consumercardaccess.com^
 ||content.readiness.familyprepaiddebit.com^
@@ -489,6 +493,7 @@
 ||content.rubyfortunecasino.ca^
 ||content.rytbank.my^
 ||content.sb.lt^
+||content.sequrapi.com^
 ||content.sfbli.com^
 ||content.sheerid.com^
 ||content.shop.post.ch^
@@ -659,7 +664,7 @@
 ||dti.klar.mx^
 ||dtrust.atratopago.com^
 ||dvc0271.play.jackpocket.com^
-||eaf.uat.mille-services.pl^
+||eaf.mille-services.pl^
 ||ebcontent.mcbankny.com^
 ||ecomm.thegiftcardshop.com^
 ||edge.privacy.com.br^
@@ -851,6 +856,7 @@
 ||ln.lavishluck.net^
 ||ln.luckymoney.vip^
 ||ln.meudigio.com.br^
+||ln.mintpull.net^
 ||ln.moonprizecasino.com^
 ||ln.spinsorcery.net^
 ||ln.tangluck.com^
@@ -896,10 +902,12 @@
 ||mbrstat.mywoodmen.org^
 ||meiodepagamento.campanhaporto.com.br^
 ||membership-device.secured-igaming-services.com^
+||membership-device.secured-igaming-usa.com^
 ||meox.alliancebizsmart.com.my^
 ||meox.allianceonline.com.my^
 ||metrics.boatsgroup.com^
 ||metrix.ancestry.com^
+||metrix.ancestrystage.com^
 ||metrix.motosport.com^
 ||metrix.us.ovhcloud.com^
 ||mnconnect.fiservapis.com^
@@ -1177,6 +1185,7 @@
 ||sg-payment.cydf.hoyoverse.com^
 ||shield.boostbusiness.my^
 ||shield.legalzoom.com^
+||shield.smileapi.io^
 ||skw.eve.account.sony.com^
 ||solstice.ibotta.com^
 ||spp.noxauth.com^
@@ -1365,6 +1374,7 @@
 ||tm.thescore.bet^
 ||tm.uship.com^
 ||tm4.debsdemo.com^
+||tmboi.365online.com^
 ||tmboi.bol-na.bankofirelanddigital.com^
 ||tmcdn.7sultanscasino.com^
 ||tmcdn.alljackpotscasino.com^
@@ -1404,7 +1414,6 @@
 ||tmck.milestonegoldcard.com^
 ||tmcontent.imvu.com^
 ||tmcontent.meridiancu.ca^
-||tmcontent.motusbank.ca^
 ||tmcontent.sixt.com^
 ||tmcontent.zoom.com^
 ||tmcontent.zoom.us^
@@ -1540,6 +1549,7 @@
 ||www.content.prev.connexion.hellobank.fr^
 ||www.df.thumbtack.com^
 ||www.tag.findmassmoney.gov^
+||xerap.dhs.dc.gov^
 ||xfp.intuit.com^
 ||xmt.paze.com^
 ||xmt.wallet.cat.earlywarning.io^

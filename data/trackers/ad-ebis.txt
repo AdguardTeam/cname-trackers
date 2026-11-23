@@ -42,7 +42,6 @@
 ||adebis-52667624.wowma.jp^
 ||adebis-bkan.vbest.jp^
 ||adebis-catstreet.trunk-hotel.com^
-||adebis-cname.jobmall.jp^
 ||adebis-dojyo.dojyo.jp^
 ||adebis-morijuku.morijuku.com^
 ||adebis-rikon.vbest.jp^
@@ -143,7 +142,6 @@
 ||adtrack.loracle.jp^
 ||adtrack.maisonlexia.com^
 ||ae.kango-oshigoto.jp^
-||aesus.so-net.ne.jp^
 ||analyse.hinemos.info^
 ||analytics.pcnext.shop^
 ||axjfkc.kobayashi.co.jp^
@@ -293,7 +291,6 @@
 ||ebis.shabon.com^
 ||ebis.smakon.jp^
 ||ebis.studio-alice.co.jp^
-||ebis.studioindi.jp^
 ||ebis.sunstar-shop.jp^
 ||ebis.tokado.jp^
 ||ebis.touhan-navi.com^
@@ -312,6 +309,7 @@
 ||ebiscname.j-esthe.com^
 ||ebiscname.native-phrase.com^
 ||ebiscname.urr.jp^
+||ebiscname.yazuya.tw^
 ||ebiscosme.tamagokichi.com^
 ||ebisfracora.fracora.com^
 ||ebisfracora.like.jp^

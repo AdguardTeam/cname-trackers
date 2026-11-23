@@ -10,6 +10,7 @@
     * adbility-delivery.aquaplatform.com
     * ahk-delivery.aquaplatform.com
     * ahk-static.aquaplatform.com
+    * ahq-console.aquaplatform.com
     * ahq-delivery.aquaplatform.com
     * ahq-static.aquaplatform.com
     * ammoland-console.aquaplatform.com
@@ -80,7 +81,6 @@
     * livingmag-console.aquaplatform.com
     * livingmag-delivery.aquaplatform.com
     * livingmag-static.aquaplatform.com
-    * localmatchmaker-console.aquaplatform.com
     * localmatchmaker-delivery.aquaplatform.com
     * localmatchmaker-static.aquaplatform.com
     * mannix-api.aquaplatform.com
@@ -118,6 +118,7 @@
     * ptp-console.aquaplatform.com
     * ptp-delivery.aquaplatform.com
     * ptp-static.aquaplatform.com
+    * qapla-api.aquaplatform.com
     * reservoir.aquaplatform.com
     * revivehosted-console.aquaplatform.com
     * revivehosted-delivery.aquaplatform.com
@@ -165,6 +166,7 @@
 | revive.ahk.de | ahk-delivery.aquaplatform.com |
 | www.revive.ahk.de | ahk-delivery.aquaplatform.com |
 | static.ahk.de | ahk-static.aquaplatform.com |
+| revive.associationheadquarters.com | ahq-console.aquaplatform.com |
 | adserver.associationheadquarters.com | ahq-delivery.aquaplatform.com |
 | adimages.associationheadquarters.com | ahq-static.aquaplatform.com |
 | console.ammoland.com | ammoland-console.aquaplatform.com |
@@ -180,6 +182,7 @@
 | images.swiss-equestrian.ch | artionet-static.aquaplatform.com |
 | images.worldofshowjumping.com | artionet-static.aquaplatform.com |
 | www.images.fnch.ch | artionet-static.aquaplatform.com |
+| www.images.worldofshowjumping.com | artionet-static.aquaplatform.com |
 | adconsole.lot-tissimo.com | atg-console.aquaplatform.com |
 | ads.lot-tissimo.com | atg-delivery.aquaplatform.com |
 | static.lot-tissimo.com | atg-static.aquaplatform.com |
@@ -246,8 +249,10 @@
 | console.fa-mag.com | famag-console.aquaplatform.com |
 | static.fa-mag.com | famag-static.aquaplatform.com |
 | static.ads.fanta-olimpiadi.com | fsr-cdn.aquaplatform.com |
+| static.ads.fantagiroditalia.it | fsr-cdn.aquaplatform.com |
 | static.ads.fantasanremo.com | fsr-cdn.aquaplatform.com |
 | console.ads.fanta-olimpiadi.com | fsr-console.aquaplatform.com |
+| console.ads.quellidifantasanremo.com | fsr-console.aquaplatform.com |
 | delivery.ads.fanta-olimpiadi.com | fsr-delivery.aquaplatform.com |
 | delivery.ads.fantagiroditalia.it | fsr-delivery.aquaplatform.com |
 | delivery.ads.fantasanremo.com | fsr-delivery.aquaplatform.com |
@@ -293,6 +298,7 @@
 | banners.geminipub.com | hourmedia-static.aquaplatform.com |
 | banners.greenspring.com | hourmedia-static.aquaplatform.com |
 | images.hour-media.com | hourmedia-static.aquaplatform.com |
+| www.banners.geminipub.com | hourmedia-static.aquaplatform.com |
 | www.images.hour-media.com | hourmedia-static.aquaplatform.com |
 | console.insideradverts.com | im-console.aquaplatform.com |
 | servedby.insideradverts.com | im-delivery.aquaplatform.com |
@@ -310,9 +316,9 @@
 | console.livingmagonline.com | livingmag-console.aquaplatform.com |
 | www.console.livingmagonline.com | livingmag-console.aquaplatform.com |
 | servedby.livingmagonline.com | livingmag-delivery.aquaplatform.com |
+| www.servedby.livingmagonline.com | livingmag-delivery.aquaplatform.com |
 | static.livingmagonline.com | livingmag-static.aquaplatform.com |
 | www.static.livingmagonline.com | livingmag-static.aquaplatform.com |
-| console.rlnads.net | localmatchmaker-console.aquaplatform.com |
 | servedby.rlnads.net | localmatchmaker-delivery.aquaplatform.com |
 | cdn.rlnads.net | localmatchmaker-static.aquaplatform.com |
 | ad-api.mannixmarketing.com | mannix-api.aquaplatform.com |
@@ -320,6 +326,7 @@
 | adserv1.mannixmarketing.com | mannix-delivery.aquaplatform.com |
 | servedby.mannixmarketing.com | mannix-delivery.aquaplatform.com |
 | static.mannixmarketing.com | mannix-static.aquaplatform.com |
+| www.static.mannixmarketing.com | mannix-static.aquaplatform.com |
 | console.mequoda.com | mequoda-console.aquaplatform.com |
 | ox.mequoda.com | mequoda-delivery.aquaplatform.com |
 | cdn.mequoda.com | mequoda-static.aquaplatform.com |
@@ -342,6 +349,7 @@
 | servedby.everythingnevada.com | oneboat-delivery.aquaplatform.com |
 | servedby.imagineobx.com | oneboat-delivery.aquaplatform.com |
 | servedby.tahoe.com | oneboat-delivery.aquaplatform.com |
+| www.servedby.everythingnevada.com | oneboat-delivery.aquaplatform.com |
 | static.everythingcolorado.com | oneboat-static.aquaplatform.com |
 | static.everythingnevada.com | oneboat-static.aquaplatform.com |
 | static.imagineobx.com | oneboat-static.aquaplatform.com |
@@ -354,6 +362,7 @@
 | adimages.infotorg.se | platformiq-cdn.aquaplatform.com |
 | adimages.rtvdrenthe.nl | platformiq-cdn.aquaplatform.com |
 | adztech-images.reviveservers.com | platformiq-cdn.aquaplatform.com |
+| brandmovers-images.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | cdn.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | etnomedia-static.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | hlipublishing-static.reviveservers.com | platformiq-cdn.aquaplatform.com |
@@ -373,6 +382,7 @@
 | proxena-images.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | rtvutrecht-static.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | static.hollandhortimedia.nl | platformiq-cdn.aquaplatform.com |
+| tuinbouwcommunicatie-static.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | www.adimages.infotorg.se | platformiq-cdn.aquaplatform.com |
 | www.images.informatm.com | platformiq-cdn.aquaplatform.com |
 | adztech-console.reviveservers.com | platformiq-cons.aquaplatform.com |
@@ -386,8 +396,10 @@
 | growthtrac-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | hyadserver-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | infotorg-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
+| obcc-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | omropfryslan-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | opx.webtool.net | platformiq-del.aquaplatform.com |
+| postnl-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | proxena-secure.reviveservers.com | platformiq-del.aquaplatform.com |
 | questico-ads.reviveservers.com | platformiq-del.aquaplatform.com |
 | rtvutrecht-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
@@ -427,6 +439,7 @@
 | servedby.pinktriangle.ca | ptp-delivery.aquaplatform.com |
 | www.servedby.pinktriangle.ca | ptp-delivery.aquaplatform.com |
 | cdn.pinktriangle.ca | ptp-static.aquaplatform.com |
+| api.ads.qapla.it | qapla-api.aquaplatform.com |
 | adstatic.kozoom.com | reservoir.aquaplatform.com |
 | media.revive-adserver.com | reservoir.aquaplatform.com |
 | media.revive-adserver.net | reservoir.aquaplatform.com |

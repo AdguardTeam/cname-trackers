@@ -7,6 +7,7 @@
 ||app.h24.news^
 ||apps.h24.news^
 ||at.h24.news^
+||au.h24.news^
 ||barracuda.h24.news^
 ||bo.h24.news^
 ||br.h24.news^
@@ -76,6 +77,7 @@
 ||l.autonews.fr^
 ||l.autoplus.fr^
 ||l.basketeurope.com^
+||l.basketusa.com^
 ||l.be.com^
 ||l.beaute-test.com^
 ||l.beauxarts.com^
@@ -194,6 +196,7 @@
 ||l.ladepeche.fr^
 ||l.ladepechedubassin.fr^
 ||l.lagazettefrance.fr^
+||l.lakersbrasil.com^
 ||l.lalettre.fr^
 ||l.lamanchelibre.fr^
 ||l.lamontagne.fr^
@@ -365,6 +368,7 @@
 ||l.tudogostoso.com.br^
 ||l.turbo.fr^
 ||l.tvauquotidien.com^
+||l.umdoisesportes.com.br^
 ||l.uppercutmma.com^
 ||l.valeursactuelles.com^
 ||l.varmatin.com^
@@ -386,6 +390,7 @@
 ||mx3.h24.news^
 ||new.h24.news^
 ||nexus.h24.news^
+||ni.h24.news^
 ||nr.lanouvellerepublique.fr^
 ||on.qobuz.com^
 ||panel.h24.news^
@@ -399,12 +404,14 @@
 ||prod-2.moarty.com^
 ||prod-3.moarty.com^
 ||prod-4.moarty.com^
+||py.h24.news^
 ||relay.h24.news^
 ||remote.h24.news^
 ||server1.h24.news^
 ||signup.h24.news^
 ||smtp.mail.h24.news^
 ||smtp2.h24.news^
+||sneakers.h24.news^
 ||social.agrodistribution.fr^
 ||social.eleveur-laitier.fr^
 ||social.lafranceagricole.fr^
@@ -421,8 +428,10 @@
 ||us.h24.news^
 ||uy.h24.news^
 ||ve.h24.news^
+||webdisk.h24.news^
 ||www.20min.fr^
 ||www.altereco.media^
+||www.gamesforhumans.net^
 ||www.h24.news^
 ||www.moarty.com^
 ||www.verso.news^

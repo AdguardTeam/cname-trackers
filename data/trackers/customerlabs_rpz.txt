@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793886555940        ; Serial
+           1795438894340        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -30,7 +30,10 @@ gslclvw.lackorecouture.com CNAME .
 hnvrprl.getmainelobster.com CNAME .
 hodhvai.goodbodyclinic.com CNAME .
 ijgtudf.kozii.com CNAME .
+ipsqklj.softprowatersystems.com CNAME .
 ivgsktp.sartoro.co CNAME .
+kaeslyq.nestedbean.com CNAME .
+kgwsfkn.prayaskin.com CNAME .
 kpdignp.trumerholz.com CNAME .
 lumhdco.mykitsch.com CNAME .
 msnpurf.themjewelersny.com CNAME .

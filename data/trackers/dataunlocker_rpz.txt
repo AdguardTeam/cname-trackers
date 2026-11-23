@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793882711520        ; Serial
+           1795436263631        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -85,12 +85,13 @@ o3gxzoewxl1x.cp.zomro.com CNAME .
 otx23nu6rzon.prep.toppers.com CNAME .
 p7h1silo3f.app.cainthus.com CNAME .
 pgc5000di6pg.www.brizy.io CNAME .
+q1umwn5h78ti.iebmedia.com CNAME .
 q4l5gz6lqog6.www.eventus.io CNAME .
 qh3ws6xr53zy.integ.partsavatar.ca CNAME .
+qljnh6yvc0e4.inhuisplaza.nl CNAME .
 qnlbs2m0uoto.www.videoath.com CNAME .
 qqeuq1cmoooq.accuretawealth.com CNAME .
 qri2r94eeajr.innovationcast.com CNAME .
-ros3d4dbs3px.salud-masculina.info CNAME .
 rwk2s6ypyqu5h81.kvest.ee CNAME .
 s2whyufxmzam.chatpay.com.br CNAME .
 soahu1wnmt6l.www.replai.io CNAME .
@@ -103,6 +104,7 @@ tutbc1.www.tapmyback.com CNAME .
 u0crsrah75fy.camberlion.com CNAME .
 uhd5nn09mgml.fort-shop.kiev.ua CNAME .
 ut19suycy9vt.nowyformat.nofluffjobs.com CNAME .
+vy6a10k7qj2p.beta.app.hub.la CNAME .
 vyz3nn85ed0e.controlconceptsusa.com CNAME .
 vzal21mooz.hyperwrite.ai CNAME .
 w38ju82bano4.cv.gerardbosch.xyz CNAME .
@@ -111,7 +113,6 @@ wiar9wff0ma9.ping.t3.gg CNAME .
 xlvvy4msxr.coolinastore.com CNAME .
 y4e04gql5o1b.www.nookgaming.com CNAME .
 yiy05u9hu5o2.app.tapmyback.com CNAME .
-yrjpgjv35y9x.salud-masculina.info CNAME .
 ysrrzgku6tar.us.themoneytizer.com CNAME .
 z3617cz9ep.fitness.tappbrothers.com CNAME .
 zkmhhr1fr79z.dictionary.basabali.org CNAME .

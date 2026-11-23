@@ -8,6 +8,7 @@
 ||a1.api.bbc.com^
 ||abncx.amv.fr^
 ||adl.national-lottery.co.uk^
+||aletheia.blick.de^
 ||ana.tv5unis.ca^
 ||arrietty.nrj.fr^
 ||at.badische-zeitung.de^
@@ -80,6 +81,7 @@
 ||pa.belantis.de^
 ||pa.bellewaerde.be^
 ||pa.centrefrance.com^
+||pa.centrefrance.com.cdn.cloudflare.net^
 ||pa.familypark.at^
 ||pa.franceminiature.fr^
 ||pa.futuroscope.com^
@@ -97,6 +99,7 @@
 ||pa.ouik-serrechevalier.ski^
 ||pa.parcasterix.fr^
 ||pa.serrechevalier-pass.com^
+||pa.skialacarte.fr^
 ||pa.skipass-grand-massif.com^
 ||pa.skipass-laplagne.com^
 ||pa.skipass-lesmenuires.com^
@@ -112,7 +115,9 @@
 ||pfhub.petitfute.com^
 ||pfhub.petitfute.de^
 ||pfhub.petitfute.es^
+||piano.n7data.fr^
 ||piatra.clickandboat.com^
+||piatra.clickandboat.dev^
 ||piatra.nautal.com^
 ||piatra.oceans-evasion.com^
 ||piatra.oceans-evasion.dev^
@@ -121,6 +126,7 @@
 ||pilau.oddo-bhf.com^
 ||ponyo.cheriefm.fr^
 ||protys.protys.fr^
+||qjznxy.perfectdraft.com^
 ||res.elle.fr^
 ||res.femina.fr^
 ||res.franc-tireur.fr^

@@ -46,7 +46,6 @@
 * muon-collector-kube-1510719261.ca-central-1.elb.amazonaws.com
 * snowplow-collector-ew1-prod-628314044.eu-west-1.elb.amazonaws.com
 * snowplow-collector-ew1-internal-135044293.eu-west-1.elb.amazonaws.com
-* opentelemetry-collector-1730785506.us-east-1.elb.amazonaws.com
 * snowplow-collector-lb-1936666122.sa-east-1.elb.amazonaws.com
 * analytics-ingestion-2000866608.ap-south-1.elb.amazonaws.com
 * sp-collector-lb-1049040380.us-west-2.elb.amazonaws.com
@@ -66,7 +65,6 @@
 * tracking-1183106232.ap-southeast-1.elb.amazonaws.com
 * apiproxy-log-nlb-d0872ab45f5e09a4.elb.eu-west-1.amazonaws.com
 * ad-elb-1376322547.ap-northeast-1.elb.amazonaws.com
-* tracker-alb-958500657.us-east-1.elb.amazonaws.com
 * prod-dem-collector-elb-611025824.eu-west-1.elb.amazonaws.com
 * snowplow-collector-413494835.us-east-1.elb.amazonaws.com
 * wral-snowplow-collector-1139283751.us-east-1.elb.amazonaws.com
@@ -688,13 +686,10 @@
 | write.production.ads.db.yotpo.com | ads.cuffxrs8rato.us-east-1.rds.amazonaws.com |
 | write.production.widgets-manager.db.yotpo.com | ads.cuffxrs8rato.us-east-1.rds.amazonaws.com |
 | p.faspox.com | adserver-2084671375.us-east-1.elb.amazonaws.com |
-| p.ftwpcn.com | adserver-2084671375.us-east-1.elb.amazonaws.com |
 | p.juslxp.com | adserver-2084671375.us-east-1.elb.amazonaws.com |
-| p.karpatzi.com | adserver-2084671375.us-east-1.elb.amazonaws.com |
 | p.npcta.xyz | adserver-2084671375.us-east-1.elb.amazonaws.com |
 | p.ptomw.com | adserver-2084671375.us-east-1.elb.amazonaws.com |
 | p.rukanw.com | adserver-2084671375.us-east-1.elb.amazonaws.com |
-| p.xbcpcn.com | adserver-2084671375.us-east-1.elb.amazonaws.com |
 | adserver.castiron.media | adserver-load-balancer-449180619.us-east-1.elb.amazonaws.com |
 | ads.serving-sys.cn | adserver-prod-alb-1558369296.ap-southeast-1.elb.amazonaws.com |
 | ad.audiencemanager.de | adservingvpc-1239633584.eu-west-1.elb.amazonaws.com |
@@ -988,7 +983,6 @@
 | 8200011.collect.igodigital.com | nova-collector-1192479543.us-east-1.elb.amazonaws.com |
 | perryellis.collect.igodigital.com | nova-collector-1192479543.us-east-1.elb.amazonaws.com |
 | therealreal.collect.igodigital.com | nova-collector-1192479543.us-east-1.elb.amazonaws.com |
-| collector.global.xdome.claroty.com | opentelemetry-collector-1730785506.us-east-1.elb.amazonaws.com |
 | analytics.airtv.net | p-dany-analytics-1643478883.us-west-2.elb.amazonaws.com |
 | analytics2.airtv.net | p-dany-analytics-1643478883.us-west-2.elb.amazonaws.com |
 | iaw-events.polarbyte.com | prebid-collector-lb-321145981.eu-west-1.elb.amazonaws.com |
@@ -1027,7 +1021,6 @@
 | 7310692.collect.igodigital.com | tau-collector-2141062151.eu-west-1.elb.amazonaws.com |
 | enviedeplus.collect.igodigital.com | tau-collector-2141062151.eu-west-1.elb.amazonaws.com |
 | sfdc.cottages.com | tau-collector-2141062151.eu-west-1.elb.amazonaws.com |
-| r.dochaseadx.com | tracker-alb-958500657.us-east-1.elb.amazonaws.com |
 | tracker.boredpanda.com | tracker-load-balancer-910132794.us-east-1.elb.amazonaws.com |
 | isc-tracking.eventim.com | tracker-loadbalancer-1440587428.eu-central-1.elb.amazonaws.com |
 | isc-tracking.eventim.tech | tracker-loadbalancer-1440587428.eu-central-1.elb.amazonaws.com |

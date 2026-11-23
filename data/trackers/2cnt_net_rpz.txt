@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793885533569        ; Serial
+           1795438894340        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -64,6 +64,7 @@ ssl-berliner-kurier.met.vgwort.de CNAME .
 ssl-berliner-zeitung.met.vgwort.de CNAME .
 ssl-brigitte.met.vgwort.de CNAME .
 ssl-heise.met.vgwort.de CNAME .
+ssl-n-tv.met.vgwort.de CNAME .
 ssl-rp-online.met.vgwort.de CNAME .
 ssl-spiegel.met.vgwort.de CNAME .
 ssl-sz.met.vgwort.de CNAME .

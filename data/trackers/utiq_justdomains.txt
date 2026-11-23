@@ -19,6 +19,7 @@ orangefr.mno.link
 ores-fixed.mno.link
 service.utiq.com
 sfr.mno.link
+tfes-test.mno.link
 timit.mno.link
 tmi.jv-telcoid.es
 tmi.mno.link
@@ -103,6 +104,7 @@ utiq.computerfrage.net
 utiq.comunidadmsm.es
 utiq.congstar.de
 utiq.corsematin.com
+utiq.costanachrichten.com
 utiq.courrier-picard.fr
 utiq.crossplan-deutschland.de
 utiq.cuerpomente.com
@@ -197,6 +199,7 @@ utiq.frandroid.com
 utiq.freundin.de
 utiq.ftv-preprod.fr
 utiq.fuehrerscheintest-online.de
+utiq.fuldaerzeitung.de
 utiq.funandnews.de
 utiq.funradio.fr
 utiq.futurezone.de
@@ -225,12 +228,14 @@ utiq.harpersbazaar.fr
 utiq.haz.de
 utiq.hbrfrance.fr
 utiq.heftig.de
+utiq.heidelberg24.de
 utiq.heimatsport.de
 utiq.hellorayo.co.uk
 utiq.helpster.de
 utiq.hersfelder-zeitung.de
 utiq.historyextra.com
 utiq.hna.de
+utiq.hoerzu.de
 utiq.hola.com
 utiq.holidaycheck.at
 utiq.holidaycheck.ch
@@ -313,6 +318,7 @@ utiq.lest-eclair.fr
 utiq.letelegramme.fr
 utiq.levante-emv.com
 utiq.leveil.fr
+utiq.leveil.fr.cdn.cloudflare.net
 utiq.lexpress.fr
 utiq.liberation-champagne.fr
 utiq.lidl.de
@@ -326,6 +332,7 @@ utiq.lne.es
 utiq.lunion.fr
 utiq.lvz.de
 utiq.lyonne.fr
+utiq.lyonne.fr.cdn.cloudflare.net
 utiq.madmoizelle.com
 utiq.maennerseite.net
 utiq.mahou.es
@@ -335,6 +342,7 @@ utiq.mallorcazeitung.es
 utiq.malteskitchen.de
 utiq.manager-magazin.de
 utiq.manga-viewer.com
+utiq.mannheim24.de
 utiq.mappy.com
 utiq.mappyrecette.com
 utiq.marca.com
@@ -368,6 +376,7 @@ utiq.motorradfrage.net
 utiq.motorsport-total.com
 utiq.motorsport.com
 utiq.movistar.es
+utiq.mowmag.com
 utiq.mundoxiaomi.com
 utiq.myhomebook.de
 utiq.n-tv.de
@@ -394,6 +403,7 @@ utiq.nrj-play.fr
 utiq.nrj.fr
 utiq.nrpyrenees.fr
 utiq.numerama.com
+utiq.nwzonline.de
 utiq.oberhessische-zeitung.de
 utiq.oktoberfest.bayern
 utiq.olivemagazine.com
@@ -442,6 +452,7 @@ utiq.regio7.cat
 utiq.reisefrage.net
 utiq.reisereporter.de
 utiq.release.bbcgoodfood.com
+utiq.release.historyextra.com
 utiq.release.im-slate.com
 utiq.remszeitung.de
 utiq.renault.fr

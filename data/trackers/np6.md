@@ -9,6 +9,7 @@
 * form.bp01.net
 * shortener.bp01.net
 * 145656177.group0.sites.hscoscdn-eu1.net
+* tracking-solo.bp01.net
 * web-ro.np6.com
 
 ## Cloaking domains
@@ -31,6 +32,7 @@
 | s.lgch.mp | shortener.bp01.net |
 | s.np6.com | shortener.bp01.net |
 | www.lgch.mp | shortener.bp01.net |
+| tr.email.solocal.com | tracking-solo.bp01.net |
 | epm.mailperformance.com | tracking.bp01.net |
 | mailtracking.tf1.com | tracking.bp01.net |
 | mailtracking.tfou.com | tracking.bp01.net |
@@ -52,6 +54,7 @@
 | tr.activeprospects.info | tracking.bp01.net |
 | tr.actu-companeo.com | tracking.bp01.net |
 | tr.actu.bricodepot.com | tracking.bp01.net |
+| tr.actu.imaprotect.eu | tracking.bp01.net |
 | tr.actu.infopro-digital-media.fr | tracking.bp01.net |
 | tr.actu.reunica.com | tracking.bp01.net |
 | tr.actu.rmcbfmplay.com | tracking.bp01.net |
@@ -235,6 +238,7 @@
 | tr.ceeregion.moethennessy.com | tracking.bp01.net |
 | tr.cgpme.medef-gironde.fr | tracking.bp01.net |
 | tr.chapsdata.chapsvision.com | tracking.bp01.net |
+| tr.chapsvision.net | tracking.bp01.net |
 | tr.christmas.petit-bateau.com | tracking.bp01.net |
 | tr.chronodrive.com | tracking.bp01.net |
 | tr.cifa.espmp-nifr.net | tracking.bp01.net |
@@ -412,7 +416,6 @@
 | tr.email.renaultbank.fr | tracking.bp01.net |
 | tr.email.rs-fr.com | tracking.bp01.net |
 | tr.email.securite-routiere.gouv.fr | tracking.bp01.net |
-| tr.email.solocal.com | tracking.bp01.net |
 | tr.email.thelem-assurances.fr | tracking.bp01.net |
 | tr.email.toute-la-franchise.com | tracking.bp01.net |
 | tr.email.videofutur.fr | tracking.bp01.net |
@@ -520,6 +523,7 @@
 | tr.info-mairie8.paris.fr | tracking.bp01.net |
 | tr.info-pro.promoneuve.fr | tracking.bp01.net |
 | tr.info-strategie.fr | tracking.bp01.net |
+| tr.info.a65-alienor.fr | tracking.bp01.net |
 | tr.info.actionlogement.fr | tracking.bp01.net |
 | tr.info.ag2rlamondiale.fr | tracking.bp01.net |
 | tr.info.aliae.com | tracking.bp01.net |
@@ -623,6 +627,7 @@
 | tr.infos.mnt.fr | tracking.bp01.net |
 | tr.infos.odalys-vacances.com | tracking.bp01.net |
 | tr.infos.resilier.com | tracking.bp01.net |
+| tr.infos.shlmr.fr | tracking.bp01.net |
 | tr.inspiration.culture-data.fr | tracking.bp01.net |
 | tr.interieur.cotemaison.fr | tracking.bp01.net |
 | tr.interviews-mediametrie.fr | tracking.bp01.net |
@@ -884,6 +889,7 @@
 | tr.news.mediametrie.fr | tracking.bp01.net |
 | tr.news.meillandrichardier.com | tracking.bp01.net |
 | tr.news.mi-oferta.es | tracking.bp01.net |
+| tr.news.mind.argonos.in | tracking.bp01.net |
 | tr.news.moethennessy.com | tracking.bp01.net |
 | tr.news.mon-horoscope.info | tracking.bp01.net |
 | tr.news.monvoyant.fr | tracking.bp01.net |
@@ -941,6 +947,7 @@
 | tr.newsletter.erenumerique.fr | tracking.bp01.net |
 | tr.newsletter.glenmorangie.co.uk | tracking.bp01.net |
 | tr.newsletter.huilesdolive.fr | tracking.bp01.net |
+| tr.newsletter.krug.com | tracking.bp01.net |
 | tr.newsletter.lafrancaisedescircuits.com | tracking.bp01.net |
 | tr.newsletter.leocare.eu | tracking.bp01.net |
 | tr.newsletter.location.boulanger.com | tracking.bp01.net |
@@ -982,6 +989,7 @@
 | tr.np6.com | tracking.bp01.net |
 | tr.np6.fr | tracking.bp01.net |
 | tr.np6.orange.fr | tracking.bp01.net |
+| tr.np6.pcronline.com | tracking.bp01.net |
 | tr.observatoire.musee-orangerie.fr | tracking.bp01.net |
 | tr.observatoire.musee-orsay.fr | tracking.bp01.net |
 | tr.oferta-firmy.pl | tracking.bp01.net |

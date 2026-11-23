@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793885533569        ; Serial
+           1795436263631        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -72,7 +72,6 @@ activate.vagazette.com CNAME .
 activate.vivelohoy.com CNAME .
 activate1.fmr.com CNAME .
 agility.cartoonnetwork.com CNAME .
-agility.citizensbank.com CNAME .
 agility.cnn.com CNAME .
 agility.cnvrm.com CNAME .
 agility.nba.com CNAME .

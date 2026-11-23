@@ -117,6 +117,7 @@
     * adventurecu.extole.io
     * affinityfcu.extole.io
     * ahs-proconnect.extole.io
+    * alabamacu.extole.io
     * alaskaair.extole.io
     * algaecal.extole.io
     * allenedmonds.extole.io
@@ -132,6 +133,7 @@
     * anatomie.extole.io
     * andie-swim.extole.io
     * aplaceformom.extole.io
+    * ardentcu.extole.io
     * area15.extole.io
     * artcom.extole.io
     * ashleyfurniturehomestore.extole.io
@@ -207,7 +209,6 @@
     * cliniquejp.extole.io
     * cliniquekr.extole.io
     * cliniquetw.extole.io
-    * codecademy.em.extole.io
     * coleman.extole.io
     * columbiacu.extole.io
     * comfortzoneskin.extole.io
@@ -271,9 +272,9 @@
     * first-tech-federal.extole.io
     * firstccu.extole.io
     * firstleaf.extole.io
-    * fitnessconnection.extole.io
     * forddrive-sandbox.extole.io
     * forddrive.extole.io
+    * forgetrust.em.extole.io
     * freshworks.extole.io
     * frontgate.extole.io
     * gainbridge.extole.io
@@ -284,7 +285,6 @@
     * getsetup.extole.io
     * gfafcu.extole.io
     * giantfood.extole.io
-    * giftya.extole.io
     * giorgioarmanibeauty-usa.extole.io
     * glamglow.extole.io
     * globalknowledge.extole.io
@@ -350,10 +350,12 @@
     * lab-series.extole.io
     * lane-bryant.extole.io
     * lasenza.extole.io
+    * last-stitch.extole.io
     * lastcall.extole.io
     * laura-mercier.extole.io
     * layla-sleep.extole.io
     * learnersedge.extole.io
+    * legalshield.extole.io
     * lemonaidhealth.extole.io
     * lending-club.extole.io
     * lendly.extole.io
@@ -378,6 +380,7 @@
     * mama-bear-legal-forms.extole.io
     * marinerfinance.extole.io
     * mascaro.extole.io
+    * maxxsouth-broadband.extole.io
     * medely.extole.io
     * meriwest.extole.io
     * midlandsb.extole.io
@@ -401,6 +404,7 @@
     * nesn.extole.io
     * new-balance-ca.extole.io
     * newtonbaby.extole.io
+    * nextlinkinternet.extole.io
     * nfhs-network.extole.io
     * ngfcu.extole.io
     * notifications.acorns.em.extole.io
@@ -420,6 +424,7 @@
     * orbitz.extole.io
     * oregonstatecu.extole.io
     * origins.extole.io
+    * ovago.extole.io
     * owc.extole.io
     * pacific-service.extole.io
     * pacsafe.extole.io
@@ -428,8 +433,9 @@
     * parrainage-quickbooks-fr.extole.io
     * partsvu.extole.io
     * paulmitchell.extole.io
+    * pbteen.extole.io
+    * pefcu.extole.io
     * pellaofdfw.extole.io
-    * perfectgift.extole.io
     * perriconemd.extole.io
     * petco-grooming.extole.io
     * petco-vet.extole.io
@@ -441,6 +447,7 @@
     * plush-beds.extole.io
     * policygenius.extole.io
     * popcorn-factory.extole.io
+    * porchmovinggroup.extole.io
     * pottery-barn-kids.extole.io
     * pottery-barn.extole.io
     * princess.extole.io
@@ -474,7 +481,6 @@
     * rio-grande-credit-union.extole.io
     * robertmondaviwinery.extole.io
     * rockport.extole.io
-    * rodo.extole.io
     * roots.extole.io
     * ross-simons.extole.io
     * rvshare.extole.io
@@ -510,8 +516,11 @@
     * soma.extole.io
     * soundcloud.em.extole.io
     * soundcloud.extole.io
+    * spectrum.extole.io
     * spothero.extole.io
+    * spspoolcare.extole.io
     * sstack.extole.io
+    * starbucks.em.extole.io
     * starbucks.extole.io
     * starfurniture.extole.io
     * starone.extole.io
@@ -587,6 +596,7 @@
     * vibecreditunion.extole.io
     * viktor-rolf.extole.io
     * vintedgo.extole.io
+    * virginmedia.extole.io
     * virginvoyages.extole.io
     * vitaminpacks.extole.io
     * vonagebusiness.extole.io
@@ -642,6 +652,7 @@
 | share.affinityfcu.org | affinityfcu.extole.io |
 | share.ahs.com | ahs-proconnect.extole.io |
 | refer.ahsfriends.com | ahs.extole.com |
+| refer.alabamacu.com | alabamacu.extole.io |
 | referral.alaskaair.com | alaskaair.extole.io |
 | shareflightpass.alaskaair.com | alaskaair.extole.io |
 | share.algaecal.com | algaecal.extole.io |
@@ -664,6 +675,7 @@
 | refer.andieswim.com | andie-swim.extole.io |
 | share.aplaceformom.com | aplaceformom.extole.io |
 | refer.app.com | app.extole.com |
+| refer.ardentcu.org | ardentcu.extole.io |
 | share.area15.com | area15.extole.io |
 | refer.art.com | artcom.extole.io |
 | refer.ashleyfurniture.com | ashleyfurniturehomestore.extole.io |
@@ -768,7 +780,6 @@
 | share.refer-clinique.jp | cliniquejp.extole.io |
 | share.refer-cliniquekorea.co.kr | cliniquekr.extole.io |
 | share.refer-clinique.com.tw | cliniquetw.extole.io |
-| em225.codecademy.com | codecademy.em.extole.io |
 | refer.colemancanada.ca | coleman.extole.io |
 | love.columbiacu.org | columbiacu.extole.io |
 | share.columbiacu.org | columbiacu.extole.io |
@@ -874,9 +885,9 @@
 | refer.firstccu.com | firstccu.extole.io |
 | share.firstleaf.club | firstleaf.extole.io |
 | share.firstleaf.com | firstleaf.extole.io |
-| share.fitnessconnection.com | fitnessconnection.extole.io |
 | dev.refer.forddrive.com | forddrive-sandbox.extole.io |
 | refer.forddrive.com | forddrive.extole.io |
+| em767.forgetrust.com | forgetrust.em.extole.io |
 | refer.foodkick.com | freshdirect.extole.com |
 | refer.freshly.com | freshly.extole.com |
 | externalreferral.freshworks.com | freshworks.extole.io |
@@ -983,7 +994,6 @@
 | refer.gfafcu.com | gfafcu.extole.io |
 | share.ggu.edu | ggu-ssl.extole.com |
 | refer.giantfood.com | giantfood.extole.io |
-| share.giftya.com | giftya.extole.io |
 | share.giorgioarmanibeauty-usa.com | giorgioarmanibeauty-usa.extole.io |
 | refer.glamglow.com | glamglow.extole.io |
 | share.refer-glamglow.com | glamglow.extole.io |
@@ -1075,11 +1085,14 @@
 | refer.lanebryant.com | lane-bryant.extole.io |
 | refer.lasenza.ca | lasenza.extole.io |
 | refer.lasenza.com | lasenza.extole.io |
+| refer.last-stitch.com | last-stitch.extole.io |
 | refer.lastcall.com | lastcall.extole.io |
 | refer.lauramercier.com | laura-mercier.extole.io |
 | refer.laylasleep.com | layla-sleep.extole.io |
 | refer.leadmd.com | leadmd.extole.com |
 | share.learnersedge.com | learnersedge.extole.io |
+| share.webteaching.com | learnersedge.extole.io |
+| refer.legalshield.com | legalshield.extole.io |
 | refer.lemonaidhealth.com | lemonaidhealth.extole.io |
 | refer.lendingclub.com | lending-club.extole.io |
 | refer.lendly.com | lendly.extole.io |
@@ -1114,7 +1127,9 @@
 | refer.marinerfinance.com | marinerfinance.extole.io |
 | www.refer.marinerfinance.com | marinerfinance.extole.io |
 | refer.prettyballerinas.co.uk | mascaro.extole.io |
+| refer.prettyballerinas.com | mascaro.extole.io |
 | refer.prettyballerinas.es | mascaro.extole.io |
+| refer.maxxsouth.com | maxxsouth-broadband.extole.io |
 | share.medely.com | medely.extole.io |
 | share.meriwest.com | meriwest.extole.io |
 | refer.midlandsb.com | midlandsb.extole.io |
@@ -1148,6 +1163,7 @@
 | refer.nesn.com | nesn.extole.io |
 | refer.newbalance.ca | new-balance-ca.extole.io |
 | share.newtonbaby.com | newtonbaby.extole.io |
+| refer.nextlinkinternet.com | nextlinkinternet.extole.io |
 | refer.nfhsnetwork.com | nfhs-network.extole.io |
 | share.ngfcu.us | ngfcu.extole.io |
 | em8642.notifications.acorns.com | notifications.acorns.em.extole.io |
@@ -1173,6 +1189,7 @@
 | refer.orbitz.com | orbitz.extole.io |
 | refer.oregonstatecu.com | oregonstatecu.extole.io |
 | share.origins.com | origins.extole.io |
+| refer.ovago.com | ovago.extole.io |
 | share.macsales.com | owc.extole.io |
 | refer.ofx.com | ozforex-au.extole.com |
 | refer.ozforex.com.au | ozforex-au.extole.com |
@@ -1188,8 +1205,9 @@
 | www.parrainage-quickbooks.fr | parrainage-quickbooks-fr.extole.io |
 | share.partsvu.com | partsvu.extole.io |
 | share.paulmitchell.com | paulmitchell.extole.io |
+| refer.pbteen.com | pbteen.extole.io |
+| refer.pefcu.com | pefcu.extole.io |
 | referral.pellaofdfw.com | pellaofdfw.extole.io |
-| share.perfectgift.com | perfectgift.extole.io |
 | refer.perriconemd.com | perriconemd.extole.io |
 | refer.personalcreations.com | personalcreations-ssl.extole.com |
 | groomrefer.petco.com | petco-grooming.extole.io |
@@ -1209,6 +1227,7 @@
 | refer.plushbeds.com | plush-beds.extole.io |
 | share.policygenius.com | policygenius.extole.io |
 | refer.thepopcornfactory.com | popcorn-factory.extole.io |
+| refer.hireahelper.com | porchmovinggroup.extole.io |
 | refer.potterybarnkids.com | pottery-barn-kids.extole.io |
 | refer.potterybarn.com | pottery-barn.extole.io |
 | refer.princess.com | princess.extole.io |
@@ -1251,7 +1270,6 @@
 | refer.roadrunnersports.com | roadrunnersports-ssl.extole.com |
 | share.robertmondaviwinery.com | robertmondaviwinery.extole.io |
 | refer.rockport.com | rockport.extole.io |
-| refer.rodo.com | rodo.extole.io |
 | share.roots.com | roots.extole.io |
 | share.ross-simons.com | ross-simons.extole.io |
 | share.rspure.com | ross-simons.extole.io |
@@ -1301,9 +1319,12 @@
 | refer.soma.com | soma.extole.io |
 | em8031.soundcloud.com | soundcloud.em.extole.io |
 | invite.soundcloud.com | soundcloud.extole.io |
+| connectandearn.spectrum.com | spectrum.extole.io |
 | refer.spothero.com | spothero.extole.io |
+| refer.spspoolcare.com | spspoolcare.extole.io |
 | share.sstack.com | sstack.extole.io |
 | refer.staples.com | staples.extole.com |
+| em924.refer.starbucks.com | starbucks.em.extole.io |
 | share.starbucks.com | starbucks.extole.io |
 | refer.starfurniture.com | starfurniture.extole.io |
 | share.starone.org | starone.extole.io |
@@ -1429,6 +1450,7 @@
 | share-us.viktor-rolf.com | viktor-rolf.extole.io |
 | share.vimeo.com | vimeo.extole.com |
 | share.vintedgo.com | vintedgo.extole.io |
+| share.virginmedia.com | virginmedia.extole.io |
 | share.virginvoyages.com | virginvoyages.extole.io |
 | referral.vistaprint.com | vistaprint-ssl.extole.com |
 | refer.vitaminpacks.com | vitaminpacks.extole.io |
@@ -1453,6 +1475,7 @@
 | refer.whitehouseblackmarket.com | whitehouseblackmarket.extole.io |
 | share.wimp.no | wimp.extole.com |
 | refer.wine.com | wine.extole.io |
+| share.mycatdna.com | wisdompanel.extole.io |
 | share.mydogdna.com | wisdompanel.extole.io |
 | share.optimal-selection.com | wisdompanel.extole.io |
 | share.wisdompanel.com | wisdompanel.extole.io |

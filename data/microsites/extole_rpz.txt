@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793888525868        ; Serial
+           1795432014308        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -123,16 +123,18 @@ acq.discover.com CNAME .
 acq.discovercard.com CNAME .
 businessreferrals.lumen.com CNAME .
 circleofjoy.circlesurrogacy.com CNAME .
+connectandearn.spectrum.com CNAME .
 demo.extole.com CNAME .
 dev.refer.forddrive.com CNAME .
 earn-and-refer.extoleu.com CNAME .
-em225.codecademy.com CNAME .
 em2287.theory.com CNAME .
 em3007.wagwalking.com CNAME .
 em5230.rewards.dailypay.com CNAME .
+em767.forgetrust.com CNAME .
 em7952.dailypay.com CNAME .
 em8031.soundcloud.com CNAME .
 em8642.notifications.acorns.com CNAME .
+em924.refer.starbucks.com CNAME .
 externalreferral.freshworks.com CNAME .
 friend.discover.com CNAME .
 friend.discoverstudentloans.com CNAME .
@@ -170,12 +172,14 @@ refer.2-10.com CNAME .
 refer.2ndswing.com CNAME .
 refer.acornonline.com CNAME .
 refer.akcpetinsurance.com CNAME .
+refer.alabamacu.com CNAME .
 refer.allenedmonds.com CNAME .
 refer.amctheatres.com CNAME .
 refer.americaneagle.org CNAME .
 refer.americanmusical.com CNAME .
 refer.amerisleep.com CNAME .
 refer.andieswim.com CNAME .
+refer.ardentcu.org CNAME .
 refer.art.com CNAME .
 refer.ashleyfurniture.com CNAME .
 refer.ashleyfurniturehomestore.com CNAME .
@@ -270,6 +274,7 @@ refer.harley-davidsonfootwear.com CNAME .
 refer.harryrosen.com CNAME .
 refer.henribendel.com CNAME .
 refer.hillcity.gap.com CNAME .
+refer.hireahelper.com CNAME .
 refer.hollandamerica.com CNAME .
 refer.homedepot.com CNAME .
 refer.honorcu.com CNAME .
@@ -297,10 +302,12 @@ refer.lanebryant.com CNAME .
 refer.laroche-posay.us CNAME .
 refer.lasenza.ca CNAME .
 refer.lasenza.com CNAME .
+refer.last-stitch.com CNAME .
 refer.lastcall.com CNAME .
 refer.latexforless.com CNAME .
 refer.lauramercier.com CNAME .
 refer.laylasleep.com CNAME .
+refer.legalshield.com CNAME .
 refer.lemonaidhealth.com CNAME .
 refer.lendingclub.com CNAME .
 refer.lendly.com CNAME .
@@ -315,6 +322,7 @@ refer.luminasolar.com CNAME .
 refer.lumosfiber.com CNAME .
 refer.madison-reed.com CNAME .
 refer.marinerfinance.com CNAME .
+refer.maxxsouth.com CNAME .
 refer.midlandsb.com CNAME .
 refer.minted.com CNAME .
 refer.mission.com CNAME .
@@ -331,16 +339,20 @@ refer.naturalizer.com CNAME .
 refer.nesn.com CNAME .
 refer.netrinc.com CNAME .
 refer.newbalance.ca CNAME .
+refer.nextlinkinternet.com CNAME .
 refer.nfhsnetwork.com CNAME .
 refer.olehenriksen.com CNAME .
 refer.onxmaps.com CNAME .
 refer.optimum.com CNAME .
 refer.orbitz.com CNAME .
 refer.oregonstatecu.com CNAME .
+refer.ovago.com CNAME .
 refer.pacificservice.org CNAME .
 refer.pacsafe.com CNAME .
 refer.pacu.com CNAME .
 refer.panerabread.com CNAME .
+refer.pbteen.com CNAME .
+refer.pefcu.com CNAME .
 refer.perriconemd.com CNAME .
 refer.pimsleur.com CNAME .
 refer.pjfitz.com CNAME .
@@ -348,6 +360,7 @@ refer.plushbeds.com CNAME .
 refer.potterybarn.com CNAME .
 refer.potterybarnkids.com CNAME .
 refer.prettyballerinas.co.uk CNAME .
+refer.prettyballerinas.com CNAME .
 refer.prettyballerinas.es CNAME .
 refer.princess.com CNAME .
 refer.prokeds.com CNAME .
@@ -366,7 +379,6 @@ refer.resume-now.com CNAME .
 refer.revzilla.com CNAME .
 refer.rileyrose.com CNAME .
 refer.rockport.com CNAME .
-refer.rodo.com CNAME .
 refer.ryka.com CNAME .
 refer.saatva.com CNAME .
 refer.saatvadreams.com CNAME .
@@ -387,6 +399,7 @@ refer.smashbox.com CNAME .
 refer.snapfinance.com CNAME .
 refer.soma.com CNAME .
 refer.spothero.com CNAME .
+refer.spspoolcare.com CNAME .
 refer.starfurniture.com CNAME .
 refer.steelseries.com CNAME .
 refer.stopandshop.com CNAME .
@@ -577,7 +590,6 @@ share.fdlreporter.com CNAME .
 share.fetchpet.com CNAME .
 share.firstleaf.club CNAME .
 share.firstleaf.com CNAME .
-share.fitnessconnection.com CNAME .
 share.floridatoday.com CNAME .
 share.fr.boden.com CNAME .
 share.freep.com CNAME .
@@ -589,7 +601,6 @@ share.gc.com CNAME .
 share.getmobilemechanic.com CNAME .
 share.getsetup.io CNAME .
 share.getshyft.co.za CNAME .
-share.giftya.com CNAME .
 share.giorgioarmanibeauty-usa.com CNAME .
 share.go2bank.com CNAME .
 share.granitegaragefloors.com CNAME .
@@ -653,6 +664,7 @@ share.motivefinancial.com CNAME .
 share.mtntough.com CNAME .
 share.mybluepeak.com CNAME .
 share.mycarpe.com CNAME .
+share.mycatdna.com CNAME .
 share.mycccu.com CNAME .
 share.mycomputercareer.edu CNAME .
 share.mydogdna.com CNAME .
@@ -687,7 +699,6 @@ share.partsvu.com CNAME .
 share.patriotledger.com CNAME .
 share.paulmitchell.com CNAME .
 share.penfolds.com CNAME .
-share.perfectgift.com CNAME .
 share.petsbest.com CNAME .
 share.pnj.com CNAME .
 share.policygenius.com CNAME .
@@ -808,11 +819,13 @@ share.useagle.org CNAME .
 share.vcstar.com CNAME .
 share.vcu.com CNAME .
 share.vintedgo.com CNAME .
+share.virginmedia.com CNAME .
 share.virginvoyages.com CNAME .
 share.vonage.com CNAME .
 share.waggonershomeservices.com CNAME .
 share.wagwalking.com CNAME .
 share.walmartmoneycard.com CNAME .
+share.webteaching.com CNAME .
 share.westgatereservations.com CNAME .
 share.westgatetravelpartners.com CNAME .
 share.whiparound.com CNAME .
@@ -836,18 +849,17 @@ www.rob.extoleu.com CNAME .
 www.rob2.extoleu.com CNAME .
 www.styleitforwardreward.com CNAME .
 em1476.princesscruises.com CNAME .
+em225.codecademy.com CNAME .
 em2279.referral.quickbooks.co.uk CNAME .
 em4367.raf-studentloans.discover.com CNAME .
 em4504.mail.raf.xfinity.com CNAME .
 em5231.mail.propertyperks.xfinity.com CNAME .
 em5807.turbotax.refer.intuit.com CNAME .
 em7147.love.suncoastcreditunion.com CNAME .
-em767.forgetrust.com CNAME .
 em8071.share.uniti.com CNAME .
 em8561.go2bank.com CNAME .
 em8928.em.petco.com CNAME .
 em9129.lightstream.com CNAME .
-em924.refer.starbucks.com CNAME .
 em9290.carparts.com CNAME .
 em9347.shareus.viktor-rolf.com CNAME .
 em9523.walmartmoneycard.com CNAME .

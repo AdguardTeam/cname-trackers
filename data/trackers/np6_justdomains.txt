@@ -21,6 +21,7 @@ tr.actiflip.devisdirect.com
 tr.activeprospects.info
 tr.actu-companeo.com
 tr.actu.bricodepot.com
+tr.actu.imaprotect.eu
 tr.actu.infopro-digital-media.fr
 tr.actu.reunica.com
 tr.actu.rmcbfmplay.com
@@ -204,6 +205,7 @@ tr.cdiscount.3wregie.com
 tr.ceeregion.moethennessy.com
 tr.cgpme.medef-gironde.fr
 tr.chapsdata.chapsvision.com
+tr.chapsvision.net
 tr.christmas.petit-bateau.com
 tr.chronodrive.com
 tr.cifa.espmp-nifr.net
@@ -381,7 +383,6 @@ tr.email.pointfranchise.co.uk
 tr.email.renaultbank.fr
 tr.email.rs-fr.com
 tr.email.securite-routiere.gouv.fr
-tr.email.solocal.com
 tr.email.thelem-assurances.fr
 tr.email.toute-la-franchise.com
 tr.email.videofutur.fr
@@ -489,6 +490,7 @@ tr.info-jeux.paris.fr
 tr.info-mairie8.paris.fr
 tr.info-pro.promoneuve.fr
 tr.info-strategie.fr
+tr.info.a65-alienor.fr
 tr.info.actionlogement.fr
 tr.info.ag2rlamondiale.fr
 tr.info.aliae.com
@@ -592,6 +594,7 @@ tr.infos.lisez.com
 tr.infos.mnt.fr
 tr.infos.odalys-vacances.com
 tr.infos.resilier.com
+tr.infos.shlmr.fr
 tr.inspiration.culture-data.fr
 tr.interieur.cotemaison.fr
 tr.interviews-mediametrie.fr
@@ -853,6 +856,7 @@ tr.news.mdbp.fr
 tr.news.mediametrie.fr
 tr.news.meillandrichardier.com
 tr.news.mi-oferta.es
+tr.news.mind.argonos.in
 tr.news.moethennessy.com
 tr.news.mon-horoscope.info
 tr.news.monvoyant.fr
@@ -910,6 +914,7 @@ tr.newsletter.ecig-privee.fr
 tr.newsletter.erenumerique.fr
 tr.newsletter.glenmorangie.co.uk
 tr.newsletter.huilesdolive.fr
+tr.newsletter.krug.com
 tr.newsletter.lafrancaisedescircuits.com
 tr.newsletter.leocare.eu
 tr.newsletter.location.boulanger.com
@@ -951,6 +956,7 @@ tr.notification.np6.com
 tr.np6.com
 tr.np6.fr
 tr.np6.orange.fr
+tr.np6.pcronline.com
 tr.observatoire.musee-orangerie.fr
 tr.observatoire.musee-orsay.fr
 tr.oferta-firmy.pl
@@ -1216,4 +1222,5 @@ s.lgch.mp
 s.np6.com
 www.lgch.mp
 tr.communication.jardindacclimatation.fr
+tr.email.solocal.com
 www.jeu.heliades.fr

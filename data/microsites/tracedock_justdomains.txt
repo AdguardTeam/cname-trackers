@@ -909,7 +909,6 @@ collect.rbcroyalbank.com
 rbcroyalbank.fp.collect.igodigital.com
 collector-eu-west-1.cdp.cnn.com
 collector-internal-eu-west-1.cdp-dev.cnn.com
-collector.global.xdome.claroty.com
 collector.moreamora.com.br
 dap.slurrp.com
 data.guardianbikes.com
@@ -930,17 +929,13 @@ www.mobirix.com
 nm-mb-snowplow.nearmap.com
 origin-ad-manager.teads.com
 p.faspox.com
-p.ftwpcn.com
 p.juslxp.com
-p.karpatzi.com
 p.npcta.xyz
 p.ptomw.com
 p.rukanw.com
-p.xbcpcn.com
 partner.versemedia.net
 presentationtracking.eu-west-1.internal.dradis.netflix.com
 promo.yahoo-mbga.jp
-r.dochaseadx.com
 rum-collector.pingdom.net
 snowplow-production.fooda.com
 snowplow.wral.com

@@ -48,6 +48,7 @@
 | app.h24.news | tls.non.li |
 | apps.h24.news | tls.non.li |
 | at.h24.news | tls.non.li |
+| au.h24.news | tls.non.li |
 | barracuda.h24.news | tls.non.li |
 | bo.h24.news | tls.non.li |
 | br.h24.news | tls.non.li |
@@ -114,6 +115,7 @@
 | l.autonews.fr | tls.non.li |
 | l.autoplus.fr | tls.non.li |
 | l.basketeurope.com | tls.non.li |
+| l.basketusa.com | tls.non.li |
 | l.be.com | tls.non.li |
 | l.beaute-test.com | tls.non.li |
 | l.beauxarts.com | tls.non.li |
@@ -228,6 +230,7 @@
 | l.ladepeche.fr | tls.non.li |
 | l.ladepechedubassin.fr | tls.non.li |
 | l.lagazettefrance.fr | tls.non.li |
+| l.lakersbrasil.com | tls.non.li |
 | l.lalettre.fr | tls.non.li |
 | l.lamanchelibre.fr | tls.non.li |
 | l.lamontagne.fr | tls.non.li |
@@ -389,6 +392,7 @@
 | l.tudogostoso.com.br | tls.non.li |
 | l.turbo.fr | tls.non.li |
 | l.tvauquotidien.com | tls.non.li |
+| l.umdoisesportes.com.br | tls.non.li |
 | l.uppercutmma.com | tls.non.li |
 | l.valeursactuelles.com | tls.non.li |
 | l.vert.eco | tls.non.li |
@@ -409,6 +413,7 @@
 | mx3.h24.news | tls.non.li |
 | new.h24.news | tls.non.li |
 | nexus.h24.news | tls.non.li |
+| ni.h24.news | tls.non.li |
 | panel.h24.news | tls.non.li |
 | partners.h24.news | tls.non.li |
 | pe.h24.news | tls.non.li |
@@ -419,12 +424,14 @@
 | prod-2.moarty.com | tls.non.li |
 | prod-3.moarty.com | tls.non.li |
 | prod-4.moarty.com | tls.non.li |
+| py.h24.news | tls.non.li |
 | relay.h24.news | tls.non.li |
 | remote.h24.news | tls.non.li |
 | server1.h24.news | tls.non.li |
 | signup.h24.news | tls.non.li |
 | smtp.mail.h24.news | tls.non.li |
 | smtp2.h24.news | tls.non.li |
+| sneakers.h24.news | tls.non.li |
 | sso.h24.news | tls.non.li |
 | tools.h24.news | tls.non.li |
 | u.ie.h24.news | tls.non.li |
@@ -432,8 +439,10 @@
 | us.h24.news | tls.non.li |
 | uy.h24.news | tls.non.li |
 | ve.h24.news | tls.non.li |
+| webdisk.h24.news | tls.non.li |
 | www.20min.fr | tls.non.li |
 | www.altereco.media | tls.non.li |
+| www.gamesforhumans.net | tls.non.li |
 | www.h24.news | tls.non.li |
 | www.moarty.com | tls.non.li |
 | www.verso.news | tls.non.li |

@@ -469,7 +469,6 @@ a8clk.fc-mado.com
 a8clk.fido-co.com
 a8clk.firadis.net
 a8clk.for-customer.com
-a8clk.form.coached.jp
 a8clk.formal.cariru.jp
 a8clk.formasp.jp
 a8clk.francfranc.com
@@ -653,7 +652,6 @@ a8clk.titivate.jp
 a8clk.tocoo.jp
 a8clk.toretoku.jp
 a8clk.tsuchiya-kaban.jp
-a8clk.tsunorice.com
 a8clk.uchinotoypoo.jp
 a8clk.unionspo.com
 a8clk.ur-s.me
@@ -1023,7 +1021,6 @@ a8cv.magniflexk.com
 a8cv.mai.dk-lab.jp
 a8cv.mamarket.co.jp
 a8cv.marc.college
-a8cv.mashumaro-bra.com
 a8cv.mbb-inc.com
 a8cv.mcc-lazer-hr.com
 a8cv.meetsmore.com
@@ -1060,7 +1057,6 @@ a8cv.nikugatodoke.com
 a8cv.nippon-olive.co.jp
 a8cv.nipt-clinic.jp
 a8cv.nittei-group-alliance.com
-a8cv.o-juku.com
 a8cv.o-ken.com
 a8cv.oceanprincess.jp
 a8cv.ococorozashi.com
@@ -1236,6 +1232,7 @@ a8cv.wakan.shop
 a8cv.waterserver.co.jp
 a8cv.web-planners.net
 a8cv.wedding.mynavi.jp
+a8cv.whynot.jp
 a8cv.will-agaclinic.com
 a8cv.will-gocon.net
 a8cv.withcode.tech
@@ -1537,6 +1534,7 @@ trck.nuwlnuwl.com
 trck.propo.co.jp
 trck.repesta.com
 trck.rework-s.com
+trck.sinnpurete.com
 trck.stefany.co.jp
 trck02.magaseek.com
 trcka8.orobianco-jp.com

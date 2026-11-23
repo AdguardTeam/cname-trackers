@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793888525868        ; Serial
+           1795441370000        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -30,6 +30,7 @@ orangefr.mno.link CNAME .
 ores-fixed.mno.link CNAME .
 service.utiq.com CNAME .
 sfr.mno.link CNAME .
+tfes-test.mno.link CNAME .
 timit.mno.link CNAME .
 tmi.jv-telcoid.es CNAME .
 tmi.mno.link CNAME .
@@ -114,6 +115,7 @@ utiq.computerfrage.net CNAME .
 utiq.comunidadmsm.es CNAME .
 utiq.congstar.de CNAME .
 utiq.corsematin.com CNAME .
+utiq.costanachrichten.com CNAME .
 utiq.courrier-picard.fr CNAME .
 utiq.crossplan-deutschland.de CNAME .
 utiq.cuerpomente.com CNAME .
@@ -208,6 +210,7 @@ utiq.frandroid.com CNAME .
 utiq.freundin.de CNAME .
 utiq.ftv-preprod.fr CNAME .
 utiq.fuehrerscheintest-online.de CNAME .
+utiq.fuldaerzeitung.de CNAME .
 utiq.funandnews.de CNAME .
 utiq.funradio.fr CNAME .
 utiq.futurezone.de CNAME .
@@ -236,12 +239,14 @@ utiq.harpersbazaar.fr CNAME .
 utiq.haz.de CNAME .
 utiq.hbrfrance.fr CNAME .
 utiq.heftig.de CNAME .
+utiq.heidelberg24.de CNAME .
 utiq.heimatsport.de CNAME .
 utiq.hellorayo.co.uk CNAME .
 utiq.helpster.de CNAME .
 utiq.hersfelder-zeitung.de CNAME .
 utiq.historyextra.com CNAME .
 utiq.hna.de CNAME .
+utiq.hoerzu.de CNAME .
 utiq.hola.com CNAME .
 utiq.holidaycheck.at CNAME .
 utiq.holidaycheck.ch CNAME .
@@ -324,6 +329,7 @@ utiq.lest-eclair.fr CNAME .
 utiq.letelegramme.fr CNAME .
 utiq.levante-emv.com CNAME .
 utiq.leveil.fr CNAME .
+utiq.leveil.fr.cdn.cloudflare.net CNAME .
 utiq.lexpress.fr CNAME .
 utiq.liberation-champagne.fr CNAME .
 utiq.lidl.de CNAME .
@@ -337,6 +343,7 @@ utiq.lne.es CNAME .
 utiq.lunion.fr CNAME .
 utiq.lvz.de CNAME .
 utiq.lyonne.fr CNAME .
+utiq.lyonne.fr.cdn.cloudflare.net CNAME .
 utiq.madmoizelle.com CNAME .
 utiq.maennerseite.net CNAME .
 utiq.mahou.es CNAME .
@@ -346,6 +353,7 @@ utiq.mallorcazeitung.es CNAME .
 utiq.malteskitchen.de CNAME .
 utiq.manager-magazin.de CNAME .
 utiq.manga-viewer.com CNAME .
+utiq.mannheim24.de CNAME .
 utiq.mappy.com CNAME .
 utiq.mappyrecette.com CNAME .
 utiq.marca.com CNAME .
@@ -379,6 +387,7 @@ utiq.motorradfrage.net CNAME .
 utiq.motorsport-total.com CNAME .
 utiq.motorsport.com CNAME .
 utiq.movistar.es CNAME .
+utiq.mowmag.com CNAME .
 utiq.mundoxiaomi.com CNAME .
 utiq.myhomebook.de CNAME .
 utiq.n-tv.de CNAME .
@@ -405,6 +414,7 @@ utiq.nrj-play.fr CNAME .
 utiq.nrj.fr CNAME .
 utiq.nrpyrenees.fr CNAME .
 utiq.numerama.com CNAME .
+utiq.nwzonline.de CNAME .
 utiq.oberhessische-zeitung.de CNAME .
 utiq.oktoberfest.bayern CNAME .
 utiq.olivemagazine.com CNAME .
@@ -453,6 +463,7 @@ utiq.regio7.cat CNAME .
 utiq.reisefrage.net CNAME .
 utiq.reisereporter.de CNAME .
 utiq.release.bbcgoodfood.com CNAME .
+utiq.release.historyextra.com CNAME .
 utiq.release.im-slate.com CNAME .
 utiq.remszeitung.de CNAME .
 utiq.renault.fr CNAME .

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793890329314        ; Serial
+           1795432008232        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -12,7 +12,6 @@ $TTL 300
 @    IN   NS    localhost.
 
 1qrsumhcuudhkt4c.brandnewapp.pro CNAME .
-39236100.lotre.io CNAME .
 7qi2.fowebsiqa.shop CNAME .
 8qi3.fowebsiqa.shop CNAME .
 a1.arabsex1.com CNAME .
@@ -25,7 +24,6 @@ aabclkane.bachelorarchive.com CNAME .
 add.luffy.my.id CNAME .
 ads.luffy.my.id CNAME .
 adsv.cki.name CNAME .
-api.hugemedia.cz CNAME .
 api.ngamgaixinh.art CNAME .
 api.rtnews.pro CNAME .
 api1.golink.cc CNAME .
@@ -83,8 +81,7 @@ ddd.sexstories69.com CNAME .
 drt.cliomovies.com CNAME .
 ejjjkil2121.gimmeporn.xyz CNAME .
 en.rtnews.pro CNAME .
-excavajo55.gimmeporn.xyz CNAME .
-excavajo56.gimmeporn.xyz CNAME .
+excavajo67.gimmeporn.xyz CNAME .
 faq.brandnewapp.pro CNAME .
 flw.camcaps.ac CNAME .
 fotos.brandnewapp.pro CNAME .
@@ -110,6 +107,7 @@ mnch.brandnewapp.pro CNAME .
 n.russ-porno.net CNAME .
 omg.house.porn CNAME .
 p.russ-porno.net CNAME .
+production.airflow.rtnews.pro CNAME .
 ps1.reallifecam.to CNAME .
 ps2.camcaps.to CNAME .
 reg.ancensored.com CNAME .
@@ -123,6 +121,7 @@ station54k.brandnewapp.pro CNAME .
 v040419.badjojo.com CNAME .
 v2.brandnewapp.pro CNAME .
 web5603.brandnewapp.pro CNAME .
+webdisk.brandnewapp.pro CNAME .
 webmail.brandnewapp.pro CNAME .
 wl0nmmdg95w6.s4.rtnews.pro CNAME .
 wp.brandnewapp.pro CNAME .
@@ -137,14 +136,13 @@ www.hostmaster.brandnewapp.pro CNAME .
 www.m.brandnewapp.pro CNAME .
 www.rtnews.pro CNAME .
 www.s2.rtnews.pro CNAME .
+www.s3.rtnews.pro CNAME .
 www.s5.rtnews.pro CNAME .
 www.station54k.brandnewapp.pro CNAME .
 www.telford.brandnewapp.pro CNAME .
 www.web5603.brandnewapp.pro CNAME .
 www.wp.brandnewapp.pro CNAME .
-www.xn--www-hn0a.rtnews.pro CNAME .
 xd3r.javgg.eu CNAME .
-xn--icn-hn0a.brandnewapp.pro CNAME .
 yandex.31vaktiamp.pp.ua CNAME .
 z37.web.core.brandnewapp.pro CNAME .
 zone1.bestbdsm24.com CNAME .

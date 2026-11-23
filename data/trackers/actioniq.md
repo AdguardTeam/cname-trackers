@@ -27,6 +27,7 @@
 | aiq-in.delish.com | hearst-prod.actioniq.mr-in.com |
 | aiq-in.townandcountrymag.com | hearst-prod.actioniq.mr-in.com |
 | aiq-in.harborfreight.com | hft-prod.actioniq.mr-in.com |
+| anx-new.beginlearning.com | homer-prod1.aws-us-east-1.mr-in.com |
 | anx-new.learnwithhomer.com | homer-prod1.aws-us-east-1.mr-in.com |
 | anx-new.littlepassports.com | homer-prod1.aws-us-east-1.mr-in.com |
 | anx.learnwithhomer.com | homer-prod1.aws-us-east-1.mr-in.com |

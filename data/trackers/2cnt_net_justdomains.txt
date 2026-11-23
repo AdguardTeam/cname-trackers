@@ -53,6 +53,7 @@ ssl-berliner-kurier.met.vgwort.de
 ssl-berliner-zeitung.met.vgwort.de
 ssl-brigitte.met.vgwort.de
 ssl-heise.met.vgwort.de
+ssl-n-tv.met.vgwort.de
 ssl-rp-online.met.vgwort.de
 ssl-spiegel.met.vgwort.de
 ssl-sz.met.vgwort.de

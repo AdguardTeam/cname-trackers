@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793886555940        ; Serial
+           1795432008232        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -16,7 +16,9 @@ $TTL 300
 0awdiotf.xyz CNAME .
 0d4svwc7.xyz CNAME .
 0i.sh-cdn.com CNAME .
+0lluihle.xyz CNAME .
 1bc1au5l.xyz CNAME .
+1btp5a6p.xyz CNAME .
 1bx3a4s2.xyz CNAME .
 1cv9wms6.xyz CNAME .
 1i1.badbunnytheelf.online CNAME .
@@ -33,17 +35,17 @@ $TTL 300
 356.freeonlinegayporn.com CNAME .
 35yp8ot6.xyz CNAME .
 365.freeonlinegayporn.com CNAME .
+3i512v8o.xyz CNAME .
 3rw0usds.xyz CNAME .
-3u3ymbqj.xyz CNAME .
 40fx.djsalcbhew47.lol CNAME .
 41hckkm9.xyz CNAME .
 444.bussyhunter.com CNAME .
 450a.feet9.com CNAME .
 478789.everydayporn.co CNAME .
 4fvk99z4.xyz CNAME .
+4jis50fg.xyz CNAME .
 4tdmwljd.xyz CNAME .
 4xh3.lhdyq.site CNAME .
-527tollv.xyz CNAME .
 5475feaab.clicknplay.to CNAME .
 58745.clicknplay.to CNAME .
 5fll5qac.xyz CNAME .
@@ -59,14 +61,13 @@ $TTL 300
 6drq9rfn.xyz CNAME .
 6g0sggey.xyz CNAME .
 6lmcqj7d.xyz CNAME .
-6qymnpzi.xyz CNAME .
 6ru92m5g.xyz CNAME .
 6z6a2i0u.xyz CNAME .
-74d963ww.xyz CNAME .
 7b4lxqtj.xyz CNAME .
 7bd3d001ff6.clicknplay.to CNAME .
 7sz0wdk7.xyz CNAME .
 8d1uavww.xyz CNAME .
+8vwp464b.xyz CNAME .
 8wp91cpf.xyz CNAME .
 8yqqgn5g.xyz CNAME .
 95bfbe548450b30c.clicknplay.to CNAME .
@@ -77,12 +78,14 @@ a.abront.xyz CNAME .
 a.aldoct.xyz CNAME .
 a.alont.xyz CNAME .
 a.alonte.xyz CNAME .
+a.ambres.xyz CNAME .
 a.ambroty.xyz CNAME .
 a.antiadxxxspy.com CNAME .
 a.arbadah.com CNAME .
 a.aribo.xyz CNAME .
 a.atonty.xyz CNAME .
 a.avgony.xyz CNAME .
+a.babres.xyz CNAME .
 a.baloe.xyz CNAME .
 a.balox.xyz CNAME .
 a.bdsmz.tube CNAME .
@@ -95,6 +98,7 @@ a.brebo.xyz CNAME .
 a.btonto.xyz CNAME .
 a.carolynservice.kro.kr CNAME .
 a.catchlucky.cc CNAME .
+a.cebres.xyz CNAME .
 a.celeb.st CNAME .
 a.celit.xyz CNAME .
 a.celoe.xyz CNAME .
@@ -108,7 +112,7 @@ a.cygony.xyz CNAME .
 a.debony.xyz CNAME .
 a.deleb.xyz CNAME .
 a.dentop.xyz CNAME .
-a.deskpu.com CNAME .
+a.dibres.xyz CNAME .
 a.dikont.xyz CNAME .
 a.diloe.xyz CNAME .
 a.dipi.online CNAME .
@@ -119,12 +123,14 @@ a.elbep.xyz CNAME .
 a.elizei.xyz CNAME .
 a.elkony.xyz CNAME .
 a.elonte.xyz CNAME .
+a.enbres.xyz CNAME .
 a.eniont.xyz CNAME .
 a.enitop.xyz CNAME .
 a.enlor.xyz CNAME .
 a.epito.xyz CNAME .
 a.fapcat.com CNAME .
 a.febeb.xyz CNAME .
+a.febres.xyz CNAME .
 a.febto.xyz CNAME .
 a.felor.xyz CNAME .
 a.fentop.xyz CNAME .
@@ -161,6 +167,7 @@ a.ignita.xyz CNAME .
 a.ilonte.xyz CNAME .
 a.inato.xyz CNAME .
 a.indony.xyz CNAME .
+a.inetoe.xyz CNAME .
 a.inkont.xyz CNAME .
 a.inlar.xyz CNAME .
 a.irenk.xyz CNAME .
@@ -172,6 +179,7 @@ a.jiletin.xyz CNAME .
 a.jirot.xyz CNAME .
 a.jlonte.xyz CNAME .
 a.jumto.xyz CNAME .
+a.juntol.xyz CNAME .
 a.kainpopoy.com CNAME .
 a.kambistory.ml CNAME .
 a.keoto.xyz CNAME .
@@ -231,7 +239,6 @@ ac.4wank.com CNAME .
 ac.fapnado.xxx CNAME .
 ac.thepornstar.com CNAME .
 ad.empressleak.biz CNAME .
-ad.xxam.org CNAME .
 ad2.freeasianmovies.cam CNAME .
 ad7.cuteasianvideos.store CNAME .
 ad8.hottestasians.pics CNAME .
@@ -253,7 +260,6 @@ adsxtits.com CNAME .
 adxhand1.name CNAME .
 adzilla1.name CNAME .
 affiliate.journeyjp.live CNAME .
-ag5.xxxwap.pro CNAME .
 ajz2kq4y.xyz CNAME .
 akarakas.com CNAME .
 alextheafrican.hubhubhub.name CNAME .
@@ -270,7 +276,6 @@ api.shinybirdwhispered.com CNAME .
 api.shubunk.com CNAME .
 api.sorivek.com CNAME .
 api.tavuner.com CNAME .
-app.dlsite123.online CNAME .
 app.phimvu.app CNAME .
 app.yrotary.com CNAME .
 apple.arabtoons.net CNAME .
@@ -308,7 +313,6 @@ as.hobby.porn CNAME .
 as.lencdn.com CNAME .
 as.lenkino.adult CNAME .
 as.pomcdn.com CNAME .
-as3.hotasiangirl.xyz CNAME .
 as5.tubesexcity.com CNAME .
 asa.adulttubez.net CNAME .
 ascc.javquick.com CNAME .
@@ -332,13 +336,11 @@ asg.prettytube.net CNAME .
 asg.shudhdesiporn.com CNAME .
 asg.soundrussian.com CNAME .
 asg.srvtax.com CNAME .
-asg.xnxxxnxx.site CNAME .
 asg.zzipps.com CNAME .
 asg1.freehostdnssupport.com CNAME .
 asg1.hostadsmarkets.com CNAME .
 asp.rstrix.com CNAME .
 asp.russkiyseks.vip CNAME .
-asp.sexmy.site CNAME .
 assets.taghtia.com CNAME .
 astuff.clicknplay.to CNAME .
 atk.pxointr.com CNAME .
@@ -356,7 +358,6 @@ b.januarytubs.store CNAME .
 b.xlineker.com CNAME .
 b1.hentaibaka.one CNAME .
 b1ll3r11.xyz CNAME .
-b1xuekes.xyz CNAME .
 b8ms7gkwq7g.crocotube.com CNAME .
 banana.arabtoons.net CNAME .
 barracuda.hubhubhub.name CNAME .
@@ -379,6 +380,7 @@ boob.sukaporn.com CNAME .
 bort.busty-wife.com CNAME .
 brm68.xnxx-hindi.com CNAME .
 brutus.clicknplay.to CNAME .
+brzz.starwank.com CNAME .
 btz.4wank.com CNAME .
 budlite.hubhubhub.name CNAME .
 build.hubhubhub.name CNAME .
@@ -413,12 +415,14 @@ calendar.hubhubhub.name CNAME .
 careers.onsenfinder.life CNAME .
 carpici.clicknplay.to CNAME .
 cba.cda-hd.co CNAME .
+cbvbujjk.xyz CNAME .
 ccsq.cogninotow.site CNAME .
 cdn.007moms.com CNAME .
 cdn.netyra.info CNAME .
 cdn.sphinxtube.com CNAME .
 cdn.throatbulge.com CNAME .
 cdn.tia-tanaka.blog CNAME .
+cdn.tuirfix.info CNAME .
 cdn.vaara.id CNAME .
 cdn.webdelivery.biz CNAME .
 cdn3.cartoonporn.to CNAME .
@@ -429,7 +433,6 @@ cdn5.cartoonporn.to CNAME .
 cdnjs.contentsprinter.xyz CNAME .
 cdnjs.elastic-sync.xyz CNAME .
 cgw46pe4.xyz CNAME .
-choice.ameblojp.live CNAME .
 client2009x25.xcdn.ovh CNAME .
 clit.lewdl.com CNAME .
 cm.hdxxl.icu CNAME .
@@ -450,6 +453,7 @@ cr9y8xbt.xyz CNAME .
 creatives.x2lt.com CNAME .
 creta.hubhubhub.name CNAME .
 crumpet.xxxpornhd.pro CNAME .
+cv.leakbabes.com CNAME .
 cx6.lastxxxmovies.com CNAME .
 d.love4porn.com CNAME .
 data.bangtubevideos.com CNAME .
@@ -457,14 +461,13 @@ data.netyra.info CNAME .
 data.streamtape.com CNAME .
 dca-ems.hubhubhub.name CNAME .
 ddos.tabooland.site CNAME .
+dead.azigihome.casa CNAME .
 deliver.vkcdnservice.com CNAME .
 delivery.rule34.dev CNAME .
 dev.runtimeflow.net CNAME .
 dilute08062025.shop CNAME .
 dl.baddiesonlyporn.com CNAME .
 dl.love4porn.com CNAME .
-dl11.strdmm.cc CNAME .
-dnus40re.xyz CNAME .
 duq8bcrl.xyz CNAME .
 dust.xxx-video-indian.com CNAME .
 dwdy7xir.xyz CNAME .
@@ -486,7 +489,6 @@ en.elowriderst.com CNAME .
 enjoymediafile.hubhubhub.name CNAME .
 enrgy.fwtrck.com CNAME .
 enseq50a.xyz CNAME .
-eob9wz0y.xyz CNAME .
 equity-dev.hubhubhub.name CNAME .
 ery7i2ca.xyz CNAME .
 essential.awmcash.com CNAME .
@@ -497,7 +499,6 @@ ex8.lostporntube.com CNAME .
 ezycsflow.com CNAME .
 f-g-l-j.22yy6.com CNAME .
 f.seksohub.com CNAME .
-f1dzpr7j.xyz CNAME .
 f30fpad7.xyz CNAME .
 f5w.prettytube.net CNAME .
 f65qplod.xyz CNAME .
@@ -506,6 +507,7 @@ faspc.hubhubhub.name CNAME .
 favor080227.shop CNAME .
 fdf.awefweegfxwergexw.icu CNAME .
 fe1ykpaf.xyz CNAME .
+feree.fwqsaaqqqfsdaw.shop CNAME .
 fgwgw.429men.com CNAME .
 fhsy5atr.xyz CNAME .
 fhu1vzay.xyz CNAME .
@@ -535,6 +537,7 @@ ghtry.amateurswild.com CNAME .
 glass.prnpower.com CNAME .
 glglasad.xyz CNAME .
 go.showmeyouradsnow.com CNAME .
+go.tpok.lol CNAME .
 gp.cumvids.one CNAME .
 gp.hotasians.live CNAME .
 gp.vidio.website CNAME .
@@ -554,11 +557,14 @@ hbjl23w8.xyz CNAME .
 hegdcrxavrtk.cdnvideo3.com CNAME .
 help.japandigest.info CNAME .
 highway.18manwa.com CNAME .
+hivx3auh.xyz CNAME .
 hlo7m83x.xyz CNAME .
 hnh.429men.com CNAME .
 home.throne.ink CNAME .
 hot.justpornflix.com CNAME .
+hot.rabbittube.net CNAME .
 hpq.thepornstar.com CNAME .
+hps93z2u.xyz CNAME .
 hs.hentaislayer.net CNAME .
 hs5nhe45.xyz CNAME .
 htcgcwfh.xyz CNAME .
@@ -580,9 +586,9 @@ ioruwh09.xyz CNAME .
 islamonline24.hubhubhub.name CNAME .
 itgb.kiuyrsebgrjythyt.today CNAME .
 ithaca.hubhubhub.name CNAME .
-iu3pprwz.xyz CNAME .
+ix0mws10.xyz CNAME .
 ix2.deepsexvids.com CNAME .
-jg43iqqd.xyz CNAME .
+ix4q97np.xyz CNAME .
 jkc0idkv.xyz CNAME .
 jnps3tlw.xyz CNAME .
 jo.429men.com CNAME .
@@ -598,12 +604,10 @@ js.allporncomic.com CNAME .
 js.allporncomix.com CNAME .
 js.dongojyousan.com CNAME .
 js.hunghang.com CNAME .
-js.manga1000.top CNAME .
 js.xemkqxs.com CNAME .
 jsnd.fapnado.xxx CNAME .
 jx3.freepornobook.com CNAME .
 jxvwyr4l.xyz CNAME .
-jz8zyg3f.xyz CNAME .
 k22svnk2.xyz CNAME .
 k5ob0kmh.xyz CNAME .
 k6f9acdo.xyz CNAME .
@@ -627,7 +631,6 @@ leash080227.shop CNAME .
 level.18huhu.com CNAME .
 lewd.ws CNAME .
 lg.xxlvids.online CNAME .
-lhmaq99q.xyz CNAME .
 lib.netyra.info CNAME .
 light.turbase.net CNAME .
 live.hubhubhub.name CNAME .
@@ -680,7 +683,6 @@ n30m.byehd3.life CNAME .
 net.contoscn.com CNAME .
 net.contoseroticoscnn.com CNAME .
 net.sexstories69.com CNAME .
-new.fc2-ppv.xyz CNAME .
 new.plus-eromanga.com CNAME .
 newg.clicknplay.to CNAME .
 nextcloud.hubhubhub.name CNAME .
@@ -701,6 +703,7 @@ nl.thepornstar.com CNAME .
 nl.transhero.com CNAME .
 nl.trashreality.com CNAME .
 nl.zatube.com CNAME .
+node.zenivora.info CNAME .
 nope.arabxforum.com CNAME .
 nope.xn--mgbkt9eckr.net CNAME .
 nope.xn--ygba1c.wtf CNAME .
@@ -709,7 +712,6 @@ notonthebedsheets.com CNAME .
 now.plsgotoasg.com CNAME .
 npbvqqkpuele.cdnvideo3.com CNAME .
 nqz6wor4.xyz CNAME .
-nssvtq4w.xyz CNAME .
 ntk.faptor.com CNAME .
 nv87o64o.xyz CNAME .
 nvjk.faptor.com CNAME .
@@ -739,6 +741,7 @@ oljzzc14.xyz CNAME .
 onsen.japanstartup.info CNAME .
 otaku.otakusphere.online CNAME .
 ox8.topsexhdvideos.com CNAME .
+ozf4iek3.xyz CNAME .
 ozoj.com CNAME .
 p.hot-sex-tube.com CNAME .
 p.popjanuary.shop CNAME .
@@ -749,7 +752,6 @@ parkurl.com CNAME .
 pghw.fapnow.xxx CNAME .
 phe.amraha-3iw.com CNAME .
 pho.heo69.name CNAME .
-photos.kiyonosaki.info CNAME .
 pickard.hubhubhub.name CNAME .
 pihu.xxxpornhd.pro CNAME .
 pipa.topvacuumrobot.com CNAME .
@@ -762,6 +764,7 @@ ppu.adasgsts.cc CNAME .
 ppu.adasgxsp.cc CNAME .
 ppu.asgadmp.cc CNAME .
 ppu.asgadsts.cc CNAME .
+pr.862fenimore.com CNAME .
 pre.03porno.com CNAME .
 pre.102porno.club CNAME .
 pre.102porno.net CNAME .
@@ -800,6 +803,7 @@ qooohwwd.xyz CNAME .
 qoqh.com CNAME .
 qoqv.com CNAME .
 qovua60gue.tubewolf.com CNAME .
+qr.appmapget.stream CNAME .
 qr08uw9e.xyz CNAME .
 question.hot-step-mom.com CNAME .
 qx0.xnxxtubevideos.com CNAME .
@@ -807,6 +811,7 @@ r.tropictube.com CNAME .
 reklama.teenfuckhd.com CNAME .
 reload.hotscopes.org CNAME .
 remark.dirtyships.net CNAME .
+remote.hubhubhub.name CNAME .
 resources.netyra.info CNAME .
 rest.sexypornvideo.net CNAME .
 rfxqu0v7.xyz CNAME .
@@ -815,6 +820,7 @@ rnb4bxd0.xyz CNAME .
 rocket08062025.shop CNAME .
 roi.rstrix.com CNAME .
 rs.picmega.com CNAME .
+rsc.zenivora.info CNAME .
 rst.pornyhd.com CNAME .
 rtslxo3a.xyz CNAME .
 ruradura.com CNAME .
@@ -845,7 +851,7 @@ s1sentablya.teenfuckhd.com CNAME .
 s2.everydaygayporn.com CNAME .
 s4.everydayporn.co CNAME .
 s4.everydayporn.com CNAME .
-s7227wuo.xyz CNAME .
+sasa.kinablues.site CNAME .
 satmon.neekstore.com CNAME .
 scottk.hubhubhub.name CNAME .
 scripts.eroticmv.com CNAME .
@@ -883,7 +889,6 @@ sp1.freeonlinegayporn.com CNAME .
 spa.arabtoons.net CNAME .
 spots.sabrinablond.com CNAME .
 spy.epornleak.com CNAME .
-spy.sli.ce.it CNAME .
 spy.taboo-game.com CNAME .
 spyglass.xxxprn.net CNAME .
 sqybrgc6.xyz CNAME .
@@ -908,11 +913,8 @@ storm080227.shop CNAME .
 stuff.wikiporno.org CNAME .
 sub.fordonny.com CNAME .
 sub1.abbnfo.info CNAME .
-sub1.abcbest.info CNAME .
 sub1.adultredirection.site CNAME .
 sub2.abbnfo.info CNAME .
-sub2.abcbest.info CNAME .
-sub3.abcbest.info CNAME .
 sup.srvtax.com CNAME .
 superup322.com CNAME .
 surstrom.com CNAME .
@@ -920,6 +922,8 @@ swell080227.shop CNAME .
 swnr0b7c.xyz CNAME .
 sybille.hubhubhub.name CNAME .
 szpyqrgh.xyz CNAME .
+t.deskpu.com CNAME .
+taibod.nuvorel.xyz CNAME .
 tb.turbocap.net CNAME .
 tdhvk8we.xyz CNAME .
 tense080227.shop CNAME .
@@ -944,10 +948,8 @@ ts.sopornvideos.com CNAME .
 tum8.vuu3bd53.lol CNAME .
 txoswd4i.xyz CNAME .
 u51o6pqk.xyz CNAME .
-u655vlo5.xyz CNAME .
 uacabilqlgpw.cdnvideo3.com CNAME .
 udjkl.tyktbewsdvrgnhjyu.world CNAME .
-uh5p93ia.xyz CNAME .
 ui.videojav.com CNAME .
 uisa.radargaymen.com CNAME .
 ujlxkxgfl3.creativelandings.xyz CNAME .
@@ -964,6 +966,7 @@ v.xvds.tv CNAME .
 v1.sellbuy.click CNAME .
 vads.stellaplus.xyz CNAME .
 vault.hubhubhub.name CNAME .
+vb.mapappdl.click CNAME .
 vd.7vid.net CNAME .
 vesx.jesjes.xyz CNAME .
 vgqnyyxv.xyz CNAME .
@@ -984,6 +987,8 @@ vz.7vid.net CNAME .
 w.freespeech.tube CNAME .
 w.love4porn.com CNAME .
 w1.2ch-d.fun CNAME .
+w7u31ox8.xyz CNAME .
+wb2b.shyzljdxyu.lol CNAME .
 web18781.hubhubhub.name CNAME .
 wheel080227.shop CNAME .
 wiki.nihongopro.blog CNAME .
@@ -999,6 +1004,7 @@ www.atlas-3ib.com CNAME .
 www.b.hubhubhub.name CNAME .
 www.bigboy.monster CNAME .
 www.blyger.hubhubhub.name CNAME .
+www.bombpass.com CNAME .
 www.budlite.hubhubhub.name CNAME .
 www.cephei-b.com CNAME .
 www.cmpsci.hubhubhub.name CNAME .
@@ -1030,7 +1036,13 @@ www.upperoh.hubhubhub.name CNAME .
 www.vozesencarnadas.hubhubhub.name CNAME .
 www.web18781.hubhubhub.name CNAME .
 www.wisej1355.com CNAME .
+www.wortige.xyz CNAME .
 www.zqwe.ru CNAME .
+www1.erogedownload.com CNAME .
+www1.erogegames.com CNAME .
+www1.hentai-rpg.com CNAME .
+www1.hentaigamecg.com CNAME .
+www1.upload-pics.com CNAME .
 www7.erogewiki.com CNAME .
 wx79yk1t.xyz CNAME .
 wzz46x8e.xyz CNAME .
@@ -1045,13 +1057,12 @@ x1cdn.fin.ovh CNAME .
 x2sfa.javgg.eu CNAME .
 x8y8awcr.xyz CNAME .
 xgquu0bp.xyz CNAME .
-xh1tsu69.xyz CNAME .
 xj9gth5i.xyz CNAME .
 xjvwt2vr.xyz CNAME .
 xolwlvnk.xyz CNAME .
-xppx1662.xyz CNAME .
 xree6ed5.xyz CNAME .
 xs213.javgg.club CNAME .
+xt.asianmilfs.click CNAME .
 xtits.name CNAME .
 xtmtp.transhero.com CNAME .
 xxx.page-x.com CNAME .
@@ -1077,7 +1088,6 @@ zhgd3e17.xyz CNAME .
 zhqz.transhero.com CNAME .
 zk3sx5zw.xyz CNAME .
 zmrzlin.amateurswild.com CNAME .
-zp0o8pii.xyz CNAME .
 zsxc.zcuhsa.life CNAME .
 ztvlz.fapnado.xxx CNAME .
 zur.nomarax.com CNAME .

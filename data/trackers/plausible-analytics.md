@@ -55,7 +55,6 @@
 | api.elliehuxtable.com | custom.plausible.io |
 | api.fuck.education | custom.plausible.io |
 | api.ryanyao.design | custom.plausible.io |
-| app-stats.supernotes.app | custom.plausible.io |
 | artistchristinacarmel.ericksonbuilt.com | custom.plausible.io |
 | assets.garron.blog | custom.plausible.io |
 | aux.lansator.ro | custom.plausible.io |
@@ -160,7 +159,6 @@
 | plausible.external.sine.foundation | custom.plausible.io |
 | plausible.factly.in | custom.plausible.io |
 | plausible.flowcv.io | custom.plausible.io |
-| plausible.giveatip.io | custom.plausible.io |
 | plausible.golfbreaks.com | custom.plausible.io |
 | plausible.gryka.net | custom.plausible.io |
 | plausible.help.exploreandcreate.com | custom.plausible.io |
@@ -237,7 +235,6 @@
 | server.japanbyrivercruise.com | custom.plausible.io |
 | server.olliehorn.com | custom.plausible.io |
 | server.olliehorncooks.com | custom.plausible.io |
-| site-stats.supernotes.app | custom.plausible.io |
 | sp.ballsdigroup.com | custom.plausible.io |
 | sp.gameomatic.fr | custom.plausible.io |
 | sp.jrklein.com | custom.plausible.io |
@@ -301,7 +298,6 @@
 | stats.booncon.com | custom.plausible.io |
 | stats.breathly.app | custom.plausible.io |
 | stats.brennholzauktion.com | custom.plausible.io |
-| stats.briskoda.net | custom.plausible.io |
 | stats.bruskowski.design | custom.plausible.io |
 | stats.buddiy.net | custom.plausible.io |
 | stats.bungeefit.co.uk | custom.plausible.io |
@@ -474,7 +470,6 @@
 | stats.lauracpa.ca | custom.plausible.io |
 | stats.leaguestats.gg | custom.plausible.io |
 | stats.leahcollection.com | custom.plausible.io |
-| stats.learnlinux.tv | custom.plausible.io |
 | stats.leavetrackapp.com | custom.plausible.io |
 | stats.lefthoek.com | custom.plausible.io |
 | stats.leoloso.com | custom.plausible.io |

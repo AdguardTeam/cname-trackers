@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793890329314        ; Serial
+           1795432008232        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -54,7 +54,6 @@ api.digitalpiloten.org CNAME .
 api.elliehuxtable.com CNAME .
 api.fuck.education CNAME .
 api.ryanyao.design CNAME .
-app-stats.supernotes.app CNAME .
 artistchristinacarmel.ericksonbuilt.com CNAME .
 assets.garron.blog CNAME .
 aux.lansator.ro CNAME .
@@ -159,7 +158,6 @@ plausible.exploreandcreate.com CNAME .
 plausible.external.sine.foundation CNAME .
 plausible.factly.in CNAME .
 plausible.flowcv.io CNAME .
-plausible.giveatip.io CNAME .
 plausible.golfbreaks.com CNAME .
 plausible.gryka.net CNAME .
 plausible.help.exploreandcreate.com CNAME .
@@ -236,7 +234,6 @@ see.wasteorshare.com CNAME .
 server.japanbyrivercruise.com CNAME .
 server.olliehorn.com CNAME .
 server.olliehorncooks.com CNAME .
-site-stats.supernotes.app CNAME .
 sp.ballsdigroup.com CNAME .
 sp.gameomatic.fr CNAME .
 sp.jrklein.com CNAME .
@@ -300,7 +297,6 @@ stats.book-rec.com CNAME .
 stats.booncon.com CNAME .
 stats.breathly.app CNAME .
 stats.brennholzauktion.com CNAME .
-stats.briskoda.net CNAME .
 stats.bruskowski.design CNAME .
 stats.buddiy.net CNAME .
 stats.bungeefit.co.uk CNAME .
@@ -473,7 +469,6 @@ stats.latehours.net CNAME .
 stats.lauracpa.ca CNAME .
 stats.leaguestats.gg CNAME .
 stats.leahcollection.com CNAME .
-stats.learnlinux.tv CNAME .
 stats.leavetrackapp.com CNAME .
 stats.lefthoek.com CNAME .
 stats.leoloso.com CNAME .

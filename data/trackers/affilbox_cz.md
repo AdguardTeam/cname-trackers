@@ -65,6 +65,7 @@
 | affil.gamlery.cz | cz.affilbox.cz |
 | affil.gastrofans.cz | cz.affilbox.cz |
 | affil.hifimarket.cz | cz.affilbox.cz |
+| affil.hledejceny.cz | cz.affilbox.cz |
 | affil.hobbytec.cz | cz.affilbox.cz |
 | affil.jobsik.cz | cz.affilbox.cz |
 | affil.kralovstvi-tiande.cz | cz.affilbox.cz |
@@ -149,6 +150,7 @@
 | affiliate.craftholsters.com | cz.affilbox.cz |
 | affiliate.cryptokingdom.cz | cz.affilbox.cz |
 | affiliate.czc.cz | cz.affilbox.cz |
+| affiliate.danielajelinkova.cz | cz.affilbox.cz |
 | affiliate.dekovacka.cz | cz.affilbox.cz |
 | affiliate.deltareisen.cz | cz.affilbox.cz |
 | affiliate.designovynabytek.cz | cz.affilbox.cz |
@@ -260,7 +262,6 @@
 | affiliate.studio51.team | cz.affilbox.cz |
 | affiliate.susene-maso.cz | cz.affilbox.cz |
 | affiliate.svarecky-obchod.cz | cz.affilbox.cz |
-| affiliate.svetbot.cz | cz.affilbox.cz |
 | affiliate.t6power.cz | cz.affilbox.cz |
 | affiliate.tajomstvozenskejprosperity.sk | cz.affilbox.cz |
 | affiliate.talkey.com | cz.affilbox.cz |
@@ -281,12 +282,7 @@
 | affilpartner.descanti.com | cz.affilbox.cz |
 | affilpartneri.affilbusiness.cz | cz.affilbox.cz |
 | afill.e-potisk.cz | cz.affilbox.cz |
-| ambasador.montessorikurz.cz | cz.affilbox.cz |
-| ambasador.montessorispolecne.cz | cz.affilbox.cz |
 | ambasadorky.zenyzenam.cz | cz.affilbox.cz |
-| ambassadors.childhoodpotential.club | cz.affilbox.cz |
-| ambassadors.childhoodpotential.com | cz.affilbox.cz |
-| ambassadors.guideandgrow.com | cz.affilbox.cz |
 | analytics.algomoneo.com | cz.affilbox.cz |
 | api.algomoneo.com | cz.affilbox.cz |
 | app.axl.cz | cz.affilbox.cz |
@@ -430,6 +426,7 @@
 | partner.aeriumshop.nl | cz.affilbox.cz |
 | partner.aeriumshop.pl | cz.affilbox.cz |
 | partner.affilbox.com | cz.affilbox.cz |
+| partner.affilkit.sk | cz.affilbox.cz |
 | partner.airbobags.com | cz.affilbox.cz |
 | partner.alesio.cz | cz.affilbox.cz |
 | partner.ammu.cz | cz.affilbox.cz |
@@ -459,7 +456,6 @@
 | partner.biomag.cz | cz.affilbox.cz |
 | partner.birne.com | cz.affilbox.cz |
 | partner.bitcoinmat.org | cz.affilbox.cz |
-| partner.bitcoinzmenaren.sk | cz.affilbox.cz |
 | partner.bloominds.cz | cz.affilbox.cz |
 | partner.bohempia.com | cz.affilbox.cz |
 | partner.bomtonbeauty.cz | cz.affilbox.cz |
@@ -544,6 +540,7 @@
 | partner.evolutionhub.cz | cz.affilbox.cz |
 | partner.excaliburshop.com | cz.affilbox.cz |
 | partner.exitshop.cz | cz.affilbox.cz |
+| partner.expres-menu.sk | cz.affilbox.cz |
 | partner.expresmenu.com | cz.affilbox.cz |
 | partner.expresmenu.cz | cz.affilbox.cz |
 | partner.expresmenu.pl | cz.affilbox.cz |
@@ -667,10 +664,10 @@
 | partner.naplne.cz | cz.affilbox.cz |
 | partner.naslouchamesrdcem.cz | cz.affilbox.cz |
 | partner.natubea.cz | cz.affilbox.cz |
-| partner.naturinka.cz | cz.affilbox.cz |
 | partner.ne-io.com | cz.affilbox.cz |
 | partner.nejlepsi-darecky.cz | cz.affilbox.cz |
 | partner.neviditelnepradlo.cz | cz.affilbox.cz |
+| partner.newplace.cz | cz.affilbox.cz |
 | partner.nextprobio.cz | cz.affilbox.cz |
 | partner.nextwood.cz | cz.affilbox.cz |
 | partner.oblicejovajoga.cz | cz.affilbox.cz |
@@ -689,6 +686,7 @@
 | partner.palstorm.cz | cz.affilbox.cz |
 | partner.patchworkparty.cz | cz.affilbox.cz |
 | partner.patchworkparty.sk | cz.affilbox.cz |
+| partner.patentoid.cz | cz.affilbox.cz |
 | partner.patizon.com | cz.affilbox.cz |
 | partner.patrondeti.cz | cz.affilbox.cz |
 | partner.perfect-dress.eu | cz.affilbox.cz |
@@ -922,7 +920,6 @@
 | partneri.tanahavlickova.cz | cz.affilbox.cz |
 | partneri.tentino.cz | cz.affilbox.cz |
 | partneri.toothy.cz | cz.affilbox.cz |
-| partneri.tradicne-feng-shui.sk | cz.affilbox.cz |
 | partneri.trenink-vyjednavani.cz | cz.affilbox.cz |
 | partneri.tvorboshop.cz | cz.affilbox.cz |
 | partneri.umenibytzdrav.cz | cz.affilbox.cz |
@@ -946,14 +943,17 @@
 | partners.puravidashop.cz | cz.affilbox.cz |
 | partners.spiritradar.com | cz.affilbox.cz |
 | partners.zlatoproradost.cz | cz.affilbox.cz |
+| partnerstvi.tvorboshop.cz | cz.affilbox.cz |
 | partnerzy.styrcon.pl | cz.affilbox.cz |
 | plus.bezvavlasy.cz | cz.affilbox.cz |
 | plus.mameradivlasy.cz | cz.affilbox.cz |
+| pop.algomoneo.com | cz.affilbox.cz |
 | promo.smskouc.cz | cz.affilbox.cz |
 | provize.3dfitness.cz | cz.affilbox.cz |
 | provize.brilas.cz | cz.affilbox.cz |
 | provize.dzumdzum.cz | cz.affilbox.cz |
 | provize.hopsej.cz | cz.affilbox.cz |
+| provize.jidlojakoradost.cz | cz.affilbox.cz |
 | provize.mimulo.cz | cz.affilbox.cz |
 | provize.pracenasobe.cz | cz.affilbox.cz |
 | provize.radynacestu.cz | cz.affilbox.cz |

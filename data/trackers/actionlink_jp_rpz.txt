@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793888525868        ; Serial
+           1795432008232        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -44,6 +44,7 @@ al.e-cha.co.jp CNAME .
 al.eaphi.co.jp CNAME .
 al.elekit-store.com CNAME .
 al.engei.net CNAME .
+al.ennichi-shop.com CNAME .
 al.entresquare.com CNAME .
 al.epoi-jp.com CNAME .
 al.everlifegroup.jp CNAME .
@@ -61,6 +62,7 @@ al.gokokumai.co.jp CNAME .
 al.gold-japan.jp CNAME .
 al.hamari-health.jp CNAME .
 al.happysun-hinode.com CNAME .
+al.hempking-online.com CNAME .
 al.hinna-official.jp CNAME .
 al.ibizabeauty.net CNAME .
 al.ichikawa-sk.shop CNAME .
@@ -123,6 +125,7 @@ al.softbankselection.jp CNAME .
 al.sotouba.net CNAME .
 al.sourcenext.com CNAME .
 al.stamps-co.com CNAME .
+al.store.fretsite.com CNAME .
 al.store.kyokotsu.jp CNAME .
 al.t-east.jp CNAME .
 al.talex.co.jp CNAME .
@@ -130,6 +133,7 @@ al.tanabesports.com CNAME .
 al.tenhoru.jp CNAME .
 al.titivate.jp CNAME .
 al.tokimeku-otoriyose.jp CNAME .
+al.tokyostonersclub.com CNAME .
 al.tsukurucover.jp CNAME .
 al.tsukurupajama.jp CNAME .
 al.ttandco.com CNAME .

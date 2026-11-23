@@ -48,6 +48,7 @@
 ||api.ad.logic-prod.viasat.io^
 ||api.ad.logic-test.viasat.io^
 ||api.ad.logic.viasat.io^
+||api.ads.qapla.it^
 ||api.aqua-adserver.com^
 ||api.metrike.com^
 ||api.revive-adserver.net^
@@ -57,6 +58,7 @@
 ||banners.greenspring.com^
 ||banners.leightonbroadcasting.com^
 ||brandmovers-delivery.reviveservers.com^
+||brandmovers-images.reviveservers.com^
 ||by.addrecipes.com^
 ||cdn-adv.unionesarda.it^
 ||cdn-thinkresult.revive-adserver.net^
@@ -77,6 +79,7 @@
 ||console.ad.logic.viasat.io^
 ||console.adbility-media.com^
 ||console.ads.fanta-olimpiadi.com^
+||console.ads.quellidifantasanremo.com^
 ||console.ammoland.com^
 ||console.aqua-adserver.com^
 ||console.atlantamagazine.com^
@@ -169,6 +172,7 @@
 ||media.revive-adserver.net^
 ||media360ads.midtc.com^
 ||nyfa-images.reviveservers.com^
+||obcc-delivery.reviveservers.com^
 ||omroepflevoland-static.reviveservers.com^
 ||omroepwest-images.reviveservers.com^
 ||omropfryslan-delivery.reviveservers.com^
@@ -177,12 +181,14 @@
 ||opximages.webtool.net^
 ||ox.mequoda.com^
 ||pawads.midtc.com^
+||postnl-delivery.reviveservers.com^
 ||proxena-images.reviveservers.com^
 ||proxena-secure.reviveservers.com^
 ||questico-ads.reviveservers.com^
 ||revive-console.worldscreen.com^
 ||revive-static.worldscreen.com^
 ||revive.ahk.de^
+||revive.associationheadquarters.com^
 ||revive.worldscreen.com^
 ||reviveapi.geenstijl.nl^
 ||rtvutrecht-delivery.reviveservers.com^
@@ -243,6 +249,7 @@
 ||static.ad.logic-test.viasat.io^
 ||static.ad.logic.viasat.io^
 ||static.ads.fanta-olimpiadi.com^
+||static.ads.fantagiroditalia.it^
 ||static.ads.fantasanremo.com^
 ||static.ahk.de^
 ||static.ammoland.com^
@@ -287,6 +294,7 @@
 ||streaming.leightonbroadcasting.com^
 ||tlads.midtc.com^
 ||treehouse.wwoz.org^
+||tuinbouwcommunicatie-static.reviveservers.com^
 ||veenmedia-ads.reviveservers.com^
 ||webtool-delivery.reviveservers.com^
 ||www.adconsole.proxibid.com^
@@ -302,6 +310,7 @@
 ||www.api.ad.logic-test.viasat.io^
 ||www.api.ad.logic.viasat.io^
 ||www.api.metrike.com^
+||www.banners.geminipub.com^
 ||www.cdn-adv.unionesarda.it^
 ||www.cdn.datateam.co.uk^
 ||www.cdn.metrike.com^
@@ -325,6 +334,7 @@
 ||www.images.fnch.ch^
 ||www.images.hour-media.com^
 ||www.images.informatm.com^
+||www.images.worldofshowjumping.com^
 ||www.lalala.geenstijl.nl^
 ||www.revive-static.worldscreen.com^
 ||www.revive.ahk.de^
@@ -332,8 +342,10 @@
 ||www.servedby.atlantamagazine.com^
 ||www.servedby.cincinnatimagazine.com^
 ||www.servedby.engineeringnews.co.za^
+||www.servedby.everythingnevada.com^
 ||www.servedby.geminipub.com^
 ||www.servedby.greenspring.com^
+||www.servedby.livingmagonline.com^
 ||www.servedby.miningweekly.com^
 ||www.servedby.pinktriangle.ca^
 ||www.servedby.quirks.com^
@@ -352,6 +364,7 @@
 ||www.static.imagineobx.com^
 ||www.static.insideradverts.com^
 ||www.static.livingmagonline.com^
+||www.static.mannixmarketing.com^
 ||www.static.proxibid.com^
 ||www.static.schrotundkorn.de^
 ||www.static.tahoe.com^

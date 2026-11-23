@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793882711520        ; Serial
+           1795436263631        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -35,6 +35,7 @@ aiqx.travismathew.co.uk CNAME .
 aiqx.travismathew.com CNAME .
 aiqx.wheeloffortune.com CNAME .
 aiqx.www.ghostbusters.com CNAME .
+anx-new.beginlearning.com CNAME .
 anx-new.learnwithhomer.com CNAME .
 anx-new.littlepassports.com CNAME .
 anx-staging.learnwithhomer.com CNAME .

@@ -37,6 +37,7 @@ affil.fit-pro.cz
 affil.gamlery.cz
 affil.gastrofans.cz
 affil.hifimarket.cz
+affil.hledejceny.cz
 affil.hobbytec.cz
 affil.jobsik.cz
 affil.kralovstvi-tiande.cz
@@ -121,6 +122,7 @@ affiliate.compik.cz
 affiliate.craftholsters.com
 affiliate.cryptokingdom.cz
 affiliate.czc.cz
+affiliate.danielajelinkova.cz
 affiliate.dekovacka.cz
 affiliate.deltareisen.cz
 affiliate.designovynabytek.cz
@@ -232,7 +234,6 @@ affiliate.stibio.cz
 affiliate.studio51.team
 affiliate.susene-maso.cz
 affiliate.svarecky-obchod.cz
-affiliate.svetbot.cz
 affiliate.t6power.cz
 affiliate.tajomstvozenskejprosperity.sk
 affiliate.talkey.com
@@ -253,12 +254,7 @@ affiliates.adinternet.cz
 affilpartner.descanti.com
 affilpartneri.affilbusiness.cz
 afill.e-potisk.cz
-ambasador.montessorikurz.cz
-ambasador.montessorispolecne.cz
 ambasadorky.zenyzenam.cz
-ambassadors.childhoodpotential.club
-ambassadors.childhoodpotential.com
-ambassadors.guideandgrow.com
 analytics.algomoneo.com
 api.algomoneo.com
 app.axl.cz
@@ -402,6 +398,7 @@ partner.aeriumshop.hr
 partner.aeriumshop.nl
 partner.aeriumshop.pl
 partner.affilbox.com
+partner.affilkit.sk
 partner.airbobags.com
 partner.alesio.cz
 partner.ammu.cz
@@ -431,7 +428,6 @@ partner.bio-nehty.cz
 partner.biomag.cz
 partner.birne.com
 partner.bitcoinmat.org
-partner.bitcoinzmenaren.sk
 partner.bloominds.cz
 partner.bohempia.com
 partner.bomtonbeauty.cz
@@ -516,6 +512,7 @@ partner.essenz-austria.sk
 partner.evolutionhub.cz
 partner.excaliburshop.com
 partner.exitshop.cz
+partner.expres-menu.sk
 partner.expresmenu.com
 partner.expresmenu.cz
 partner.expresmenu.pl
@@ -639,10 +636,10 @@ partner.nanotech-europe.cz
 partner.naplne.cz
 partner.naslouchamesrdcem.cz
 partner.natubea.cz
-partner.naturinka.cz
 partner.ne-io.com
 partner.nejlepsi-darecky.cz
 partner.neviditelnepradlo.cz
+partner.newplace.cz
 partner.nextprobio.cz
 partner.nextwood.cz
 partner.oblicejovajoga.cz
@@ -661,6 +658,7 @@ partner.ozogan.cz
 partner.palstorm.cz
 partner.patchworkparty.cz
 partner.patchworkparty.sk
+partner.patentoid.cz
 partner.patizon.com
 partner.patrondeti.cz
 partner.perfect-dress.eu
@@ -894,7 +892,6 @@ partneri.sviicka.cz
 partneri.tanahavlickova.cz
 partneri.tentino.cz
 partneri.toothy.cz
-partneri.tradicne-feng-shui.sk
 partneri.trenink-vyjednavani.cz
 partneri.tvorboshop.cz
 partneri.umenibytzdrav.cz
@@ -918,14 +915,17 @@ partners.pocitarna.cz
 partners.puravidashop.cz
 partners.spiritradar.com
 partners.zlatoproradost.cz
+partnerstvi.tvorboshop.cz
 partnerzy.styrcon.pl
 plus.bezvavlasy.cz
 plus.mameradivlasy.cz
+pop.algomoneo.com
 promo.smskouc.cz
 provize.3dfitness.cz
 provize.brilas.cz
 provize.dzumdzum.cz
 provize.hopsej.cz
+provize.jidlojakoradost.cz
 provize.mimulo.cz
 provize.pracenasobe.cz
 provize.radynacestu.cz

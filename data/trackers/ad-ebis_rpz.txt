@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1793890329314        ; Serial
+           1795432014308        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -53,7 +53,6 @@ adebi.hataractive.jp CNAME .
 adebis-52667624.wowma.jp CNAME .
 adebis-bkan.vbest.jp CNAME .
 adebis-catstreet.trunk-hotel.com CNAME .
-adebis-cname.jobmall.jp CNAME .
 adebis-dojyo.dojyo.jp CNAME .
 adebis-morijuku.morijuku.com CNAME .
 adebis-rikon.vbest.jp CNAME .
@@ -154,7 +153,6 @@ adtrack.kireibiz.jp CNAME .
 adtrack.loracle.jp CNAME .
 adtrack.maisonlexia.com CNAME .
 ae.kango-oshigoto.jp CNAME .
-aesus.so-net.ne.jp CNAME .
 analyse.hinemos.info CNAME .
 analytics.pcnext.shop CNAME .
 axjfkc.kobayashi.co.jp CNAME .
@@ -304,7 +302,6 @@ ebis.sekokan-next.worldcorp-jp.com CNAME .
 ebis.shabon.com CNAME .
 ebis.smakon.jp CNAME .
 ebis.studio-alice.co.jp CNAME .
-ebis.studioindi.jp CNAME .
 ebis.sunstar-shop.jp CNAME .
 ebis.tokado.jp CNAME .
 ebis.touhan-navi.com CNAME .
@@ -323,6 +320,7 @@ ebiscname.j-esthe-yoyaku.com CNAME .
 ebiscname.j-esthe.com CNAME .
 ebiscname.native-phrase.com CNAME .
 ebiscname.urr.jp CNAME .
+ebiscname.yazuya.tw CNAME .
 ebiscosme.tamagokichi.com CNAME .
 ebisfracora.fracora.com CNAME .
 ebisfracora.like.jp CNAME .

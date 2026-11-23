@@ -4,6 +4,7 @@
 ||sniffer.nitro-production.otto.boreus.de^
 ||sniffer.nitro-test-extern.otto.boreus.de^
 ||te.ackermann.ch^
+||te.ambria.de^
 ||te.baur.de^
 ||te.creation-l.de^
 ||te.frankonia.com^
@@ -16,6 +17,7 @@
 ||te.helline.fr^
 ||te.imwalking.de^
 ||te.jelmoli-shop.ch^
+||te.lascana.at^
 ||te.lascana.ch^
 ||te.limango.de^
 ||te.mirapodo.de^

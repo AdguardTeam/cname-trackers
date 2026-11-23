@@ -35,6 +35,7 @@ p-k.kuka.com
 p-pan.triodos.com
 p.klett-vorschau.de
 p.klett.de
+p.staub.com
 p.zwilling.com
 piwik.com-online.com
 piwik.eib.org
@@ -51,10 +52,12 @@ statistics.ind.nl
 statistiek.rechtspraak.nl
 statistiek.rijksoverheid.nl
 statistiek.rvo.nl
+statistiek.werkenbijderechtspraak.nl
 statistieken.ns-epublisher.com
 stats.arinet.com
 stats.manz.at
 stats.netdriven.com
+stats.tcstire.com
 t-pan.triodos.com
 tag.aumago.com
 tag2.uwv.nl
