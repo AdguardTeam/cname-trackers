@@ -5,6 +5,9 @@
   "author": "AdGuard",
   "license": "MIT",
   "private": true,
+  "engines": {
+    "node": ">=22.23.5"
+  },
   "scripts": {
     "start": "node index.js",
     "combine": "node index.js --combine-only",
