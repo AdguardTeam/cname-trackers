@@ -11,6 +11,7 @@
     * w2u4v9e1.ab1n.net
     * x0xmrxm4.ab1n.net
     * x0xmrxm5.ab1n.net
+    * yc6mxn9s.ab1n.net
 
 ### Rarely active trackers
 
@@ -59,6 +60,8 @@
 | delivery.gettopple.com | 1208818836.rsc.cdn77.org |
 | main0.exosrv.com | a37zk9tr.ab1n.net |
 | syndication0.exoclick.com | a37zk9tr.ab1n.net |
+| syndication0.exosrv.com | a37zk9tr.ab1n.net |
+| artb.b2bstars.com | ka8ing2z.ab1n.net |
 | rtb.advertrek.com | ka8ing2z.ab1n.net |
 | rtb.allureanews.com | ka8ing2z.ab1n.net |
 | rtb.eunow4u.com | ka8ing2z.ab1n.net |
@@ -70,6 +73,7 @@
 | rtb.recoilnetwork.com | ka8ing2z.ab1n.net |
 | rtb.traffic-gold.com | ka8ing2z.ab1n.net |
 | rtb.trafficfactory.com | ka8ing2z.ab1n.net |
+| stage.exartb.com | ka8ing2z.ab1n.net |
 | 0gjk78xazs6np76r.notifysrv.com | tk6if76q.ab1n.net |
 | 10.notify.bizonads-ssp.com | tk6if76q.ab1n.net |
 | 10.notifysrv.com | tk6if76q.ab1n.net |
@@ -509,6 +513,7 @@
 | 3588135.notifysrv.com | tk6if76q.ab1n.net |
 | 3588587.notify6.com | tk6if76q.ab1n.net |
 | 3588589.notify6.com | tk6if76q.ab1n.net |
+| 3588591.notify6.com | tk6if76q.ab1n.net |
 | 3588591.notifysrv.com | tk6if76q.ab1n.net |
 | 3588593.notifysrv.com | tk6if76q.ab1n.net |
 | 3588599.notifysrv.com | tk6if76q.ab1n.net |
@@ -997,6 +1002,7 @@
 | rdp.exawpn.com | tk6if76q.ab1n.net |
 | rdp.notifysrv.com | tk6if76q.ab1n.net |
 | register.notifysrv.com | tk6if76q.ab1n.net |
+| reporting.notify6.com | tk6if76q.ab1n.net |
 | ricky.notifysrv.com | tk6if76q.ab1n.net |
 | rnt.binance.comwaszewiadomosci40.pl3440155.notifysrv.com | tk6if76q.ab1n.net |
 | rsc.notifysrv.com | tk6if76q.ab1n.net |
@@ -1223,6 +1229,7 @@
 | test2.notify6.com | tk6if76q.ab1n.net |
 | testshop.notifysrv.com | tk6if76q.ab1n.net |
 | tgp.notifysrv.com | tk6if76q.ab1n.net |
+| tina.notifysrv.com | tk6if76q.ab1n.net |
 | tommy.notifysrv.com | tk6if76q.ab1n.net |
 | tredir.go.com3717259.notifysrv.com | tk6if76q.ab1n.net |
 | trinity.notifysrv.com | tk6if76q.ab1n.net |
@@ -1245,6 +1252,7 @@
 | webdisk.client.notifysrv.com | tk6if76q.ab1n.net |
 | webdisk.notify6.com | tk6if76q.ab1n.net |
 | wickedmine.com3362426.notifysrv.com | tk6if76q.ab1n.net |
+| wildcard.notify.adnflow.com | tk6if76q.ab1n.net |
 | wildcard.notify0.exoqarys.com | tk6if76q.ab1n.net |
 | win4.notifysrv.com | tk6if76q.ab1n.net |
 | www.10.notify.bizonads-ssp.com | tk6if76q.ab1n.net |
@@ -1327,6 +1335,7 @@
 | www.4053914.notify6.com | tk6if76q.ab1n.net |
 | www.4062424.notify6.com | tk6if76q.ab1n.net |
 | www.4065194.notify6.com | tk6if76q.ab1n.net |
+| www.4065944.notify6.com | tk6if76q.ab1n.net |
 | www.4067890.notify6.com | tk6if76q.ab1n.net |
 | www.4069896.notify6.com | tk6if76q.ab1n.net |
 | www.4080560.notify6.com | tk6if76q.ab1n.net |
@@ -1371,15 +1380,18 @@
 | zooplus.it4060008.notify6.com | tk6if76q.ab1n.net |
 | s.allureanews.com | tk6if76r.ab1n.net |
 | s.exv6.com | tk6if76r.ab1n.net |
-| admin.etology.com | v3j9t5q9.ab1n.net |
-| admin.klico.co | v3j9t5q9.ab1n.net |
-| admin.landingtrk.com | v3j9t5q9.ab1n.net |
+| admin.humnert.com | v3j9t5q9.ab1n.net |
+| admin.paradoxgroup.co | v3j9t5q9.ab1n.net |
+| admin.trafficfactory.com | v3j9t5q9.ab1n.net |
+| admin.vrumeads.com | v3j9t5q9.ab1n.net |
+| manage.optidigital.com | v3j9t5q9.ab1n.net |
 | s.dsjbna.com | viwbpyx6.ad1n.net |
 | s.dsqqnt.com | viwbpyx6.ad1n.net |
 | a.18ramp.com | w2u4v9e1.ab1n.net |
 | a.advantageclicks.net | w2u4v9e1.ab1n.net |
-| a.advertrek.com | w2u4v9e1.ab1n.net |
+| a.allureanews.com | w2u4v9e1.ab1n.net |
 | a.am7srv.com | w2u4v9e1.ab1n.net |
+| a.asvsm.com | w2u4v9e1.ab1n.net |
 | a.b2bstars.com | w2u4v9e1.ab1n.net |
 | a.b7q9v8z.com | w2u4v9e1.ab1n.net |
 | a.cant3am.com | w2u4v9e1.ab1n.net |
@@ -1388,16 +1400,17 @@
 | a.eunow4u.com | w2u4v9e1.ab1n.net |
 | a.gentlefieldpattern.com | w2u4v9e1.ab1n.net |
 | a.happyleafmotion.com | w2u4v9e1.ab1n.net |
+| a.klico.link | w2u4v9e1.ab1n.net |
 | a.ma3ion.com | w2u4v9e1.ab1n.net |
 | a.n4m5x60.com | w2u4v9e1.ab1n.net |
 | a.pinkads.org | w2u4v9e1.ab1n.net |
 | a.playa.to | w2u4v9e1.ab1n.net |
-| a.r8lnet.com | w2u4v9e1.ab1n.net |
+| a.q88z1s3.com | w2u4v9e1.ab1n.net |
 | a.rocoads.net | w2u4v9e1.ab1n.net |
 | a.rw10srv.com | w2u4v9e1.ab1n.net |
+| a.santabrowser.com | w2u4v9e1.ab1n.net |
 | a.smartfloralab.com | w2u4v9e1.ab1n.net |
 | a.tf4srv.com | w2u4v9e1.ab1n.net |
-| a.traffic-gold.com | w2u4v9e1.ab1n.net |
 | a.vws4brkfst.com | w2u4v9e1.ab1n.net |
 | delivery.gettopple.com | w2u4v9e1.ab1n.net |
 | *.exaapi.com | x0xmrxm4.ab1n.net |
@@ -1407,17 +1420,21 @@
 | admin.etology.com | x0xmrxm4.ab1n.net |
 | admin.exoclick.com | x0xmrxm4.ab1n.net |
 | admin.gettopple.com | x0xmrxm4.ab1n.net |
+| admin.humnert.com | x0xmrxm4.ab1n.net |
 | admin.jetsetz.com | x0xmrxm4.ab1n.net |
 | admin.klico.co | x0xmrxm4.ab1n.net |
 | admin.landingtrk.com | x0xmrxm4.ab1n.net |
 | admin.native7.com | x0xmrxm4.ab1n.net |
+| admin.paradoxgroup.co | x0xmrxm4.ab1n.net |
 | admin.paradoxgroup.co | x0xmrxm4.ab1n.net |
 | admin.pinkads.org | x0xmrxm4.ab1n.net |
 | admin.rocoads.net | x0xmrxm4.ab1n.net |
 | admin.traf-gold.com | x0xmrxm4.ab1n.net |
 | admin.traffic-gold.com | x0xmrxm4.ab1n.net |
 | admin.trafficfactory.com | x0xmrxm4.ab1n.net |
+| admin.trafficfactory.com | x0xmrxm4.ab1n.net |
 | admin.valuemedia-ltd.com | x0xmrxm4.ab1n.net |
+| admin.vrumeads.com | x0xmrxm4.ab1n.net |
 | admin.vrumeads.com | x0xmrxm4.ab1n.net |
 | adrepository.opoxv.com | x0xmrxm4.ab1n.net |
 | api.adxnow.com | x0xmrxm4.ab1n.net |
@@ -1425,6 +1442,7 @@
 | api.eunow4u.com | x0xmrxm4.ab1n.net |
 | api.jetsetz.com | x0xmrxm4.ab1n.net |
 | api.klico.co | x0xmrxm4.ab1n.net |
+| api.t5z3w0p.com | x0xmrxm4.ab1n.net |
 | api.tf4srv.com | x0xmrxm4.ab1n.net |
 | api.valuemedia-ltd.com | x0xmrxm4.ab1n.net |
 | api.vrumeads.com | x0xmrxm4.ab1n.net |
@@ -1437,6 +1455,7 @@
 | gateway.wearetopple.com | x0xmrxm4.ab1n.net |
 | imap.exagw.com | x0xmrxm4.ab1n.net |
 | manage.optidigital.com | x0xmrxm4.ab1n.net |
+| manage.optidigital.com | x0xmrxm4.ab1n.net |
 | management-boost.exads.com | x0xmrxm4.ab1n.net |
 | management-itsup.exads.com | x0xmrxm4.ab1n.net |
 | management-slice.exads.com | x0xmrxm4.ab1n.net |
@@ -1447,3 +1466,4 @@
 | test.exagw.com | x0xmrxm4.ab1n.net |
 | www.exaapi.com | x0xmrxm4.ab1n.net |
 | api.trafficfactory.com | x0xmrxm5.ab1n.net |
+| mcp.exoclick.com | yc6mxn9s.ab1n.net |

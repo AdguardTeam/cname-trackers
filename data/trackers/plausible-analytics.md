@@ -128,7 +128,6 @@
 | pla.wigglepixel.nl | custom.plausible.io |
 | plan.devbyexample.com | custom.plausible.io |
 | plans.fundtherebuild.com | custom.plausible.io |
-| plas.imfeld.dev | custom.plausible.io |
 | plau.caisy.io | custom.plausible.io |
 | plau.devitjobs.us | custom.plausible.io |
 | plauplauplau.app.budg.co | custom.plausible.io |
@@ -319,7 +318,6 @@
 | stats.connect.pm | custom.plausible.io |
 | stats.constructdps.co.uk | custom.plausible.io |
 | stats.convaise.com | custom.plausible.io |
-| stats.corona-navi.de | custom.plausible.io |
 | stats.covid.vitordino.com | custom.plausible.io |
 | stats.crema.fi | custom.plausible.io |
 | stats.cremashop.eu | custom.plausible.io |
@@ -430,7 +428,6 @@
 | stats.incoming.co | custom.plausible.io |
 | stats.increasinglyfunctional.com | custom.plausible.io |
 | stats.indyhall.org | custom.plausible.io |
-| stats.infoboard.de | custom.plausible.io |
 | stats.ingenerator.com | custom.plausible.io |
 | stats.innoforge.com.au | custom.plausible.io |
 | stats.innoq.com | custom.plausible.io |

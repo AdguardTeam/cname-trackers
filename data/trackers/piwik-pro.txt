@@ -30,9 +30,12 @@
 ||logfiles.storck.com^
 ||metrics.equans.ch^
 ||mphdd.multipharma.be^
+||mwt-nhpgrcdu.kajtek.pro^
 ||old.piwikpro.fr^
+||old.piwikpro.se^
 ||p-k.kuka.com^
 ||p-pan.triodos.com^
+||p.henckels.com^
 ||p.klett-vorschau.de^
 ||p.klett.de^
 ||p.staub.com^

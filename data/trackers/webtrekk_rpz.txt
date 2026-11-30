@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795441370000        ; Serial
+           1796036866153        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -299,6 +299,7 @@ web.mapp.tretti.se CNAME .
 web.mapp.whiteaway.com CNAME .
 web.mapp.whiteaway.no CNAME .
 web.mapp.whiteaway.se CNAME .
+web.marketing.jellybelly.com CNAME .
 web.mytoys.de CNAME .
 web.news.absurdbeauty.com CNAME .
 web.news.bottegaverde.com CNAME .
@@ -316,6 +317,7 @@ web.news.thebridge.it CNAME .
 web.news.turnbullandasser.co.uk CNAME .
 web.newsletter.bennet.com CNAME .
 web.newsletter.koffer-to-go.de CNAME .
+web.newsletter.oui.com CNAME .
 web.newsletter.viviennewestwood.com CNAME .
 web.newsletterit.esprinet.com CNAME .
 web.online.monnalisa.com CNAME .
@@ -395,4 +397,3 @@ wttd.madeleine.de CNAME .
 wttd.madeleine.fr CNAME .
 wttd.madeleine.gr CNAME .
 www.a.jaz-hotel.com CNAME .
-web.marketing.jellybelly.com CNAME .

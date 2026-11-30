@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795436263631        ; Serial
+           1796045475179        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -104,7 +104,6 @@ tk.boutique.harpersbazaar.fr CNAME .
 tk.boutique.hbrfrance.fr CNAME .
 tk.boutique.programme-tv.net CNAME .
 tk.boutique.voici.fr CNAME .
-tk.bullebleue.fr CNAME .
 tk.conforama.fr CNAME .
 tk.dietbon.fr CNAME .
 tk.domitys.fr CNAME .
@@ -129,7 +128,6 @@ tk.illicado.com CNAME .
 tk.interflora.dk CNAME .
 tk.interflora.es CNAME .
 tk.interflora.it CNAME .
-tk.jim-joe.fr CNAME .
 tk.kidsaround.com CNAME .
 tk.kitchendiet.fr CNAME .
 tk.kusmitea.com CNAME .
@@ -158,11 +156,6 @@ tk.qobuz.com CNAME .
 tk.rentacar.fr CNAME .
 tk.rimowa.com CNAME .
 tk.salomon.com CNAME .
-tk.santevet.be CNAME .
-tk.santevet.com CNAME .
-tk.santevet.de CNAME .
-tk.santevet.es CNAME .
-tk.santevet.it CNAME .
 tk.speedway.fr CNAME .
 tk.svsound.com CNAME .
 tk.teleshopping.fr CNAME .

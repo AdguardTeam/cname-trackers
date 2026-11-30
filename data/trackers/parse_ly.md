@@ -7,8 +7,10 @@
     * fpa-api-arstechnica-com.parsely.com
     * fpa-api-golfdigest-com.parsely.com
     * fpa-api-hip2keto-com.parsely.com
+    * fpa-api-jta-org.parsely.com
     * fpa-api-missionlocal-org.parsely.com
     * fpa-api-prideofdetroit-com.parsely.com
+    * fpa-api-propublica-org.parsely.com
     * fpa-api-rollingstone-com.parsely.com
     * fpa-api-sportstravelmagazine-com.parsely.com
     * fpa-api-thecityreporter-nyc.parsely.com
@@ -24,6 +26,7 @@
     * fpa-cdn-apollo-magazine-com.parsely.com
     * fpa-cdn-arstechnica-com.parsely.com
     * fpa-cdn-atozsports-com.parsely.com
+    * fpa-cdn-breakingdefense-com.parsely.com
     * fpa-cdn-businesstravelnews-com.parsely.com
     * fpa-cdn-centralmaine-com.parsely.com
     * fpa-cdn-cfr-org.parsely.com
@@ -40,6 +43,7 @@
     * fpa-cdn-hip2save-com.parsely.com
     * fpa-cdn-jta-org.parsely.com
     * fpa-cdn-kveller-com.parsely.com
+    * fpa-cdn-meetings-conventions-com.parsely.com
     * fpa-cdn-missionlocal-org.parsely.com
     * fpa-cdn-myjewishlearning-com.parsely.com
     * fpa-cdn-nbcnews-com.parsely.com
@@ -55,6 +59,8 @@
     * fpa-cdn-rollingstone-com.parsely.com
     * fpa-cdn-slate-com.parsely.com
     * fpa-cdn-spectator-com-au.parsely.com
+    * fpa-cdn-sportstravelmagazine-com.parsely.com
+    * fpa-cdn-successfulmeetings-com.parsely.com
     * fpa-cdn-tampabay28-com.parsely.com
     * fpa-cdn-texasmonthly-com.parsely.com
     * fpa-cdn-thedailybeast-com.parsely.com
@@ -91,9 +97,11 @@
     * fpa-events-nbcnews-com.parsely.com
     * fpa-events-newsday-com.parsely.com
     * fpa-events-newsweek-com.parsely.com
+    * fpa-events-northstarmeetingsgroup-com.parsely.com
     * fpa-events-olympic-ca.parsely.com
     * fpa-events-olympique-ca.parsely.com
     * fpa-events-pewresearch-org.parsely.com
+    * fpa-events-phocuswright-com.parsely.com
     * fpa-events-pressherald-com.parsely.com
     * fpa-events-prideofdetroit-com.parsely.com
     * fpa-events-rollingstone-com.parsely.com
@@ -123,8 +131,10 @@
 | fpa-api.arstechnica.com | fpa-api-arstechnica-com.parsely.com |
 | fpa-api.golfdigest.com | fpa-api-golfdigest-com.parsely.com |
 | fpa-api.hip2keto.com | fpa-api-hip2keto-com.parsely.com |
+| fpa-api.jta.org | fpa-api-jta-org.parsely.com |
 | fpa-api.missionlocal.org | fpa-api-missionlocal-org.parsely.com |
 | fpa-api.prideofdetroit.com | fpa-api-prideofdetroit-com.parsely.com |
+| fpa-api.propublica.org | fpa-api-propublica-org.parsely.com |
 | fpa-api.rollingstone.com | fpa-api-rollingstone-com.parsely.com |
 | fpa-api.sportstravelmagazine.com | fpa-api-sportstravelmagazine-com.parsely.com |
 | fpa-api.thecityreporter.nyc | fpa-api-thecityreporter-nyc.parsely.com |
@@ -140,6 +150,7 @@
 | fpa-cdn.apollo-magazine.com | fpa-cdn-apollo-magazine-com.parsely.com |
 | fpa-cdn.arstechnica.com | fpa-cdn-arstechnica-com.parsely.com |
 | fpa-cdn.atozsports.com | fpa-cdn-atozsports-com.parsely.com |
+| fpa-cdn.breakingdefense.com | fpa-cdn-breakingdefense-com.parsely.com |
 | fpa-cdn.businesstravelnews.com | fpa-cdn-businesstravelnews-com.parsely.com |
 | fpa-cdn.centralmaine.com | fpa-cdn-centralmaine-com.parsely.com |
 | fpa-cdn.cfr.org | fpa-cdn-cfr-org.parsely.com |
@@ -156,6 +167,7 @@
 | fpa-cdn.hip2save.com | fpa-cdn-hip2save-com.parsely.com |
 | fpa-cdn.jta.org | fpa-cdn-jta-org.parsely.com |
 | fpa-cdn.kveller.com | fpa-cdn-kveller-com.parsely.com |
+| fpa-cdn.meetings-conventions.com | fpa-cdn-meetings-conventions-com.parsely.com |
 | fpa-cdn.missionlocal.org | fpa-cdn-missionlocal-org.parsely.com |
 | fpa-cdn.myjewishlearning.com | fpa-cdn-myjewishlearning-com.parsely.com |
 | fpa-cdn.nbcnews.com | fpa-cdn-nbcnews-com.parsely.com |
@@ -171,6 +183,8 @@
 | fpa-cdn.rollingstone.com | fpa-cdn-rollingstone-com.parsely.com |
 | fpa-cdn.slate.com | fpa-cdn-slate-com.parsely.com |
 | fpa-cdn.spectator.com.au | fpa-cdn-spectator-com-au.parsely.com |
+| fpa-cdn.sportstravelmagazine.com | fpa-cdn-sportstravelmagazine-com.parsely.com |
+| fpa-cdn.successfulmeetings.com | fpa-cdn-successfulmeetings-com.parsely.com |
 | fpa-cdn.tampabay28.com | fpa-cdn-tampabay28-com.parsely.com |
 | fpa-cdn.texasmonthly.com | fpa-cdn-texasmonthly-com.parsely.com |
 | fpa-cdn.thedailybeast.com | fpa-cdn-thedailybeast-com.parsely.com |
@@ -207,9 +221,11 @@
 | fpa-events.nbcnews.com | fpa-events-nbcnews-com.parsely.com |
 | fpa-events.newsday.com | fpa-events-newsday-com.parsely.com |
 | fpa-events.newsweek.com | fpa-events-newsweek-com.parsely.com |
+| fpa-events.northstarmeetingsgroup.com | fpa-events-northstarmeetingsgroup-com.parsely.com |
 | fpa-events.olympic.ca | fpa-events-olympic-ca.parsely.com |
 | fpa-events.olympique.ca | fpa-events-olympique-ca.parsely.com |
 | fpa-events.pewresearch.org | fpa-events-pewresearch-org.parsely.com |
+| fpa-events.phocuswright.com | fpa-events-phocuswright-com.parsely.com |
 | fpa-events.pressherald.com | fpa-events-pressherald-com.parsely.com |
 | fpa-events.prideofdetroit.com | fpa-events-prideofdetroit-com.parsely.com |
 | fpa-events.rollingstone.com | fpa-events-rollingstone-com.parsely.com |

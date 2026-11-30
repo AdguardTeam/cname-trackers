@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795432008232        ; Serial
+           1796036866111        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -34,6 +34,7 @@ player.urdupoint.com CNAME .
 serving.adopsify.com CNAME .
 serving.alcancemg.com CNAME .
 serving.ausdoc.com.au CNAME .
+serving.cue7ven.com CNAME .
 serving.datawrkz.com CNAME .
 serving.felixads.com CNAME .
 serving.grapemedia.cz CNAME .
@@ -44,10 +45,12 @@ serving.omegalive.com.cy CNAME .
 serving.platformance.io CNAME .
 serving.profitsence.com CNAME .
 serving.srmg.com CNAME .
+serving.subgothtv.com CNAME .
 serving.thebeglobal.com CNAME .
 serving.viewtraff.com CNAME .
 serving.webtradingspot.com CNAME .
 stream.kolorowey.com CNAME .
+vdo.prfmserv.com CNAME .
 video.profitsence.com CNAME .
 video.waardex.com CNAME .
 videodash.zeeker.com CNAME .

@@ -92,6 +92,7 @@
 | affil.simplysomavedic.cz | cz.affilbox.cz |
 | affil.snadnejsizivot.cz | cz.affilbox.cz |
 | affil.somavedic.cz | cz.affilbox.cz |
+| affil.somavedic.de | cz.affilbox.cz |
 | affil.sportinator.cz | cz.affilbox.cz |
 | affil.spravnykrok.cz | cz.affilbox.cz |
 | affil.supervykon.cz | cz.affilbox.cz |
@@ -251,6 +252,7 @@
 | affiliate.reponio.cz | cz.affilbox.cz |
 | affiliate.richardstepan.cz | cz.affilbox.cz |
 | affiliate.rixo.cz | cz.affilbox.cz |
+| affiliate.sclera-lenses.com | cz.affilbox.cz |
 | affiliate.sexshop.cz | cz.affilbox.cz |
 | affiliate.smarty.cz | cz.affilbox.cz |
 | affiliate.smsticket.cz | cz.affilbox.cz |
@@ -996,6 +998,7 @@
 | spoluprace.potravinyarax.cz | cz.affilbox.cz |
 | spoluprace.prehrajto.cz | cz.affilbox.cz |
 | spoluprace.prostor8.cz | cz.affilbox.cz |
+| spoluprace.sexito.cz | cz.affilbox.cz |
 | spoluprace.sikland.cz | cz.affilbox.cz |
 | spoluprace.skolnitriko.cz | cz.affilbox.cz |
 | spoluprace.terrapotheka.cz | cz.affilbox.cz |

@@ -44,6 +44,7 @@
 | utiq.3djuegospc.com | frontend.prod.utiq-aws.net |
 | utiq.750g.com | frontend.prod.utiq-aws.net |
 | utiq.abc.es | frontend.prod.utiq-aws.net |
+| utiq.abendblatt.de | frontend.prod.utiq-aws.net |
 | utiq.absolutradio.de | frontend.prod.utiq-aws.net |
 | utiq.actu.fr | frontend.prod.utiq-aws.net |
 | utiq.actu.net | frontend.prod.utiq-aws.net |
@@ -71,6 +72,7 @@
 | utiq.bitban.com | frontend.prod.utiq-aws.net |
 | utiq.blogthinkbig.com | frontend.prod.utiq-aws.net |
 | utiq.brand-demo.com | frontend.prod.utiq-aws.net |
+| utiq.braunschweiger-zeitung.de | frontend.prod.utiq-aws.net |
 | utiq.brokser-heiratsmarkt.de | frontend.prod.utiq-aws.net |
 | utiq.buffed.de | frontend.prod.utiq-aws.net |
 | utiq.bunte.de | frontend.prod.utiq-aws.net |
@@ -226,6 +228,7 @@
 | utiq.handelsblatt.com | frontend.prod.utiq-aws.net |
 | utiq.harpersbazaar.de | frontend.prod.utiq-aws.net |
 | utiq.harpersbazaar.fr | frontend.prod.utiq-aws.net |
+| utiq.harzkurier.de | frontend.prod.utiq-aws.net |
 | utiq.haz.de | frontend.prod.utiq-aws.net |
 | utiq.hbrfrance.fr | frontend.prod.utiq-aws.net |
 | utiq.heftig.de | frontend.prod.utiq-aws.net |
@@ -244,6 +247,7 @@
 | utiq.hoy.es | frontend.prod.utiq-aws.net |
 | utiq.huelva24.com | frontend.prod.utiq-aws.net |
 | utiq.ideal.es | frontend.prod.utiq-aws.net |
+| utiq.ikz-online.de | frontend.prod.utiq-aws.net |
 | utiq.informacion.es | frontend.prod.utiq-aws.net |
 | utiq.infosalus.com | frontend.prod.utiq-aws.net |
 | utiq.ingame.de | frontend.prod.utiq-aws.net |
@@ -369,6 +373,7 @@
 | utiq.moin.de | frontend.prod.utiq-aws.net |
 | utiq.monacomatin.mc | frontend.prod.utiq-aws.net |
 | utiq.mopo.de | frontend.prod.utiq-aws.net |
+| utiq.morgenpost.de | frontend.prod.utiq-aws.net |
 | utiq.moto.it | frontend.prod.utiq-aws.net |
 | utiq.motor-talk.de | frontend.prod.utiq-aws.net |
 | utiq.motor1.com | frontend.prod.utiq-aws.net |
@@ -393,6 +398,7 @@
 | utiq.nextplz.fr | frontend.prod.utiq-aws.net |
 | utiq.nicematin.com | frontend.prod.utiq-aws.net |
 | utiq.nicematin.net | frontend.prod.utiq-aws.net |
+| utiq.nicotua.de | frontend.prod.utiq-aws.net |
 | utiq.noovomoi.ca | frontend.prod.utiq-aws.net |
 | utiq.nordlittoral.fr | frontend.prod.utiq-aws.net |
 | utiq.nostalgie.fr | frontend.prod.utiq-aws.net |
@@ -403,6 +409,7 @@
 | utiq.nrj-play.fr | frontend.prod.utiq-aws.net |
 | utiq.nrj.fr | frontend.prod.utiq-aws.net |
 | utiq.nrpyrenees.fr | frontend.prod.utiq-aws.net |
+| utiq.nrz.de | frontend.prod.utiq-aws.net |
 | utiq.numerama.com | frontend.prod.utiq-aws.net |
 | utiq.nwzonline.de | frontend.prod.utiq-aws.net |
 | utiq.oberhessische-zeitung.de | frontend.prod.utiq-aws.net |
@@ -413,6 +420,7 @@
 | utiq.op-online.de | frontend.prod.utiq-aws.net |
 | utiq.orange.es | frontend.prod.utiq-aws.net |
 | utiq.ostsee-zeitung.de | frontend.prod.utiq-aws.net |
+| utiq.otz.de | frontend.prod.utiq-aws.net |
 | utiq.ouest-france.fr | frontend.prod.utiq-aws.net |
 | utiq.ozap.com | frontend.prod.utiq-aws.net |
 | utiq.palladiumhotelgroup.com | frontend.prod.utiq-aws.net |
@@ -519,8 +527,10 @@
 | utiq.thestar.com | frontend.prod.utiq-aws.net |
 | utiq.thewatmag.com | frontend.prod.utiq-aws.net |
 | utiq.thueringen24.de | frontend.prod.utiq-aws.net |
+| utiq.thueringer-allgemeine.de | frontend.prod.utiq-aws.net |
 | utiq.tierfans.net | frontend.prod.utiq-aws.net |
 | utiq.tim.it | frontend.prod.utiq-aws.net |
+| utiq.tlz.de | frontend.prod.utiq-aws.net |
 | utiq.tnrnews.es | frontend.prod.utiq-aws.net |
 | utiq.todoalicante.es | frontend.prod.utiq-aws.net |
 | utiq.topsante.com | frontend.prod.utiq-aws.net |
@@ -548,6 +558,7 @@
 | utiq.wa.de | frontend.prod.utiq-aws.net |
 | utiq.watson.de | frontend.prod.utiq-aws.net |
 | utiq.waz-online.de | frontend.prod.utiq-aws.net |
+| utiq.waz.de | frontend.prod.utiq-aws.net |
 | utiq.webedia.io | frontend.prod.utiq-aws.net |
 | utiq.webnachrichten.de | frontend.prod.utiq-aws.net |
 | utiq.welt-ctv.com | frontend.prod.utiq-aws.net |
@@ -560,6 +571,8 @@
 | utiq.wlz-online.de | frontend.prod.utiq-aws.net |
 | utiq.wmn.de | frontend.prod.utiq-aws.net |
 | utiq.wochenblatt.de | frontend.prod.utiq-aws.net |
+| utiq.wp.de | frontend.prod.utiq-aws.net |
+| utiq.wr.de | frontend.prod.utiq-aws.net |
 | utiq.xataka.com | frontend.prod.utiq-aws.net |
 | utiq.xatakaciencia.com | frontend.prod.utiq-aws.net |
 | utiq.xatakafoto.com | frontend.prod.utiq-aws.net |

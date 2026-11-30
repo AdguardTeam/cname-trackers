@@ -109,6 +109,7 @@
     * 484879729086450.wt-eu02.net
     * 487143832382979.wt-eu02.net
     * 492778793747615.wt-eu02.net
+    * 495967780350059.wt-eu02.net
     * 516595732855224.wt-eu02.net
     * 545460378195639.wt-eu02.net
     * 547882457626880.wt-eu02.net
@@ -165,6 +166,7 @@
     * 819363623263983.wt-eu02.net
     * 820632509849778.wt-eu02.net
     * 823532764568303.wt-eu02.net
+    * 834733020440116.wt-eu02.net
     * 835623675026119.wt-eu02.net
     * 839624012661796.wt-eu02.net
     * 841439655073636.wt-eu02.net
@@ -360,6 +362,7 @@
 | mapp.jysk.dk | 484879729086450.wt-eu02.net |
 | web.news.coccinelle.com | 487143832382979.wt-eu02.net |
 | web.news.absurdbeauty.com | 492778793747615.wt-eu02.net |
+| web.marketing.jellybelly.com | 495967780350059.wt-eu02.net |
 | web2.updates.ditano.com | 516595732855224.wt-eu02.net |
 | startrekk.flaconi.fr | 545460378195639.wt-eu02.net |
 | website-usage.knorr-bremse.com | 547882457626880.wt-eu02.net |
@@ -427,6 +430,7 @@
 | intel.web.noleggiare.it | 820632509849778.wt-eu02.net |
 | mit.dws.com | 823532764568303.wt-eu02.net |
 | mit.dws.de | 823532764568303.wt-eu02.net |
+| web.newsletter.oui.com | 834733020440116.wt-eu02.net |
 | web.info.bodybuildingwarehouse.co.uk | 835623675026119.wt-eu02.net |
 | web.info.bodybuildingwarehouse.com | 835623675026119.wt-eu02.net |
 | web.news.eataly.net | 839624012661796.wt-eu02.net |

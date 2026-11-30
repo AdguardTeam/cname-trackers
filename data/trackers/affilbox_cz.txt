@@ -64,6 +64,7 @@
 ||affil.simplysomavedic.cz^
 ||affil.snadnejsizivot.cz^
 ||affil.somavedic.cz^
+||affil.somavedic.de^
 ||affil.sportinator.cz^
 ||affil.spravnykrok.cz^
 ||affil.supervykon.cz^
@@ -223,6 +224,7 @@
 ||affiliate.reponio.cz^
 ||affiliate.richardstepan.cz^
 ||affiliate.rixo.cz^
+||affiliate.sclera-lenses.com^
 ||affiliate.sexshop.cz^
 ||affiliate.smarty.cz^
 ||affiliate.smsticket.cz^
@@ -968,6 +970,7 @@
 ||spoluprace.potravinyarax.cz^
 ||spoluprace.prehrajto.cz^
 ||spoluprace.prostor8.cz^
+||spoluprace.sexito.cz^
 ||spoluprace.sikland.cz^
 ||spoluprace.skolnitriko.cz^
 ||spoluprace.terrapotheka.cz^

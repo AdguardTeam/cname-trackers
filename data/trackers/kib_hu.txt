@@ -10,6 +10,7 @@
 ||adat.beol.hu^
 ||adat.biharinaplo.ro^
 ||adat.bihon.ro^
+||adat.bmhirlap.hu^
 ||adat.boon.hu^
 ||adat.borsonline.hu^
 ||adat.bravo.hu^
@@ -19,6 +20,7 @@
 ||adat.feol.hu^
 ||adat.figyelo.hu^
 ||adat.freemail.hu^
+||adat.gongradio.hu^
 ||adat.haon.hu^
 ||adat.heol.hu^
 ||adat.hevesmegyeihirlap.hu^
@@ -27,6 +29,7 @@
 ||adat.hirtv.hu^
 ||adat.ingatlanbazar.hu^
 ||adat.jurnalbihorean.ro^
+||adat.karcfm.hu^
 ||adat.kemma.hu^
 ||adat.kisalfold.hu^
 ||adat.koponyeg.hu^

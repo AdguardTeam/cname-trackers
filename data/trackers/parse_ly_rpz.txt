@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795432014308        ; Serial
+           1796045459380        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -15,8 +15,10 @@ fpa-api.adweek.com CNAME .
 fpa-api.arstechnica.com CNAME .
 fpa-api.golfdigest.com CNAME .
 fpa-api.hip2keto.com CNAME .
+fpa-api.jta.org CNAME .
 fpa-api.missionlocal.org CNAME .
 fpa-api.prideofdetroit.com CNAME .
+fpa-api.propublica.org CNAME .
 fpa-api.rollingstone.com CNAME .
 fpa-api.sportstravelmagazine.com CNAME .
 fpa-api.thecityreporter.nyc CNAME .
@@ -32,6 +34,7 @@ fpa-cdn.amontalenti.com CNAME .
 fpa-cdn.apollo-magazine.com CNAME .
 fpa-cdn.arstechnica.com CNAME .
 fpa-cdn.atozsports.com CNAME .
+fpa-cdn.breakingdefense.com CNAME .
 fpa-cdn.businesstravelnews.com CNAME .
 fpa-cdn.centralmaine.com CNAME .
 fpa-cdn.cfr.org CNAME .
@@ -48,6 +51,7 @@ fpa-cdn.hip2keto.com CNAME .
 fpa-cdn.hip2save.com CNAME .
 fpa-cdn.jta.org CNAME .
 fpa-cdn.kveller.com CNAME .
+fpa-cdn.meetings-conventions.com CNAME .
 fpa-cdn.missionlocal.org CNAME .
 fpa-cdn.myjewishlearning.com CNAME .
 fpa-cdn.nbcnews.com CNAME .
@@ -63,6 +67,8 @@ fpa-cdn.propublica.org CNAME .
 fpa-cdn.rollingstone.com CNAME .
 fpa-cdn.slate.com CNAME .
 fpa-cdn.spectator.com.au CNAME .
+fpa-cdn.sportstravelmagazine.com CNAME .
+fpa-cdn.successfulmeetings.com CNAME .
 fpa-cdn.tampabay28.com CNAME .
 fpa-cdn.texasmonthly.com CNAME .
 fpa-cdn.thedailybeast.com CNAME .
@@ -99,9 +105,11 @@ fpa-events.myjewishlearning.com CNAME .
 fpa-events.nbcnews.com CNAME .
 fpa-events.newsday.com CNAME .
 fpa-events.newsweek.com CNAME .
+fpa-events.northstarmeetingsgroup.com CNAME .
 fpa-events.olympic.ca CNAME .
 fpa-events.olympique.ca CNAME .
 fpa-events.pewresearch.org CNAME .
+fpa-events.phocuswright.com CNAME .
 fpa-events.pressherald.com CNAME .
 fpa-events.prideofdetroit.com CNAME .
 fpa-events.rollingstone.com CNAME .

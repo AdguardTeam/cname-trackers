@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795432008232        ; Serial
+           1796036866111        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -14,10 +14,7 @@ $TTL 300
 1qrsumhcuudhkt4c.brandnewapp.pro CNAME .
 7qi2.fowebsiqa.shop CNAME .
 8qi3.fowebsiqa.shop CNAME .
-a1.arabsex1.com CNAME .
-a2.arabsex1.com CNAME .
 a2.hotpornfile.org CNAME .
-a3.arabsex1.com CNAME .
 a3.hotpornfile.org CNAME .
 a4.hotpornfile.org CNAME .
 aabclkane.bachelorarchive.com CNAME .
@@ -60,8 +57,6 @@ cdn1.memojav.com CNAME .
 central.s1.rtnews.pro CNAME .
 ck.zzipps.com CNAME .
 cl.sexstories-all.com CNAME .
-click.alexabyte.site CNAME .
-click.freepopnews.skin CNAME .
 click.localnews.click CNAME .
 clk.slutcam.org CNAME .
 clka.bondagevalley.cc CNAME .
@@ -74,14 +69,14 @@ cms2.brandnewapp.pro CNAME .
 cn4.animehdl.net CNAME .
 cvk.supklik.com CNAME .
 cza4wopwcvdiq6sg.brandnewapp.pro CNAME .
-dashww.hotscopes.net CNAME .
 daws4-3.brandnewapp.pro CNAME .
 ddd.contoseroticoscnn.com CNAME .
 ddd.sexstories69.com CNAME .
 drt.cliomovies.com CNAME .
 ejjjkil2121.gimmeporn.xyz CNAME .
 en.rtnews.pro CNAME .
-excavajo67.gimmeporn.xyz CNAME .
+excavajo68.gimmeporn.xyz CNAME .
+excavajo69.gimmeporn.xyz CNAME .
 faq.brandnewapp.pro CNAME .
 flw.camcaps.ac CNAME .
 fotos.brandnewapp.pro CNAME .
@@ -133,6 +128,7 @@ www.daws4-3.brandnewapp.pro CNAME .
 www.faq.brandnewapp.pro CNAME .
 www.hapenny.brandnewapp.pro CNAME .
 www.hostmaster.brandnewapp.pro CNAME .
+www.irpta50.brandnewapp.pro CNAME .
 www.m.brandnewapp.pro CNAME .
 www.rtnews.pro CNAME .
 www.s2.rtnews.pro CNAME .

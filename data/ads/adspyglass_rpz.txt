@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795432008232        ; Serial
+           1796045459380        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -14,6 +14,7 @@ $TTL 300
 03h6fpes.xyz CNAME .
 0aior18v.xyz CNAME .
 0awdiotf.xyz CNAME .
+0b8igaax.xyz CNAME .
 0d4svwc7.xyz CNAME .
 0i.sh-cdn.com CNAME .
 0lluihle.xyz CNAME .
@@ -52,6 +53,7 @@ $TTL 300
 5leosgto.xyz CNAME .
 5mn7cf73.xyz CNAME .
 5qryjrx3.xyz CNAME .
+5sqk8p2v.xyz CNAME .
 61serve.everydayporn.co CNAME .
 61v17rij.xyz CNAME .
 6969.javher.com CNAME .
@@ -65,6 +67,8 @@ $TTL 300
 6z6a2i0u.xyz CNAME .
 7b4lxqtj.xyz CNAME .
 7bd3d001ff6.clicknplay.to CNAME .
+7r2f.ku7dnq.site CNAME .
+7soyhrnb.xyz CNAME .
 7sz0wdk7.xyz CNAME .
 8d1uavww.xyz CNAME .
 8vwp464b.xyz CNAME .
@@ -76,6 +80,7 @@ $TTL 300
 a.abolt.xyz CNAME .
 a.abront.xyz CNAME .
 a.aldoct.xyz CNAME .
+a.allfastincome.cc CNAME .
 a.alont.xyz CNAME .
 a.alonte.xyz CNAME .
 a.ambres.xyz CNAME .
@@ -138,12 +143,12 @@ a.fimony.xyz CNAME .
 a.find-me-girl.com CNAME .
 a.flonte.xyz CNAME .
 a.fluxyt.xyz CNAME .
-a.frezeporn.site CNAME .
 a.friont.xyz CNAME .
 a.fwsso.com CNAME .
 a.gebir.xyz CNAME .
 a.gelor.xyz CNAME .
 a.gentoz.xyz CNAME .
+a.gibres.xyz CNAME .
 a.gixto.xyz CNAME .
 a.globity.xyz CNAME .
 a.glonte.xyz CNAME .
@@ -159,10 +164,12 @@ a.hentoe.xyz CNAME .
 a.hilar.xyz CNAME .
 a.hirony.xyz CNAME .
 a.hlonte.xyz CNAME .
+a.hobres.xyz CNAME .
 a.holimsishoe.click CNAME .
 a.hubhubhub.name CNAME .
 a.humont.xyz CNAME .
 a.humto.xyz CNAME .
+a.idbres.xyz CNAME .
 a.ignita.xyz CNAME .
 a.ilonte.xyz CNAME .
 a.inato.xyz CNAME .
@@ -260,6 +267,7 @@ adsxtits.com CNAME .
 adxhand1.name CNAME .
 adzilla1.name CNAME .
 affiliate.journeyjp.live CNAME .
+ag.yekantv.com CNAME .
 ajz2kq4y.xyz CNAME .
 akarakas.com CNAME .
 alextheafrican.hubhubhub.name CNAME .
@@ -358,6 +366,7 @@ b.januarytubs.store CNAME .
 b.xlineker.com CNAME .
 b1.hentaibaka.one CNAME .
 b1ll3r11.xyz CNAME .
+b3kfcn0w.xyz CNAME .
 b8ms7gkwq7g.crocotube.com CNAME .
 banana.arabtoons.net CNAME .
 barracuda.hubhubhub.name CNAME .
@@ -417,14 +426,17 @@ carpici.clicknplay.to CNAME .
 cba.cda-hd.co CNAME .
 cbvbujjk.xyz CNAME .
 ccsq.cogninotow.site CNAME .
+cdfr.hot4k.org CNAME .
 cdn.007moms.com CNAME .
 cdn.netyra.info CNAME .
 cdn.sphinxtube.com CNAME .
 cdn.throatbulge.com CNAME .
 cdn.tia-tanaka.blog CNAME .
 cdn.tuirfix.info CNAME .
+cdn.twimg.stream CNAME .
 cdn.vaara.id CNAME .
 cdn.webdelivery.biz CNAME .
+cdn2.allporncomic.com CNAME .
 cdn3.cartoonporn.to CNAME .
 cdn3.hentaihand.com CNAME .
 cdn3.hentok.com CNAME .
@@ -508,6 +520,7 @@ favor080227.shop CNAME .
 fdf.awefweegfxwergexw.icu CNAME .
 fe1ykpaf.xyz CNAME .
 feree.fwqsaaqqqfsdaw.shop CNAME .
+ff2.asiantits.pics CNAME .
 fgwgw.429men.com CNAME .
 fhsy5atr.xyz CNAME .
 fhu1vzay.xyz CNAME .
@@ -552,7 +565,6 @@ gvqml.starwank.com CNAME .
 gx0.funfuckmovies.com CNAME .
 h4o565egjgi0v4bz.hubhubhub.name CNAME .
 h66niuy6.xyz CNAME .
-hazicu.hothomefuck.com CNAME .
 hbjl23w8.xyz CNAME .
 hegdcrxavrtk.cdnvideo3.com CNAME .
 help.japandigest.info CNAME .
@@ -612,9 +624,11 @@ k22svnk2.xyz CNAME .
 k5ob0kmh.xyz CNAME .
 k6f9acdo.xyz CNAME .
 ka1.sexvnhd.vip CNAME .
+kee7l5zj.xyz CNAME .
 key.sexymovie.name CNAME .
 kimono.tokyowatch.cc CNAME .
 km.xxmvids.site CNAME .
+knnmokc6.xyz CNAME .
 koxk.com CNAME .
 kpqlrfyy.xyz CNAME .
 krg4f5bo.xyz CNAME .
@@ -719,6 +733,7 @@ nx7.hdxxxclips.com CNAME .
 nyam.nyammmmm.xyz CNAME .
 o.48tube.com CNAME .
 o0o.bezbs8xygl.xyz CNAME .
+o2sn.iejs6fheq.xyz CNAME .
 o368sxdu.xyz CNAME .
 o911o.com CNAME .
 oi.429men.com CNAME .
@@ -739,6 +754,7 @@ okku84mt.xyz CNAME .
 okurka.xxxdasi.net CNAME .
 oljzzc14.xyz CNAME .
 onsen.japanstartup.info CNAME .
+ontj.com CNAME .
 otaku.otakusphere.online CNAME .
 ox8.topsexhdvideos.com CNAME .
 ozf4iek3.xyz CNAME .
@@ -748,7 +764,6 @@ p.popjanuary.shop CNAME .
 p0b2hqyz.xyz CNAME .
 p6n0g0ia.xyz CNAME .
 pacaka.conxxx.pro CNAME .
-parkurl.com CNAME .
 pghw.fapnow.xxx CNAME .
 phe.amraha-3iw.com CNAME .
 pho.heo69.name CNAME .
@@ -808,6 +823,7 @@ qr08uw9e.xyz CNAME .
 question.hot-step-mom.com CNAME .
 qx0.xnxxtubevideos.com CNAME .
 r.tropictube.com CNAME .
+r34onhix.xyz CNAME .
 reklama.teenfuckhd.com CNAME .
 reload.hotscopes.org CNAME .
 remark.dirtyships.net CNAME .
@@ -955,8 +971,9 @@ uisa.radargaymen.com CNAME .
 ujlxkxgfl3.creativelandings.xyz CNAME .
 ujpcgbe9.xyz CNAME .
 uk.boffinsoft.com CNAME .
+ukoiao8x.xyz CNAME .
+um2oigsy.xyz CNAME .
 umtpopxcsedc.cdnvideo3.com CNAME .
-unpin.hothomefuck.com CNAME .
 unpydqpidsfb.cdnvideo3.com CNAME .
 uoydzaom.xyz CNAME .
 up.nextfunup.com CNAME .
@@ -1038,9 +1055,11 @@ www.web18781.hubhubhub.name CNAME .
 www.wisej1355.com CNAME .
 www.wortige.xyz CNAME .
 www.zqwe.ru CNAME .
+www1.3dporn.games CNAME .
 www1.erogedownload.com CNAME .
 www1.erogegames.com CNAME .
 www1.hentai-rpg.com CNAME .
+www1.hentai-zone.com CNAME .
 www1.hentaigamecg.com CNAME .
 www1.upload-pics.com CNAME .
 www7.erogewiki.com CNAME .

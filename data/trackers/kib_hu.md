@@ -19,6 +19,7 @@
 | adat.beol.hu | kib.hu |
 | adat.biharinaplo.ro | kib.hu |
 | adat.bihon.ro | kib.hu |
+| adat.bmhirlap.hu | kib.hu |
 | adat.boon.hu | kib.hu |
 | adat.borsonline.hu | kib.hu |
 | adat.bravo.hu | kib.hu |
@@ -28,6 +29,7 @@
 | adat.feol.hu | kib.hu |
 | adat.figyelo.hu | kib.hu |
 | adat.freemail.hu | kib.hu |
+| adat.gongradio.hu | kib.hu |
 | adat.haon.hu | kib.hu |
 | adat.heol.hu | kib.hu |
 | adat.hevesmegyeihirlap.hu | kib.hu |
@@ -36,6 +38,7 @@
 | adat.hirtv.hu | kib.hu |
 | adat.ingatlanbazar.hu | kib.hu |
 | adat.jurnalbihorean.ro | kib.hu |
+| adat.karcfm.hu | kib.hu |
 | adat.kemma.hu | kib.hu |
 | adat.kisalfold.hu | kib.hu |
 | adat.koponyeg.hu | kib.hu |

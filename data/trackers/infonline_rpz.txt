@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795432008232        ; Serial
+           1796036866111        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -175,6 +175,7 @@ data-16adacd8a9.idcdn.de CNAME .
 data-16adacd8a9.solinger-tageblatt.de CNAME .
 data-16ca023d5b.apps.iocnt.de CNAME .
 data-16d7ec9a30.aschendorff-medien.de CNAME .
+data-16d7ec9a30.flohmarkt.ms CNAME .
 data-16d7ec9a30.grevenerzeitung.de CNAME .
 data-16d7ec9a30.gruss.ms CNAME .
 data-16d7ec9a30.immomarkt.ms CNAME .
@@ -211,6 +212,7 @@ data-1842699cc4.t-online.de CNAME .
 data-1842699cc4.telefonbuch-erlangen.com CNAME .
 data-1842699cc4.telefonbuch.com CNAME .
 data-1842699cc4.telefonbuch.de CNAME .
+data-1865901ce0.homeday.de CNAME .
 data-1865901ce0.schoener-wohnen-kollektion.de CNAME .
 data-1865901ce0.schoener-wohnen.de CNAME .
 data-189b3ff7e9.apps.iocnt.de CNAME .
@@ -225,7 +227,6 @@ data-191b2429e8.rtlspiele.de CNAME .
 data-195efe600e.haus.de CNAME .
 data-196c083e38.heute.at CNAME .
 data-19e0ce8844.computerbild.de CNAME .
-data-19e0ce8844.wieistmeineip.de CNAME .
 data-1a5bbc417e.tele5.de CNAME .
 data-1a8175bc05.presseportal.ch CNAME .
 data-1a8175bc05.presseportal.de CNAME .
@@ -324,7 +325,6 @@ data-28e246ff03.esquire.de CNAME .
 data-2902e73d5d.ntz.de CNAME .
 data-29fb12b42c.prosiebensat1puls4.com CNAME .
 data-2a012df8d7.alpenverein.de CNAME .
-data-2af9963ee4.wieistmeineip.de CNAME .
 data-2b120c98f2.azonline.de CNAME .
 data-2b76ef50e8.zdf.de CNAME .
 data-2ccf0ea3cc.esquire.de CNAME .
@@ -435,6 +435,7 @@ data-3c91d46d9d.weka-fachmedien.de CNAME .
 data-3ca7289259.rtlradio.de CNAME .
 data-3cb5515026.harpersbazaar.de CNAME .
 data-3cce760e0e.gq-magazin.de CNAME .
+data-3cce760e0e.menoftheyear.de CNAME .
 data-3cd8fb3825.kicker.de CNAME .
 data-3d30b366ad.cavallo.de CNAME .
 data-3d30b366ad.elektrobike-online.com CNAME .
@@ -500,6 +501,7 @@ data-462f6badb7.lesering.de CNAME .
 data-463860f007.addradio.de CNAME .
 data-463860f007.radiowestfalica.de CNAME .
 data-46b11f8fc4.apps.iocnt.de CNAME .
+data-476485b1d0.klimajournal.com CNAME .
 data-47e5acc9b9.tophotel.de CNAME .
 data-47ee1b0882.amperlichtspiele.de CNAME .
 data-47ee1b0882.apollo-kino.de CNAME .
@@ -689,7 +691,6 @@ data-557fc65a33.womenshealth.de CNAME .
 data-5587ca71ff.bauhandwerk.de CNAME .
 data-5598eaf2a3.apps.iocnt.de CNAME .
 data-5617a90665.apps.iocnt.de CNAME .
-data-56b1bc19e7.clever-tanken.de CNAME .
 data-56def2f6bc.vol.at CNAME .
 data-572c83e731.motorsport-total.com CNAME .
 data-577c2406e4.cz.de CNAME .
@@ -810,7 +811,6 @@ data-60d896f23d.sn-online.de CNAME .
 data-60d896f23d.solinger-tageblatt.de CNAME .
 data-60d896f23d.sportbuzzer.de CNAME .
 data-60d896f23d.sz-auktion.de CNAME .
-data-60d896f23d.sz-jobs.de CNAME .
 data-60d896f23d.sz-trauer.de CNAME .
 data-60d896f23d.szlz.de CNAME .
 data-60d896f23d.tah.de CNAME .
@@ -840,6 +840,7 @@ data-62e93c650b.visit-niedersachsen.de CNAME .
 data-63015eaef7.apps.iocnt.de CNAME .
 data-631fe157dc.gesund.at CNAME .
 data-63224ea7ba.apps.iocnt.de CNAME .
+data-6345746ba5.nwz-glueckwunsch.de CNAME .
 data-6345746ba5.nwzonline.de CNAME .
 data-6357c1903a.k-aktuell.de CNAME .
 data-6357c1903a.plasteurope.com CNAME .
@@ -855,6 +856,7 @@ data-658024863f.industriemagazin.at CNAME .
 data-661a70098f.muehlacker-tagblatt.de CNAME .
 data-662f2e3383.campaigngermany.de CNAME .
 data-662f2e3383.kress.de CNAME .
+data-662f2e3383.mediummagazin.de CNAME .
 data-662f2e3383.meedia.de CNAME .
 data-662f2e3383.newsroom.de CNAME .
 data-662f2e3383.turi2.de CNAME .
@@ -910,7 +912,6 @@ data-6dde45f576.sn-online.de CNAME .
 data-6dde45f576.solinger-tageblatt.de CNAME .
 data-6dde45f576.sportbuzzer.de CNAME .
 data-6dde45f576.sz-auktion.de CNAME .
-data-6dde45f576.sz-jobs.de CNAME .
 data-6dde45f576.sz-trauer.de CNAME .
 data-6dde45f576.szlz.de CNAME .
 data-6dde45f576.tah.de CNAME .
@@ -988,6 +989,7 @@ data-79505c2b06.borkenerzeitung.de CNAME .
 data-79a0e4d6a6.apps.iocnt.de CNAME .
 data-79b463af18.detmold.de CNAME .
 data-79b61f918a.autoanzeigen.de CNAME .
+data-79b61f918a.kult.de CNAME .
 data-79b61f918a.mittelbayerische-trauer.de CNAME .
 data-79b61f918a.mittelbayerische.de CNAME .
 data-7a3ad4c334.apps.iocnt.de CNAME .
@@ -1002,6 +1004,7 @@ data-7c0fd2a117.pz-news.de CNAME .
 data-7c0fd2a117.pz-nightlife.de CNAME .
 data-7c4521058c.apps.iocnt.de CNAME .
 data-7de4e2b45e.zfk.de CNAME .
+data-7e2df9796b.marktundmittelstand.de CNAME .
 data-7e3ab64dc5.brandeins.de CNAME .
 data-7e48679b06.fleischerei.de CNAME .
 data-7e634b10b2.prosieben.de CNAME .
@@ -1182,6 +1185,7 @@ data-975521d9ad.horizont.net CNAME .
 data-975521d9ad.horizontjobs.de CNAME .
 data-97d159685e.bbheute.de CNAME .
 data-97d159685e.gemeinsam-gedenken.de CNAME .
+data-97d159685e.immosbb.de CNAME .
 data-97d159685e.szbz.de CNAME .
 data-98b5a11c9b.addradio.de CNAME .
 data-98b5a11c9b.radiolippe.de CNAME .
@@ -1249,6 +1253,7 @@ data-a01a8a1ba4.main-spitze.de CNAME .
 data-a01a8a1ba4.mittelhessen.de CNAME .
 data-a01a8a1ba4.oberhessische-zeitung.de CNAME .
 data-a01a8a1ba4.p-stadtkultur.de CNAME .
+data-a01a8a1ba4.rhein-liebe.de CNAME .
 data-a01a8a1ba4.usinger-anzeiger.de CNAME .
 data-a01a8a1ba4.vrm-immo.de CNAME .
 data-a01a8a1ba4.vrm-trauer.de CNAME .
@@ -1385,6 +1390,7 @@ data-ae8b196712.hanser-fachverlag.de CNAME .
 data-ae8b196712.qz-online.de CNAME .
 data-ae99031d75.autoanzeigen.de CNAME .
 data-ae99031d75.fupa.net CNAME .
+data-ae99031d75.mittelbayerische-stellen.de CNAME .
 data-ae99031d75.mittelbayerische-trauer.de CNAME .
 data-ae99031d75.mittelbayerische.de CNAME .
 data-aebdc1adf0.elle.de CNAME .
@@ -1413,7 +1419,6 @@ data-b261ece11d.wochenblatt.de CNAME .
 data-b2b62acd29.big-fm.de CNAME .
 data-b2b62acd29.bigfm.de CNAME .
 data-b2b62acd29.bigkarriere.de CNAME .
-data-b2b62acd29.fashionzone.de CNAME .
 data-b2c2f78a2e.stadtbuecherei-oehringen.de CNAME .
 data-b35e28a5a5.springermedizin.de CNAME .
 data-b36bfba069.apps.iocnt.de CNAME .
@@ -1564,6 +1569,7 @@ data-c5c2cd7b92.apps.iocnt.de CNAME .
 data-c5c818f755.zaubertopf.de CNAME .
 data-c626640336.ichreise.at CNAME .
 data-c626b9efa7.versicherungsmagazin.de CNAME .
+data-c62d8895bb.teleboerse.de CNAME .
 data-c63b112bf0.radiosiegen.de CNAME .
 data-c63b992bb9.connect-living.de CNAME .
 data-c63b992bb9.pc-magazin.de CNAME .
@@ -1750,6 +1756,7 @@ data-e1f099aeb5.apps.iocnt.de CNAME .
 data-e208ca4264.uci-kinowelt.de CNAME .
 data-e25e89b95d.it-daily.net CNAME .
 data-e28d5b2f77.wetter.live CNAME .
+data-e2b70f0c07.lb-oldenburg.de CNAME .
 data-e337e2a6a8.kuechenplaner-magazin.de CNAME .
 data-e337e2a6a8.xn--kchenplaner-magazin-59b.de CNAME .
 data-e392d35d53.kino-zeit.de CNAME .
@@ -1770,6 +1777,7 @@ data-e54efb31a3.fupa.net CNAME .
 data-e58155ef3c.finden.at CNAME .
 data-e58896b347.galileo.tv CNAME .
 data-e623de9fda.finanzen100.de CNAME .
+data-e623de9fda.focus.de CNAME .
 data-e627e4d475.filmstarts.de CNAME .
 data-e69b3d32a9.kicker.de CNAME .
 data-e723f0d7d1.stylebook.de CNAME .
@@ -1822,6 +1830,7 @@ data-ed1ee98a6c.portal-der-haut.de CNAME .
 data-ed1ee98a6c.portal-der-kinder.de CNAME .
 data-ed1ee98a6c.portal-der-maenner.de CNAME .
 data-ed1ee98a6c.portal-der-orthopaedie.de CNAME .
+data-ed1ee98a6c.portal-der-psyche.de CNAME .
 data-ed1ee98a6c.portal-der-zahnmedizin.de CNAME .
 data-ed1ee98a6c.schoenheit-und-medizin.de CNAME .
 data-ed27128fae.apps.iocnt.de CNAME .
@@ -1867,6 +1876,7 @@ data-f15e5b2d9d.apps.iocnt.de CNAME .
 data-f16abe2047.daskochrezept.de CNAME .
 data-f19e72ba06.dmax.de CNAME .
 data-f1c47705fc.profi.de CNAME .
+data-f1c47705fc.topagrar.at CNAME .
 data-f1c47705fc.topagrar.com CNAME .
 data-f1c47705fc.topagrar.de CNAME .
 data-f1c47705fc.topagrar.pl CNAME .
@@ -1945,6 +1955,7 @@ data-fa59f9f6b5.capitol-kornwestheim.de CNAME .
 data-fa59f9f6b5.central-dorsten.de CNAME .
 data-fa59f9f6b5.cinema-badsaarow.de CNAME .
 data-fa59f9f6b5.cinema-prerow.de CNAME .
+data-fa59f9f6b5.cinema64.de CNAME .
 data-fa59f9f6b5.cineworld-luenen.de CNAME .
 data-fa59f9f6b5.cinexx.de CNAME .
 data-fa59f9f6b5.cityshowbuehne.de CNAME .
@@ -2063,13 +2074,14 @@ pool2.ioam.de CNAME .
 pool4.ioam.de CNAME .
 pool5.ioam.de CNAME .
 report.oewa.at CNAME .
+source-66584305d5.mainpost.de CNAME .
 source-ed91a21bf0.dastelefonbuch.de CNAME .
 stage2.apps.iocnt.de CNAME .
 storefront-api-gateway-market-dev.apps.iocnt.de CNAME .
 trident.apps.iocnt.de CNAME .
 vorausweisung.report.oewa.at CNAME .
 vote.apps.iocnt.de CNAME .
+wp-test.infonline.de CNAME .
 www.apps.iocnt.de CNAME .
 www2.dk-online.de CNAME .
 xnasldata-63224ea7ba.apps.iocnt.de CNAME .
-source-66584305d5.mainpost.de CNAME .

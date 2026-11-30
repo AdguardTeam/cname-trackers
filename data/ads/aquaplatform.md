@@ -132,6 +132,7 @@
     * sacomm-console.aquaplatform.com
     * sacomm-delivery.aquaplatform.com
     * sacomm-static.aquaplatform.com
+    * sonicplug-console.aquaplatform.com
     * sonicplug-delivery.aquaplatform.com
     * sonicplug-static.aquaplatform.com
     * tfn-console.aquaplatform.com
@@ -159,6 +160,8 @@
 | console.informingnews.com | adaptigo-console.aquaplatform.com |
 | console.thedailyhorn.com | adaptigo-console.aquaplatform.com |
 | by.addrecipes.com | adaptigo-delivery.aquaplatform.com |
+| www.by.headlinesmart.com | adaptigo-delivery.aquaplatform.com |
+| www.by.informingnews.com | adaptigo-delivery.aquaplatform.com |
 | cdn.conservativestar.com | adaptigo-static.aquaplatform.com |
 | cdn.headlinesmart.com | adaptigo-static.aquaplatform.com |
 | console.adbility-media.com | adbility-console.aquaplatform.com |
@@ -219,6 +222,7 @@
 | console.walaplusadserver.com | console.aquaplatform.com |
 | www.api.metrike.com | console.aquaplatform.com |
 | console.consulcesi.it | consulcesi-console.aquaplatform.com |
+| www.console.consulcesi.it | consulcesi-console.aquaplatform.com |
 | adv.consulcesi.it | consulcesi-delivery.aquaplatform.com |
 | www.adv.consulcesi.it | consulcesi-delivery.aquaplatform.com |
 | static.consulcesi.it | consulcesi-static.aquaplatform.com |
@@ -270,6 +274,7 @@
 | servedby.walaplusadserver.com | geodelivery.aquaplatform.com |
 | www.servedby.quirks.com | geodelivery.aquaplatform.com |
 | console.goldseek.com | goldseek-console.aquaplatform.com |
+| www.console.goldseek.com | goldseek-console.aquaplatform.com |
 | advertising.goldseek.com | goldseek-delivery.aquaplatform.com |
 | creatives.goldseek.com | goldseek-static.aquaplatform.com |
 | images.goldseek.com | goldseek-static.aquaplatform.com |
@@ -311,8 +316,10 @@
 | console.leightonbroadcasting.com | lb-console.aquaplatform.com |
 | www.console.leightonbroadcasting.com | lb-console.aquaplatform.com |
 | banners.leightonbroadcasting.com | lb-delivery.aquaplatform.com |
+| www.banners.leightonbroadcasting.com | lb-delivery.aquaplatform.com |
 | streaming.leightonbroadcasting.com | lb-media.aquaplatform.com |
 | cdn.leightonbroadcasting.com | lb-static.aquaplatform.com |
+| www.cdn.leightonbroadcasting.com | lb-static.aquaplatform.com |
 | console.livingmagonline.com | livingmag-console.aquaplatform.com |
 | www.console.livingmagonline.com | livingmag-console.aquaplatform.com |
 | servedby.livingmagonline.com | livingmag-delivery.aquaplatform.com |
@@ -379,7 +386,9 @@
 | omroepflevoland-static.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | omroepwest-images.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | opximages.webtool.net | platformiq-cdn.aquaplatform.com |
+| postnl-images.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | proxena-images.reviveservers.com | platformiq-cdn.aquaplatform.com |
+| rtvdrenthe-images.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | rtvutrecht-static.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | static.hollandhortimedia.nl | platformiq-cdn.aquaplatform.com |
 | tuinbouwcommunicatie-static.reviveservers.com | platformiq-cdn.aquaplatform.com |
@@ -393,10 +402,12 @@
 | adztech-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | brandmovers-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | edgeadserver-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
+| eo-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | growthtrac-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | hyadserver-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | infotorg-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | obcc-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
+| omroepflevoland-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | omropfryslan-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | opx.webtool.net | platformiq-del.aquaplatform.com |
 | postnl-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
@@ -481,9 +492,11 @@
 | servedby.sacommunications.com | sacomm-delivery.aquaplatform.com |
 | www.servedby.sacommunications.com | sacomm-delivery.aquaplatform.com |
 | images.sacommunications.com | sacomm-static.aquaplatform.com |
+| www.console.sonicplug.com | sonicplug-console.aquaplatform.com |
 | adserver.sonicplug.com | sonicplug-delivery.aquaplatform.com |
 | www.adserver.sonicplug.com | sonicplug-delivery.aquaplatform.com |
 | static.sonicplug.com | sonicplug-static.aquaplatform.com |
+| www.static.sonicplug.com | sonicplug-static.aquaplatform.com |
 | console.trackandfieldnews.com | tfn-console.aquaplatform.com |
 | servedby.trackandfieldnews.com | tfn-delivery.aquaplatform.com |
 | www.servedby.trackandfieldnews.com | tfn-delivery.aquaplatform.com |

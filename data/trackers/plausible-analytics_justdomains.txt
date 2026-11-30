@@ -116,7 +116,6 @@ pl.volunteeringhb.org.nz
 pla.wigglepixel.nl
 plan.devbyexample.com
 plans.fundtherebuild.com
-plas.imfeld.dev
 plau.caisy.io
 plau.devitjobs.us
 plauplauplau.app.budg.co
@@ -307,7 +306,6 @@ stats.coldbox.org
 stats.connect.pm
 stats.constructdps.co.uk
 stats.convaise.com
-stats.corona-navi.de
 stats.covid.vitordino.com
 stats.crema.fi
 stats.cremashop.eu
@@ -418,7 +416,6 @@ stats.in-tuition.net
 stats.incoming.co
 stats.increasinglyfunctional.com
 stats.indyhall.org
-stats.infoboard.de
 stats.ingenerator.com
 stats.innoforge.com.au
 stats.innoq.com

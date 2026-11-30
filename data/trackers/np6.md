@@ -10,6 +10,7 @@
 * shortener.bp01.net
 * 145656177.group0.sites.hscoscdn-eu1.net
 * tracking-solo.bp01.net
+* forms.bp01.net
 * web-ro.np6.com
 
 ## Cloaking domains
@@ -26,6 +27,7 @@
 | infojeux.paris.fr | form.bp01.net |
 | lbv5.mperf.com | form.bp01.net |
 | www.bfc-mp.caisse-epargne.fr | form.bp01.net |
+| www.jeu.heliades.fr | forms.bp01.net |
 | m.uneo.fr | shortener.bp01.net |
 | s.allopneus.com | shortener.bp01.net |
 | s.gemy.fr | shortener.bp01.net |
@@ -83,6 +85,7 @@
 | tr.asp002p.espmp-cufr.net | tracking.bp01.net |
 | tr.asp002q.espmp-aufr.net | tracking.bp01.net |
 | tr.asp002x.espmp-cufr.net | tracking.bp01.net |
+| tr.asp004j.espmp-cufr.net | tracking.bp01.net |
 | tr.asp0085.espmp-nifr.net | tracking.bp01.net |
 | tr.asp008y.espmp-nifr.net | tracking.bp01.net |
 | tr.asp009j.espmp-aufr.net | tracking.bp01.net |
@@ -264,6 +267,7 @@
 | tr.cobranca.younited-credit.com | tracking.bp01.net |
 | tr.cogedim.espmp-agfr.net | tracking.bp01.net |
 | tr.collectif.groupe-vyv.fr | tracking.bp01.net |
+| tr.collectif.uneo.fr | tracking.bp01.net |
 | tr.colossusbetsmail.com | tracking.bp01.net |
 | tr.com-clients.sfr.fr | tracking.bp01.net |
 | tr.com-parc.sfr.fr | tracking.bp01.net |
@@ -273,6 +277,7 @@
 | tr.com.santiane.fr | tracking.bp01.net |
 | tr.com.sfr.fr | tracking.bp01.net |
 | tr.combca.fr | tracking.bp01.net |
+| tr.cominterne.moethennessy.com | tracking.bp01.net |
 | tr.commande.location.boulanger.com | tracking.bp01.net |
 | tr.commande.lokeo.fr | tracking.bp01.net |
 | tr.commercial.boursobank.info | tracking.bp01.net |
@@ -356,6 +361,7 @@
 | tr.devisminute-affranchissement.com | tracking.bp01.net |
 | tr.devisminute-alarme.com | tracking.bp01.net |
 | tr.devisminute-caisseenregistreuse.com | tracking.bp01.net |
+| tr.devisminute-creche.com | tracking.bp01.net |
 | tr.devisminute-fontainereseau.com | tracking.bp01.net |
 | tr.devisminute-geolocalisation.com | tracking.bp01.net |
 | tr.devisminute-gestiondepatrimoine.com | tracking.bp01.net |
@@ -383,8 +389,10 @@
 | tr.dogstrust.org.uk | tracking.bp01.net |
 | tr.donateur.afm-telethon.fr | tracking.bp01.net |
 | tr.dossier-assurance.maaf.fr | tracking.bp01.net |
+| tr.drees-enquetes.fr | tracking.bp01.net |
 | tr.drh-holding.lvmh.fr | tracking.bp01.net |
 | tr.e-mail.axa.fr | tracking.bp01.net |
+| tr.e-mail.axabanque.fr | tracking.bp01.net |
 | tr.e-travaux.info | tracking.bp01.net |
 | tr.e.entreprise-pm.fr | tracking.bp01.net |
 | tr.e.entreprise-pm.net | tracking.bp01.net |
@@ -765,6 +773,7 @@
 | tr.n.nutella.fr | tracking.bp01.net |
 | tr.n.retif.eu | tracking.bp01.net |
 | tr.n.tic-tac.fr | tracking.bp01.net |
+| tr.nati.espmp-agfr.net | tracking.bp01.net |
 | tr.nati02d.espmp-aufr.net | tracking.bp01.net |
 | tr.nespresso.com | tracking.bp01.net |
 | tr.nespresso.mailsservices.com | tracking.bp01.net |
@@ -889,6 +898,7 @@
 | tr.news.mediametrie.fr | tracking.bp01.net |
 | tr.news.meillandrichardier.com | tracking.bp01.net |
 | tr.news.mi-oferta.es | tracking.bp01.net |
+| tr.news.mind.argonos.com | tracking.bp01.net |
 | tr.news.mind.argonos.in | tracking.bp01.net |
 | tr.news.moethennessy.com | tracking.bp01.net |
 | tr.news.mon-horoscope.info | tracking.bp01.net |
@@ -1034,6 +1044,7 @@
 | tr.preferenza.unaoffertaalgiorno.com | tracking.bp01.net |
 | tr.presupuesto-b2b.es | tracking.bp01.net |
 | tr.prevention.harmonie-mutuelle.fr | tracking.bp01.net |
+| tr.princess.np6.com | tracking.bp01.net |
 | tr.pro-renov.be | tracking.bp01.net |
 | tr.pro.myhomeflowercampings.com | tracking.bp01.net |
 | tr.pro.odalys-campus.com | tracking.bp01.net |
@@ -1059,8 +1070,10 @@
 | tr.quotesforbusiness.mx | tracking.bp01.net |
 | tr.ratm.espmp-agfr.net | tracking.bp01.net |
 | tr.raym.espmp-agfr.net | tracking.bp01.net |
+| tr.raym081.espmp-pofr.net | tracking.bp01.net |
 | tr.reactivation.vertbaudet.fr | tracking.bp01.net |
 | tr.read.glose.com | tracking.bp01.net |
+| tr.rec-infos.shlmr.fr | tracking.bp01.net |
 | tr.recouvrement.finrec.com | tracking.bp01.net |
 | tr.recouvrement.saint-louis-recouvrement.com | tracking.bp01.net |
 | tr.recouvrement.seeric.com | tracking.bp01.net |
@@ -1068,14 +1081,17 @@
 | tr.redaction.essentiel-sante-magazine.fr | tracking.bp01.net |
 | tr.redaction.leguidedupouvoir.fr | tracking.bp01.net |
 | tr.reglementaire.emailing.bnpparibas | tracking.bp01.net |
+| tr.relance.f-ia.care | tracking.bp01.net |
 | tr.relation-mediametrie.fr | tracking.bp01.net |
 | tr.relation.uneo.fr | tracking.bp01.net |
 | tr.remboursements.mnt.fr | tracking.bp01.net |
 | tr.renowizze.be | tracking.bp01.net |
 | tr.republicains-info.org | tracking.bp01.net |
+| tr.rfe.paragon-ipp.com | tracking.bp01.net |
 | tr.route-solutiondata.fr | tracking.bp01.net |
 | tr.roxi02e.espmp-agfr.net | tracking.bp01.net |
 | tr.safrancom-esp.net | tracking.bp01.net |
+| tr.sales.chapsvision.com | tracking.bp01.net |
 | tr.sash.espmp-aufr.net | tracking.bp01.net |
 | tr.sash02g.espmp-nifr.net | tracking.bp01.net |
 | tr.satisfaction.groupe-pv-cp.com | tracking.bp01.net |

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795432014308        ; Serial
+           1796036866111        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -41,9 +41,12 @@ inzicht.cz.nl CNAME .
 logfiles.storck.com CNAME .
 metrics.equans.ch CNAME .
 mphdd.multipharma.be CNAME .
+mwt-nhpgrcdu.kajtek.pro CNAME .
 old.piwikpro.fr CNAME .
+old.piwikpro.se CNAME .
 p-k.kuka.com CNAME .
 p-pan.triodos.com CNAME .
+p.henckels.com CNAME .
 p.klett-vorschau.de CNAME .
 p.klett.de CNAME .
 p.staub.com CNAME .

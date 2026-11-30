@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795432008232        ; Serial
+           1796036866153        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -247,6 +247,7 @@ a8.personalfile.tech CNAME .
 a8.pikaichi.co.jp CNAME .
 a8.pla-cole.wedding CNAME .
 a8.pocket-m.jp CNAME .
+a8.pocket-mobile.com CNAME .
 a8.polyglots.net CNAME .
 a8.princess-jp.com CNAME .
 a8.print-netsquare.com CNAME .
@@ -518,7 +519,6 @@ a8clk.kaitori-beerecords.jp CNAME .
 a8clk.kaitori-janiyard.jp CNAME .
 a8clk.kaitori-retrog.jp CNAME .
 a8clk.kaitori-toretoku.jp CNAME .
-a8clk.kaitori-yamatokukimono.jp CNAME .
 a8clk.kaitori.kind.co.jp CNAME .
 a8clk.kaitoriyasan.group CNAME .
 a8clk.kake-barai.com CNAME .
@@ -627,6 +627,7 @@ a8clk.shoes.regal.co.jp CNAME .
 a8clk.shokutakubin.com CNAME .
 a8clk.shop.echigofuton.jp CNAME .
 a8clk.shop.kitamura.jp CNAME .
+a8clk.shop.oishiiplus.com CNAME .
 a8clk.shop.saraya.com CNAME .
 a8clk.shop.sunsorit.co.jp CNAME .
 a8clk.shop.tanita.co.jp CNAME .
@@ -758,6 +759,7 @@ a8cv.amiami.jp CNAME .
 a8cv.anapnet.com CNAME .
 a8cv.androsophybaby.com CNAME .
 a8cv.antiaging-eshop.com CNAME .
+a8cv.any-crew.com CNAME .
 a8cv.aplod.jp CNAME .
 a8cv.app.beteam-diet.com CNAME .
 a8cv.aquasilver.co.jp CNAME .
@@ -893,7 +895,6 @@ a8cv.fc-osoujikakumei.jp CNAME .
 a8cv.first-spoon.com CNAME .
 a8cv.folio-sec.com CNAME .
 a8cv.folli.jp CNAME .
-a8cv.follome.motaras.co.jp CNAME .
 a8cv.foods-labo.com CNAME .
 a8cv.foresight.jp CNAME .
 a8cv.fortunes-lab.com CNAME .
@@ -1232,7 +1233,6 @@ a8cv.toysub.net CNAME .
 a8cv.treasure-f.com CNAME .
 a8cv.ulp-kyoto.jp CNAME .
 a8cv.unias.jp CNAME .
-a8cv.unico-fan.co.jp CNAME .
 a8cv.universal-speaking.com CNAME .
 a8cv.untenmenkyo-yi.com CNAME .
 a8cv.usedfun.jp CNAME .
@@ -1256,7 +1256,6 @@ a8cv.worx.jp CNAME .
 a8cv.www.bedstyle.jp CNAME .
 a8cv.www.bigability.co.jp CNAME .
 a8cv.www.bitlock.jp CNAME .
-a8cv.www.club-sincerite.co.jp CNAME .
 a8cv.www.covearth.co.jp CNAME .
 a8cv.www.crassone.jp CNAME .
 a8cv.www.iropuri.com CNAME .
@@ -1416,7 +1415,6 @@ cv-match.sharebase.jp CNAME .
 cv.2jikaikun.com CNAME .
 cv.a-cial.com CNAME .
 cv.a-hikkoshi.com CNAME .
-cv.ag.cybersecurity-jp.com CNAME .
 cv.aqua-style.jp CNAME .
 cv.atelier-shark.com CNAME .
 cv.b2b.subscription-store.com CNAME .

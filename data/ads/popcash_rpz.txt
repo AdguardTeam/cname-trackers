@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795441370000        ; Serial
+           1796045475179        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -12,7 +12,6 @@ $TTL 300
 @    IN   NS    localhost.
 
 cdn.adevbom.com CNAME .
-cdn.afwpc.com CNAME .
 cdn.agajx.com CNAME .
 cdn.alcatza.com CNAME .
 cdn.aliwjo.com CNAME .
@@ -31,7 +30,6 @@ cdn.caahwq.com CNAME .
 cdn.calcpol.com CNAME .
 cdn.cjlph.com CNAME .
 cdn.cjrlsw.info CNAME .
-cdn.clbaf.com CNAME .
 cdn.crsope.com CNAME .
 cdn.cryjun.com CNAME .
 cdn.danwosd.cloud CNAME .
@@ -50,7 +48,6 @@ cdn.fedsy.xyz CNAME .
 cdn.fedykr.com CNAME .
 cdn.fegivja.com CNAME .
 cdn.fexyop.com CNAME .
-cdn.ftwpcn.com CNAME .
 cdn.gafeb.com CNAME .
 cdn.gelhp.com CNAME .
 cdn.genfpm.com CNAME .
@@ -105,7 +102,6 @@ cdn.rapolok.com CNAME .
 cdn.rausfml.com CNAME .
 cdn.rgrd.xyz CNAME .
 cdn.roemoss.com CNAME .
-cdn.rofant.com CNAME .
 cdn.rqwel.com CNAME .
 cdn.rtyufo.com CNAME .
 cdn.sblhp.com CNAME .
@@ -115,7 +111,6 @@ cdn.sslph.com CNAME .
 cdn.syinga.com CNAME .
 cdn.tahwox.com CNAME .
 cdn.tazlo.cloud CNAME .
-cdn.tsepyk.com CNAME .
 cdn.tzaho.com CNAME .
 cdn.ugopkl.com CNAME .
 cdn.uiopkl.com CNAME .
@@ -124,7 +119,6 @@ cdn.vcxzp.com CNAME .
 cdn.verwh.com CNAME .
 cdn.vinit.cloud CNAME .
 cdn.viowrel.com CNAME .
-cdn.vonkol.com CNAME .
 cdn.wurqaz.com CNAME .
 cdn.wwfx.xyz CNAME .
 cdn.xipteq.com CNAME .
@@ -200,7 +194,6 @@ asp.brightmachine.uk CNAME .
 asp.dimileeh.com CNAME .
 asp.goodpa.co.uk CNAME .
 asp.rikkeekelund.com CNAME .
-asp.sepiasoft.eu CNAME .
 azlej8cdm.pragmaticwebsecurity.com CNAME .
 baboon.naxon.dev CNAME .
 baboon.vacanti.com CNAME .
@@ -1015,18 +1008,23 @@ icon.eu.avdomnd.com CNAME .
 icon.eu.awmndw.com CNAME .
 icon.eu.bbmnd.com CNAME .
 icon.eu.bmndx.com CNAME .
+icon.eu.cjmnd.com CNAME .
 icon.eu.cpmndl.com CNAME .
 icon.eu.eemnd.com CNAME .
 icon.eu.jramnd.com CNAME .
 icon.eu.kyomnd.com CNAME .
 icon.eu.mndsrv.com CNAME .
 icon.eu.mvdomnd.com CNAME .
+icon.eu.nwemnd.com CNAME .
 icon.eu.nwmnd.com CNAME .
+icon.eu.obmnd.com CNAME .
 icon.eu.ofmndx.com CNAME .
 icon.eu.plmndw.com CNAME .
+icon.eu.ppcnwq.com CNAME .
 icon.eu.ptmnd.com CNAME .
 icon.eu.qumnd.com CNAME .
 icon.eu.rfxmnd.com CNAME .
+icon.eu.sbxmnd.com CNAME .
 icon.eu.twrmnd.com CNAME .
 live-tag.creatopy.net CNAME .
 load.sstrk.green-acres.ae CNAME .

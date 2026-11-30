@@ -236,6 +236,7 @@ a8.personalfile.tech
 a8.pikaichi.co.jp
 a8.pla-cole.wedding
 a8.pocket-m.jp
+a8.pocket-mobile.com
 a8.polyglots.net
 a8.princess-jp.com
 a8.print-netsquare.com
@@ -507,7 +508,6 @@ a8clk.kaitori-beerecords.jp
 a8clk.kaitori-janiyard.jp
 a8clk.kaitori-retrog.jp
 a8clk.kaitori-toretoku.jp
-a8clk.kaitori-yamatokukimono.jp
 a8clk.kaitori.kind.co.jp
 a8clk.kaitoriyasan.group
 a8clk.kake-barai.com
@@ -616,6 +616,7 @@ a8clk.shoes.regal.co.jp
 a8clk.shokutakubin.com
 a8clk.shop.echigofuton.jp
 a8clk.shop.kitamura.jp
+a8clk.shop.oishiiplus.com
 a8clk.shop.saraya.com
 a8clk.shop.sunsorit.co.jp
 a8clk.shop.tanita.co.jp
@@ -747,6 +748,7 @@ a8cv.amiami.jp
 a8cv.anapnet.com
 a8cv.androsophybaby.com
 a8cv.antiaging-eshop.com
+a8cv.any-crew.com
 a8cv.aplod.jp
 a8cv.app.beteam-diet.com
 a8cv.aquasilver.co.jp
@@ -882,7 +884,6 @@ a8cv.fc-osoujikakumei.jp
 a8cv.first-spoon.com
 a8cv.folio-sec.com
 a8cv.folli.jp
-a8cv.follome.motaras.co.jp
 a8cv.foods-labo.com
 a8cv.foresight.jp
 a8cv.fortunes-lab.com
@@ -1221,7 +1222,6 @@ a8cv.toysub.net
 a8cv.treasure-f.com
 a8cv.ulp-kyoto.jp
 a8cv.unias.jp
-a8cv.unico-fan.co.jp
 a8cv.universal-speaking.com
 a8cv.untenmenkyo-yi.com
 a8cv.usedfun.jp
@@ -1245,7 +1245,6 @@ a8cv.worx.jp
 a8cv.www.bedstyle.jp
 a8cv.www.bigability.co.jp
 a8cv.www.bitlock.jp
-a8cv.www.club-sincerite.co.jp
 a8cv.www.covearth.co.jp
 a8cv.www.crassone.jp
 a8cv.www.iropuri.com
@@ -1405,7 +1404,6 @@ cv-match.sharebase.jp
 cv.2jikaikun.com
 cv.a-cial.com
 cv.a-hikkoshi.com
-cv.ag.cybersecurity-jp.com
 cv.aqua-style.jp
 cv.atelier-shark.com
 cv.b2b.subscription-store.com

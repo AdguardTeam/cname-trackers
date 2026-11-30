@@ -250,6 +250,7 @@
 | a8.pikaichi.co.jp | trck.a8.net |
 | a8.pla-cole.wedding | trck.a8.net |
 | a8.pocket-m.jp | trck.a8.net |
+| a8.pocket-mobile.com | trck.a8.net |
 | a8.polyglots.net | trck.a8.net |
 | a8.princess-jp.com | trck.a8.net |
 | a8.print-netsquare.com | trck.a8.net |
@@ -521,7 +522,6 @@
 | a8clk.kaitori-janiyard.jp | trck.a8.net |
 | a8clk.kaitori-retrog.jp | trck.a8.net |
 | a8clk.kaitori-toretoku.jp | trck.a8.net |
-| a8clk.kaitori-yamatokukimono.jp | trck.a8.net |
 | a8clk.kaitori.kind.co.jp | trck.a8.net |
 | a8clk.kaitoriyasan.group | trck.a8.net |
 | a8clk.kake-barai.com | trck.a8.net |
@@ -630,6 +630,7 @@
 | a8clk.shokutakubin.com | trck.a8.net |
 | a8clk.shop.echigofuton.jp | trck.a8.net |
 | a8clk.shop.kitamura.jp | trck.a8.net |
+| a8clk.shop.oishiiplus.com | trck.a8.net |
 | a8clk.shop.saraya.com | trck.a8.net |
 | a8clk.shop.sunsorit.co.jp | trck.a8.net |
 | a8clk.shop.tanita.co.jp | trck.a8.net |
@@ -760,6 +761,7 @@
 | a8cv.anapnet.com | trck.a8.net |
 | a8cv.androsophybaby.com | trck.a8.net |
 | a8cv.antiaging-eshop.com | trck.a8.net |
+| a8cv.any-crew.com | trck.a8.net |
 | a8cv.aplod.jp | trck.a8.net |
 | a8cv.app.beteam-diet.com | trck.a8.net |
 | a8cv.aquasilver.co.jp | trck.a8.net |
@@ -895,7 +897,6 @@
 | a8cv.first-spoon.com | trck.a8.net |
 | a8cv.folio-sec.com | trck.a8.net |
 | a8cv.folli.jp | trck.a8.net |
-| a8cv.follome.motaras.co.jp | trck.a8.net |
 | a8cv.foods-labo.com | trck.a8.net |
 | a8cv.foresight.jp | trck.a8.net |
 | a8cv.fortunes-lab.com | trck.a8.net |
@@ -1234,7 +1235,6 @@
 | a8cv.treasure-f.com | trck.a8.net |
 | a8cv.ulp-kyoto.jp | trck.a8.net |
 | a8cv.unias.jp | trck.a8.net |
-| a8cv.unico-fan.co.jp | trck.a8.net |
 | a8cv.universal-speaking.com | trck.a8.net |
 | a8cv.untenmenkyo-yi.com | trck.a8.net |
 | a8cv.usedfun.jp | trck.a8.net |
@@ -1258,7 +1258,6 @@
 | a8cv.www.bedstyle.jp | trck.a8.net |
 | a8cv.www.bigability.co.jp | trck.a8.net |
 | a8cv.www.bitlock.jp | trck.a8.net |
-| a8cv.www.club-sincerite.co.jp | trck.a8.net |
 | a8cv.www.covearth.co.jp | trck.a8.net |
 | a8cv.www.crassone.jp | trck.a8.net |
 | a8cv.www.iropuri.com | trck.a8.net |
@@ -1418,7 +1417,6 @@
 | cv.2jikaikun.com | trck.a8.net |
 | cv.a-cial.com | trck.a8.net |
 | cv.a-hikkoshi.com | trck.a8.net |
-| cv.ag.cybersecurity-jp.com | trck.a8.net |
 | cv.aqua-style.jp | trck.a8.net |
 | cv.atelier-shark.com | trck.a8.net |
 | cv.b2b.subscription-store.com | trck.a8.net |

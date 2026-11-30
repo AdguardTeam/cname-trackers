@@ -1,7 +1,6 @@
 #
 # Company name: PopCash
 cdn.adevbom.com
-cdn.afwpc.com
 cdn.agajx.com
 cdn.alcatza.com
 cdn.aliwjo.com
@@ -20,7 +19,6 @@ cdn.caahwq.com
 cdn.calcpol.com
 cdn.cjlph.com
 cdn.cjrlsw.info
-cdn.clbaf.com
 cdn.crsope.com
 cdn.cryjun.com
 cdn.danwosd.cloud
@@ -39,7 +37,6 @@ cdn.fedsy.xyz
 cdn.fedykr.com
 cdn.fegivja.com
 cdn.fexyop.com
-cdn.ftwpcn.com
 cdn.gafeb.com
 cdn.gelhp.com
 cdn.genfpm.com
@@ -94,7 +91,6 @@ cdn.rapolok.com
 cdn.rausfml.com
 cdn.rgrd.xyz
 cdn.roemoss.com
-cdn.rofant.com
 cdn.rqwel.com
 cdn.rtyufo.com
 cdn.sblhp.com
@@ -104,7 +100,6 @@ cdn.sslph.com
 cdn.syinga.com
 cdn.tahwox.com
 cdn.tazlo.cloud
-cdn.tsepyk.com
 cdn.tzaho.com
 cdn.ugopkl.com
 cdn.uiopkl.com
@@ -113,7 +108,6 @@ cdn.vcxzp.com
 cdn.verwh.com
 cdn.vinit.cloud
 cdn.viowrel.com
-cdn.vonkol.com
 cdn.wurqaz.com
 cdn.wwfx.xyz
 cdn.xipteq.com
@@ -189,7 +183,6 @@ asp.brightmachine.uk
 asp.dimileeh.com
 asp.goodpa.co.uk
 asp.rikkeekelund.com
-asp.sepiasoft.eu
 azlej8cdm.pragmaticwebsecurity.com
 baboon.naxon.dev
 baboon.vacanti.com
@@ -1004,18 +997,23 @@ icon.eu.avdomnd.com
 icon.eu.awmndw.com
 icon.eu.bbmnd.com
 icon.eu.bmndx.com
+icon.eu.cjmnd.com
 icon.eu.cpmndl.com
 icon.eu.eemnd.com
 icon.eu.jramnd.com
 icon.eu.kyomnd.com
 icon.eu.mndsrv.com
 icon.eu.mvdomnd.com
+icon.eu.nwemnd.com
 icon.eu.nwmnd.com
+icon.eu.obmnd.com
 icon.eu.ofmndx.com
 icon.eu.plmndw.com
+icon.eu.ppcnwq.com
 icon.eu.ptmnd.com
 icon.eu.qumnd.com
 icon.eu.rfxmnd.com
+icon.eu.sbxmnd.com
 icon.eu.twrmnd.com
 live-tag.creatopy.net
 load.sstrk.green-acres.ae

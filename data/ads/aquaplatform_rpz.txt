@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795438894340        ; Serial
+           1796045475179        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -154,6 +154,7 @@ delivery.ads.fantagiroditalia.it CNAME .
 delivery.ads.fantasanremo.com CNAME .
 display.lawbulletin.com CNAME .
 edgeadserver-delivery.reviveservers.com CNAME .
+eo-delivery.reviveservers.com CNAME .
 etnomedia-static.reviveservers.com CNAME .
 growthtrac-delivery.reviveservers.com CNAME .
 hlipublishing-static.reviveservers.com CNAME .
@@ -184,6 +185,7 @@ media.revive-adserver.net CNAME .
 media360ads.midtc.com CNAME .
 nyfa-images.reviveservers.com CNAME .
 obcc-delivery.reviveservers.com CNAME .
+omroepflevoland-delivery.reviveservers.com CNAME .
 omroepflevoland-static.reviveservers.com CNAME .
 omroepwest-images.reviveservers.com CNAME .
 omropfryslan-delivery.reviveservers.com CNAME .
@@ -193,6 +195,7 @@ opximages.webtool.net CNAME .
 ox.mequoda.com CNAME .
 pawads.midtc.com CNAME .
 postnl-delivery.reviveservers.com CNAME .
+postnl-images.reviveservers.com CNAME .
 proxena-images.reviveservers.com CNAME .
 proxena-secure.reviveservers.com CNAME .
 questico-ads.reviveservers.com CNAME .
@@ -202,6 +205,7 @@ revive.ahk.de CNAME .
 revive.associationheadquarters.com CNAME .
 revive.worldscreen.com CNAME .
 reviveapi.geenstijl.nl CNAME .
+rtvdrenthe-images.reviveservers.com CNAME .
 rtvutrecht-delivery.reviveservers.com CNAME .
 rtvutrecht-static.reviveservers.com CNAME .
 serve.faithlifeads.com CNAME .
@@ -322,8 +326,12 @@ www.api.ad.logic-test.viasat.io CNAME .
 www.api.ad.logic.viasat.io CNAME .
 www.api.metrike.com CNAME .
 www.banners.geminipub.com CNAME .
+www.banners.leightonbroadcasting.com CNAME .
+www.by.headlinesmart.com CNAME .
+www.by.informingnews.com CNAME .
 www.cdn-adv.unionesarda.it CNAME .
 www.cdn.datateam.co.uk CNAME .
+www.cdn.leightonbroadcasting.com CNAME .
 www.cdn.metrike.com CNAME .
 www.console.ad.logic-prod.viasat.io CNAME .
 www.console.ad.logic-test.viasat.io CNAME .
@@ -331,11 +339,14 @@ www.console.ad.logic.viasat.io CNAME .
 www.console.biohandel.de CNAME .
 www.console.ceramicartsnetwork.org CNAME .
 www.console.cincinnatimagazine.com CNAME .
+www.console.consulcesi.it CNAME .
 www.console.falconstudios.com CNAME .
+www.console.goldseek.com CNAME .
 www.console.leightonbroadcasting.com CNAME .
 www.console.livingmagonline.com CNAME .
 www.console.pinktriangle.ca CNAME .
 www.console.schrotundkorn.de CNAME .
+www.console.sonicplug.com CNAME .
 www.coreads-console.cambridge.org CNAME .
 www.coreads-static.cambridge.org CNAME .
 www.coreads.cambridge.org CNAME .
@@ -378,6 +389,7 @@ www.static.livingmagonline.com CNAME .
 www.static.mannixmarketing.com CNAME .
 www.static.proxibid.com CNAME .
 www.static.schrotundkorn.de CNAME .
+www.static.sonicplug.com CNAME .
 www.static.tahoe.com CNAME .
 www.static.the-saleroom.com CNAME .
 www.stommeplaatjes.geenstijl.nl CNAME .

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795432014308        ; Serial
+           1796036866153        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -15,6 +15,7 @@ aa.kopecksareolae.qpon CNAME .
 af.orrislieus.cyou CNAME .
 ah.garotedsemilog.cyou CNAME .
 ai.tighterskyfte.cyou CNAME .
+aj.tulsiveep.click CNAME .
 ak.wabsteruncrude.qpon CNAME .
 am.clueingmolochs.cfd CNAME .
 ap.sakelbeewise.shop CNAME .
@@ -29,6 +30,7 @@ bi.coothcapling.cyou CNAME .
 bl.droverseidels.qpon CNAME .
 bm.cliquymyowun.cfd CNAME .
 bn.dodgerytracked.shop CNAME .
+bn.guppiesbizonal.cfd CNAME .
 bo.nicklesgamily.qpon CNAME .
 bp.bescornsummas.cyou CNAME .
 br.plushpukeka.cfd CNAME .
@@ -37,11 +39,14 @@ bs.bleedsretrial.rest CNAME .
 bv.navviesacoria.cfd CNAME .
 bx.cymaisesudsy.cyou CNAME .
 bx.pichrusa.cfd CNAME .
+bz.ashiestoverfit.rest CNAME .
+ca.choreuspipey.qpon CNAME .
 cg.chymicfinewed.cyou CNAME .
 ch.harbbabools.cyou CNAME .
 cl.bracesstot.cfd CNAME .
 cl.laicityexhaust.cyou CNAME .
 cm.angicosonger.shop CNAME .
+cn.mastagesatrae.cfd CNAME .
 cp.bribeesioni.click CNAME .
 ct.catespicotah.qpon CNAME .
 cx.wackstoun.cyou CNAME .
@@ -49,13 +54,16 @@ cz.northenexplore.qpon CNAME .
 dd.rosilloipomoea.cyou CNAME .
 dh.sewarsremeets.cfd CNAME .
 dj.bicolorbrocho.cyou CNAME .
+dk.humbuggaybine.cyou CNAME .
 dp.lardersreweds.cfd CNAME .
 du.lamsterhila.qpon CNAME .
+dv.coratamine.cyou CNAME .
 ef.wicktilled.cyou CNAME .
 ei.laxlyarish.shop CNAME .
 en.binioudaikers.cyou CNAME .
 en.bistredmccoy.cyou CNAME .
 ep.hydridspassage.qpon CNAME .
+er.talkfulscripts.click CNAME .
 es.mealmenrilles.cfd CNAME .
 et.cyaninekamala.shop CNAME .
 ew.avinemazut.cyou CNAME .
@@ -64,6 +72,7 @@ ex.parmaktoddler.qpon CNAME .
 fe.cogitsalited.cyou CNAME .
 fe.lookdanio.cyou CNAME .
 fg.hilledrechose.cfd CNAME .
+fh.asciticlargy.click CNAME .
 fh.dreameddsnames.cfd CNAME .
 fj.waferssneaks.cfd CNAME .
 fm.lowingdine.cyou CNAME .
@@ -79,9 +88,12 @@ gk.thegnssqudgy.cfd CNAME .
 go.kartcalques.rest CNAME .
 gp.neotypemyrt.cyou CNAME .
 gr.gunebodigger.rest CNAME .
+gs.filoplimsol.click CNAME .
 gv.cohostnookier.qpon CNAME .
 gw.laxatorsecs.cyou CNAME .
+gx.rebribeyeeuch.cfd CNAME .
 gz.budgingtusseh.qpon CNAME .
+ha.sonshipcrabier.click CNAME .
 he.tirermecati.qpon CNAME .
 hh.acetarysil.qpon CNAME .
 hh.posoleexempli.cyou CNAME .
@@ -106,6 +118,7 @@ iz.shrikesanopias.cyou CNAME .
 jc.ligatedcabbing.cyou CNAME .
 jg.poppetsflavine.qpon CNAME .
 jj.mammatecanonic.cyou CNAME .
+jn.gibboncaliver.cfd CNAME .
 jp.hillscodger.qpon CNAME .
 jr.canopidkaf.shop CNAME .
 jt.canteenalvite.cfd CNAME .
@@ -137,8 +150,11 @@ lm.mincerspiqu.cyou CNAME .
 lo.doveyzoetic.qpon CNAME .
 lp.olenahunchy.cfd CNAME .
 ly.rugosediactin.qpon CNAME .
+lz.allodiaemprint.click CNAME .
+mc.clerumzanana.rest CNAME .
 mn.attidaepilosis.shop CNAME .
 mo.backhoemoya.cfd CNAME .
+mw.navewspica.qpon CNAME .
 mw.numinefidding.cfd CNAME .
 mx.gallaupcoil.cfd CNAME .
 mx.unwelthterai.cyou CNAME .
@@ -158,6 +174,7 @@ nv.santirsmss.cfd CNAME .
 nx.lawedfractur.qpon CNAME .
 nx.siletzsticta.cfd CNAME .
 ob.siloscropper.cyou CNAME .
+oc.honkieasiden.qpon CNAME .
 oe.dreyntebon.qpon CNAME .
 of.erniefilaree.shop CNAME .
 of.herbertacheer.qpon CNAME .
@@ -168,7 +185,9 @@ or.fakofokhatin.cyou CNAME .
 ou.keltykabalas.qpon CNAME .
 ou.outsulkunhose.qpon CNAME .
 ov.rubbysirloin.cyou CNAME .
+oy.princodoverlow.click CNAME .
 oy.rivagestucking.qpon CNAME .
+pb.prepavesean.cyou CNAME .
 pg.epochawhewl.qpon CNAME .
 pg.wanrestholibut.shop CNAME .
 ph.cobworkdesands.cfd CNAME .
@@ -181,6 +200,7 @@ qa.ingravefennels.qpon CNAME .
 qc.pouncetdiddy.cfd CNAME .
 qg.kalaemblaze.qpon CNAME .
 qh.egoismtenths.rest CNAME .
+qh.laconictuth.cfd CNAME .
 qj.kluckerzaque.cfd CNAME .
 qj.statercloot.cyou CNAME .
 qo.bisleytaxine.cyou CNAME .
@@ -201,6 +221,7 @@ ri.poleyntenia.rest CNAME .
 rk.spaviedsuliote.shop CNAME .
 rl.cresolsrive.qpon CNAME .
 rp.wangunszeguha.qpon CNAME .
+rq.kollerhool.cyou CNAME .
 rx.airlessbacach.shop CNAME .
 rx.pithylunula.cfd CNAME .
 ry.regianfrisure.cfd CNAME .
@@ -209,6 +230,7 @@ sa.tummiesterning.cfd CNAME .
 sc.trampscontend.cfd CNAME .
 sg.enwovenspences.cyou CNAME .
 sg.riviereachigan.shop CNAME .
+si.kiluckdombeya.click CNAME .
 sk.soosooschuits.cyou CNAME .
 sp.fairsoxgang.cfd CNAME .
 sp.hottieardilla.cyou CNAME .
@@ -219,13 +241,16 @@ st.lautureforge.cfd CNAME .
 ti.morelsunlust.cyou CNAME .
 tk.lucencetamise.cyou CNAME .
 tm.intimapangamy.qpon CNAME .
+tq.anoianeeders.rest CNAME .
 ts.gibbusdauber.qpon CNAME .
 tu.aruntacircler.cfd CNAME .
+tx.rugineexciter.click CNAME .
 ty.moolveeapsid.cfd CNAME .
 ty.mudlarksises.cfd CNAME .
 ua.lodenpataria.cyou CNAME .
 ua.shikosharply.shop CNAME .
 ue.fillesculet.cfd CNAME .
+uo.rebaitsgomuti.rest CNAME .
 up.ridgebuild.qpon CNAME .
 up.thasiandowl.qpon CNAME .
 ut.fraenumchaine.cyou CNAME .
@@ -279,15 +304,20 @@ xx.jauncedmissit.cyou CNAME .
 xy.satrondouma.cfd CNAME .
 yc.bedcordaguilt.cfd CNAME .
 yc.exitedbrassia.cfd CNAME .
+yd.mescalfalsie.click CNAME .
 yd.thiasoiquitter.cyou CNAME .
 yf.suezandaqui.rest CNAME .
+yi.ghautincant.cfd CNAME .
 yj.rinsersfarrier.cfd CNAME .
 yn.sutteeprattle.cyou CNAME .
 yn.wigmakearrect.cfd CNAME .
 yo.eructsgirt.rest CNAME .
 yp.guarabubraver.cyou CNAME .
+yu.chariotflex.click CNAME .
 yu.perlasuppose.qpon CNAME .
 yv.rethepretil.qpon CNAME .
+yw.unfetedaloofly.click CNAME .
+yy.tarrasspumpman.click CNAME .
 zb.bebleedchuffs.cfd CNAME .
 zb.guidesastir.cfd CNAME .
 zc.goriergobang.cyou CNAME .

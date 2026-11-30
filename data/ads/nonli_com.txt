@@ -431,6 +431,7 @@
 ||webdisk.h24.news^
 ||www.20min.fr^
 ||www.altereco.media^
+||www.bienvumarcel.com^
 ||www.gamesforhumans.net^
 ||www.h24.news^
 ||www.moarty.com^

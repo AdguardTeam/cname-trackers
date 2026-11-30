@@ -50,6 +50,7 @@
 ||tr.asp002p.espmp-cufr.net^
 ||tr.asp002q.espmp-aufr.net^
 ||tr.asp002x.espmp-cufr.net^
+||tr.asp004j.espmp-cufr.net^
 ||tr.asp0085.espmp-nifr.net^
 ||tr.asp008y.espmp-nifr.net^
 ||tr.asp009j.espmp-aufr.net^
@@ -231,6 +232,7 @@
 ||tr.cobranca.younited-credit.com^
 ||tr.cogedim.espmp-agfr.net^
 ||tr.collectif.groupe-vyv.fr^
+||tr.collectif.uneo.fr^
 ||tr.colossusbetsmail.com^
 ||tr.com-clients.sfr.fr^
 ||tr.com-parc.sfr.fr^
@@ -240,6 +242,7 @@
 ||tr.com.santiane.fr^
 ||tr.com.sfr.fr^
 ||tr.combca.fr^
+||tr.cominterne.moethennessy.com^
 ||tr.commande.location.boulanger.com^
 ||tr.commande.lokeo.fr^
 ||tr.commercial.boursobank.info^
@@ -323,6 +326,7 @@
 ||tr.devisminute-affranchissement.com^
 ||tr.devisminute-alarme.com^
 ||tr.devisminute-caisseenregistreuse.com^
+||tr.devisminute-creche.com^
 ||tr.devisminute-fontainereseau.com^
 ||tr.devisminute-geolocalisation.com^
 ||tr.devisminute-gestiondepatrimoine.com^
@@ -350,8 +354,10 @@
 ||tr.dogstrust.org.uk^
 ||tr.donateur.afm-telethon.fr^
 ||tr.dossier-assurance.maaf.fr^
+||tr.drees-enquetes.fr^
 ||tr.drh-holding.lvmh.fr^
 ||tr.e-mail.axa.fr^
+||tr.e-mail.axabanque.fr^
 ||tr.e-travaux.info^
 ||tr.e.entreprise-pm.fr^
 ||tr.e.entreprise-pm.net^
@@ -732,6 +738,7 @@
 ||tr.n.nutella.fr^
 ||tr.n.retif.eu^
 ||tr.n.tic-tac.fr^
+||tr.nati.espmp-agfr.net^
 ||tr.nati02d.espmp-aufr.net^
 ||tr.nespresso.com^
 ||tr.nespresso.mailsservices.com^
@@ -856,6 +863,7 @@
 ||tr.news.mediametrie.fr^
 ||tr.news.meillandrichardier.com^
 ||tr.news.mi-oferta.es^
+||tr.news.mind.argonos.com^
 ||tr.news.mind.argonos.in^
 ||tr.news.moethennessy.com^
 ||tr.news.mon-horoscope.info^
@@ -1001,6 +1009,7 @@
 ||tr.preferenza.unaoffertaalgiorno.com^
 ||tr.presupuesto-b2b.es^
 ||tr.prevention.harmonie-mutuelle.fr^
+||tr.princess.np6.com^
 ||tr.pro-renov.be^
 ||tr.pro.myhomeflowercampings.com^
 ||tr.pro.odalys-campus.com^
@@ -1026,8 +1035,10 @@
 ||tr.quotesforbusiness.mx^
 ||tr.ratm.espmp-agfr.net^
 ||tr.raym.espmp-agfr.net^
+||tr.raym081.espmp-pofr.net^
 ||tr.reactivation.vertbaudet.fr^
 ||tr.read.glose.com^
+||tr.rec-infos.shlmr.fr^
 ||tr.recouvrement.finrec.com^
 ||tr.recouvrement.saint-louis-recouvrement.com^
 ||tr.recouvrement.seeric.com^
@@ -1035,14 +1046,17 @@
 ||tr.redaction.essentiel-sante-magazine.fr^
 ||tr.redaction.leguidedupouvoir.fr^
 ||tr.reglementaire.emailing.bnpparibas^
+||tr.relance.f-ia.care^
 ||tr.relation-mediametrie.fr^
 ||tr.relation.uneo.fr^
 ||tr.remboursements.mnt.fr^
 ||tr.renowizze.be^
 ||tr.republicains-info.org^
+||tr.rfe.paragon-ipp.com^
 ||tr.route-solutiondata.fr^
 ||tr.roxi02e.espmp-agfr.net^
 ||tr.safrancom-esp.net^
+||tr.sales.chapsvision.com^
 ||tr.sash.espmp-aufr.net^
 ||tr.sash02g.espmp-nifr.net^
 ||tr.satisfaction.groupe-pv-cp.com^

@@ -11,6 +11,7 @@
     * abdoughnut.goatcounter.com
     * acut3.goatcounter.com
     * adaliaworks.goatcounter.com
+    * alanscoops.goatcounter.com
     * alextecplayz.goatcounter.com
     * ali3ngr2.goatcounter.com
     * alxwrd.goatcounter.com
@@ -23,7 +24,9 @@
     * arredofrigo.goatcounter.com
     * artero.goatcounter.com
     * artur.goatcounter.com
+    * atakee.goatcounter.com
     * auspexai.goatcounter.com
+    * bazaarfi.goatcounter.com
     * beadhive.goatcounter.com
     * benjaminmorris.goatcounter.com
     * bestasciitable.goatcounter.com
@@ -37,6 +40,8 @@
     * brandontoner.goatcounter.com
     * burningbutter.goatcounter.com
     * busybee.goatcounter.com
+    * caardme.goatcounter.com
+    * cadcx.goatcounter.com
     * calculus-made-easy-ua.goatcounter.com
     * carlomega.goatcounter.com
     * cartoonrecruit.goatcounter.com
@@ -55,6 +60,7 @@
     * corebyte.goatcounter.com
     * cormier.goatcounter.com
     * corner.goatcounter.com
+    * creeperhub.goatcounter.com
     * crosshair.goatcounter.com
     * cynsig.goatcounter.com
     * cyprien.goatcounter.com
@@ -87,8 +93,11 @@
     * felixspricht.goatcounter.com
     * fennell.goatcounter.com
     * fgoetinck.goatcounter.com
+    * fhrunners.goatcounter.com
     * fieald.goatcounter.com
     * fiestaplus.goatcounter.com
+    * filter5222.goatcounter.com
+    * finerbrighterlighter.goatcounter.com
     * fiquipedia.goatcounter.com
     * fischr.goatcounter.com
     * freepalestinemelb.goatcounter.com
@@ -102,6 +111,7 @@
     * gpuzelenograd-github.goatcounter.com
     * gradient.goatcounter.com
     * grokhard.goatcounter.com
+    * guillegos-sites.goatcounter.com
     * gumarapus.goatcounter.com
     * gwyers.goatcounter.com
     * hadejkde.goatcounter.com
@@ -135,6 +145,7 @@
     * k94.goatcounter.com
     * kadykov.goatcounter.com
     * kai.goatcounter.com
+    * kakarikoherald.goatcounter.com
     * kc-ie.goatcounter.com
     * kealper.goatcounter.com
     * kevbar.goatcounter.com
@@ -146,15 +157,18 @@
     * kwanok.goatcounter.com
     * kyiv.goatcounter.com
     * lal.goatcounter.com
+    * lalucira.goatcounter.com
     * landing-forest-school.goatcounter.com
     * law-badriver-nsn-gov.goatcounter.com
     * law-cityofsanmateo-org.goatcounter.com
+    * law-kiowatribe-org.goatcounter.com
     * law-mohican-com.goatcounter.com
     * law-tmchippewa-com.goatcounter.com
     * lco-nsn-us-open-law.goatcounter.com
     * lena-binkowski.goatcounter.com
     * linerly.goatcounter.com
     * localhosed.goatcounter.com
+    * lookitsmetimotheus.goatcounter.com
     * low-quality-transcripts.goatcounter.com
     * lspeed.goatcounter.com
     * lukas.goatcounter.com
@@ -175,14 +189,18 @@
     * mireiawen.goatcounter.com
     * mlcet.goatcounter.com
     * mmn.goatcounter.com
+    * monoidfree.goatcounter.com
+    * mpanel.goatcounter.com
     * msa.goatcounter.com
     * msol.goatcounter.com
     * msqd.goatcounter.com
+    * mstrhakr-tools.goatcounter.com
     * mykiwi.goatcounter.com
+    * nallebeorn.goatcounter.com
     * nerdinsight.goatcounter.com
-    * neteinstein.goatcounter.com
     * neverhill.goatcounter.com
     * ngdangtu.goatcounter.com
+    * nicktreffiletti.goatcounter.com
     * niravraval.goatcounter.com
     * noscirep.goatcounter.com
     * novi.goatcounter.com
@@ -195,6 +213,7 @@
     * otbivnoe.goatcounter.com
     * pamcarter.goatcounter.com
     * paperarrow.goatcounter.com
+    * pato.goatcounter.com
     * paytix.goatcounter.com
     * photos-dalinwilliams.goatcounter.com
     * pi4li.goatcounter.com
@@ -208,15 +227,18 @@
     * qrdate.goatcounter.com
     * r18.goatcounter.com
     * rama.goatcounter.com
+    * rcw.goatcounter.com
     * reallybyte.goatcounter.com
     * recvua.goatcounter.com
     * renetua.goatcounter.com
     * repath-studio.goatcounter.com
     * reticulatednet.goatcounter.com
     * reuzua.goatcounter.com
+    * rewindmtv.goatcounter.com
     * rezha.goatcounter.com
     * riggraz.goatcounter.com
     * risanne.goatcounter.com
+    * riveter.goatcounter.com
     * rocketgoboom.goatcounter.com
     * ruzickap-github-io.goatcounter.com
     * ryanch.goatcounter.com
@@ -250,6 +272,7 @@
     * thedave-dev.goatcounter.com
     * thedave-me.goatcounter.com
     * thedave-photos.goatcounter.com
+    * thepalettehive.goatcounter.com
     * timothechauvet.goatcounter.com
     * tinkerertools.goatcounter.com
     * tnrdigital.goatcounter.com
@@ -269,6 +292,7 @@
     * umcconnell.goatcounter.com
     * unbegames.goatcounter.com
     * undercover.goatcounter.com
+    * unpredictable-tech.goatcounter.com
     * unpressed.goatcounter.com
     * uygar-dot-sh.goatcounter.com
     * valentineus.goatcounter.com
@@ -280,6 +304,7 @@
     * whatacools.goatcounter.com
     * wjmallard.goatcounter.com
     * worldwideshen.goatcounter.com
+    * wqonlink.goatcounter.com
     * wts.goatcounter.com
     * wy3di4xcbj.goatcounter.com
     * xr-com.goatcounter.com
@@ -303,6 +328,7 @@
 | stats.abdo.wtf | abdoughnut.goatcounter.com |
 | gc.acut3.net | acut3.goatcounter.com |
 | stats.adaliaworks.com | adaliaworks.goatcounter.com |
+| stats.alanscoops.co.uk | alanscoops.goatcounter.com |
 | stats.alextecplayz.com | alextecplayz.goatcounter.com |
 | stats.grimpixels.com | ali3ngr2.goatcounter.com |
 | stats.alxwrd.co.uk | alxwrd.goatcounter.com |
@@ -315,7 +341,9 @@
 | stats.arredofrigo.net | arredofrigo.goatcounter.com |
 | stats.artero.dev | artero.goatcounter.com |
 | stats.artur-rodrigues.com | artur.goatcounter.com |
+| stats.ercan-atak.de | atakee.goatcounter.com |
 | metrics.auspexai.network | auspexai.goatcounter.com |
+| stats.bazaar.finance | bazaarfi.goatcounter.com |
 | stats.beadhive.ai | beadhive.goatcounter.com |
 | stats.benjaminmorris.com | benjaminmorris.goatcounter.com |
 | stats.bestasciitable.com | bestasciitable.goatcounter.com |
@@ -329,6 +357,8 @@
 | stats.brandontoner.ca | brandontoner.goatcounter.com |
 | tracking.burningbutter.com | burningbutter.goatcounter.com |
 | g.beesbuzz.biz | busybee.goatcounter.com |
+| stats.caard.me | caardme.goatcounter.com |
+| goatcounter.cad.cx | cadcx.goatcounter.com |
 | stats.calculusmadeeasy.org.ua | calculus-made-easy-ua.goatcounter.com |
 | stats.carlomega.it | carlomega.goatcounter.com |
 | stats.cartoonrecruit.com | cartoonrecruit.goatcounter.com |
@@ -347,6 +377,7 @@
 | goatcounter.corebyte.me | corebyte.goatcounter.com |
 | stats.cormier.co | cormier.goatcounter.com |
 | corner-stats.sladewatkins.net | corner.goatcounter.com |
+| stats.creeperhub.net | creeperhub.goatcounter.com |
 | stats.crosshair.dev | crosshair.goatcounter.com |
 | stats.cynicalsignals.com | cynsig.goatcounter.com |
 | stats.cyprien.dev | cyprien.goatcounter.com |
@@ -379,8 +410,11 @@
 | stats.felix-spricht.de | felixspricht.goatcounter.com |
 | stats.showthesteps.org | fennell.goatcounter.com |
 | stats.fgoetinck.dev | fgoetinck.goatcounter.com |
+| stats.fhrunners.com | fhrunners.goatcounter.com |
 | stats.fieald.com | fieald.goatcounter.com |
 | goatstats.fiesta.plus | fiestaplus.goatcounter.com |
+| stats.berthon.dev | filter5222.goatcounter.com |
+| stats.htunteza.com | finerbrighterlighter.goatcounter.com |
 | analytics.fiquipedia.es | fiquipedia.goatcounter.com |
 | stats.fischr.org | fischr.goatcounter.com |
 | goat.fpmelb.org | freepalestinemelb.goatcounter.com |
@@ -400,6 +434,7 @@
 | github.gpuzelenograd.cloudns.be | gpuzelenograd-github.goatcounter.com |
 | stats.brendanhanke.com | gradient.goatcounter.com |
 | gc.grokhard.com | grokhard.goatcounter.com |
+| stats.guillego.com | guillegos-sites.goatcounter.com |
 | goatcounter.gumarapus.com | gumarapus.goatcounter.com |
 | stats.gwyer.net | gwyers.goatcounter.com |
 | stats.hadejkde.cz | hadejkde.goatcounter.com |
@@ -433,6 +468,7 @@
 | stats.k94.ch | k94.goatcounter.com |
 | goatcounter.kadykov.com | kadykov.goatcounter.com |
 | analytics.kubasta.net | kai.goatcounter.com |
+| kakariko.stats.rogueportmedia.com | kakarikoherald.goatcounter.com |
 | stats.kc.ie | kc-ie.goatcounter.com |
 | count.kealper.com | kealper.goatcounter.com |
 | stats.kev.bar | kevbar.goatcounter.com |
@@ -444,15 +480,20 @@
 | stats.kwanok.me | kwanok.goatcounter.com |
 | stats.realestate.kyiv.ua | kyiv.goatcounter.com |
 | stats.louis-andre.net | lal.goatcounter.com |
+| stats.lalucira.com | lalucira.goatcounter.com |
 | stats.forest-school.am | landing-forest-school.goatcounter.com |
 | analytics.law.badriver-nsn.gov | law-badriver-nsn-gov.goatcounter.com |
+| badriver-nsn.analytics.open.law | law-badriver-nsn-gov.goatcounter.com |
 | cityofsanmateo.analytics.open.law | law-cityofsanmateo-org.goatcounter.com |
+| analytics.law.kiowatribe.org | law-kiowatribe-org.goatcounter.com |
 | analytics.law.mohican.com | law-mohican-com.goatcounter.com |
 | analytics.law.tmchippewa.com | law-tmchippewa-com.goatcounter.com |
+| tmchippewa.analytics.open.law | law-tmchippewa-com.goatcounter.com |
 | analytics.law.lco-nsn.gov | lco-nsn-us-open-law.goatcounter.com |
 | stats.lena-binkowski.de | lena-binkowski.goatcounter.com |
 | stats.linerly.xyz | linerly.goatcounter.com |
 | stats.svc.lol | localhosed.goatcounter.com |
+| stats.look.itsmetimotheus.fi | lookitsmetimotheus.goatcounter.com |
 | stats.issues.cooking | low-quality-transcripts.goatcounter.com |
 | stats.lspeed.org | lspeed.goatcounter.com |
 | stats.kolletzki.me | lukas.goatcounter.com |
@@ -482,14 +523,18 @@
 | stats.lockhart.me | mireiawen.goatcounter.com |
 | gc.miluchacontraeltabaco.com | mlcet.goatcounter.com |
 | stats.mmn.ca | mmn.goatcounter.com |
+| stats.monoid.free | monoidfree.goatcounter.com |
+| s.mpanel.biz | mpanel.goatcounter.com |
 | stats.msakg.com | msa.goatcounter.com |
 | stats.msol.io | msol.goatcounter.com |
 | gc.masqueid.app | msqd.goatcounter.com |
+| stats.tools.mstrhakr.com | mstrhakr-tools.goatcounter.com |
 | stats.mykiwi.blog | mykiwi.goatcounter.com |
+| goat.nallebeorn.se | nallebeorn.goatcounter.com |
 | nis.stats.rogueportmedia.com | nerdinsight.goatcounter.com |
-| stats.pedrovicente.pt | neteinstein.goatcounter.com |
 | goat.neverhill.net | neverhill.goatcounter.com |
 | stats.ngdangtu.com | ngdangtu.goatcounter.com |
+| analytics.nicktreffiletti.com | nicktreffiletti.goatcounter.com |
 | stats.niravraval.com | niravraval.goatcounter.com |
 | gc.noscirep.com | noscirep.goatcounter.com |
 | novi.webnovi.eu | novi.goatcounter.com |
@@ -502,6 +547,7 @@
 | stats.otbivnoe.ru | otbivnoe.goatcounter.com |
 | stats.pamcarter.net | pamcarter.goatcounter.com |
 | stats.paperarrow.com | paperarrow.goatcounter.com |
+| stats.plankenau.com | pato.goatcounter.com |
 | stats.paytix.lu | paytix.goatcounter.com |
 | stats.photos.dalinwilliams.com | photos-dalinwilliams.goatcounter.com |
 | stats.pi4li.net | pi4li.goatcounter.com |
@@ -515,15 +561,18 @@
 | c.qrdate.org | qrdate.goatcounter.com |
 | stats.r18.dev | r18.goatcounter.com |
 | stats.rama.nz | rama.goatcounter.com |
+| telemetry.rcw.pt | rcw.goatcounter.com |
 | stats.reallybyte.com | reallybyte.goatcounter.com |
 | stats.realestate.cv.ua | recvua.goatcounter.com |
 | stats.realestate.net.ua | renetua.goatcounter.com |
 | analytics.repath.studio | repath-studio.goatcounter.com |
 | analytics.reticulated.net | reticulatednet.goatcounter.com |
 | stats.realestate.uz.ua | reuzua.goatcounter.com |
+| stats.rewindmtv.com | rewindmtv.goatcounter.com |
 | stats.rezhajul.io | rezha.goatcounter.com |
 | analytics.riggraz.dev | riggraz.goatcounter.com |
 | stats.risanne.nl | risanne.goatcounter.com |
+| stats.uphillintothewind.org | riveter.goatcounter.com |
 | stats.rocketgoboom.lol | rocketgoboom.goatcounter.com |
 | stats-ruzickap-github-io.ruzicka.dev | ruzickap-github-io.goatcounter.com |
 | stats.ryanchmelir.com | ryanch.goatcounter.com |
@@ -558,6 +607,7 @@
 | goatcounter.thedave.dev | thedave-dev.goatcounter.com |
 | goatcounter.thedave.me | thedave-me.goatcounter.com |
 | goatcounter.thedave.photos | thedave-photos.goatcounter.com |
+| stats.thepalettehive.com | thepalettehive.goatcounter.com |
 | stats.timothechau.vet | timothechauvet.goatcounter.com |
 | stats.tinkerer.tools | tinkerertools.goatcounter.com |
 | stats.lakeloui.se | tnrdigital.goatcounter.com |
@@ -577,6 +627,7 @@
 | stats.umcconnell.net | umcconnell.goatcounter.com |
 | pageviews.unbegames.com | unbegames.goatcounter.com |
 | tracking.undercovermunich.de | undercover.goatcounter.com |
+| stats.unpredictable.tech | unpredictable-tech.goatcounter.com |
 | stats.unpressed.pub | unpressed.goatcounter.com |
 | stats.uygar.sh | uygar-dot-sh.goatcounter.com |
 | analytics.popov.link | valentineus.goatcounter.com |
@@ -588,6 +639,7 @@
 | stats.whatacools.com | whatacools.goatcounter.com |
 | stats.wjmallard.net | wjmallard.goatcounter.com |
 | counter.shens.world | worldwideshen.goatcounter.com |
+| stats.wqon.link | wqonlink.goatcounter.com |
 | stats.waytosmile.fr | wts.goatcounter.com |
 | stats.webmeasurements.org | wy3di4xcbj.goatcounter.com |
 | stats.xavierroy.com | xr-com.goatcounter.com |

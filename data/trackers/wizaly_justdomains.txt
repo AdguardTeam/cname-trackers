@@ -93,7 +93,6 @@ tk.boutique.harpersbazaar.fr
 tk.boutique.hbrfrance.fr
 tk.boutique.programme-tv.net
 tk.boutique.voici.fr
-tk.bullebleue.fr
 tk.conforama.fr
 tk.dietbon.fr
 tk.domitys.fr
@@ -118,7 +117,6 @@ tk.illicado.com
 tk.interflora.dk
 tk.interflora.es
 tk.interflora.it
-tk.jim-joe.fr
 tk.kidsaround.com
 tk.kitchendiet.fr
 tk.kusmitea.com
@@ -147,11 +145,6 @@ tk.qobuz.com
 tk.rentacar.fr
 tk.rimowa.com
 tk.salomon.com
-tk.santevet.be
-tk.santevet.com
-tk.santevet.de
-tk.santevet.es
-tk.santevet.it
 tk.speedway.fr
 tk.svsound.com
 tk.teleshopping.fr

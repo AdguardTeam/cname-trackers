@@ -30,7 +30,6 @@
 * p-dany-analytics-1643478883.us-west-2.elb.amazonaws.com
 * matomo-lb-1189108675.us-east-2.elb.amazonaws.com
 * ad-stage-356375666.us-east-1.elb.amazonaws.com
-* ad-al-apilo-160ykgavw0ib-1586165360.us-west-2.elb.amazonaws.com
 * ad-network-click-sg-688545960.ap-southeast-1.elb.amazonaws.com
 * ad-elb-new-1772434354.ap-northeast-1.elb.amazonaws.com
 * s3-website.ap-northeast-2.amazonaws.com
@@ -81,7 +80,6 @@
 
 | Disguise | Tracker |
 | ---- | ---- |
-| api.ariadirect.com | ad-al-apilo-160ykgavw0ib-1586165360.us-west-2.elb.amazonaws.com |
 | click.mobi-meta.com | ad-api-1016939889.us-west-2.elb.amazonaws.com |
 | brexc.valuecommerce.com | ad-dal-prd-1056964492.ap-northeast-1.elb.amazonaws.com |
 | bidus.metaxads.com | ad-dsp-1062506415.us-east-1.elb.amazonaws.com |

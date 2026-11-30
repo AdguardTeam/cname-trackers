@@ -115,6 +115,7 @@ pfhub.petitfute.co.uk
 pfhub.petitfute.com
 pfhub.petitfute.de
 pfhub.petitfute.es
+pi.lhotellerie-restauration.fr
 piano.n7data.fr
 piatra.clickandboat.com
 piatra.clickandboat.dev

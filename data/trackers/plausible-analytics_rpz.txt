@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795432008232        ; Serial
+           1796045475179        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -127,7 +127,6 @@ pl.volunteeringhb.org.nz CNAME .
 pla.wigglepixel.nl CNAME .
 plan.devbyexample.com CNAME .
 plans.fundtherebuild.com CNAME .
-plas.imfeld.dev CNAME .
 plau.caisy.io CNAME .
 plau.devitjobs.us CNAME .
 plauplauplau.app.budg.co CNAME .
@@ -318,7 +317,6 @@ stats.coldbox.org CNAME .
 stats.connect.pm CNAME .
 stats.constructdps.co.uk CNAME .
 stats.convaise.com CNAME .
-stats.corona-navi.de CNAME .
 stats.covid.vitordino.com CNAME .
 stats.crema.fi CNAME .
 stats.cremashop.eu CNAME .
@@ -429,7 +427,6 @@ stats.in-tuition.net CNAME .
 stats.incoming.co CNAME .
 stats.increasinglyfunctional.com CNAME .
 stats.indyhall.org CNAME .
-stats.infoboard.de CNAME .
 stats.ingenerator.com CNAME .
 stats.innoforge.com.au CNAME .
 stats.innoq.com CNAME .

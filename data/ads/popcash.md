@@ -187,7 +187,6 @@
 | asp.dimileeh.com | deprecated-custom-domains.b-cdn.net |
 | asp.goodpa.co.uk | deprecated-custom-domains.b-cdn.net |
 | asp.rikkeekelund.com | deprecated-custom-domains.b-cdn.net |
-| asp.sepiasoft.eu | deprecated-custom-domains.b-cdn.net |
 | azlej8cdm.pragmaticwebsecurity.com | deprecated-custom-domains.b-cdn.net |
 | baboon.naxon.dev | deprecated-custom-domains.b-cdn.net |
 | baboon.vacanti.com | deprecated-custom-domains.b-cdn.net |
@@ -909,18 +908,23 @@
 | icon.eu.awmndw.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.bbmnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.bmndx.com | impressions-ico-eu.b-cdn.net |
+| icon.eu.cjmnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.cpmndl.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.eemnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.jramnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.kyomnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.mndsrv.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.mvdomnd.com | impressions-ico-eu.b-cdn.net |
+| icon.eu.nwemnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.nwmnd.com | impressions-ico-eu.b-cdn.net |
+| icon.eu.obmnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.ofmndx.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.plmndw.com | impressions-ico-eu.b-cdn.net |
+| icon.eu.ppcnwq.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.ptmnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.qumnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.rfxmnd.com | impressions-ico-eu.b-cdn.net |
+| icon.eu.sbxmnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.twrmnd.com | impressions-ico-eu.b-cdn.net |
 | media.masque.com | masque-ads.b-cdn.net |
 | matomo.ramsalt.com | matomo-k8s.b-cdn.net |
@@ -934,7 +938,6 @@
 | matomo.netrange.com | nr-matomo.b-cdn.net |
 | log.ads-m.net | pixel-track.b-cdn.net |
 | cdn.adevbom.com | popcashjs.b-cdn.net |
-| cdn.afwpc.com | popcashjs.b-cdn.net |
 | cdn.agajx.com | popcashjs.b-cdn.net |
 | cdn.alcatza.com | popcashjs.b-cdn.net |
 | cdn.aliwjo.com | popcashjs.b-cdn.net |
@@ -953,7 +956,6 @@
 | cdn.calcpol.com | popcashjs.b-cdn.net |
 | cdn.cjlph.com | popcashjs.b-cdn.net |
 | cdn.cjrlsw.info | popcashjs.b-cdn.net |
-| cdn.clbaf.com | popcashjs.b-cdn.net |
 | cdn.crsope.com | popcashjs.b-cdn.net |
 | cdn.cryjun.com | popcashjs.b-cdn.net |
 | cdn.danwosd.cloud | popcashjs.b-cdn.net |
@@ -972,7 +974,6 @@
 | cdn.fedykr.com | popcashjs.b-cdn.net |
 | cdn.fegivja.com | popcashjs.b-cdn.net |
 | cdn.fexyop.com | popcashjs.b-cdn.net |
-| cdn.ftwpcn.com | popcashjs.b-cdn.net |
 | cdn.gafeb.com | popcashjs.b-cdn.net |
 | cdn.gelhp.com | popcashjs.b-cdn.net |
 | cdn.genfpm.com | popcashjs.b-cdn.net |
@@ -1027,7 +1028,6 @@
 | cdn.rausfml.com | popcashjs.b-cdn.net |
 | cdn.rgrd.xyz | popcashjs.b-cdn.net |
 | cdn.roemoss.com | popcashjs.b-cdn.net |
-| cdn.rofant.com | popcashjs.b-cdn.net |
 | cdn.rqwel.com | popcashjs.b-cdn.net |
 | cdn.rtyufo.com | popcashjs.b-cdn.net |
 | cdn.sblhp.com | popcashjs.b-cdn.net |
@@ -1037,7 +1037,6 @@
 | cdn.syinga.com | popcashjs.b-cdn.net |
 | cdn.tahwox.com | popcashjs.b-cdn.net |
 | cdn.tazlo.cloud | popcashjs.b-cdn.net |
-| cdn.tsepyk.com | popcashjs.b-cdn.net |
 | cdn.tzaho.com | popcashjs.b-cdn.net |
 | cdn.ugopkl.com | popcashjs.b-cdn.net |
 | cdn.uiopkl.com | popcashjs.b-cdn.net |
@@ -1046,7 +1045,6 @@
 | cdn.verwh.com | popcashjs.b-cdn.net |
 | cdn.vinit.cloud | popcashjs.b-cdn.net |
 | cdn.viowrel.com | popcashjs.b-cdn.net |
-| cdn.vonkol.com | popcashjs.b-cdn.net |
 | cdn.wurqaz.com | popcashjs.b-cdn.net |
 | cdn.wwfx.xyz | popcashjs.b-cdn.net |
 | cdn.xipteq.com | popcashjs.b-cdn.net |

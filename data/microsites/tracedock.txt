@@ -890,7 +890,6 @@
 ||analytics2.airtv.net^
 ||analytics.amwell.systems^
 ||api-stage.facturacionmcdonalds.com.mx^
-||api.ariadirect.com^
 ||app.appone.link^
 ||clicks.adsvigor.com^
 ||aq.haraichi.co.jp^

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795441370000        ; Serial
+           1796045475179        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -25,6 +25,7 @@ acgzr.lovisajewellery.eu CNAME .
 acjvo.zanskarhealth.in CNAME .
 ackll.lungcancergroup.com CNAME .
 acphf.rebelstork.com CNAME .
+acqpp.eehp.pro CNAME .
 actdi.rumpl.com CNAME .
 aczoh.myhealth-lifestyle.com CNAME .
 adcfj.chocomize.com CNAME .
@@ -114,6 +115,7 @@ bbnfg.zoomlite.com.au CNAME .
 bbtpl.finney-co.com CNAME .
 bbvpv.andcollar.com CNAME .
 bcbcl.cheapestees.com CNAME .
+bcmjh.rebecca-kyle.com CNAME .
 bcosg.livemomentous.com CNAME .
 bczaq.quikcamo.com CNAME .
 bczro.boxhill.co.nz CNAME .
@@ -200,7 +202,6 @@ bzrpp.nakednutrition.ca CNAME .
 bztda.trycreate.co CNAME .
 cafnb.easymoneyoutlet.com CNAME .
 cahjg.orbislifestyle.com CNAME .
-cajoq.jkboots.com CNAME .
 caqtp.duvindesign.com CNAME .
 cazbt.immunage.us CNAME .
 cbfij.outoftheblue.ai CNAME .
@@ -280,6 +281,7 @@ davav.gentlemantoday.co CNAME .
 dbmgc.marleylilly.com CNAME .
 dbpjf.bbvital.co CNAME .
 dbqst.hercasematters.com CNAME .
+dbsrd.zebracbd.com CNAME .
 dcgej.sleepsophie.com.au CNAME .
 dcirm.calocurb.com CNAME .
 dcluc.boxousa.com CNAME .
@@ -291,6 +293,7 @@ dekbi.elevatedhealth.com CNAME .
 demqh.juniperoffice.com CNAME .
 depls.aroma360.it CNAME .
 deraz.habitnest.com CNAME .
+dezmf.sokolovelaw.com CNAME .
 dfgau.tryfum.com CNAME .
 dfmka.shapeez.com CNAME .
 dfvsv.sokolovelaw.com CNAME .
@@ -322,6 +325,8 @@ doapp.behappygoleafy.com CNAME .
 dofca.thebeardstruggle.com CNAME .
 dorli.thehealthclique.co CNAME .
 dpcsc.happyhairbrush.co.nz CNAME .
+dpprm.braincare-usa.com CNAME .
+dpvom.bbselfcare.co CNAME .
 dqecz.titan.fitness CNAME .
 dqrmj.italic.com CNAME .
 dqzks.georgiemane.com CNAME .
@@ -355,6 +360,7 @@ ebzel.fashionnova.com CNAME .
 eckje.furking.com.au CNAME .
 ecrzm.cusocuts.com CNAME .
 eczip.bee-enriched.eu CNAME .
+edjnr.sokolovelaw.com CNAME .
 edmcq.naturalmedicine.blog CNAME .
 eeloj.yotamafia.com CNAME .
 efbec.tailorvintage.com CNAME .
@@ -379,6 +385,7 @@ eisif.greenleafblends.se CNAME .
 eiuce.magie-schmuck.de CNAME .
 eizda.nelsondigital.io CNAME .
 ejark.bagups.com CNAME .
+ejogf.rowaviron.com CNAME .
 ekggc.detectorwarehouse.com CNAME .
 ekoui.coppedau.com.au CNAME .
 ekuhv.wearpepper.com CNAME .
@@ -393,6 +400,7 @@ emsfn.clutchcharger.com CNAME .
 enflv.sokolovelaw.com CNAME .
 ensco.beautyforreal.com CNAME .
 enssd.silverpawdog.com CNAME .
+eofgo.tix-mix.co.uk CNAME .
 eokib.jona.health CNAME .
 eoreu.stellacarakasi.com CNAME .
 epaej.cortazu.com CNAME .
@@ -407,12 +415,14 @@ ernga.alexnalexrealty.com CNAME .
 erozp.mateina.ca CNAME .
 ertko.annieandoak.com CNAME .
 erurl.barkpotty.com CNAME .
+erush.raresultimate.com CNAME .
 esekq.kondorblue.com CNAME .
 esesl.mandujour.com CNAME .
 eshsm.amazethreads.com CNAME .
 esogk.frannegolde.com CNAME .
 estcp.vibekayaks.ca CNAME .
 eszlp.facia.ai CNAME .
+etbnn.smallenginewarehouse.com CNAME .
 etote.italic.com CNAME .
 etrgc.wincrestorthodontics.com CNAME .
 etsfq.perfect-hair.com.au CNAME .
@@ -425,6 +435,7 @@ eutme.livewellandfully.com CNAME .
 euvdp.maxbp.com CNAME .
 evael.dreamkloset.com CNAME .
 evdni.littlesleepies.com CNAME .
+evmua.getlumineye.com CNAME .
 evthz.maisonmiru.com CNAME .
 ezffj.fromrebel.com CNAME .
 ezofv.gesundheit-der-frau.com CNAME .
@@ -498,6 +509,7 @@ fsnfo.mymedic.com CNAME .
 fsqmu.jackerwin.com CNAME .
 ftcih.trytroop.com CNAME .
 ftmou.xvilatorre.com CNAME .
+ftmzi.peaklabpeptides.com CNAME .
 ftqmv.midtownumbrellas.com CNAME .
 fuhhg.tanaorjewelry.com CNAME .
 fuhtb.puckaclub.com CNAME .
@@ -571,6 +583,7 @@ gozdf.doctordutch.co CNAME .
 gpcjz.kotomi.com.au CNAME .
 gpfol.rootsbyga.com CNAME .
 gptsb.thrivecausemetics.com CNAME .
+gpveq.meuollie.com.br CNAME .
 gqbuc.plantaform.ca CNAME .
 gqbzm.southernbakedpie.com CNAME .
 gqccz.thealexjonesstore.com CNAME .
@@ -588,6 +601,7 @@ gshdu.sokolovelaw.com CNAME .
 gtekk.billallenlaw.com CNAME .
 gteut.bareperformancenutrition.com CNAME .
 gtkdp.phyto-c.com CNAME .
+gtklh.playoffproof.com CNAME .
 gtqup.casparasports.com CNAME .
 gudme.lokai.com CNAME .
 guilp.worthygiftsco.com CNAME .
@@ -608,6 +622,7 @@ gzjqb.warmies.com CNAME .
 gzlsz.simmonsfirm.com CNAME .
 gzvgk.the-guided-path.com CNAME .
 haakz.shopaspengreen.com CNAME .
+haqbh.puravidabracelets.com CNAME .
 hasqg.swarm.com CNAME .
 hbhdi.wiser-reviews.com CNAME .
 hblcr.plug.tech CNAME .
@@ -653,6 +668,7 @@ hobvd.candlini.com CNAME .
 hohkr.groundstory.com CNAME .
 hoqje.repipe.com CNAME .
 hprbm.thermoflask.com CNAME .
+hqtul.trimbodymd.com CNAME .
 hrdrn.sunnywithin.com CNAME .
 hredr.explainify.com CNAME .
 hrphl.amymyersmd.com CNAME .
@@ -660,6 +676,7 @@ hshsl.ralphchristian.com CNAME .
 hsjmr.sillysanta.fi CNAME .
 hsjqs.zenwise.com CNAME .
 hskjv.garnuu.com CNAME .
+htciq.theweeklyedition.com CNAME .
 htjmn.amicis.ae CNAME .
 htkqj.rainbowshops.com CNAME .
 htrog.threewarriors.com.au CNAME .
@@ -859,6 +876,7 @@ kiteo.grindbasketball.com CNAME .
 kiuua.cycologygear.com CNAME .
 kjcdk.kikidm.com CNAME .
 kjhkt.parikart.com CNAME .
+kjibn.warpedsense.com CNAME .
 kjqas.getbrewsy.com CNAME .
 kketr.ilovehue.store CNAME .
 kkmjv.certapet.com CNAME .
@@ -893,12 +911,14 @@ kpjeq.tupelogoods.com CNAME .
 kpjpm.powerssportsmemorabilia.com CNAME .
 kpmka.highereducationshopping.com CNAME .
 kptmv.madcha.com CNAME .
+kpzaq.nayutah.com CNAME .
 kqgsg.katoura.com CNAME .
 krmts.zero28customs.com CNAME .
 krorq.heckinunicorn.com CNAME .
 kskai.visionveda.in CNAME .
 kskml.mkmachining.com CNAME .
 kslii.skylar.com CNAME .
+ksmfk.catandogs.shop CNAME .
 ktalq.oseamalibu.com CNAME .
 ktgth.sokolovelaw.com CNAME .
 ktibk.gymreapers.com CNAME .
@@ -1002,7 +1022,6 @@ ltqvk.joydraveckyjewelry.com CNAME .
 ltsmt.italic.com CNAME .
 ludhs.walkerandhunt.com CNAME .
 ludoq.petdogcentral.com CNAME .
-luhvz.alchemistand.co CNAME .
 luopf.squatwolf.com CNAME .
 luttc.erogenos.com CNAME .
 luuib.sillysanta.se CNAME .
@@ -1059,6 +1078,7 @@ mlvcb.oasismhcenters.com CNAME .
 mmfrn.stellarsleep.com CNAME .
 mmqkf.theplantguy.com CNAME .
 mmrhm.amalavita.nl CNAME .
+mnazz.naturaveda-shop.com CNAME .
 mnbqg.vitamed.at CNAME .
 mnefl.viasox.com CNAME .
 mnfoi.accuair.com CNAME .
@@ -1120,6 +1140,7 @@ ndvqr.drinkcirkul.com CNAME .
 ndzhm.fromrebel.ca CNAME .
 ndztl.iotabody.com CNAME .
 nehcj.tryprodenta.com CNAME .
+neogu.wornandhaggard.com CNAME .
 neolf.theadventurechallenge.com CNAME .
 nerkj.mrantenna.com.au CNAME .
 neuhv.bingoloco.com CNAME .
@@ -1135,6 +1156,7 @@ njbhp.promixnutrition.com CNAME .
 njhzd.fromourplace.com CNAME .
 nkmaf.omnicreatine.com CNAME .
 nkono.myvocalmist.com CNAME .
+nkrep.duvindesign.com CNAME .
 nkrtq.drmtlgy.com CNAME .
 nktbo.pillowcube.com CNAME .
 nktgs.drlivingood.com CNAME .
@@ -1195,6 +1217,7 @@ oddsq.sokolovelaw.com CNAME .
 odigq.thehempcollect.com CNAME .
 odlfj.infiniteage.com CNAME .
 odqhk.adelanteshoes.com CNAME .
+ofahg.smartchoicereviews.org CNAME .
 ofpeg.trywellbe.de CNAME .
 ogdez.beauty-heroes.com CNAME .
 oggqq.deposhotlawsuit.com CNAME .
@@ -1207,14 +1230,17 @@ ohzvu.uhp.com CNAME .
 oilsg.bestcolostrumpowder.com CNAME .
 oispo.poshpeanut.com CNAME .
 oitgf.motelmargarita.com CNAME .
+oitph.seldym.com CNAME .
 ojgot.solawave.co CNAME .
 ojnpn.dorasti.com CNAME .
 ojqfn.apricoat.com CNAME .
 ojvcn.poseidonbike.com CNAME .
 okafo.scentit.se CNAME .
 okioz.livingooddaily.com CNAME .
+olalt.consequential.io CNAME .
 oleqk.owlcrate.com CNAME .
 ombet.condition1.com CNAME .
+onclj.miraboards.com CNAME .
 onsgp.tryrecoverx.com CNAME .
 oobja.madrinascoffee.com CNAME .
 ooslg.veryspecialgames.com CNAME .
@@ -1352,7 +1378,7 @@ qdvmb.polosplus.com CNAME .
 qeecl.bewegungsmeister.de CNAME .
 qelln.tyentusa.com CNAME .
 qfcpi.functionalpatterns.com CNAME .
-qfkpz.xdrama.com CNAME .
+qfrci.mesotheliomaclaimsguide.com CNAME .
 qgdgj.bugmd.com CNAME .
 qggie.inovaairpurifiers.com.au CNAME .
 qgzfu.tumblerware.com CNAME .
@@ -1456,7 +1482,6 @@ rmkll.bbwellness.co CNAME .
 rmlil.ghurka.com CNAME .
 rmonl.lignosusofficial.com CNAME .
 rmspa.designcomfort.co CNAME .
-rncuv.venusetfleur.com CNAME .
 rndgc.takemeche.com CNAME .
 rnlvv.oolala.com CNAME .
 rnmbl.helloskincare.com CNAME .
@@ -1505,6 +1530,7 @@ sadqa.innerbloomca.com CNAME .
 saihq.sokolovelaw.com CNAME .
 sajeb.ownabode.com CNAME .
 sapot.1000bulbs.com CNAME .
+saqrm.livinghabits.org CNAME .
 sarac.phlur.com CNAME .
 sazps.startverge.com CNAME .
 sbarh.pondlehocky.com CNAME .
@@ -1517,6 +1543,7 @@ scsej.beboe.com CNAME .
 sdacg.paulevansny.com CNAME .
 sdsfe.holisticdepot.co CNAME .
 senut.illesteva.com CNAME .
+sesmc.1800calljim.com CNAME .
 setck.aroma360.fr CNAME .
 sfcbl.mejuri.com CNAME .
 sftqh.ascentixil.com CNAME .
@@ -1652,6 +1679,7 @@ tshts.xaliorganics.com CNAME .
 tsmet.kendallscollection.com CNAME .
 tsnqc.mykosherfish.com CNAME .
 tstmh.eatmezcla.com CNAME .
+tszjq.xdrama.com CNAME .
 ttgrs.manumatters.com CNAME .
 ttnrc.lovisajewellery.co.za CNAME .
 tvanl.lawfirm.com CNAME .
@@ -1714,15 +1742,19 @@ umvhu.mycalmi.com CNAME .
 umztv.wellious.co CNAME .
 unlbi.boredwalk.com CNAME .
 unlpa.meetrosy.com CNAME .
+unqiv.theprocesspeptides.com CNAME .
 unudk.protecttheplant.com CNAME .
+uoeir.indacloud-promo.com CNAME .
 uoior.lumeraa.net CNAME .
 uoqkl.moanabikini.com CNAME .
 uoqmt.bamboounderwear.com CNAME .
 upcgu.untamedego.com CNAME .
 updej.absorbmore.com CNAME .
+uprdd.afffclaimcenter.com CNAME .
 uqadr.fpro.com CNAME .
 uqchg.tend.global CNAME .
 uqczr.smoothly.com CNAME .
+uqdbg.sokolovelaw.com CNAME .
 uqmir.fuller.com CNAME .
 uqpvd.nakie.co CNAME .
 uqzns.lovisa.com CNAME .
@@ -1747,6 +1779,7 @@ vbere.deasy.co.il CNAME .
 vbrvt.sokolovelaw.com CNAME .
 vcgaj.poseidn.com CNAME .
 vchhr.hiyahealth.com CNAME .
+vchhv.shopoliviaj.com CNAME .
 vckav.merakimedicinal.com CNAME .
 vcrvd.hollywoodmirrors.co.uk CNAME .
 vcvnl.fashionnova.com CNAME .
@@ -1761,6 +1794,7 @@ vgcgz.decoratorswarehouse.com CNAME .
 vgjlo.xalibeauty.com CNAME .
 vgkmi.sokolovelaw.com CNAME .
 vglar.casino.si CNAME .
+vgnbe.gograam.com CNAME .
 vgqhv.killcliff.com CNAME .
 vhfim.nuorganic.com CNAME .
 vhfkq.ecowaterspa.com CNAME .
@@ -1781,6 +1815,7 @@ vjkzs.feralfungi.com CNAME .
 vjnai.collarsandco.com CNAME .
 vjqji.eberjey.com CNAME .
 vklke.fatfender.com CNAME .
+vksev.buyaspengreen.com CNAME .
 vljfo.lanimal.co CNAME .
 vlrst.rhinousainc.com CNAME .
 vmlvk.elevete.com.my CNAME .
@@ -1800,6 +1835,7 @@ vqbod.modgents.com CNAME .
 vqndh.frankincensemyrrh.com CNAME .
 vqqca.veracityhealth.co CNAME .
 vqqem.myovry.ca CNAME .
+vqqia.sokolovelaw.com CNAME .
 vqqio.theory11.com CNAME .
 vqrei.originalgrain.com CNAME .
 vquuq.theardant.com CNAME .
@@ -1892,6 +1928,7 @@ zltda.veracityselfcare.com CNAME .
 zmidg.sokolovelaw.com CNAME .
 zmvhh.arcticcool.com CNAME .
 zmvvg.tunedintokyo.com CNAME .
+zneij.yourglp1.com CNAME .
 znnkd.rembeauty.com CNAME .
 znodu.dinnerserviceny.com CNAME .
 znomn.ehplabs.com.au CNAME .
@@ -1938,6 +1975,7 @@ aadgc.greybandit.com CNAME .
 aafdk.weliveconscious.com CNAME .
 aakhn.openfarmpet.ca CNAME .
 abcde.ltliang.com CNAME .
+abcde.surfersidetag.com CNAME .
 abgku.onewillow.com CNAME .
 abrds.oneoff.world CNAME .
 abufc.moroccanoil.com CNAME .
@@ -2167,6 +2205,7 @@ cjbsn.agapediamonds.com CNAME .
 cjhhy.jmclaughlin.com CNAME .
 cjiqz.byalona.com CNAME .
 cjujz.aosom.com CNAME .
+ckdfz.artah.co CNAME .
 ckhfv.bangnbody.com CNAME .
 ckkts.indochino.com CNAME .
 cklld.pacersteamstore.com CNAME .
@@ -2225,6 +2264,7 @@ cvloi.threebirdnest.com CNAME .
 cvnze.thelovery.com CNAME .
 cwqxp.sinnersattire.com CNAME .
 cxfcp.weatherman.com CNAME .
+cxlwl.simmi.com CNAME .
 cxrjl.jeffreycampbellshoes.com CNAME .
 cxzdw.phase-eight.com CNAME .
 cygqc.farmgirlflowers.com CNAME .
@@ -2290,6 +2330,7 @@ dldah.mountainmikespizza.com CNAME .
 dlvrg.myrocky.ca CNAME .
 dmcrg.tartecosmetics.com CNAME .
 dmdtb.georgiaboot.com CNAME .
+dmfbt.clubllondon.us CNAME .
 dmlnv.drinkjetty.com CNAME .
 dmztm.varley.com CNAME .
 dnivu.omadays.com CNAME .
@@ -2452,6 +2493,7 @@ flhvv.theproteinworks.com CNAME .
 flhzn.tahoejoes.com CNAME .
 flnjn.coachoutlet.com CNAME .
 flspf.mysupplementstore.com CNAME .
+flvbj.peachay.com CNAME .
 flwgx.gethommey.com.au CNAME .
 fmhzi.ergopouch.com.au CNAME .
 fmnsc.shopandi.com CNAME .
@@ -2494,6 +2536,7 @@ fudrf.titan.fitness CNAME .
 fupbi.gopurebeauty.com CNAME .
 furvt.finishline.com CNAME .
 futfp.nanamacs.com CNAME .
+fvczk.the-gentlemens-club.com CNAME .
 fvmpm.fromrebel.com CNAME .
 fvtck.yepoda.de CNAME .
 fvzva.frankandeileen.com CNAME .
@@ -2508,6 +2551,7 @@ fztwv.casabey.com CNAME .
 gahkj.zomasleep.com CNAME .
 gandb.emma.fr CNAME .
 gbdrn.mr-fothergills.com CNAME .
+gbfty.gopoly.com CNAME .
 gbgvq.stitchery.com CNAME .
 gcbnb.pourri.com CNAME .
 gceat.theproteinworks.com CNAME .
@@ -2594,6 +2638,7 @@ gswxb.31philliplim.com CNAME .
 gszau.thefryecompany.com CNAME .
 gtbpy.jennikayne.com CNAME .
 gtfcy.oddmuse.co.uk CNAME .
+gtmhr.australianpeptideclinic.com CNAME .
 gtrib.kitandkaboodal.com CNAME .
 gucir.bakerssquare.com CNAME .
 gusve.candleberry.com CNAME .
@@ -2741,6 +2786,7 @@ idsod.catholic.com CNAME .
 ieaga.globalrose.com CNAME .
 iebld.volcom.com CNAME .
 iegvm.threadwallets.com CNAME .
+iehim.earthbreeze.com CNAME .
 iemtz.admsport.com CNAME .
 ieugf.northstyle.com CNAME .
 ifcgh.lifestride.com CNAME .
@@ -3069,6 +3115,7 @@ lnkqc.ellos.us CNAME .
 lodjo.electrifyexpo.com CNAME .
 lohhp.champion.com CNAME .
 lpnmb.evolutionofsmooth.com CNAME .
+lpnsv.lafayette148ny.com CNAME .
 lptcc.ottawavalleymeats.com CNAME .
 lqabu.olproshop.com CNAME .
 lqvdz.torani.com CNAME .
@@ -3114,6 +3161,7 @@ mctas.starsandstrikes.com CNAME .
 mctwq.cheapcaribbean.com CNAME .
 mdrpy.citychic.co.nz CNAME .
 mdxtz.lorex.com CNAME .
+mdzcc.flydancefitness.com CNAME .
 mebjj.jaxxon.com CNAME .
 mehqj.spartan.com CNAME .
 mehqo.philosophy.com CNAME .
@@ -3171,6 +3219,7 @@ mqdfc.dolfinswimwear.com CNAME .
 mqhng.wyldnotes.com CNAME .
 mqlpz.fresh.com CNAME .
 mqmja.jdsports.com CNAME .
+mqnvl.ollois.com CNAME .
 mqqtf.healthyplanetcanada.com CNAME .
 mrdgz.sndysthelabel.com CNAME .
 mrdxf.bombas.com CNAME .
@@ -3321,6 +3370,7 @@ nybrz.loonmtn.com CNAME .
 nydfz.gog.com CNAME .
 nyfpt.cuddleandkind.com CNAME .
 nygnf.mysaintmyhero.com CNAME .
+nykhf.moen.com CNAME .
 nymjb.chicme.com CNAME .
 nympl.cwspirits.com CNAME .
 nynpz.silviofiorello.com CNAME .
@@ -3519,6 +3569,7 @@ qbfve.beau-coup.com CNAME .
 qbjit.circalasvegas.com CNAME .
 qbpnx.ironmongerydirect.co.uk CNAME .
 qbrth.ezcontacts.com CNAME .
+qbvyg.cliphairtrade.com CNAME .
 qcalq.whirleypopshop.com CNAME .
 qchoh.lg.com CNAME .
 qcmkz.smartliner-usa.com CNAME .
@@ -3614,6 +3665,7 @@ rbvud.eatgarbanzo.com CNAME .
 rbwhz.bareperformancenutrition.com CNAME .
 rclmo.dia.com CNAME .
 rcodc.drdennisgross.com CNAME .
+rcxht.alicehollywood.com CNAME .
 rdbvq.healf.com CNAME .
 rdchv.ca.coach.com CNAME .
 rdcuk.euforia.com CNAME .
@@ -3792,6 +3844,7 @@ srlrl.outerknown.com CNAME .
 srmqt.sunice.com CNAME .
 srtpg.montelleintimates.com CNAME .
 ssdjq.bedinabox.com CNAME .
+ssdva.holeymoley.com CNAME .
 ssiop.bearmattress.com CNAME .
 ssmbl.fruttabowls.com CNAME .
 ssmjs.rimowa.com CNAME .
@@ -3892,6 +3945,7 @@ tqtje.statelinetack.com CNAME .
 tqysh.fitracking.com CNAME .
 trgeb.lovecrafts.com CNAME .
 trlcn.lindywell.com CNAME .
+tsbdn.shoesensation.com CNAME .
 tsdjz.clarins.co.uk CNAME .
 tsgcb.freepeople.com CNAME .
 tsgys.arcteryx.com.au CNAME .
@@ -4049,7 +4103,6 @@ vjvlq.silverjeans.com CNAME .
 vkicr.snagtights.com.au CNAME .
 vkrbl.faithgateway.com CNAME .
 vkthd.splashblanket.co.uk CNAME .
-vlcjp.expresstrainers.com CNAME .
 vlcpo.reebok.com CNAME .
 vlgaj.ogee.com CNAME .
 vlplp.michaelstars.com CNAME .
@@ -4081,10 +4134,13 @@ vrdgm.theproteinworks.com CNAME .
 vrfqp.hawesandcurtis.co.uk CNAME .
 vrhzg.rvca.com CNAME .
 vrimh.wearfigs.com CNAME .
+vrrly.drmartypets.com CNAME .
 vrruj.francosarto.com CNAME .
 vrsri.widefitshoes.co.uk CNAME .
 vsjvq.headstrongltd.com CNAME .
 vslbm.berries.com CNAME .
+vslxc.directcosmetics.com CNAME .
+vsnfb.orlijewellery.com CNAME .
 vsqce.converse.com CNAME .
 vtern.catherines.com CNAME .
 vthsl.samedelman.com CNAME .
@@ -4137,6 +4193,7 @@ wmvtg.reasonclothing.com CNAME .
 wmvvz.mishimoto.eu CNAME .
 wnbpr.perfectlens.ca CNAME .
 wnkmk.lovehoney.co.uk CNAME .
+wnxrl.whiteoakpastures.com CNAME .
 wpjzg.boynemountain.com CNAME .
 wprhk.fosteredcollection.com CNAME .
 wrllp.rockymountainoils.com CNAME .
@@ -4147,6 +4204,7 @@ wtyhd.watikiwaterpark.com CNAME .
 wvdfr.trespass.com CNAME .
 wvkgl.pcscoins.com CNAME .
 wwnqz.zotosprofessional.com CNAME .
+www.trailberg.com CNAME .
 wydll.houseofindya.com CNAME .
 wyfbm.cos.com CNAME .
 wypxt.vitamintree.ca CNAME .
@@ -4165,6 +4223,7 @@ xhdzr.nutrafol.com CNAME .
 xhnln.radandhappy.com CNAME .
 xhsnq.tattilashes.com CNAME .
 xhvdk.luckyrx.com CNAME .
+xjbvv.easypanels.co.uk CNAME .
 xjnbh.visitsparksocial.com CNAME .
 xjysy.diamondsfactory.co.uk CNAME .
 xlbss.babymori.com CNAME .
@@ -4306,6 +4365,7 @@ zmnjl.rosary.com CNAME .
 zmrdf.airdoctorpro.com CNAME .
 zmsfz.superduperburgers.com CNAME .
 zmxqp.drmartens.com CNAME .
+zmzgz.solplace.com CNAME .
 znqfh.fruitbouquets.com CNAME .
 znqpe.honest.com CNAME .
 znsvg.keepyourcadence.com CNAME .
@@ -4528,6 +4588,7 @@ endgl.cgenetool.com CNAME .
 enodm.distex.co.uk CNAME .
 eojhs.llmedico.com CNAME .
 epudo.hhctx.co CNAME .
+eqcql.patientjourneys.org CNAME .
 eshur.pranapets.com CNAME .
 etlcj.sempersolaris.com CNAME .
 eufjn.carrysquad.com CNAME .
@@ -4546,6 +4607,7 @@ fgujp.whataroom.com CNAME .
 fidri.hireagogetter.com CNAME .
 fimil.meatnbone.com CNAME .
 fiqns.mfimedical.com CNAME .
+fivlr.goodsolutions.tech CNAME .
 fjfpl.echosales.ca CNAME .
 fjqtg.resthavenokc.com CNAME .
 fkgmi.respshop.com CNAME .
@@ -4654,6 +4716,7 @@ kzvfc.mylilteddy.com CNAME .
 lbbpl.cartolinanantucket.com CNAME .
 lcpmd.phoenixphaseconverters.com CNAME .
 lcrft.comercialdelsol.com.do CNAME .
+lebfa.b5marketing.com CNAME .
 leppq.northbrevardfuneralhome.com CNAME .
 leqrh.codispoti-law.com CNAME .
 leztr.giantpartners.com CNAME .
@@ -4812,6 +4875,7 @@ tipuh.themillionroses.com CNAME .
 tjbhj.rosewoman.com CNAME .
 tjemb.southlandorganics.com CNAME .
 tkkjh.thewanderclub.com CNAME .
+tmfam.lawtonprinting.com CNAME .
 tpufe.centuryhomesamerica.com CNAME .
 tqgav.frugalcabinetsonline.com CNAME .
 tseja.mv.health CNAME .

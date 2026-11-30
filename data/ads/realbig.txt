@@ -4,7 +4,6 @@
 ||ad.choicy.org^
 ||any.realbig.media^
 ||elpushnot.com^
-||fft.delovoemesto.ru^
 ||m3.repka.online^
 ||media.olmiweb.com^
 ||media.rabbit.click^
@@ -23,12 +22,14 @@
 ||rbm.tbmods.ru^
 ||rbthre.work^
 ||rdv.naruto-base.tv^
+||rott.mazlspqnn.ru^
 ||servw.bid^
 ||spush.olmiweb.com^
 ||workerhome.click^
 ||www.fasder12.ru^
 ||www.iskustvenny-intellekt.ru^
 ||www.mojwprb.ru^
+||www.prbcdn.ru^
 ||www.rbp-gen1.site^
 ||www.rbp1.ru^
 ||www.rbp2.ru^

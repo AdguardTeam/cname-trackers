@@ -147,6 +147,7 @@
 ||assets.signup.ifxpayments.com^
 ||assets.werally.co^
 ||assets2.ihg.com^
+||ato.hbxgroup.com^
 ||aucrdtfrd.revolut.codes^
 ||aucrdtfrd.revolut.com^
 ||auth.schwabbank.com^
@@ -932,6 +933,7 @@
 ||ofxmryjd.walmart.com^
 ||olacontent.schwab.com^
 ||om.pgw.fcbarcelona.com^
+||onboarding.convergeoperations.com^
 ||online-metrix.imars.cloud^
 ||online-security.unionbankph.com^
 ||online.nbc.ca^
@@ -1140,6 +1142,7 @@
 ||sc.liveme.com^
 ||scdn.missionlane.com^
 ||scontent.aquacard.co.uk^
+||scontent.aqualoans.co.uk^
 ||scontent.bip.credit^
 ||scontent.blackhorseflexpay.co.uk^
 ||scontent.fluid.co.uk^
@@ -1147,6 +1150,7 @@
 ||scontent.marblesloans.co.uk^
 ||scontent.newdaycards.com^
 ||scontent.opuscard.co.uk^
+||scontent.uat-marbles.com^
 ||scuicss.dew.sc.gov^
 ||sec.hikaritv.net^
 ||sec.lin101.mail.goo.ne.jp^
@@ -1221,6 +1225,7 @@
 ||stats.badoostats.com^
 ||stats.dell.com^
 ||subcontent.galeria.de^
+||subscriptions-qa1.dp.mynylottery.org^
 ||sunshine.lillypulitzer.com^
 ||svc.bangkokbank.com^
 ||svc.ondeck.com.au^
@@ -1295,6 +1300,7 @@
 ||telem.astro.space^
 ||telempdf.vepormas.com^
 ||test-cl-tmx.cofidis.hu^
+||test-tmx.cofidis.hu^
 ||tfet.claimyourcashfl.gov^
 ||tfet.fltreasurehunt.gov^
 ||tfp.intuit.com^
@@ -1376,6 +1382,7 @@
 ||tm4.debsdemo.com^
 ||tmboi.365online.com^
 ||tmboi.bol-na.bankofirelanddigital.com^
+||tmboi.sepa-commercial.boigroup.net^
 ||tmcdn.7sultanscasino.com^
 ||tmcdn.alljackpotscasino.com^
 ||tmcdn.allslotscasino.com^
@@ -1469,6 +1476,7 @@
 ||tst-cdna.ecommerce.cofidis.it^
 ||tst-cdna.paymentncb.cofidis.fr^
 ||tstep.iti4dmv.dev^
+||tstep.iti4dmv.services^
 ||tulips.metrobankonline.co.uk^
 ||tx.n11.com^
 ||tx.suncoastcreditunion.com^

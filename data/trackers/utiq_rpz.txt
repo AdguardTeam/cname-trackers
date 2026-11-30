@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795441370000        ; Serial
+           1796045459380        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -54,6 +54,7 @@ utiq.3djuegosguias.com CNAME .
 utiq.3djuegospc.com CNAME .
 utiq.750g.com CNAME .
 utiq.abc.es CNAME .
+utiq.abendblatt.de CNAME .
 utiq.absolutradio.de CNAME .
 utiq.actu.fr CNAME .
 utiq.actu.net CNAME .
@@ -81,6 +82,7 @@ utiq.bild.de CNAME .
 utiq.bitban.com CNAME .
 utiq.blogthinkbig.com CNAME .
 utiq.brand-demo.com CNAME .
+utiq.braunschweiger-zeitung.de CNAME .
 utiq.brokser-heiratsmarkt.de CNAME .
 utiq.buffed.de CNAME .
 utiq.bunte.de CNAME .
@@ -236,6 +238,7 @@ utiq.hanauer.de CNAME .
 utiq.handelsblatt.com CNAME .
 utiq.harpersbazaar.de CNAME .
 utiq.harpersbazaar.fr CNAME .
+utiq.harzkurier.de CNAME .
 utiq.haz.de CNAME .
 utiq.hbrfrance.fr CNAME .
 utiq.heftig.de CNAME .
@@ -254,6 +257,7 @@ utiq.holidaycheck.de CNAME .
 utiq.hoy.es CNAME .
 utiq.huelva24.com CNAME .
 utiq.ideal.es CNAME .
+utiq.ikz-online.de CNAME .
 utiq.informacion.es CNAME .
 utiq.infosalus.com CNAME .
 utiq.ingame.de CNAME .
@@ -379,6 +383,7 @@ utiq.modesettravaux.fr CNAME .
 utiq.moin.de CNAME .
 utiq.monacomatin.mc CNAME .
 utiq.mopo.de CNAME .
+utiq.morgenpost.de CNAME .
 utiq.moto.it CNAME .
 utiq.motor-talk.de CNAME .
 utiq.motor1.com CNAME .
@@ -403,6 +408,7 @@ utiq.newz.com CNAME .
 utiq.nextplz.fr CNAME .
 utiq.nicematin.com CNAME .
 utiq.nicematin.net CNAME .
+utiq.nicotua.de CNAME .
 utiq.noovomoi.ca CNAME .
 utiq.nordlittoral.fr CNAME .
 utiq.nostalgie.fr CNAME .
@@ -413,6 +419,7 @@ utiq.notizie.it CNAME .
 utiq.nrj-play.fr CNAME .
 utiq.nrj.fr CNAME .
 utiq.nrpyrenees.fr CNAME .
+utiq.nrz.de CNAME .
 utiq.numerama.com CNAME .
 utiq.nwzonline.de CNAME .
 utiq.oberhessische-zeitung.de CNAME .
@@ -424,6 +431,7 @@ utiq.op-marburg.de CNAME .
 utiq.op-online.de CNAME .
 utiq.orange.es CNAME .
 utiq.ostsee-zeitung.de CNAME .
+utiq.otz.de CNAME .
 utiq.ouest-france.fr CNAME .
 utiq.ozap.com CNAME .
 utiq.palladiumhotelgroup.com CNAME .
@@ -530,8 +538,10 @@ utiq.thescottishsun.co.uk CNAME .
 utiq.thestar.com CNAME .
 utiq.thewatmag.com CNAME .
 utiq.thueringen24.de CNAME .
+utiq.thueringer-allgemeine.de CNAME .
 utiq.tierfans.net CNAME .
 utiq.tim.it CNAME .
+utiq.tlz.de CNAME .
 utiq.tnrnews.es CNAME .
 utiq.todoalicante.es CNAME .
 utiq.topsante.com CNAME .
@@ -562,6 +572,7 @@ utiq.volksfest-freising.de CNAME .
 utiq.wa.de CNAME .
 utiq.watson.de CNAME .
 utiq.waz-online.de CNAME .
+utiq.waz.de CNAME .
 utiq.webedia.io CNAME .
 utiq.webnachrichten.de CNAME .
 utiq.welt-ctv.com CNAME .
@@ -574,6 +585,8 @@ utiq.wiwo.de CNAME .
 utiq.wlz-online.de CNAME .
 utiq.wmn.de CNAME .
 utiq.wochenblatt.de CNAME .
+utiq.wp.de CNAME .
+utiq.wr.de CNAME .
 utiq.xataka.com CNAME .
 utiq.xatakaciencia.com CNAME .
 utiq.xatakafoto.com CNAME .

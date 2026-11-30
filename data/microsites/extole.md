@@ -64,6 +64,7 @@
     * offset.extole.com
     * ooma-ssl.extole.com
     * ozforex-au.extole.com
+    * ozforex-ca.extole.com
     * ozforex-nz.extole.com
     * ozforex-uk.extole.com
     * ozforex-us.extole.com
@@ -193,6 +194,7 @@
     * cellcom.extole.io
     * centier.extole.io
     * chance-davis-test.extole.io
+    * chani.extole.io
     * cheaper-than-dirt.extole.io
     * cheaptickets.extole.io
     * chewsidental.extole.io
@@ -274,7 +276,6 @@
     * firstleaf.extole.io
     * forddrive-sandbox.extole.io
     * forddrive.extole.io
-    * forgetrust.em.extole.io
     * freshworks.extole.io
     * frontgate.extole.io
     * gainbridge.extole.io
@@ -407,7 +408,6 @@
     * nextlinkinternet.extole.io
     * nfhs-network.extole.io
     * ngfcu.extole.io
-    * notifications.acorns.em.extole.io
     * nutribullet.extole.io
     * nuts.extole.io
     * nymcu.extole.io
@@ -514,13 +514,11 @@
     * smashbox.extole.io
     * snap-finance.extole.io
     * soma.extole.io
-    * soundcloud.em.extole.io
     * soundcloud.extole.io
     * spectrum.extole.io
     * spothero.extole.io
     * spspoolcare.extole.io
     * sstack.extole.io
-    * starbucks.em.extole.io
     * starbucks.extole.io
     * starfurniture.extole.io
     * starone.extole.io
@@ -533,6 +531,7 @@
     * studiosashiko.extole.io
     * suffolkcu.extole.io
     * summitcreditunion.extole.io
+    * suncoastcreditunion.xtl.extole.io
     * sundancevacations.extole.io
     * sundaysfordogs.extole.io
     * suneast.extole.io
@@ -617,6 +616,7 @@
     * wombat.extole.io
     * wrangler.extole.io
     * wsecu.extole.io
+    * xfinity.em.extole.io
     * xfinity.extole.io
     * yotoplay.extole.io
     * zenbusiness.extole.io
@@ -760,6 +760,7 @@
 | www.refercentier.com | centier.extole.com |
 | refer.centier.com | centier.extole.io |
 | refer.chancedavis.net | chance-davis-test.extole.io |
+| affiliates.chani.com | chani.extole.io |
 | share.cheaperthandirt.net | cheaper-than-dirt.extole.io |
 | refer.cheaptickets.com | cheaptickets.extole.io |
 | share.chewsidental.com | chewsidental.extole.io |
@@ -887,7 +888,6 @@
 | share.firstleaf.com | firstleaf.extole.io |
 | dev.refer.forddrive.com | forddrive-sandbox.extole.io |
 | refer.forddrive.com | forddrive.extole.io |
-| em767.forgetrust.com | forgetrust.em.extole.io |
 | refer.foodkick.com | freshdirect.extole.com |
 | refer.freshly.com | freshly.extole.com |
 | externalreferral.freshworks.com | freshworks.extole.io |
@@ -1166,7 +1166,6 @@
 | refer.nextlinkinternet.com | nextlinkinternet.extole.io |
 | refer.nfhsnetwork.com | nfhs-network.extole.io |
 | share.ngfcu.us | ngfcu.extole.io |
-| em8642.notifications.acorns.com | notifications.acorns.em.extole.io |
 | share.nutribullet.com | nutribullet.extole.io |
 | share.nuts.com | nuts.extole.io |
 | refer.nvidia.com | nvidia-ssl.extole.com |
@@ -1193,6 +1192,7 @@
 | share.macsales.com | owc.extole.io |
 | refer.ofx.com | ozforex-au.extole.com |
 | refer.ozforex.com.au | ozforex-au.extole.com |
+| refer.canadianforex.ca | ozforex-ca.extole.com |
 | refer.nzforex.co.nz | ozforex-nz.extole.com |
 | refer.ukforex.co.uk | ozforex-uk.extole.com |
 | refer.usforex.com | ozforex-us.extole.com |
@@ -1317,14 +1317,12 @@
 | share.refer-smashbox.com | smashbox.extole.io |
 | refer.snapfinance.com | snap-finance.extole.io |
 | refer.soma.com | soma.extole.io |
-| em8031.soundcloud.com | soundcloud.em.extole.io |
 | invite.soundcloud.com | soundcloud.extole.io |
 | connectandearn.spectrum.com | spectrum.extole.io |
 | refer.spothero.com | spothero.extole.io |
 | refer.spspoolcare.com | spspoolcare.extole.io |
 | share.sstack.com | sstack.extole.io |
 | refer.staples.com | staples.extole.com |
-| em924.refer.starbucks.com | starbucks.em.extole.io |
 | share.starbucks.com | starbucks.extole.io |
 | refer.starfurniture.com | starfurniture.extole.io |
 | share.starone.org | starone.extole.io |
@@ -1337,6 +1335,7 @@
 | share.studiosashiko.com | studiosashiko.extole.io |
 | share.suffolkcu.org | suffolkcu.extole.io |
 | share.summitcreditunion.com | summitcreditunion.extole.io |
+| xtl._domainkey.love.suncoastcreditunion.com | suncoastcreditunion.xtl.extole.io |
 | refer.sundancevacations.com | sundancevacations.extole.io |
 | share.sundaysfordogs.com | sundaysfordogs.extole.io |
 | share.suneast.org | suneast.extole.io |
@@ -1483,6 +1482,7 @@
 | share.worldmarket.com | worldmarket.extole.com |
 | refer.wrangler.com | wrangler.extole.io |
 | share.wsecu.org | wsecu.extole.io |
+| em4504.mail.raf.xfinity.com | xfinity.em.extole.io |
 | propertyperks.xfinity.com | xfinity.extole.io |
 | refer.xfinity.com | xfinity.extole.io |
 | referafriend.comcast.com | xfinity.extole.io |

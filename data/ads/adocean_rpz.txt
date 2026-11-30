@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795436263631        ; Serial
+           1796036866153        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -22,6 +22,7 @@ e.blitz.bg CNAME .
 ee.sportacentrs.com CNAME .
 icorpado.9am.ro CNAME .
 icorpado.kudika.ro CNAME .
+icorpado.start-up.ro CNAME .
 icorpado.urbo.ro CNAME .
 icorpado.wall-street.ro CNAME .
 ipla.hit.stat24.com CNAME .
@@ -45,6 +46,7 @@ tools.party.pl CNAME .
 tools.polki.pl CNAME .
 tools.pomocedomowe.pl CNAME .
 tools.przyslijprzepis.pl CNAME .
+tools.urodazycia.pl CNAME .
 tools.viva.pl CNAME .
 tools.wizaz.pl CNAME .
 tp.hit.stat24.com CNAME .

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795441370000        ; Serial
+           1796045475179        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -158,6 +158,7 @@ assets.harlandclarke.com CNAME .
 assets.signup.ifxpayments.com CNAME .
 assets.werally.co CNAME .
 assets2.ihg.com CNAME .
+ato.hbxgroup.com CNAME .
 aucrdtfrd.revolut.codes CNAME .
 aucrdtfrd.revolut.com CNAME .
 auth.schwabbank.com CNAME .
@@ -943,6 +944,7 @@ ofxmryjd.seller.walmart.com CNAME .
 ofxmryjd.walmart.com CNAME .
 olacontent.schwab.com CNAME .
 om.pgw.fcbarcelona.com CNAME .
+onboarding.convergeoperations.com CNAME .
 online-metrix.imars.cloud CNAME .
 online-security.unionbankph.com CNAME .
 online.nbc.ca CNAME .
@@ -1151,6 +1153,7 @@ safe.joinmosaic.com CNAME .
 sc.liveme.com CNAME .
 scdn.missionlane.com CNAME .
 scontent.aquacard.co.uk CNAME .
+scontent.aqualoans.co.uk CNAME .
 scontent.bip.credit CNAME .
 scontent.blackhorseflexpay.co.uk CNAME .
 scontent.fluid.co.uk CNAME .
@@ -1158,6 +1161,7 @@ scontent.marbles.com CNAME .
 scontent.marblesloans.co.uk CNAME .
 scontent.newdaycards.com CNAME .
 scontent.opuscard.co.uk CNAME .
+scontent.uat-marbles.com CNAME .
 scuicss.dew.sc.gov CNAME .
 sec.hikaritv.net CNAME .
 sec.lin101.mail.goo.ne.jp CNAME .
@@ -1232,6 +1236,7 @@ static.yg-cdn.io CNAME .
 stats.badoostats.com CNAME .
 stats.dell.com CNAME .
 subcontent.galeria.de CNAME .
+subscriptions-qa1.dp.mynylottery.org CNAME .
 sunshine.lillypulitzer.com CNAME .
 svc.bangkokbank.com CNAME .
 svc.ondeck.com.au CNAME .
@@ -1306,6 +1311,7 @@ tcontent.nrjmobile.fr CNAME .
 telem.astro.space CNAME .
 telempdf.vepormas.com CNAME .
 test-cl-tmx.cofidis.hu CNAME .
+test-tmx.cofidis.hu CNAME .
 tfet.claimyourcashfl.gov CNAME .
 tfet.fltreasurehunt.gov CNAME .
 tfp.intuit.com CNAME .
@@ -1387,6 +1393,7 @@ tm.uship.com CNAME .
 tm4.debsdemo.com CNAME .
 tmboi.365online.com CNAME .
 tmboi.bol-na.bankofirelanddigital.com CNAME .
+tmboi.sepa-commercial.boigroup.net CNAME .
 tmcdn.7sultanscasino.com CNAME .
 tmcdn.alljackpotscasino.com CNAME .
 tmcdn.allslotscasino.com CNAME .
@@ -1480,6 +1487,7 @@ tsaian.verizonwireless.com CNAME .
 tst-cdna.ecommerce.cofidis.it CNAME .
 tst-cdna.paymentncb.cofidis.fr CNAME .
 tstep.iti4dmv.dev CNAME .
+tstep.iti4dmv.services CNAME .
 tulips.metrobankonline.co.uk CNAME .
 tx.n11.com CNAME .
 tx.suncoastcreditunion.com CNAME .

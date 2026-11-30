@@ -611,6 +611,7 @@
 ||emails.tlc.com^
 ||emails.travelchannel.com^
 ||emails.watchown.tv^
+||emailtest1.mnickrogers.com^
 ||emlink.hermo.my^
 ||emm.ca.puma.com^
 ||emm.us.puma.com^
@@ -635,6 +636,7 @@
 ||hpark-brazesp.branch.rocks^
 ||hpark-iterable.branch.rocks^
 ||hpark-marketo.branch.rocks^
+||hparkdev3.branch.rocks^
 ||hparkiterable2.branch.rocks^
 ||hparksendgrid.branch.rocks^
 ||igorsgtest.branch.rocks^
@@ -905,9 +907,11 @@
 ||r.blidz.com^
 ||rajiv.tantawy.app^
 ||read.medium.com^
+||register-st.scrdairy.com^
 ||resetpassword.surepetcare.io^
 ||sendgrid.employeelinkapp.com^
 ||sendgridlinks.mail.neuroflowlive.com^
+||sendgridlinks.mail.qa.neuroflow.io^
 ||sendpulsenewtest.branch.rocks^
 ||sendpulsetest.branch.rocks^
 ||sephora-qa.branch.rocks^
@@ -928,6 +932,7 @@
 ||smbranch.nc.mails.sssports.com^
 ||sms-vbs.branch.rocks^
 ||socialflow.branch.rocks^
+||southwest-airlines-mid-stage47-all-b.adobe-campaign.com^
 ||southwest-airlines-rt-stage50-brt1.adobe-campaign.com^
 ||southwest-airlines-rt-stage51-brt2prod.adobe-campaign.com^
 ||staging.bubbas33.com^
@@ -939,10 +944,12 @@
 ||t.haha.me^
 ||t.icomms.origin.com.au^
 ||t.newsletter.thetimes.co.uk^
+||t.prod1.discover-staging.kayosports.com.au^
 ||t.prod1.discover.binge.com.au^
 ||t.service.thetimes.co.uk^
 ||t.staging-mail.tabcorp.com.au^
 ||t.subs.subway.com^
+||t1.branch.thelott.com^
 ||t1.comms.thetimes.com^
 ||t1.discover.flashnews.com.au^
 ||t1.service.thetimes.com^
@@ -1042,6 +1049,7 @@
 ||url2556.matthewherman.tantawy.app^
 ||url259.artcollection.io^
 ||url2987.affirm.com^
+||url3083.woofapp.se^
 ||url3092.onepay.com^
 ||url3129.smallbatchlearning.com^
 ||url3630.newsletter.experience-muse.com^
@@ -1124,6 +1132,7 @@
 ||addtomy.moviequ.com^
 ||adl.kkguan.com^
 ||adm-bbanywhere.bbanywhere.links.rosieapp.com^
+||admin-links.tecqplatform.net^
 ||administratorbbanywhere.links.rosieapp.com^
 ||administratorlabellamarkets.links.rosieapp.com^
 ||administratorrochesterroadshopnsave.links.rosieapp.com^
@@ -1173,6 +1182,7 @@
 ||alphasoleil.tupimob.com^
 ||altay-io.traveler.today^
 ||amandi.openapp.link^
+||amherstmadison.myre.io^
 ||ami.openapp.link^
 ||amo.myoyster.mx^
 ||amserhub.abphotos.link^
@@ -1208,12 +1218,14 @@
 ||apicostcospain-whitelabel.links.rosieapp.com^
 ||apicovidresh-global.links.rosieapp.com^
 ||apiedwardscashsaver.links.rosieapp.com^
+||apk.ninjax11.com^
 ||aplikacja.tokfm.pl^
 ||app-beta.brandclub.com^
 ||app-branch.yummybazaar-qa.com^
 ||app-dat.kingofthecurve.org^
 ||app-dev.aqua-docs.co.uk^
 ||app-dev.bizzen.com^
+||app-dev.deepid.swiss^
 ||app-dev.fe-ta.com^
 ||app-dev.goodiez.io^
 ||app-dev.hayhayapp.se^
@@ -1244,6 +1256,7 @@
 ||app-qa.mintmobile.com^
 ||app-redirect.wearephlo.com^
 ||app-roccoandroxiebeta.brandclub.com^
+||app-stage.gfood.com.my^
 ||app-stage.mschfsneakers.com^
 ||app-stage.popclub.co^
 ||app-staging.polestar.com^
@@ -1331,7 +1344,6 @@
 ||app.bergenkino.no^
 ||app.bestelflorence.nl^
 ||app.bestelhas.nl^
-||app.bestelviolier.nl^
 ||app.bhhsall.com^
 ||app.bhhsaz.com^
 ||app.bhhscaproperties.com^
@@ -1517,6 +1529,7 @@
 ||app.i2e1.in^
 ||app.iamblackbusiness.com^
 ||app.idexevent.com^
+||app.in-tent.org^
 ||app.insprd.co^
 ||app.instantlocal.com^
 ||app.intermexonline.com^
@@ -1542,7 +1555,6 @@
 ||app.jurishand.com^
 ||app.kakee.sg^
 ||app.kaptain11.com^
-||app.kasi.money^
 ||app.kernwerk.de^
 ||app.kindbase.com^
 ||app.kingofthecurve.org^
@@ -1592,6 +1604,7 @@
 ||app.mafia.ua^
 ||app.maimoney.com^
 ||app.manager.privateaser.com^
+||app.manufacturedhomeloans.com^
 ||app.marigoldhealth.com^
 ||app.marriott.com^
 ||app.mave.ly^
@@ -1623,6 +1636,7 @@
 ||app.movegb.com^
 ||app.mschfsneakers.com^
 ||app.msot.org^
+||app.mukeu.com^
 ||app.mulgyeol.co.kr^
 ||app.munabook.com^
 ||app.musaffa.com^
@@ -1682,6 +1696,7 @@
 ||app.pickwin.net^
 ||app.pickyourtrail.com^
 ||app.piepay.in^
+||app.piiink.org^
 ||app.pixapp.com^
 ||app.pizzaopterschelling.nl^
 ||app.pizzeriaaleandro.nl^
@@ -1703,6 +1718,7 @@
 ||app.primeconcept.co.uk^
 ||app.primexbt.com^
 ||app.pro-vision.com^
+||app.productpeel.com^
 ||app.producttube.com^
 ||app.progressive.com^
 ||app.puma.com^
@@ -1718,6 +1734,7 @@
 ||app.rasen.qa^
 ||app.ratulive.com^
 ||app.raview.com^
+||app.readsparke.com^
 ||app.realbricks.com^
 ||app.realnewsnow.com^
 ||app.realtyonegroup.com^
@@ -1749,6 +1766,7 @@
 ||app.seoultravelpass.com^
 ||app.servotrack.com.au^
 ||app.sharemo.com.my^
+||app.shopcloo.com^
 ||app.shorewest.com^
 ||app.shouta.co^
 ||app.showroomprive.com^
@@ -1820,6 +1838,7 @@
 ||app.trell.co^
 ||app.trulia.com^
 ||app.trutv.com^
+||app.tryletterly.com^
 ||app.tsgo.io^
 ||app.tutorela.com^
 ||app.u.my^
@@ -1983,6 +2002,7 @@
 ||apps.spectrum-member.com^
 ||apps.uquote.io^
 ||apps.weekendgowhere.sg^
+||appsbc.abphotos.link^
 ||appt.blua.au^
 ||apptest.jow.fr^
 ||apptest.sweeps.fyi^
@@ -2011,6 +2031,7 @@
 ||assetsanywhere.links.rosieapp.com^
 ||assistant.dg1.com^
 ||aswbexam.quantresear.ch^
+||asymbo.m-shop.me^
 ||atb.mlb.com^
 ||athlete.uninterrupted.com^
 ||atiteasexam.quantresear.ch^
@@ -2159,6 +2180,7 @@
 ||bbanywhere.links.rosieapp.com^
 ||bbanywhere.pbi-origin.links.rosieapp.com^
 ||bbanywhere.preview.links.rosieapp.com^
+||bbanywhere.s3.links.rosieapp.com^
 ||bbanywhere.sandboxbbanywhereler.links.rosieapp.com^
 ||bbanywhere.signed.links.rosieapp.com^
 ||bbanywhere.testerler.links.rosieapp.com^
@@ -2230,6 +2252,7 @@
 ||beta-link.liilix.com^
 ||beta-link.rmbr.in^
 ||beta-mgs-test2.links.rosieapp.com^
+||beta-view.repro.stream^
 ||beta.view.repro.stream^
 ||bettermedical-app.hotdoc.com.au^
 ||bfg.loanzify.app^
@@ -2257,6 +2280,7 @@
 ||blogralphs.controller.links.rosieapp.com^
 ||bmj.tupimob.com^
 ||bnc.almost-magical.com^
+||bnc.betterplace.tech^
 ||bnc.chewchunks.com^
 ||bnc.cityscope.media^
 ||bnc.equilar.com^
@@ -2294,6 +2318,7 @@
 ||branch-g993dvyzae.salesfloor.net^
 ||branch-io.kubefun.online^
 ||branch-link.getseated.com^
+||branch-links.caveo.ch^
 ||branch-links.squadra.work^
 ||branch-sandbox.thekono.com^
 ||branch-sl-qc.trycircle.com^
@@ -2306,7 +2331,6 @@
 ||branch-titan.rejuvenan.com^
 ||branch-uutisvahti.yle.fi^
 ||branch-ylefi.yle.fi^
-||branch.365soup.bibsolution.net^
 ||branch.agmt.it^
 ||branch.appryse.com^
 ||branch.backbon3.com^
@@ -2365,6 +2389,7 @@
 ||branch.shoprunner.com^
 ||branch.shuruapp.com^
 ||branch.silverbackvip.com^
+||branch.sitch.net^
 ||branch.snehaselect.com^
 ||branch.socar.kr^
 ||branch.spaceback.me^
@@ -2387,7 +2412,6 @@
 ||branch.uma.mobilapp.gmbh^
 ||branch.useflash.app^
 ||branch.vio-app.io^
-||branch.vsco.ninja^
 ||branch.wallet.bitcoin.com^
 ||branch.weebl.co^
 ||branch.weeblme.com^
@@ -2547,6 +2571,7 @@
 ||com-web.links.rosieapp.com^
 ||community.fonerewards.com^
 ||community.keeperz.app^
+||community.ritz-fit.com^
 ||comparefreshoid.links.rosieapp.com^
 ||comptiaexam.quantresear.ch^
 ||congdoanvsip.abphotos.link^
@@ -2558,6 +2583,7 @@
 ||connect.pamo.app^
 ||connect.pixellot.link^
 ||connect.postersz.com^
+||connect.rechat.com^
 ||connect.surflocalx.com^
 ||connectio.kisan.in^
 ||connections.medrodome.com^
@@ -2636,6 +2662,7 @@
 ||cz-rekant.m-shop.me^
 ||cz-sanasport.m-shop.me^
 ||cz-sasoo.m-shop.me^
+||cz-styx.m-shop.me^
 ||cz-tattoomania.m-shop.me^
 ||cz-topalkohol.m-shop.me^
 ||cz-topgal.m-shop.me^
@@ -2768,6 +2795,7 @@
 ||dev.links.cryb.com^
 ||dev.me.thequad.com^
 ||dev.punk.wagr.us^
+||dev.share.frontstage.link^
 ||dev.train.upliftlabs.io^
 ||dev.view.repro.stream^
 ||dev.wawinners.com^
@@ -2776,6 +2804,7 @@
 ||develop.links.rosieapp.com^
 ||development-dash.loanzify.app^
 ||development.me.thequad.com^
+||devgmfiles.freeaxez.com^
 ||devlink.goag.app^
 ||devlink.sprive.com^
 ||devlink.sunlifehealth.pillway.com^
@@ -2805,7 +2834,6 @@
 ||dl-stage.6tst.com^
 ||dl-test.4buy.net^
 ||dl-test.myathath.com^
-||dl-test.popclub.co.in^
 ||dl-test.rivafashion.com^
 ||dl-tnt.monerti.app^
 ||dl.6thstreet.com^
@@ -2815,6 +2843,7 @@
 ||dl.buenro.com^
 ||dl.buildsafe.se^
 ||dl.caavo.com^
+||dl.coffree.club^
 ||dl.dev.buenro.com^
 ||dl.dev.digikisan.in^
 ||dl.digikisan.in^
@@ -2827,6 +2856,7 @@
 ||dl.grip.events^
 ||dl.hadaaya.com^
 ||dl.hype.it^
+||dl.jae.com.br^
 ||dl.klinq.com^
 ||dl.luzsaude.net^
 ||dl.manscore.com^
@@ -2893,6 +2923,7 @@
 ||download.bonnti.com^
 ||download.chillate.app^
 ||download.connectie.com^
+||download.cupio.app^
 ||download.dack.operto.com^
 ||download.dackinc.com^
 ||download.damdoum.app^
@@ -2933,6 +2964,7 @@
 ||driverportal-na-2-links.evconnect.com^
 ||drngoc.abphotos.link^
 ||dropcoffee.openapp.link^
+||dslcharger.tupimob.com^
 ||dsmexam.quantresear.ch^
 ||dv.hyundaicard.com^
 ||dynamic.kayana.co.uk^
@@ -3004,6 +3036,7 @@
 ||euroadm.gruvi.link^
 ||eveletroposto.tupimob.com^
 ||event.ava.me^
+||event.themoonlight.ch^
 ||evvo.tupimob.com^
 ||exitachieve.myre.io^
 ||exp.playz.com^
@@ -3119,6 +3152,7 @@
 ||get-test.switchapp.com^
 ||get.1tap.build^
 ||get.1tap.io^
+||get.1tap.tax^
 ||get.7thhole.com^
 ||get.aeoneshop.com^
 ||get.akim.bo^
@@ -3188,7 +3222,9 @@
 ||get.neuradecode.com^
 ||get.noonlight.com^
 ||get.oneatwork.app^
+||get.onexp.co.uk^
 ||get.onira.me^
+||get.onstagehub.com^
 ||get.paytend.com^
 ||get.peoople.app^
 ||get.peoople.co^
@@ -3219,6 +3255,8 @@
 ||get.stellaenergy.com^
 ||get.string.ai^
 ||get.switchapp.com^
+||get.swobapp.com^
+||get.tacter.app^
 ||get.tellusapp.com^
 ||get.thenoplace.com^
 ||get.thesmartapp.me^
@@ -3233,6 +3271,7 @@
 ||get.wawa.games^
 ||get.weme.sh^
 ||get.wemoms.com^
+||get.worthingtonmortgage.com^
 ||get.wyndy.com^
 ||get.wysa.uk^
 ||get.xstee.com^
@@ -3292,6 +3331,7 @@
 ||go.aussie.mingle.com^
 ||go.aussiesocial.innovatedating.com^
 ||go.aussingles.ignite.technology^
+||go.auzo.com^
 ||go.avant.com^
 ||go.backtest.io^
 ||go.bannking.com^
@@ -3313,7 +3353,9 @@
 ||go.bunchups.com.au^
 ||go.buttonsos.com^
 ||go.callersmart.com^
+||go.cardless-staging.com^
 ||go.cardless.com^
+||go.caya.dev^
 ||go.cb-w.com^
 ||go.channel.io^
 ||go.chile.innovatedating.com^
@@ -3344,6 +3386,7 @@
 ||go.dinepals.com^
 ||go.divorced.ignite.technology^
 ||go.dngn.kr^
+||go.dominicancupid.date^
 ||go.dorii.app^
 ||go.drivemyfreedom.com^
 ||go.drivencarsallaccess.ca^
@@ -3439,6 +3482,7 @@
 ||go.lbb.in^
 ||go.lboard.app^
 ||go.leaf.fm^
+||go.learn.xyz^
 ||go.lejour.com.br^
 ||go.letspepapp.com^
 ||go.lety.fun^
@@ -3507,6 +3551,7 @@
 ||go.powunity.com^
 ||go.prealpha.avant.com^
 ||go.prodapp.sharekey.com^
+||go.promocut.com^
 ||go.pubu.tw^
 ||go.qantaswellbeing.com^
 ||go.queer.ignite.technology^
@@ -3525,6 +3570,7 @@
 ||go.shopsimon.com^
 ||go.simbuster.com^
 ||go.singapore.innovatedating.com^
+||go.singaporecupid.date^
 ||go.sirved.com^
 ||go.skippy.ai^
 ||go.smartjobr.com^
@@ -3563,6 +3609,7 @@
 ||go.uae.innovatedating.com^
 ||go.uat.ravencontrols.co.uk^
 ||go.uk.innovatedating.com^
+||go.ukgwallet.care^
 ||go.ukrainacupid.com^
 ||go.ukraine.innovatedating.com^
 ||go.uksingles.ignite.technology^
@@ -3601,6 +3648,7 @@
 ||godev.atly.com^
 ||godev.steps.me^
 ||goniako.openapp.link^
+||gordev.atly.com^
 ||gordo.openapp.link^
 ||gorilla.openapp.link^
 ||gotec.tupimob.com^
@@ -3646,6 +3694,7 @@
 ||halm.app.mobilapp.io^
 ||hanadev.branch.rocks^
 ||hanatest.branch.rocks^
+||hansa.dutchrosemedia.com^
 ||harbor.abphotos.link^
 ||harman.epoise.com^
 ||harnisch-schmid.app.mobilapp.io^
@@ -3670,10 +3719,13 @@
 ||hoeptner.app.mobilapp.io^
 ||hol.dir.tvsmiles.tv^
 ||holiday-farms.old.links.rosieapp.com^
+||home.mayberryapp.net^
 ||home.mayberryneighbors.com^
+||home.mayberryupdates.com^
 ||home.neighborupdates.com^
 ||hoops.positure.com.au^
 ||host.roxiapp.com^
+||hostlink.rightstay.com^
 ||hsbc.bl.frequentvalues.com.au^
 ||hst2-invite.ander.ai^
 ||htf-link.shares.social^
@@ -3717,7 +3769,6 @@
 ||in.invitd.us^
 ||in.murolegal.com^
 ||in.upipr.co^
-||inapp.picknfix.com^
 ||inform.fsm.kz^
 ||inhouse.link.snapfeet.io^
 ||inresort.aspensnowmass.com^
@@ -3908,6 +3959,7 @@
 ||join.yapeal.ch^
 ||join.ziva.chat^
 ||joinmygroup.hollarhype.com^
+||joinmygroup.staging.hollarhype.com^
 ||jom.kfc.com.my^
 ||jonesmarket.links.rosieapp.com^
 ||joy.openapp.link^
@@ -4038,6 +4090,7 @@
 ||legacy.links.rosieapp.com^
 ||leospizza.openapp.link^
 ||lets-dev.irl.com^
+||lets.irl.com^
 ||lets.playzingus.com^
 ||lets.useflash.app^
 ||lets.vzy.one^
@@ -4056,6 +4109,7 @@
 ||link-dev.gather.life^
 ||link-dev.gem.co^
 ||link-dev.killi.io^
+||link-dev.nom.alster.se^
 ||link-dev.reklaimyours.com^
 ||link-dev.sendbirdie.com^
 ||link-dev.sensemetrics.com^
@@ -4111,6 +4165,7 @@
 ||link.acthub.com^
 ||link.activy.app^
 ||link.activy.lncd.pl^
+||link.actorsaxis.com^
 ||link.adhdinsight.com^
 ||link.advisoralpha.in^
 ||link.aedit.com^
@@ -4225,6 +4280,7 @@
 ||link.cofyz.com^
 ||link.cogswellsprockets.com^
 ||link.collectivebenefits.com^
+||link.collegeguidancenetwork.com^
 ||link.conio.com^
 ||link.conveyr.in^
 ||link.cosmosum.net^
@@ -4281,6 +4337,7 @@
 ||link.eatiful.co^
 ||link.ecliphealth.com^
 ||link.edapp.com^
+||link.effectwerkt.nl^
 ||link.ekwateur.fr^
 ||link.eldorado.io^
 ||link.electroneum.com^
@@ -4294,6 +4351,7 @@
 ||link.everbetteractions.com^
 ||link.evergreen-life.co.uk^
 ||link.everlance.com^
+||link.evewaii.dev^
 ||link.evolia.com^
 ||link.exer.ai^
 ||link.exercast.app^
@@ -4308,6 +4366,7 @@
 ||link.farm.seedz.ag^
 ||link.favorited.com^
 ||link.federatedchallenge.biz^
+||link.federatedchallenge.org^
 ||link.federatedinsurance.com^
 ||link.federatedinsurancepersonal.com^
 ||link.fieldcamp.com^
@@ -4317,6 +4376,7 @@
 ||link.finnomena.com^
 ||link.fitvise.cz^
 ||link.fjuul.com^
+||link.flowpix.app^
 ||link.fn365.co.uk^
 ||link.foodgroup.com^
 ||link.foodi.fr^
@@ -4333,6 +4393,7 @@
 ||link.furnishedfinder.com^
 ||link.future-history.eu^
 ||link.gamebrain.co.uk^
+||link.gardenersworldmagazine.nl^
 ||link.gather.life^
 ||link.gedweb.com.br^
 ||link.gem.co^
@@ -4370,6 +4431,7 @@
 ||link.goldies.com.br^
 ||link.goliaths.io^
 ||link.gomla.sa^
+||link.goodfika.com^
 ||link.gradeproof.com^
 ||link.gradeviewapp.com^
 ||link.granderota.riadeaveiro.pt^
@@ -4414,6 +4476,7 @@
 ||link.hudhud.sa^
 ||link.hugboost.com^
 ||link.hugoapp.com^
+||link.hummcare.com^
 ||link.huuu.ge^
 ||link.hyperair.com^
 ||link.hyre.no^
@@ -4425,6 +4488,7 @@
 ||link.ila.me^
 ||link.immobilienscout24.at^
 ||link.imprint.co^
+||link.incredmoneybroking.com^
 ||link.indogold.id^
 ||link.infina.vn^
 ||link.infinitcare.co^
@@ -4544,9 +4608,11 @@
 ||link.mixnpik.com^
 ||link.mobiclocks.com^
 ||link.moby.my^
+||link.modapp.me^
 ||link.modstylist.com^
 ||link.mojagazetka.com^
 ||link.mon-cocon.com^
+||link.moov.land^
 ||link.morty.app^
 ||link.mortyapp.com^
 ||link.movespring.com^
@@ -4555,6 +4621,7 @@
 ||link.mubasher.info^
 ||link.mudepermutas.com.br^
 ||link.mudrex.com^
+||link.mukellefteknoloji.com.tr^
 ||link.mulliegolf.com^
 ||link.muso.ai^
 ||link.mutantcell.com^
@@ -4588,7 +4655,7 @@
 ||link.nowo.se^
 ||link.ntpapull.com^
 ||link.nubank.com.br^
-||link.obrazul.com.br^
+||link.offspaceapp.com^
 ||link.offtrack.com^
 ||link.ohako-japan.com^
 ||link.okc.oliv.org^
@@ -4660,6 +4727,7 @@
 ||link.raa.com.au^
 ||link.radiotunes.com^
 ||link.rangde.in^
+||link.reallok.com^
 ||link.rechat.com^
 ||link.recognition.fedins.net^
 ||link.reeplayer.com^
@@ -4688,11 +4756,13 @@
 ||link.rtme.us^
 ||link.ru4m.com^
 ||link.ruhgu.com^
+||link.sagenverse.com^
 ||link.salsayou.app^
 ||link.samenmetco.nl^
 ||link.sandbox-immobilienscout24.at^
 ||link.sandboxx.us^
 ||link.saratogaocean.com^
+||link.sats.co^
 ||link.sautuliman.app^
 ||link.savvy360.com^
 ||link.savvykid.app^
@@ -4729,6 +4799,7 @@
 ||link.smile.com.au^
 ||link.smit.fit^
 ||link.smokeandsoda.com^
+||link.snacked.co^
 ||link.snapfeet.io^
 ||link.snaphabit.app^
 ||link.sniffynose.com^
@@ -4750,6 +4821,7 @@
 ||link.sporthub.io^
 ||link.sportsbaazi.com^
 ||link.sportyeah.com^
+||link.spoter.photo^
 ||link.sprive.com^
 ||link.srvme.com^
 ||link.sstdy.in^
@@ -4810,29 +4882,34 @@
 ||link.test.sagenverse.com^
 ||link.test.stickybeak.co^
 ||link.testbook.com^
+||link.theagendaperiod.com^
 ||link.thearenakuwait.com^
 ||link.thebpr.com^
 ||link.thefans.io^
 ||link.theframery.com^
 ||link.thegrandloungeelite.com.mx^
 ||link.thejetjournal.com^
+||link.themeshcode.com^
 ||link.thestarseedoracle.com^
 ||link.thinkwater.com^
 ||link.tigerhall.com^
 ||link.tigerhall.isdemo.se^
 ||link.tiggiekids.com^
+||link.tmr.cathaybkdev.com.tw^
 ||link.togaapp.com^
 ||link.tomoloyalty.com^
 ||link.tomoloyaltysg.com^
 ||link.toolbelt.work^
 ||link.totersapp.com^
 ||link.toutapprendre.com^
+||link.tow-link.jerrdan.com^
 ||link.tradee.com^
 ||link.traderings.io^
 ||link.tradle.io^
 ||link.trailify.me^
 ||link.tread.io^
 ||link.trendstag.com^
+||link.tripagent.com^
 ||link.trycircle.com^
 ||link.trydeets.com^
 ||link.trymida.com^
@@ -4869,6 +4946,7 @@
 ||link.vezeeta.com^
 ||link.vibo.io^
 ||link.victoriatheapp.com^
+||link.videoapp.doctodoor.com^
 ||link.videospan.com^
 ||link.vidsup.com^
 ||link.viim.ai^
@@ -4876,6 +4954,7 @@
 ||link.visionpay.app^
 ||link.visualogyx.com^
 ||link.voiapp.io^
+||link.voicelessons.com^
 ||link.voicemap.me^
 ||link.volintel.com^
 ||link.volt.app^
@@ -4933,7 +5012,6 @@
 ||linking.venueapp-system.com^
 ||linkplus.tupimob.com^
 ||linkprod.sprive.com^
-||links-dev.elroy.app^
 ||links-dev.letzbig.com^
 ||links-test.birdwatch.com^
 ||links-test.cliquesocial.app^
@@ -4951,7 +5029,10 @@
 ||links.api.snapsaver.co.uk^
 ||links.app.medintegral.es^
 ||links.atlobha.com^
+||links.bl3arabi.com^
+||links.blue-id.com^
 ||links.bookshipapp.com^
+||links.boop-app.pet^
 ||links.campai.com^
 ||links.chatmap.app^
 ||links.claimangel.com^
@@ -4967,6 +5048,7 @@
 ||links.damejidlo.cz^
 ||links.ddf.llc^
 ||links.destinationamerica.com^
+||links.dev.blue-id.com^
 ||links.dev.rally.app^
 ||links.dev.test.rally.app^
 ||links.dev.thehelloapp.com^
@@ -4975,7 +5057,6 @@
 ||links.discoverylife.com^
 ||links.discoveryplus.com^
 ||links.eatclub.com.au^
-||links.elroy.app^
 ||links.emea.discoveryplus.com^
 ||links.explora8.com^
 ||links.extra.app^
@@ -4998,6 +5079,7 @@
 ||links.investigationdiscovery.com^
 ||links.iopool.com^
 ||links.itavli.com^
+||links.itsakanguru.com^
 ||links.joinhiive.com^
 ||links.joinrooster.co.uk^
 ||links.keepitcleaner.com.au^
@@ -5008,6 +5090,7 @@
 ||links.klassenalarm.com^
 ||links.letsprosper.ae^
 ||links.letzbig.com^
+||links.lifedatacorp.com^
 ||links.list-buddy.com^
 ||links.listedb.com^
 ||links.loanfactory.com^
@@ -5061,6 +5144,7 @@
 ||links.sharewithleaf.com^
 ||links.shukran.com^
 ||links.sidehide.com^
+||links.sidestreetmarketplace.com^
 ||links.sleep.com^
 ||links.sleepscore.com^
 ||links.sliceit.com^
@@ -5070,16 +5154,19 @@
 ||links.staging-lifestepsapp.com^
 ||links.staging.rally.app^
 ||links.staging.test.rally.app^
+||links.startslips.com^
 ||links.steelostyleapp.com^
 ||links.steplerapp.com^
 ||links.storiedlife.ai^
 ||links.stretchitapp.com^
 ||links.subscribed.app^
+||links.sudokuplus.net^
 ||links.superbhyper.co.za^
 ||links.sweet.io^
 ||links.takay.com.ph^
 ||links.teego.live^
 ||links.teladoc.com^
+||links.telier.app^
 ||links.tempo.fit^
 ||links.tenderco.co^
 ||links.tenr.co^
@@ -5092,6 +5179,7 @@
 ||links.thriveglobal.com^
 ||links.tlc.com^
 ||links.traderings.io^
+||links.trailify.me^
 ||links.travelchannel.com^
 ||links.tripwip.app^
 ||links.tryquinn.com^
@@ -5154,6 +5242,7 @@
 ||locust.links.rosieapp.com^
 ||log.abphotos.link^
 ||login.e-ticket.co.jp^
+||london.masterofcity.com^
 ||losan.gruvi.link^
 ||lowes-signature-market-bbanywhere.links.rosieapp.com^
 ||lowesmarket.links.rosieapp.com^
@@ -5167,6 +5256,8 @@
 ||lw.b.inhaabit.com^
 ||m-assessment.jombay.com^
 ||m-assessment.ur-nl.com^
+||m-dev.zimark.link^
+||m-qa.zimark.link^
 ||m-staging.zimark.link^
 ||m-t.topya.com^
 ||m-test.go4.io^
@@ -5230,6 +5321,7 @@
 ||m.suda.io^
 ||m.topya.com^
 ||m.turnsignl.com^
+||m.uat.riipay.my^
 ||m.vpc.ca^
 ||m.washmen.com^
 ||m2.washmen.com^
@@ -5269,6 +5361,7 @@
 ||member-app-pre-production.rightwayhealthcare.com^
 ||member-app-staging.rightwayhealthcare.com^
 ||member-app.rightwayhealthcare.com^
+||member-links.gotecq.net^
 ||merchant-app.th3rdwave.coffee^
 ||merchantbbanywhere.links.rosieapp.com^
 ||merchants.food.li^
@@ -5335,6 +5428,7 @@
 ||mobile.locumprime.co.uk^
 ||mobile.mailchimpapp.com^
 ||mobile.mozaik-app.com^
+||mobile.mulberryscleaners.com^
 ||mobile.nationwiderun.org^
 ||mobile.nprod.dat.com^
 ||mobile.simlimites.com^
@@ -5354,6 +5448,7 @@
 ||motoprep.mapo.la^
 ||mpakal.openapp.link^
 ||mpesstopshto.openapp.link^
+||mrpoteto.openapp.link^
 ||msand.turnsignl.com^
 ||mt.plateiq.com^
 ||mtest.fontself.com^
@@ -5369,10 +5464,10 @@
 ||my.fynd.com^
 ||my.hyundaicard.com^
 ||my.hyundaicommercial.com^
+||my.powur.cloud^
 ||my.powur.com^
 ||my.powur.dev^
 ||my.showin.gs^
-||my.steader.com^
 ||my.tsgo.io^
 ||my.uptv.com^
 ||my.vodafone.om^
@@ -5392,6 +5487,7 @@
 ||mystaging.blueprint.ai^
 ||mywav-link.jazz.hoverstate.io^
 ||n.homepass.com^
+||naplexexam.quantresear.ch^
 ||nasscom.epoise.com^
 ||nasscomtest.epoise.com^
 ||nasunpaint.abphotos.link^
@@ -5435,6 +5531,7 @@
 ||onboard.flygoog.com^
 ||one.appice.io^
 ||one.godigit.com^
+||oneburger.openapp.link^
 ||onelink.littlefund.co^
 ||onelink.taptalk.io^
 ||onelink.unest.co^
@@ -5653,8 +5750,10 @@
 ||promo.animocabrands.com^
 ||promo.everme.ai^
 ||promo.gogo.org.ua^
+||promo.monea.me^
 ||promo.roadie.com^
 ||promoanywhere.links.rosieapp.com^
+||provider-central-links.tecqpartners.com^
 ||provider-links.tecqpartners.com^
 ||proxy.medicalbrain.com^
 ||prunas.openapp.link^
@@ -5680,7 +5779,9 @@
 ||qa.go.wayhaven.com^
 ||qa.punk.wagr.us^
 ||qa.wowe.link^
+||qaapp.cardbaazi.com^
 ||qaapp.forever21.com^
+||qas-link.shares.social^
 ||qdl.coffree.club^
 ||qfc-whitelabel.links.rosieapp.com^
 ||qms.castelomega.com^
@@ -5735,6 +5836,7 @@
 ||ref.zar.app^
 ||ref.zypto.com^
 ||refer-and-earn.netwoxx.com^
+||refer-staging.rigoris.io^
 ||refer.aspirevue.com^
 ||refer.charterxo.com^
 ||refer.dev.wagr.us^
@@ -5749,6 +5851,7 @@
 ||referal.getthirdplace.com^
 ||referal.truefan.in^
 ||referral-ca.mixtiles.com^
+||referral-staging.mixtiles.com^
 ||referral.50fin.in^
 ||referral.arzan-alem.kz^
 ||referral.avena.io^
@@ -5766,9 +5869,11 @@
 ||referral.theclickcrusade.com^
 ||referral.tryliquid.xyz^
 ||referral.upay.lk^
+||referral.weenja.com^
 ||referrals-test.ridealto.com^
 ||referrals.kurira.com^
 ||referrals.ridealto.com^
+||referrals.swapp.digital^
 ||referrals.tradeapp.me^
 ||referrals.zunify.me^
 ||region.old.links.rosieapp.com^
@@ -5790,10 +5895,12 @@
 ||rgmc.reginamaria.ro^
 ||rl.finalprice.com^
 ||rlal.alviongs.com^
+||rome.masterofcity.com^
 ||roulette.abzorbagames.com^
 ||rouses-sandbox.links.rosieapp.com^
 ||rouses.links.rosieapp.com^
 ||routes.navibration.com^
+||rsvp.gcnow.co^
 ||rtek-link.shares.social^
 ||russellrealty.myre.io^
 ||rx-test.capsulecares.com^
@@ -5805,6 +5912,7 @@
 ||s.mygl.in^
 ||s.myvoleo.com^
 ||s.nextblock.sg^
+||s.ppcrn.us^
 ||s.roomertravel.com^
 ||s.salla.ps^
 ||s.sirrus.ai^
@@ -5814,6 +5922,7 @@
 ||s.zhabby.com^
 ||s100001.shoppingappsg.com^
 ||s100003.shoppingappsg.com^
+||s100004.shoppingappsg.com^
 ||s1000056.shoppingappsg.com^
 ||s100007.shoppingappsg.com^
 ||s100010.shoppingappsg.com^
@@ -5822,6 +5931,7 @@
 ||s100018.shoppingappsg.com^
 ||s100021.shoppingappsg.com^
 ||s100031.shoppingappsg.com^
+||s100036.shoppingappsg.com^
 ||s100042.shoppingappsg.com^
 ||s100043.shoppingappsg.com^
 ||s100048.shoppingappsg.com^
@@ -5871,6 +5981,8 @@
 ||sdavic.bl.frequentvalues.com.au^
 ||search.bbanywhere.links.rosieapp.com^
 ||seasons.links.rosieapp.com^
+||secupa.openapp.link^
+||secure-link.docyt.com^
 ||secure.metrobyt-mobile.com^
 ||secure.openapp.link^
 ||secure.t-mobile.com^
@@ -5894,6 +6006,7 @@
 ||sftp-securiti-ai.old.links.rosieapp.com^
 ||sg.carousellmotors.com^
 ||sh.b.inhaabit.com^
+||shabakah.ghostkey.io^
 ||shamrockfsw-bbanywhere.links.rosieapp.com^
 ||share-backcountry.onxmaps.com^
 ||share-dev.heroic.us^
@@ -5932,6 +6045,7 @@
 ||share.bttl.me^
 ||share.bxp.vn^
 ||share.ccorl.com^
+||share.chains.jp^
 ||share.check-ins.com.my^
 ||share.clyx.app^
 ||share.codamusic.net^
@@ -5944,6 +6058,7 @@
 ||share.edenos.com^
 ||share.elevatejet.com^
 ||share.elsanow.io^
+||share.endlessromance.net^
 ||share.entertainment.com^
 ||share.eu.arcules.com^
 ||share.finage.sk^
@@ -5955,6 +6070,7 @@
 ||share.golisto.com^
 ||share.goswaggle.com^
 ||share.groove.ooo^
+||share.growthday.com^
 ||share.haloedapp.com^
 ||share.headliner.app^
 ||share.heroic.us^
@@ -5992,8 +6108,10 @@
 ||share.oppvenuz.com^
 ||share.oyorooms.com^
 ||share.palletml.com^
+||share.parsnip.ai^
 ||share.partytiles.app^
 ||share.perchwell.com^
+||share.pet2.com^
 ||share.platoonline.com^
 ||share.qualifi.hr^
 ||share.quin.cl^
@@ -6006,6 +6124,7 @@
 ||share.sami-international.com^
 ||share.scoreholio.com^
 ||share.sharafdg.com^
+||share.simplifi.it^
 ||share.smash-media.jp^
 ||share.sparemin.com^
 ||share.stupidraisins.space^
@@ -6016,6 +6135,7 @@
 ||share.tepnot.com^
 ||share.terer.co^
 ||share.theladbible.com^
+||share.thruhike.io^
 ||share.titanvest.com^
 ||share.tops.co.th^
 ||share.tornado.com^
@@ -6023,6 +6143,7 @@
 ||share.travelloapp.com^
 ||share.tunespotter.com^
 ||share.us.arcules.com^
+||share.usehamper.com^
 ||share.vomevolunteer.com^
 ||share.wayground.com^
 ||share.wayup.com^
@@ -6048,6 +6169,7 @@
 ||shop.lincolnforyou.com^
 ||shop.myaeon2go.com^
 ||shopdashboard-prd-ftm-preview.links.rosieapp.com^
+||shophoom.abphotos.link^
 ||shopk8s-prod.links.rosieapp.com^
 ||shopperapp.gobuncha.com^
 ||shoppers.links.rosieapp.com^
@@ -6063,6 +6185,7 @@
 ||shopuat-spr-platform-merch-api.links.rosieapp.com^
 ||short.afgruppen.no^
 ||short.isdev.info^
+||short.paven.io^
 ||short.stg.paven.io^
 ||short.yqb.jp^
 ||shortlink.upnotch.com^
@@ -6077,12 +6200,14 @@
 ||sketch.angel.com^
 ||skincheckwa-app.hotdoc.com.au^
 ||skosgrill.openapp.link^
+||skypark.openapp.link^
 ||sl.mamaapp.co^
 ||sl.trycircle.com^
 ||slotabrosdev.zharev.com^
 ||slotabrosuat.zharev.com^
 ||sm.sylectus.com^
 ||smap.lflapp.org^
+||smap.littlefreelibrary.org^
 ||smartcharge.tupimob.com^
 ||smpyrakis.openapp.link^
 ||sms.uphabit.com^
@@ -6133,6 +6258,7 @@
 ||staging.link.snapfeet.io^
 ||staging.narrateapp.com^
 ||staging.refer.wagr.us^
+||staging.signup.hottakes.com^
 ||staging.signup.hottakesapp.com^
 ||staging2.abphotos.link^
 ||staginglink.ascension-app.com^
@@ -6147,6 +6273,7 @@
 ||stew-leonards-wine.links.rosieapp.com^
 ||stewleonards-whitelabel-test2-whitelabel.links.rosieapp.com^
 ||stg-deeplink.ring.md^
+||stg-share.funvest.app^
 ||stg.apicovidresh.links.rosieapp.com^
 ||stg.com-www.links.rosieapp.com^
 ||stg.gomi.do^
@@ -6156,6 +6283,7 @@
 ||stg.ralphs-delivery-now.links.rosieapp.com^
 ||stg.stats-bbanywhere.links.rosieapp.com^
 ||stglink.indogold.id^
+||stinter-app.stint.co^
 ||stop-shop.links.rosieapp.com^
 ||store.citypooling.com^
 ||store.echovisuals.com^
@@ -6177,13 +6305,16 @@
 ||superior-grocers.links.rosieapp.com^
 ||surpreendaapp.hanzo.com.br^
 ||susanvillesupermarket.links.rosieapp.com^
+||sv6cc96xky59kohz.loanzify.app^
 ||svnanywhere.links.rosieapp.com^
 ||swa.anydma.com^
+||swimaustralia.spyn.co^
 ||sxarakia.openapp.link^
 ||systembbanywherev3.links.rosieapp.com^
 ||t-dev.twenty.co^
 ||t.hmwy.io^
 ||t.multi.ua^
+||t.myvoleo.com^
 ||t.trustedmarkets.com^
 ||t.twenty.co^
 ||t.vrbo.io^
@@ -6197,18 +6328,24 @@
 ||tap.carling.com^
 ||tasosgrillbar.openapp.link^
 ||tasteeat.openapp.link^
+||tciev99o4uw9u3uw.dev.loanzify.app^
 ||teachers.saarthipedagogy.com^
 ||teilen.radlland-bayern.de^
 ||teleport.livemote.com^
 ||temcarregadores.tupimob.com^
 ||test-api.openapp.link^
+||test-app.coolwallet.io^
 ||test-app.getgifted.com^
 ||test-app.givhero.com^
 ||test-app.lety.fun^
+||test-app.moori.co.jp^
 ||test-app.perish.co^
+||test-app.playdollarjunk.com^
 ||test-app.rmbr.in^
 ||test-app.thetimes.link^
 ||test-applink.batterii.com^
+||test-applink.plumpop.com^
+||test-card.getgifted.com^
 ||test-join.yapeal.ch^
 ||test-link-ccontact.focuscura.com^
 ||test-link.californiapsychics.com^
@@ -6249,6 +6386,7 @@
 ||test.links.discoveryplus.com^
 ||test.links.emea.discoveryplus.com^
 ||test.links.listedb.com^
+||test.mobile.excedo.io^
 ||test.openapp.link^
 ||test.realbricks.com^
 ||test.spenn.com^
@@ -6261,10 +6399,13 @@
 ||testanywherev3.links.rosieapp.com^
 ||testapp.panorama.id^
 ||testapp.puneeatouts.in^
+||testapplink.flightbridge.com^
 ||testing.br.sprbl.st^
+||testlink.bambinoapp.com^
 ||testlink.blueheart.io^
 ||testlink.covve.com^
 ||testlink.kidzapp.com^
+||testlink.kwickie.io^
 ||testlink.letsdayout.com^
 ||testlink.never-missed.com^
 ||testlink.peak.net^
@@ -6277,11 +6418,16 @@
 ||testsocial.eduthrill.com^
 ||testsocial.talenttitan.com^
 ||testurl.wind.app^
+||thaizab.openapp.link^
+||the.foodium.app^
+||the.hhapp.org^
+||thedrops.openapp.link^
 ||theme.echovisuals.com^
 ||thi.wooribank.com^
 ||thraka.openapp.link^
 ||thriftyspecialtyproduceandmeats.links.rosieapp.com^
 ||timeclock.mytoolr.com^
+||tm.branchcustom.xyz^
 ||tmapp.fitnessyard.com^
 ||tmpbr.getgifted.com^
 ||tmvasapp.fitnessyard.com^
@@ -6297,6 +6443,7 @@
 ||to.skooldio.com^
 ||to.stynt.com^
 ||to.uptime.app^
+||toafthentiko.openapp.link^
 ||togrigoro.openapp.link^
 ||tokyosushi.openapp.link^
 ||tommys.openapp.link^
@@ -6317,6 +6464,7 @@
 ||track.unlimitr.com^
 ||tracking-app.maismei.com.br^
 ||tradex.anfin.vn^
+||traicaydi.abaha.vn^
 ||train.uplift.ai^
 ||transmissionapp.jacoblegrone.com^
 ||tranthienly-link.membee.vn^
@@ -6397,6 +6545,7 @@
 ||uat-weg-platform-preview-dashboard.links.rosieapp.com^
 ||uat-wg2-platform-custom-webcareers.links.rosieapp.com^
 ||uat-wg2-platform-master-web-northamerica.links.rosieapp.com^
+||uat.bcfi.us^
 ||uatanywherev3.links.rosieapp.com^
 ||uatrewards-my.greateasternlife.com^
 ||uatrewards-sg.greateasternlife.com^
@@ -6437,6 +6586,7 @@
 ||vcs.sscs.app^
 ||ve.velocityclinical.com^
 ||vegascasino.slotxbros.com^
+||venrayremembers.byar.nl^
 ||ver.myoyster.mx^
 ||vercel-staging.links.rosieapp.com^
 ||verify.spin.app^
@@ -6446,6 +6596,7 @@
 ||video.vitcord.com^
 ||view.repro.stream^
 ||view.stream.fox^
+||vih-link.shares.social^
 ||villanova.gruvi.link^
 ||vinabuy.abphotos.link^
 ||vip.brisbanerealestate.com.au^
@@ -6496,6 +6647,7 @@
 ||wegmanspbicareers.links.rosieapp.com^
 ||welcome.firstdemat.com^
 ||welcome.pilot.ly^
+||welcome.songnhi.ai^
 ||wemob.tupimob.com^
 ||wfa.spyn.co^
 ||whatcomesnext.positure.com.au^
@@ -6515,6 +6667,7 @@
 ||wr-test.vsee.me^
 ||wsfc-t.topya.com^
 ||wsfc.topya.com^
+||www.agrafa.openapp.link^
 ||www.bfg.loanzify.app^
 ||www.devishetty.com^
 ||www.fundsola.com^
@@ -6525,6 +6678,7 @@
 ||www.link.amprewards.com.au^
 ||www.link.shopview.in^
 ||www.loanzify.app^
+||www.nikitas.openapp.link^
 ||www.smpgn.co^
 ||www.vidco.eu.org^
 ||www.yourapplink.com^
@@ -6548,9 +6702,20 @@
 ||z.ziki.app^
 ||zendesk2-bbanywhere.links.rosieapp.com^
 ||zendesk2.bbanywhere.links.rosieapp.com^
+||zensounds.soundsfun.app^
 ||zll.bl.frequentvalues.com.au^
 ||zombieslayer-alternate.kano.link^
 ||zon.tupimob.com^
+||activ8.branchcustom.xyz^
+||dashboardbntest.branchcustom.xyz^
+||delete-me.branchcustom.xyz^
+||domainbntest.branchcustom.xyz^
+||ethan.branchcustom.xyz^
+||ethan4.branchcustom.xyz^
+||hanastage.branch.rocks^
+||hoplink.branchcustom.xyz^
+||linksbntest.branchcustom.xyz^
+||ls3.branchcustom.xyz^
 ||app.bovra.se^
 ||app.brain.ly^
 ||app.exercisetimer.net^
@@ -6560,23 +6725,15 @@
 ||b.fancred.com^
 ||b.vidmob.com^
 ||branchtest.tantawy.app^
-||dashboardbntest.branchcustom.xyz^
-||delete-me.branchcustom.xyz^
-||domainbntest.branchcustom.xyz^
 ||email-bronto-stage.branch.rocks^
 ||email-campmon.branch.rocks^
 ||email-eloqua.branch.rocks^
 ||email-marketo.branch.rocks^
 ||emailbntest.branchcustom.xyz^
-||ethan.branchcustom.xyz^
-||ethan4.branchcustom.xyz^
 ||freedomemail.branchcustom.xyz^
 ||getapp.keepy.me^
-||hanastage.branch.rocks^
-||hoplink.branchcustom.xyz^
 ||hparksendgridstage.branch.rocks^
 ||link.winwintechnology.com^
-||linksbntest.branchcustom.xyz^
 ||lnk.christmaslistapp.com^
 ||s.airgoat.com^
 ||s.goat.com^

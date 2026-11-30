@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795432014308        ; Serial
+           1796041005740        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -75,6 +75,7 @@ affil.sexshop1.cz CNAME .
 affil.simplysomavedic.cz CNAME .
 affil.snadnejsizivot.cz CNAME .
 affil.somavedic.cz CNAME .
+affil.somavedic.de CNAME .
 affil.sportinator.cz CNAME .
 affil.spravnykrok.cz CNAME .
 affil.supervykon.cz CNAME .
@@ -234,6 +235,7 @@ affiliate.reduccia.cz CNAME .
 affiliate.reponio.cz CNAME .
 affiliate.richardstepan.cz CNAME .
 affiliate.rixo.cz CNAME .
+affiliate.sclera-lenses.com CNAME .
 affiliate.sexshop.cz CNAME .
 affiliate.smarty.cz CNAME .
 affiliate.smsticket.cz CNAME .
@@ -979,6 +981,7 @@ spoluprace.obchod-setrilek.cz CNAME .
 spoluprace.potravinyarax.cz CNAME .
 spoluprace.prehrajto.cz CNAME .
 spoluprace.prostor8.cz CNAME .
+spoluprace.sexito.cz CNAME .
 spoluprace.sikland.cz CNAME .
 spoluprace.skolnitriko.cz CNAME .
 spoluprace.terrapotheka.cz CNAME .

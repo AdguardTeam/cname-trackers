@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795432008232        ; Serial
+           1796036866111        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -442,6 +442,7 @@ ve.h24.news CNAME .
 webdisk.h24.news CNAME .
 www.20min.fr CNAME .
 www.altereco.media CNAME .
+www.bienvumarcel.com CNAME .
 www.gamesforhumans.net CNAME .
 www.h24.news CNAME .
 www.moarty.com CNAME .

@@ -3,6 +3,7 @@
 0sbm.consobaby.co.uk
 16ao.mathon.fr
 1bva.sg.fr
+5fm.985fm.ca
 6pal.consobaby.com
 6swu.cpa-france.org
 7lbd4.armandthiery.fr
@@ -29,6 +30,7 @@ a.weareknitters.no
 a.weareknitters.pl
 a.weareknitters.se
 a6a59bao.eulerian.io
+a7af5o28.eulerian.io
 a7e.monnierfreres.de
 a856e4fc.eulerian.io
 a8ht.hipp.fr
@@ -64,6 +66,7 @@ bpe2.destinia.co.il
 brv0.bravomusique.com
 bum7.bymycar.fr
 bvz5.destinia.com.tr
+c0i.ckoi.com
 c45cc75f.eulerian.io
 c4dv.copinesdevoyage.com
 c4fyt.tremblant.ca
@@ -93,6 +96,7 @@ ct6.chansontadoussac.com
 ctr5.culture3r.com
 cvi6.destinia.qa
 cyf9.destinia.cl
+d2u.dauphinquebec.com
 d62e9cfa.eulerian.io
 da3.delicesdautomne.com
 da85edd2.eulerian.io
@@ -187,16 +191,19 @@ ed2.ledq.qc.ca
 ed7e8cec.eulerian.io
 edfaba3a.eulerian.io
 ef.futuroscope.com
-ef.futuroscope.mobi
 efbdcd3b.eulerian.io
 eit3.destinia.nl
 ek8.voyage-prive.com
 erdev-next.eulerian.io
+erdev-stable.eulerian.io
 erdev1.eulerian.io
+erdev2.eulerian.io
 erdev3.eulerian.io
 erdev4.eulerian.io
+erdev5.eulerian.io
 erdev6.eulerian.io
 erdev7.eulerian.io
+erdev8.eulerian.io
 erdi.vacations.united.com
 ert5.rmcsport.tv
 esd5.espacestdenis.com
@@ -242,6 +249,7 @@ exd4.destinia.com.au
 f0nn.oney.fr
 f2.voyage-prive.com
 f2f89od5.eulerian.io
+f3o683f9.eulerian.io
 f8c8o45a.eulerian.io
 f925caf3.eulerian.io
 fa9dcdaf.eulerian.io
@@ -275,6 +283,7 @@ gdm1.toner.fr
 gf7t.cheques-cadeaux-culturels.fr
 gfn1.ugap.fr
 gfv4.destinia.co.za
+gi7a.structube.com
 gli9.inseec-bs.com
 gnh2.destinia.lv
 grht.perchemtl.com
@@ -329,10 +338,12 @@ mi.miliboo.com
 mi.miliboo.de
 mi.miliboo.es
 mi.miliboo.it
+mi.miliboo.lu
 mm.melia.com
 mmz3.beinsports.com
 mn1.mnbaq.org
 mp5.multi-prets.com
+mpd2.maisonpourladanse.ca
 mre6.destinia.ma
 msz3.destinia.cn
 mt3.maisontheatre.com
@@ -348,7 +359,7 @@ noa0.compteczam.fr
 nqsm.medicus.ca
 nrg.red-by-sfr.fr
 nt1.taniere.ca
-nym5c.bonlook.com
+nwwe.legifrance.preprod.ext.dila.fr
 nyt1.biosens-leanature.fr
 o35e79f2.eulerian.io
 o69cab6a.eulerian.io
@@ -379,6 +390,7 @@ pda7.placedesarts.com
 pdv2.lepointdevente.com
 pgt1.voyage-prive.es
 phve.dila.gouv.fr
+phve.dila.premier-ministre.gouv.fr
 pi2.pieuvre.ca
 piq4.inseec.education
 pj9.pauline-julien.com
@@ -423,6 +435,7 @@ rup5.destinia.ru
 rvz9.destinia.co.ro
 rwl.tremblant.ca
 rxzz.metcalfehotel.com
+ry0.rythmefm.com
 s4e8.cascades.com
 sa.lesselectionsskoda.fr
 sa.skoda.fr
@@ -445,6 +458,7 @@ ssrlot.lotoquebec.com
 ssy7.destinia.com.ua
 st2.sat.qc.ca
 st9.sorstu.ca
+su1.les-suites.ca
 sxbj.gasparmtl.com
 t.pmu.fr
 t.voyages-sncf.com
@@ -493,6 +507,9 @@ vp3.concertsvoxpopuli.com
 vpl.voyage-prive.pl
 wbfb.espacevieuxport.com
 whof.spawilliamgray.com
+wildcard.erdev-next.eulerian.io
+wildcard.erdev4.eulerian.io
+wildcard.erdev7.eulerian.io
 wlp3.aegon.es
 wnd2.destinia.cat
 wph2.destinia.us
@@ -501,6 +518,7 @@ www.attribution-day.com
 www.attributionday.com
 www.dataholics.fr
 www.dataholics.tech
+www.erdev1.eulerian.io
 www.erdev5.eulerian.io
 www.eulerian.ch
 www.eulerian.cloud
@@ -513,6 +531,7 @@ www.fasttracker.fr
 www.master-tag.com
 www.master-tag.fr
 www.mastertag.fr
+www.mis.tourisme-montreal.org
 www.tag-master.fr
 www.tagmaster.fr
 wzzn.vie-publique.fr
@@ -522,6 +541,7 @@ xifj.applevacations.com
 xjq5.belambra.be
 xya4.groupefsc.com
 yacq.carletto-ottawa.com
+yio.tremblant.ca
 yoc.younited-credit.com
 ysl3.destinia.ec
 yyi7.consobaby.de
@@ -535,20 +555,13 @@ zs.voyage-prive.com
 zsi7.destinia.do
 zum7cc.oui.sncf
 zyq2.destinia.sk
-5fm.985fm.ca
-c0i.ckoi.com
 c0p.cepsum.umontreal.ca
 d0f.le-dauphin.com
-d2u.dauphinquebec.com
 eat9.thebeat925.ca
 erb.tremblant.ca
 hk2d.tourismemauricie.com
 l2i.qualityinnlevis.com
-ry0.rythmefm.com
-su1.les-suites.ca
-www.mis.tourisme-montreal.org
-yio.tremblant.ca
+nym5c.bonlook.com
 ea.mnt.fr
-gi7a.structube.com
 nym5c.laura.ca
 pk1u.melanielyne.com

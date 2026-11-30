@@ -1,11 +1,11 @@
 !
 ! Company name: Commanders Act
-||configure.adlermode.com^
 ||data.decathlon.co.uk^
 ||data.decathlon.es^
 ||data.decathlon.fr^
 ||data.decathlon.it^
 ||data.decathlon.pl^
+||data.e-immobilier.credit-agricole.fr^
 ||logger.yp.ca^
 ||sales.disneylandparis.com^
 ||tag.boulanger.fr^
@@ -15,12 +15,12 @@
 ||tagcommander.laredoute.es^
 ||tagcommander.laredoute.it^
 ||tagcommander.laredoute.pt^
-||tagcommander.laredoute.ru^
+||tc.europcar.com^
 ||tc.europcar.com.au^
 ||tc.europcar.de^
 ||tcdata.fnac.com^
+||configure.adlermode.com^
 ||data.castorama.fr^
-||data.e-immobilier.credit-agricole.fr^
 ||data.leparisien.fr^
-||tc.europcar.com^
+||tagcommander.laredoute.ru^
 ||tc.europcar.es^

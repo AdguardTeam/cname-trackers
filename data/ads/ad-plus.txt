@@ -23,6 +23,7 @@
 ||serving.adopsify.com^
 ||serving.alcancemg.com^
 ||serving.ausdoc.com.au^
+||serving.cue7ven.com^
 ||serving.datawrkz.com^
 ||serving.felixads.com^
 ||serving.grapemedia.cz^
@@ -33,10 +34,12 @@
 ||serving.platformance.io^
 ||serving.profitsence.com^
 ||serving.srmg.com^
+||serving.subgothtv.com^
 ||serving.thebeglobal.com^
 ||serving.viewtraff.com^
 ||serving.webtradingspot.com^
 ||stream.kolorowey.com^
+||vdo.prfmserv.com^
 ||video.profitsence.com^
 ||video.waardex.com^
 ||videodash.zeeker.com^

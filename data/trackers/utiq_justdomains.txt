@@ -43,6 +43,7 @@ utiq.3djuegosguias.com
 utiq.3djuegospc.com
 utiq.750g.com
 utiq.abc.es
+utiq.abendblatt.de
 utiq.absolutradio.de
 utiq.actu.fr
 utiq.actu.net
@@ -70,6 +71,7 @@ utiq.bild.de
 utiq.bitban.com
 utiq.blogthinkbig.com
 utiq.brand-demo.com
+utiq.braunschweiger-zeitung.de
 utiq.brokser-heiratsmarkt.de
 utiq.buffed.de
 utiq.bunte.de
@@ -225,6 +227,7 @@ utiq.hanauer.de
 utiq.handelsblatt.com
 utiq.harpersbazaar.de
 utiq.harpersbazaar.fr
+utiq.harzkurier.de
 utiq.haz.de
 utiq.hbrfrance.fr
 utiq.heftig.de
@@ -243,6 +246,7 @@ utiq.holidaycheck.de
 utiq.hoy.es
 utiq.huelva24.com
 utiq.ideal.es
+utiq.ikz-online.de
 utiq.informacion.es
 utiq.infosalus.com
 utiq.ingame.de
@@ -368,6 +372,7 @@ utiq.modesettravaux.fr
 utiq.moin.de
 utiq.monacomatin.mc
 utiq.mopo.de
+utiq.morgenpost.de
 utiq.moto.it
 utiq.motor-talk.de
 utiq.motor1.com
@@ -392,6 +397,7 @@ utiq.newz.com
 utiq.nextplz.fr
 utiq.nicematin.com
 utiq.nicematin.net
+utiq.nicotua.de
 utiq.noovomoi.ca
 utiq.nordlittoral.fr
 utiq.nostalgie.fr
@@ -402,6 +408,7 @@ utiq.notizie.it
 utiq.nrj-play.fr
 utiq.nrj.fr
 utiq.nrpyrenees.fr
+utiq.nrz.de
 utiq.numerama.com
 utiq.nwzonline.de
 utiq.oberhessische-zeitung.de
@@ -413,6 +420,7 @@ utiq.op-marburg.de
 utiq.op-online.de
 utiq.orange.es
 utiq.ostsee-zeitung.de
+utiq.otz.de
 utiq.ouest-france.fr
 utiq.ozap.com
 utiq.palladiumhotelgroup.com
@@ -519,8 +527,10 @@ utiq.thescottishsun.co.uk
 utiq.thestar.com
 utiq.thewatmag.com
 utiq.thueringen24.de
+utiq.thueringer-allgemeine.de
 utiq.tierfans.net
 utiq.tim.it
+utiq.tlz.de
 utiq.tnrnews.es
 utiq.todoalicante.es
 utiq.topsante.com
@@ -551,6 +561,7 @@ utiq.volksfest-freising.de
 utiq.wa.de
 utiq.watson.de
 utiq.waz-online.de
+utiq.waz.de
 utiq.webedia.io
 utiq.webnachrichten.de
 utiq.welt-ctv.com
@@ -563,6 +574,8 @@ utiq.wiwo.de
 utiq.wlz-online.de
 utiq.wmn.de
 utiq.wochenblatt.de
+utiq.wp.de
+utiq.wr.de
 utiq.xataka.com
 utiq.xatakaciencia.com
 utiq.xatakafoto.com

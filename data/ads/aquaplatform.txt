@@ -143,6 +143,7 @@
 ||delivery.ads.fantasanremo.com^
 ||display.lawbulletin.com^
 ||edgeadserver-delivery.reviveservers.com^
+||eo-delivery.reviveservers.com^
 ||etnomedia-static.reviveservers.com^
 ||growthtrac-delivery.reviveservers.com^
 ||hlipublishing-static.reviveservers.com^
@@ -173,6 +174,7 @@
 ||media360ads.midtc.com^
 ||nyfa-images.reviveservers.com^
 ||obcc-delivery.reviveservers.com^
+||omroepflevoland-delivery.reviveservers.com^
 ||omroepflevoland-static.reviveservers.com^
 ||omroepwest-images.reviveservers.com^
 ||omropfryslan-delivery.reviveservers.com^
@@ -182,6 +184,7 @@
 ||ox.mequoda.com^
 ||pawads.midtc.com^
 ||postnl-delivery.reviveservers.com^
+||postnl-images.reviveservers.com^
 ||proxena-images.reviveservers.com^
 ||proxena-secure.reviveservers.com^
 ||questico-ads.reviveservers.com^
@@ -191,6 +194,7 @@
 ||revive.associationheadquarters.com^
 ||revive.worldscreen.com^
 ||reviveapi.geenstijl.nl^
+||rtvdrenthe-images.reviveservers.com^
 ||rtvutrecht-delivery.reviveservers.com^
 ||rtvutrecht-static.reviveservers.com^
 ||serve.faithlifeads.com^
@@ -311,8 +315,12 @@
 ||www.api.ad.logic.viasat.io^
 ||www.api.metrike.com^
 ||www.banners.geminipub.com^
+||www.banners.leightonbroadcasting.com^
+||www.by.headlinesmart.com^
+||www.by.informingnews.com^
 ||www.cdn-adv.unionesarda.it^
 ||www.cdn.datateam.co.uk^
+||www.cdn.leightonbroadcasting.com^
 ||www.cdn.metrike.com^
 ||www.console.ad.logic-prod.viasat.io^
 ||www.console.ad.logic-test.viasat.io^
@@ -320,11 +328,14 @@
 ||www.console.biohandel.de^
 ||www.console.ceramicartsnetwork.org^
 ||www.console.cincinnatimagazine.com^
+||www.console.consulcesi.it^
 ||www.console.falconstudios.com^
+||www.console.goldseek.com^
 ||www.console.leightonbroadcasting.com^
 ||www.console.livingmagonline.com^
 ||www.console.pinktriangle.ca^
 ||www.console.schrotundkorn.de^
+||www.console.sonicplug.com^
 ||www.coreads-console.cambridge.org^
 ||www.coreads-static.cambridge.org^
 ||www.coreads.cambridge.org^
@@ -367,6 +378,7 @@
 ||www.static.mannixmarketing.com^
 ||www.static.proxibid.com^
 ||www.static.schrotundkorn.de^
+||www.static.sonicplug.com^
 ||www.static.tahoe.com^
 ||www.static.the-saleroom.com^
 ||www.stommeplaatjes.geenstijl.nl^

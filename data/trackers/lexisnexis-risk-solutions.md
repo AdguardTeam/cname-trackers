@@ -79,6 +79,7 @@
     * h-2yf5pvfu.online-metrix.net
     * h-2zc9zvoy.online-metrix.net
     * h-30fpzt2y.online-metrix.net
+    * h-31rlok4y.online-metrix.net
     * h-324klu1j.online-metrix.net
     * h-32rts1pk.online-metrix.net
     * h-3375wwy7.online-metrix.net
@@ -144,6 +145,7 @@
     * h-52whdrrv.online-metrix.net
     * h-58d4t635.online-metrix.net
     * h-58xihrzk.online-metrix.net
+    * h-5c37qiaq.online-metrix.net
     * h-5fntmcat.online-metrix.net
     * h-5g2d9cmc.online-metrix.net
     * h-5g3kt0kj.online-metrix.net
@@ -185,6 +187,7 @@
     * h-6mlhprq2-a.online-metrix.net
     * h-6mlhprq2.online-metrix.net
     * h-6ne0huru.online-metrix.net
+    * h-6pxtjwvu.online-metrix.net
     * h-6qkm7rnw.online-metrix.net
     * h-6r2adsk3.online-metrix.net
     * h-6rj18la4.online-metrix.net
@@ -432,6 +435,7 @@
     * h-c3xmpcvr.online-metrix.net
     * h-c70ghtsb.online-metrix.net
     * h-c7f45hl1-1.online-metrix.net
+    * h-c7f45hl1-3.online-metrix.net
     * h-c7f45hl1-4.online-metrix.net
     * h-c7f45hl1-ao.online-metrix.net
     * h-c7f45hl1-fluid.online-metrix.net
@@ -698,6 +702,7 @@
     * h-kpers.online-metrix.net
     * h-kyc.usend.com.online-metrix.net
     * h-kylottery.online-metrix.net
+    * h-l1buyljy.online-metrix.net
     * h-latam.online-metrix.net
     * h-latamairlines.online-metrix.net
     * h-latitudefinancial.online-metrix.net
@@ -1076,6 +1081,7 @@
 | contentdna.pemco.com | h-1srvxxv9.online-metrix.net |
 | prod-tmx.cofidis.hu | h-1v2qttg8.online-metrix.net |
 | test-cl-tmx.cofidis.hu | h-1v2qttg8.online-metrix.net |
+| test-tmx.cofidis.hu | h-1v2qttg8.online-metrix.net |
 | ptm.creditas.com | h-1vjjer2n.online-metrix.net |
 | content.connect.medicaid.ncdhhs.gov | h-1xl1yrh3.online-metrix.net |
 | preprod.content.connect.medicaid.ncdhhs.gov | h-1xl1yrh3.online-metrix.net |
@@ -1130,6 +1136,7 @@
 | validacion.rayo.com.co | h-2yf5pvfu.online-metrix.net |
 | regstat.pokerstars.com | h-2zc9zvoy.online-metrix.net |
 | app.uob.com.sg | h-30fpzt2y.online-metrix.net |
+| tmboi.sepa-commercial.boigroup.net | h-31rlok4y.online-metrix.net |
 | applicant.rbfcu.org | h-324klu1j.online-metrix.net |
 | secure.freshbooks.com | h-32rts1pk.online-metrix.net |
 | login-verification.dol.ct.gov | h-3375wwy7.online-metrix.net |
@@ -1214,6 +1221,7 @@
 | content.paydala.com | h-52whdrrv.online-metrix.net |
 | rba.axis.bank.in | h-58d4t635.online-metrix.net |
 | cdna.cic.fr | h-58xihrzk.online-metrix.net |
+| onboarding.convergeoperations.com | h-5c37qiaq.online-metrix.net |
 | cdnpb.ib.luminor.lt | h-5fntmcat.online-metrix.net |
 | cdnpb.ib.luminor.lv | h-5fntmcat.online-metrix.net |
 | cdnpb.luminor.ee | h-5fntmcat.online-metrix.net |
@@ -1254,6 +1262,7 @@
 | rttm.uniondigitalbank.io | h-5uvvlv7u.online-metrix.net |
 | secure-service.id.dbsdigibank.com | h-5wdrto0i.online-metrix.net |
 | dp.mynylottery.org | h-5wvo3z5x.online-metrix.net |
+| subscriptions-qa1.dp.mynylottery.org | h-5wvo3z5x.online-metrix.net |
 | content.nhrs.org | h-5xjzypxf.online-metrix.net |
 | lncdn.goosehead.com | h-5xx71132.online-metrix.net |
 | id-check.boostmobile.com | h-5zqq8fly.online-metrix.net |
@@ -1282,6 +1291,7 @@
 | cim-idc-cdn.account.test.bcbsok.com | h-6ne0huru.online-metrix.net |
 | cim-idc-cdn.account.test.bcbstx.com | h-6ne0huru.online-metrix.net |
 | cim-idc-cdn.account.test.healthspring.com | h-6ne0huru.online-metrix.net |
+| scontent.uat-marbles.com | h-6pxtjwvu.online-metrix.net |
 | profile.iassist.com | h-6qkm7rnw.online-metrix.net |
 | myuw5.nj.gov | h-6r2adsk3.online-metrix.net |
 | black-cat.crypto.com | h-6rj18la4.online-metrix.net |
@@ -1510,6 +1520,7 @@
 | afm.vtmgcn.com | h-96eziru5.online-metrix.net |
 | afm.vtmindo.com | h-96eziru5.online-metrix.net |
 | tstep.iti4dmv.dev | h-97a2qrzs.online-metrix.net |
+| tstep.iti4dmv.services | h-97a2qrzs.online-metrix.net |
 | check.jaja.finance | h-97sdcyug.online-metrix.net |
 | tmcdn.7sultanscasino.com | h-98oju8tz.online-metrix.net |
 | tmcdn.alljackpotscasino.com | h-98oju8tz.online-metrix.net |
@@ -1746,6 +1757,7 @@
 | lndata.labor.maryland.gov | h-c70ghtsb.online-metrix.net |
 | lndata.labor.md.gov | h-c70ghtsb.online-metrix.net |
 | argospay-tmx-content.argos.co.uk | h-c7f45hl1-1.online-metrix.net |
+| scontent.aqualoans.co.uk | h-c7f45hl1-3.online-metrix.net |
 | scontent.marblesloans.co.uk | h-c7f45hl1-4.online-metrix.net |
 | content.olympus.ao.com | h-c7f45hl1-ao.online-metrix.net |
 | scontent.fluid.co.uk | h-c7f45hl1-fluid.online-metrix.net |
@@ -2178,6 +2190,7 @@
 | cdna.kpers.org | h-kpers.online-metrix.net |
 | kyc.usend.com | h-kyc.usend.com.online-metrix.net |
 | content.kylottery.com | h-kylottery.online-metrix.net |
+| ato.hbxgroup.com | h-l1buyljy.online-metrix.net |
 | loyaltyprogram.latam.com | h-latam.online-metrix.net |
 | loyaltyprogram.latamairlines.com | h-latamairlines.online-metrix.net |
 | id.latitudefinancial.com | h-latitudefinancial.online-metrix.net |

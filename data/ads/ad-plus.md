@@ -37,6 +37,7 @@
 | serving.adopsify.com | serving.stat-rock.com |
 | serving.alcancemg.com | serving.stat-rock.com |
 | serving.ausdoc.com.au | serving.stat-rock.com |
+| serving.cue7ven.com | serving.stat-rock.com |
 | serving.datawrkz.com | serving.stat-rock.com |
 | serving.felixads.com | serving.stat-rock.com |
 | serving.grapemedia.cz | serving.stat-rock.com |
@@ -47,8 +48,10 @@
 | serving.platformance.io | serving.stat-rock.com |
 | serving.profitsence.com | serving.stat-rock.com |
 | serving.srmg.com | serving.stat-rock.com |
+| serving.subgothtv.com | serving.stat-rock.com |
 | serving.thebeglobal.com | serving.stat-rock.com |
 | serving.viewtraff.com | serving.stat-rock.com |
 | serving.webtradingspot.com | serving.stat-rock.com |
 | stream.kolorowey.com | serving.stat-rock.com |
+| vdo.prfmserv.com | serving.stat-rock.com |
 | vidops.zeeker.com | serving.stat-rock.com |

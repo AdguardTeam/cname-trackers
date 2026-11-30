@@ -396,7 +396,6 @@
   "analytics.amwell.systems": "matomo-lb-1189108675.us-east-2.elb.amazonaws.com",
   "analytics2.airtv.net": "p-dany-analytics-1643478883.us-west-2.elb.amazonaws.com",
   "api-stage.facturacionmcdonalds.com.mx": "ad-stage-356375666.us-east-1.elb.amazonaws.com",
-  "api.ariadirect.com": "ad-al-apilo-160ykgavw0ib-1586165360.us-west-2.elb.amazonaws.com",
   "app.appone.link": "ad-network-click-sg-688545960.ap-southeast-1.elb.amazonaws.com",
   "aq.haraichi.co.jp": "ad-elb-new-1772434354.ap-northeast-1.elb.amazonaws.com",
   "arzgsxljtnderog-p.adkoffer.fr": "adktracking-1671721947.eu-west-3.elb.amazonaws.com",

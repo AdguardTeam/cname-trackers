@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1795432008232        ; Serial
+           1796041005740        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -21,6 +21,7 @@ adat.baon.hu CNAME .
 adat.beol.hu CNAME .
 adat.biharinaplo.ro CNAME .
 adat.bihon.ro CNAME .
+adat.bmhirlap.hu CNAME .
 adat.boon.hu CNAME .
 adat.borsonline.hu CNAME .
 adat.bravo.hu CNAME .
@@ -30,6 +31,7 @@ adat.duol.hu CNAME .
 adat.feol.hu CNAME .
 adat.figyelo.hu CNAME .
 adat.freemail.hu CNAME .
+adat.gongradio.hu CNAME .
 adat.haon.hu CNAME .
 adat.heol.hu CNAME .
 adat.hevesmegyeihirlap.hu CNAME .
@@ -38,6 +40,7 @@ adat.hirnyolc.hu CNAME .
 adat.hirtv.hu CNAME .
 adat.ingatlanbazar.hu CNAME .
 adat.jurnalbihorean.ro CNAME .
+adat.karcfm.hu CNAME .
 adat.kemma.hu CNAME .
 adat.kisalfold.hu CNAME .
 adat.koponyeg.hu CNAME .
