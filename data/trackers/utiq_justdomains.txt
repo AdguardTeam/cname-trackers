@@ -3,6 +3,7 @@
 a1at.mno.link
 bgtfr-test.mno.link
 bob-a1at.mno.link
+dtde-test.mno.link
 dtpen-test.mno.link
 dtpen.mno.link
 esca-test.mno.link
@@ -17,6 +18,7 @@ o2de.mno.link
 orangefr-test.mno.link
 orangefr.mno.link
 ores-fixed.mno.link
+releases.utiq.com
 service.utiq.com
 sfr.mno.link
 tfes-test.mno.link
@@ -140,6 +142,7 @@ utiq.duden.de
 utiq.dzfoot.com
 utiq.easyvoyage.com
 utiq.eatbetter.de
+utiq.echo24.de
 utiq.edcom.fr
 utiq.einbuergerungstest-online.de
 utiq.einbuergerungstest-online.eu
@@ -590,6 +593,7 @@ vfde-fixed6.mno.link
 vfdemsp.mno.link
 vfes.mno.link
 vfesmsp.mno.link
+vfuk-test.mno.link
 vfuk.mno.link
 vmo2uk.mno.link
 yesss-a1at.mno.link

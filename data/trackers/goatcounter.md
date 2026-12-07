@@ -17,6 +17,7 @@
     * alxwrd.goatcounter.com
     * andie.goatcounter.com
     * andreabrandi.goatcounter.com
+    * anyvoid.goatcounter.com
     * apitman_com.goatcounter.com
     * applizi.goatcounter.com
     * applycreatures.goatcounter.com
@@ -60,6 +61,7 @@
     * corebyte.goatcounter.com
     * cormier.goatcounter.com
     * corner.goatcounter.com
+    * cpcom.goatcounter.com
     * creeperhub.goatcounter.com
     * crosshair.goatcounter.com
     * cynsig.goatcounter.com
@@ -71,7 +73,6 @@
     * dannynullzwo.goatcounter.com
     * datawranglerai.goatcounter.com
     * davidjuhasz.goatcounter.com
-    * decryptable.goatcounter.com
     * degrandi.goatcounter.com
     * demo-plateau-ng-open-law.goatcounter.com
     * denatlahise.goatcounter.com
@@ -80,9 +81,11 @@
     * dheinemann.goatcounter.com
     * digitaleyes.goatcounter.com
     * dijugar.goatcounter.com
+    * domain-connect.goatcounter.com
     * dronemaps.goatcounter.com
     * dungeon.goatcounter.com
     * edit-tf.goatcounter.com
+    * eilume.goatcounter.com
     * eithel.goatcounter.com
     * elkobraas.goatcounter.com
     * enamya.goatcounter.com
@@ -90,6 +93,7 @@
     * eo-arthurolan.goatcounter.com
     * eventgeek.goatcounter.com
     * evolverai.goatcounter.com
+    * fangcc.goatcounter.com
     * felixspricht.goatcounter.com
     * fennell.goatcounter.com
     * fgoetinck.goatcounter.com
@@ -165,6 +169,7 @@
     * law-mohican-com.goatcounter.com
     * law-tmchippewa-com.goatcounter.com
     * lco-nsn-us-open-law.goatcounter.com
+    * lebendigekrippepaderborn.goatcounter.com
     * lena-binkowski.goatcounter.com
     * linerly.goatcounter.com
     * localhosed.goatcounter.com
@@ -184,6 +189,7 @@
     * merrelldev.goatcounter.com
     * mersch.goatcounter.com
     * meterwiki.goatcounter.com
+    * mica.goatcounter.com
     * mindenugyved.goatcounter.com
     * mine.goatcounter.com
     * mireiawen.goatcounter.com
@@ -191,13 +197,13 @@
     * mmn.goatcounter.com
     * monoidfree.goatcounter.com
     * mpanel.goatcounter.com
+    * mrzool.goatcounter.com
     * msa.goatcounter.com
     * msol.goatcounter.com
     * msqd.goatcounter.com
     * mstrhakr-tools.goatcounter.com
     * mykiwi.goatcounter.com
     * nallebeorn.goatcounter.com
-    * nerdinsight.goatcounter.com
     * neverhill.goatcounter.com
     * ngdangtu.goatcounter.com
     * nicktreffiletti.goatcounter.com
@@ -256,9 +262,11 @@
     * ssnet.goatcounter.com
     * stegzero.goatcounter.com
     * storydragon.goatcounter.com
+    * stoutlabs.goatcounter.com
     * studiodeerenberg.goatcounter.com
     * suivi-enfant.goatcounter.com
     * svk.goatcounter.com
+    * svorstol.goatcounter.com
     * swimblueprint.goatcounter.com
     * szittai-cloud.goatcounter.com
     * szorty.goatcounter.com
@@ -266,6 +274,7 @@
     * tbx.goatcounter.com
     * tdurand.goatcounter.com
     * teknoraver.goatcounter.com
+    * tenseventyseven.goatcounter.com
     * terokarvinen.goatcounter.com
     * textstat.goatcounter.com
     * theadnyeusarchive.goatcounter.com
@@ -301,6 +310,7 @@
     * villajoanna.goatcounter.com
     * vinlam.goatcounter.com
     * waardevol.goatcounter.com
+    * waldzeit.goatcounter.com
     * whatacools.goatcounter.com
     * wjmallard.goatcounter.com
     * worldwideshen.goatcounter.com
@@ -334,6 +344,7 @@
 | stats.alxwrd.co.uk | alxwrd.goatcounter.com |
 | stats.andie.omg.lol | andie.goatcounter.com |
 | count.andreabrandi.com | andreabrandi.goatcounter.com |
+| stats.anyvoid.dev | anyvoid.goatcounter.com |
 | stats.apitman.com | apitman_com.goatcounter.com |
 | stats.applizi.com | applizi.goatcounter.com |
 | analytics.applycreatures.com | applycreatures.goatcounter.com |
@@ -377,6 +388,7 @@
 | goatcounter.corebyte.me | corebyte.goatcounter.com |
 | stats.cormier.co | cormier.goatcounter.com |
 | corner-stats.sladewatkins.net | corner.goatcounter.com |
+| stts.crazyplasticine.com | cpcom.goatcounter.com |
 | stats.creeperhub.net | creeperhub.goatcounter.com |
 | stats.crosshair.dev | crosshair.goatcounter.com |
 | stats.cynicalsignals.com | cynsig.goatcounter.com |
@@ -388,7 +400,6 @@
 | stats.nullzwo.dev | dannynullzwo.goatcounter.com |
 | stats.jameswolman.dev | datawranglerai.goatcounter.com |
 | stats.davidjuhasz.dev | davidjuhasz.goatcounter.com |
-| stats.decryptable.dev | decryptable.goatcounter.com |
 | stats.degrandi.dev | degrandi.goatcounter.com |
 | analytics.demo.plateau.ng.open.law | demo-plateau-ng-open-law.goatcounter.com |
 | stats.denatlahi.se | denatlahise.goatcounter.com |
@@ -397,9 +408,11 @@
 | goat.dheinemann.com | dheinemann.goatcounter.com |
 | analytics.digitaleyes.ai | digitaleyes.goatcounter.com |
 | stats.dijugar.com | dijugar.goatcounter.com |
+| dcss.dc.paulonet.eu | domain-connect.goatcounter.com |
 | stats.dronemaps.it | dronemaps.goatcounter.com |
 | gc.securitydungeon.sk | dungeon.goatcounter.com |
 | stats.edit.tf | edit-tf.goatcounter.com |
+| stats.eilu.me | eilume.goatcounter.com |
 | stats.eithel.org | eithel.goatcounter.com |
 | statistic.elkobraas.com | elkobraas.goatcounter.com |
 | gtcntr.enamya.me | enamya.goatcounter.com |
@@ -407,6 +420,7 @@
 | stats.eomoment.com | eo-arthurolan.goatcounter.com |
 | goatcounter.eventgeek.ie | eventgeek.goatcounter.com |
 | stats.evolverai.ch | evolverai.goatcounter.com |
+| stats.liang.today | fangcc.goatcounter.com |
 | stats.felix-spricht.de | felixspricht.goatcounter.com |
 | stats.showthesteps.org | fennell.goatcounter.com |
 | stats.fgoetinck.dev | fgoetinck.goatcounter.com |
@@ -428,6 +442,7 @@
 | analytics.codes.baltimorecity.gov | goatcounter.com |
 | analytics.law.cityofsanmateo.org | goatcounter.com |
 | analytics.law.sanipueblo.org | goatcounter.com |
+| analytics.law.umitribe.org | goatcounter.com |
 | analytics.openlawlib.org | goatcounter.com |
 | analytics.regs.maryland.gov | goatcounter.com |
 | stats.gopikrishna.dev | gopikrishna.goatcounter.com |
@@ -490,6 +505,7 @@
 | analytics.law.tmchippewa.com | law-tmchippewa-com.goatcounter.com |
 | tmchippewa.analytics.open.law | law-tmchippewa-com.goatcounter.com |
 | analytics.law.lco-nsn.gov | lco-nsn-us-open-law.goatcounter.com |
+| stats.lebendigekrippepaderborn.de | lebendigekrippepaderborn.goatcounter.com |
 | stats.lena-binkowski.de | lena-binkowski.goatcounter.com |
 | stats.linerly.xyz | linerly.goatcounter.com |
 | stats.svc.lol | localhosed.goatcounter.com |
@@ -509,6 +525,7 @@
 | stats.merrell.dev | merrelldev.goatcounter.com |
 | stats.fabianmersch.com | mersch.goatcounter.com |
 | metrixstats.meter.wiki | meterwiki.goatcounter.com |
+| gc.mica.lgbt | mica.goatcounter.com |
 | gc.mindenugyved.hu | mindenugyved.goatcounter.com |
 | analytics.carnelian.cc | mine.goatcounter.com |
 | analytics.wendoverds.org.uk | mine.goatcounter.com |
@@ -525,13 +542,13 @@
 | stats.mmn.ca | mmn.goatcounter.com |
 | stats.monoid.free | monoidfree.goatcounter.com |
 | s.mpanel.biz | mpanel.goatcounter.com |
+| stats.mrzool.cc | mrzool.goatcounter.com |
 | stats.msakg.com | msa.goatcounter.com |
 | stats.msol.io | msol.goatcounter.com |
 | gc.masqueid.app | msqd.goatcounter.com |
 | stats.tools.mstrhakr.com | mstrhakr-tools.goatcounter.com |
 | stats.mykiwi.blog | mykiwi.goatcounter.com |
 | goat.nallebeorn.se | nallebeorn.goatcounter.com |
-| nis.stats.rogueportmedia.com | nerdinsight.goatcounter.com |
 | goat.neverhill.net | neverhill.goatcounter.com |
 | stats.ngdangtu.com | ngdangtu.goatcounter.com |
 | analytics.nicktreffiletti.com | nicktreffiletti.goatcounter.com |
@@ -591,9 +608,11 @@
 | gc.sapienzastudents.net | ssnet.goatcounter.com |
 | stats.stegzero.com | stegzero.goatcounter.com |
 | counter.storydragon.nl | storydragon.goatcounter.com |
+| goats.stoutlabs.com | stoutlabs.goatcounter.com |
 | stats.studiodeerenberg.nl | studiodeerenberg.goatcounter.com |
 | gc.suivi-enfant.max-sens-conseil.fr | suivi-enfant.goatcounter.com |
 | stats.svk.su | svk.goatcounter.com |
+| stats.svorstol.com | svorstol.goatcounter.com |
 | stats.swimblueprint.com | swimblueprint.goatcounter.com |
 | stats.szittai.cloud | szittai-cloud.goatcounter.com |
 | stats.szorty.space | szorty.goatcounter.com |
@@ -601,6 +620,7 @@
 | gc.tbx.at | tbx.goatcounter.com |
 | stats.tdurand.com | tdurand.goatcounter.com |
 | stats.matteocroce.it | teknoraver.goatcounter.com |
+| goat.tenseventyseven.xyz | tenseventyseven.goatcounter.com |
 | tik.terokarvinen.com | terokarvinen.goatcounter.com |
 | stats.textstat.org | textstat.goatcounter.com |
 | stats.theadnyeusarchive.app | theadnyeusarchive.goatcounter.com |
@@ -636,6 +656,7 @@
 | stats.villajoanna.online | villajoanna.goatcounter.com |
 | stats.vinlam.com | vinlam.goatcounter.com |
 | stats.waardevolmuziek.nl | waardevol.goatcounter.com |
+| statistics.waldzeit-lambsborn.de | waldzeit.goatcounter.com |
 | stats.whatacools.com | whatacools.goatcounter.com |
 | stats.wjmallard.net | wjmallard.goatcounter.com |
 | counter.shens.world | worldwideshen.goatcounter.com |

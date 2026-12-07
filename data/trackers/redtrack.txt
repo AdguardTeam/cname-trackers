@@ -42,6 +42,7 @@
 ||best.flexibilityover40.com^
 ||best.gentlestretching.com^
 ||bgwncsntrack.trackaffmktg.com^
+||bigleapforward.org^
 ||blog.bignewsjournal.com^
 ||blog.blogmodernmuse.com^
 ||blog.ciencianaweb.com^
@@ -52,11 +53,11 @@
 ||blog.nationalfocusnews.com^
 ||blog.nationreportjournal.com^
 ||blog.thenewyoukpost.com^
-||blog.top5.co^
 ||campaigns.adgtrk.com^
 ||chat.guaranteedhealthcarehub.com^
 ||chat.securelifepath.com^
 ||chr.conservativehealthreport.org^
+||click.assistanceforamericans.org^
 ||click.bigclicktrakk.com^
 ||click.caringforourseniors.org^
 ||click.helpforourseniors.org^
@@ -78,6 +79,7 @@
 ||cordless.trusted-essentials.com^
 ||cs.budgetwellnessguard.com^
 ||cursos.universidadforense.com^
+||duce.parc-consulting.com^
 ||email.adgtrk.com^
 ||first.thetrustnest.com^
 ||flacaen0.myserenesanctuary.com^
@@ -96,6 +98,7 @@
 ||free-surfers.com^
 ||get.medicarehealthcareguide.com^
 ||glxrik.site^
+||glxrina.site^
 ||glxsos.site^
 ||glxta.site^
 ||go.ad-venture-x.com^
@@ -116,6 +119,7 @@
 ||go.eruditelifestyle.co.uk^
 ||go.fallenyetnotforgotten.com^
 ||go.fullcarepayout.com^
+||go.futebolhoje.com.br^
 ||go.getrewarded.app^
 ||go.gopeakbiome.com^
 ||go.grip6.com^
@@ -134,7 +138,6 @@
 ||go.officialtrk.com^
 ||go.prettystraps.com^
 ||go.rapidtrc.com^
-||go.reliefamerica.org^
 ||go.sambafoot.com^
 ||go.santabarbaranutrients.com^
 ||go.securetrk.co^
@@ -240,7 +243,6 @@
 ||nbdebtsp0.essenceassistcenter.com^
 ||nbmed0.essenceassistcenter.com^
 ||nbmed0.wealthyguardian.net^
-||now.wowmedicareplans.com^
 ||offer.openofferwebuyhouses.com^
 ||ofgik.site^
 ||ok.autosavingsplus.net^
@@ -330,6 +332,7 @@
 ||rdtk.llfgames.com^
 ||rdtk.practs.de^
 ||rdtk.scalemyclinic.com.au^
+||rdtk.trackerls.com^
 ||rdtk.troma-now.com^
 ||rdtrker.usahealthtoday.net^
 ||redtrack.baji888.live^
@@ -403,7 +406,6 @@
 ||rt.unitedhealthresource.com^
 ||rt.unitedreliefassist.com^
 ||rt.usafuneralexpenses.com^
-||rt.vprtrfc.com^
 ||rt.wellnessnationbuilder.com^
 ||rtarget.trk.agency^
 ||rtk.fullsalessystem.com^
@@ -438,7 +440,6 @@
 ||rtk.trk.careforallplans.com^
 ||rtk.trk.carewellnavigator.com^
 ||rtk.trk.carrypermittoday.com^
-||rtk.trk.choicehealthnow.com^
 ||rtk.trk.clearchoiceplan.com^
 ||rtk.trk.completecoveragetoday.com^
 ||rtk.trk.coveragechoicestoday.com^
@@ -452,22 +453,22 @@
 ||rtk.trk.essentialnetworkusa.com^
 ||rtk.trk.essentialvitalityusa.com^
 ||rtk.trk.excellentautochoice.com^
+||rtk.trk.finalexpensereviewer.com^
 ||rtk.trk.finalplanoptions.com^
+||rtk.trk.finalplanscenter.com^
 ||rtk.trk.finalplanscoverage.com^
 ||rtk.trk.findmybestcoverage.com^
-||rtk.trk.goldencarepath.com^
 ||rtk.trk.healthbalancecenter.com^
 ||rtk.trk.healthbenefitwave.com^
-||rtk.trk.healthchoiceassist.com^
 ||rtk.trk.healthinsightusa.com^
 ||rtk.trk.healthpathamerica.com^
 ||rtk.trk.healthpeaceofmind.com^
 ||rtk.trk.healthreviewstoday.com^
 ||rtk.trk.healthwellnesspoint.com^
-||rtk.trk.healthyfutureplans.com^
 ||rtk.trk.healthysolutionsnetwork.com^
 ||rtk.trk.healthywellbeingpath.com^
 ||rtk.trk.homeupgradeoptions.com^
+||rtk.trk.homeupgradeplan.com^
 ||rtk.trk.instantcoverageusa.com^
 ||rtk.trk.legitbenefits.com^
 ||rtk.trk.mindbodybalancehub.com^
@@ -475,10 +476,10 @@
 ||rtk.trk.mindbodywellbeinghub.com^
 ||rtk.trk.mindfulbalanceguide.com^
 ||rtk.trk.naturalwellnessliving.com^
+||rtk.trk.naturalwellnessvision.com^
 ||rtk.trk.newbenefitsforyou.com^
 ||rtk.trk.peaceofmindresource.com^
 ||rtk.trk.permitexpressusa.com^
-||rtk.trk.premiumhealthsubsidy.com^
 ||rtk.trk.primecareconnections.com^
 ||rtk.trk.primehealthchoices.com^
 ||rtk.trk.purewellbeingcenter.com^
@@ -514,6 +515,7 @@
 ||rtk.trk.wellbeingsupportcenter.com^
 ||rtk.trk.wellbeingwellnesscenter.com^
 ||rtk.trk.wellbeingwellnesshub.com^
+||rtk.trk.wellbeingwellnesspath.com^
 ||rtk.trk.wellnessbenefitsguide.com^
 ||rtk.trk.wellnessdirectionhub.com^
 ||rtk.trk.wellnessenergypath.com^
@@ -590,6 +592,7 @@
 ||the.checkfox.de^
 ||tk.acsfinancial.com.au^
 ||tk.bathroomguidesolution.com^
+||tk.briefweeklynow.com^
 ||tk.broadframing.com^
 ||tk.findroofupgrade.com^
 ||tk.girotti.com^
@@ -636,7 +639,6 @@
 ||track.buvanha.de^
 ||track.casetology.com^
 ||track.chateauberne-vin.com^
-||track.clarifiedexplanations.com^
 ||track.clash.gg^
 ||track.clickadsys.com^
 ||track.clickarc.com^
@@ -655,6 +657,7 @@
 ||track.docu-bay.com^
 ||track.docubay-kw.com^
 ||track.duelbits.com^
+||track.easytaxrelief.com^
 ||track.entertainmentae.com^
 ||track.entrackweb.com^
 ||track.ertha.io^
@@ -773,6 +776,7 @@
 ||track.mtraq143uae.com^
 ||track.mtraq145ps.com^
 ||track.mtraq145uae.com^
+||track.mtraq154uae.com^
 ||track.mtraq157uae.com^
 ||track.mtraqq128kz.com^
 ||track.mustforhome.com^
@@ -851,6 +855,7 @@
 ||track.vbet10.com^
 ||track.vbetcn.com^
 ||track.vbetftn.com^
+||track.vbettr.com^
 ||track.vbetua.com^
 ||track.verstolo.com^
 ||track.vessi.no^
@@ -868,11 +873,9 @@
 ||tracker.kltotracker.com^
 ||tracker.selectivv.com^
 ||tracker.yolo247.com^
-||tracking.afffcompensation.com^
 ||tracking.carpshop24.com^
 ||tracking.dubaishop.ro^
 ||tracking.foxtale.in^
-||tracking.glukobest.com^
 ||tracking.ivoyageco.com^
 ||tracking.leadlink.de^
 ||tracking.naturligtsmuk.com^
@@ -934,6 +937,7 @@
 ||trk.hawbeez.com^
 ||trk.healthcaremarketquotes.com^
 ||trk.healthcarepronto.com^
+||trk.healthcaretrust.org^
 ||trk.healthyhappyfirst.com^
 ||trk.healthywellnessguide.com^
 ||trk.helpinghenrytoday.com^
@@ -981,6 +985,7 @@
 ||trk.sleepsutera.com^
 ||trk.strongerfuturenow.com^
 ||trk.summercooltips.com^
+||trk.sunwaveblog.online^
 ||trk.suterahome.com^
 ||trk.suteratowels.com^
 ||trk.swipesolutions.com^
@@ -991,7 +996,6 @@
 ||trk.theosuper.shop^
 ||trk.timeshareexit.co^
 ||trk.trackmsclk.com^
-||trk.trkr.store^
 ||trk.trksky23.com^
 ||trk.truehealthytoday.com^
 ||trk.tryshameless.com^
@@ -1031,6 +1035,7 @@
 ||woof.psia-apteka.com^
 ||www.adgtrk.com^
 ||www.adtrkvc.com^
+||www.clickaroozquest.com^
 ||www.clitag.com^
 ||www.dctrckng.com^
 ||www.eyecarebeautytips.com^
@@ -1069,6 +1074,7 @@
 ||clic.mi-album.com^
 ||click.briorx.com^
 ||click.skyveraa.com^
+||cloud.meowly-il.com^
 ||data.loczek.pl^
 ||data.thehealthydecades.com^
 ||diy.beviswoodclub.com^
@@ -1077,6 +1083,7 @@
 ||get.braevon.com^
 ||go.actionblack.us^
 ||go.ads2.pagol.bet.br^
+||go.atoconf.com^
 ||go.averelleclothing.shop^
 ||go.beyondwithjohn.com^
 ||go.curekey.com^
@@ -1087,6 +1094,7 @@
 ||go.goncispremios.com^
 ||go.gridhaus.shop^
 ||go.hautberater.com^
+||go.mapadelangel.online^
 ||go.mapadelangel.site^
 ||go.miro-kredit.ch^
 ||go.mycorneacare.com^
@@ -1106,7 +1114,6 @@
 ||go.trk.globalrewardhub.net^
 ||go.trk.instacarrypermit.com^
 ||go.trk.thebestgear.net^
-||go.trkscaling.com^
 ||go.vitalbalancereport.com^
 ||golden.adsdomaintracking.com^
 ||hi.xn--europenne-tests-de-produits-foc.fr^
@@ -1158,6 +1165,7 @@
 ||landing.pleasur.ai^
 ||link.passformliebe.de^
 ||links.drinkdaytrip.com^
+||ln.go.aibeginnersdesk.com^
 ||ln.go.giftandgadgetguide.net^
 ||ln.go.homefrontledger.com^
 ||ln.go.honestwisdomdaily.com^
@@ -1173,6 +1181,7 @@
 ||media.contentassetscdn.com^
 ||meow.edukid.store^
 ||moose.eldorado.gg^
+||my.improvemind.com^
 ||mytracking.sanaor.com^
 ||new.healthttkitchen.online^
 ||new.wellnessbitz.site^
@@ -1215,6 +1224,7 @@
 ||redtrack.weeshop.dk^
 ||rqxrt.rqxsystem.com.br^
 ||rt.avelleparis.com^
+||rt.casarivamilano.com^
 ||rt.elternrundschau.de^
 ||rt.everloaf.com^
 ||rt.f2f.com^
@@ -1256,6 +1266,7 @@
 ||rtrk.faktenlink.com^
 ||rtrk.faktenzeitung.com^
 ||rtrk.feitenkrant.com^
+||rtrk.gardenhomie.com^
 ||rtrk.gartenpfad.com^
 ||rtrk.gartenstadl.de^
 ||rtrk.heimatweg.com^
@@ -1269,6 +1280,7 @@
 ||rtrk.uniteddigest.com^
 ||rttrk.buildlegends.com^
 ||rttrk.wyylde.com^
+||s1.a1.elkopet.com^
 ||sara.buenospa.com^
 ||secure.lab46.de^
 ||secure.mbt30.com^
@@ -1293,6 +1305,7 @@
 ||t.savvymoneysaver.com^
 ||t.simplesaverguide.com^
 ||t.thecheapsaver.com^
+||t.usalowermyrate.com^
 ||t.usasavingfinder.com^
 ||t.usasavingsonline.com^
 ||t.zero-debts.com^
@@ -1331,9 +1344,11 @@
 ||track.classysculptures.com^
 ||track.cosplayware.com^
 ||track.creditprepay.ro^
+||track.cufflinkdeals.com^
 ||track.dev.nolimitgaming.io^
 ||track.doctorshelf.com^
 ||track.doctorshelf.org^
+||track.dramichellesouza.com^
 ||track.drapatriciazanutto.com^
 ||track.dvonplays.com^
 ||track.easytaxreturns.com^
@@ -1351,7 +1366,6 @@
 ||track.gethealthspan.com^
 ||track.goivee.com^
 ||track.gotseeds4u.com^
-||track.guateexpressgt.com^
 ||track.gurubaldai.lt^
 ||track.health-insider24.net^
 ||track.healthroutine.de^
@@ -1398,6 +1412,7 @@
 ||track.onlinexperts26.com^
 ||track.outlettrends.com^
 ||track.parduotuvevaikams.lt^
+||track.peptideoscaseiro.com^
 ||track.peptideoscaseiro.com.br^
 ||track.petsummits.com^
 ||track.playplayplaypp.com^
@@ -1425,6 +1440,7 @@
 ||track.teartune.com^
 ||track.togetherprice.com^
 ||track.tovvita.com^
+||track.toxicasino.info^
 ||track.trackleads.com.au^
 ||track.traktor.fleszbielizna.com^
 ||track.trendyreptiles.com^
@@ -1434,6 +1450,7 @@
 ||track.umnovorumo.me^
 ||track.valca.com.ar^
 ||track.vbet.bet.br^
+||track.velle.bio^
 ||track.vibesroyalty.com^
 ||track.victorybet.ro^
 ||track.vilanovapark.com^
@@ -1458,6 +1475,7 @@
 ||trck.red.stories-hunter.com^
 ||trk.8limbsflow.com^
 ||trk.anskincaresa.com^
+||trk.audeon-official.com^
 ||trk.av.avaces.com^
 ||trk.banskbrasil.com^
 ||trk.benu.bg^
@@ -1467,6 +1485,9 @@
 ||trk.clevio-official.com^
 ||trk.consumer-tests-nl.com^
 ||trk.conversionz.ai^
+||trk.crittex-official.com^
+||trk.crittex.com^
+||trk.dailylifeinsider.co^
 ||trk.dailylifetools.co^
 ||trk.drinkhighrider.com^
 ||trk.gesundheits-kompass.co^
@@ -1485,6 +1506,7 @@
 ||trk.manspulsebr.com^
 ||trk.melopure.com^
 ||trk.minimalclub.com.br^
+||trk.mivo-official.com^
 ||trk.mortgagecenter.ai^
 ||trk.myinbounds.com^
 ||trk.neuro-socken-de.com^
@@ -1494,12 +1516,14 @@
 ||trk.optimalhealthinsider.site^
 ||trk.orbalife.com^
 ||trk.osmo-official.com^
+||trk.outgear-official.com^
 ||trk.prayerly.co^
 ||trk.ratgeber-gadgets.com^
 ||trk.rblak.com^
 ||trk.roxymoxy.com^
 ||trk.royalconversion.co^
 ||trk.serolys.com^
+||trk.shopzenvylite.com^
 ||trk.sorelise.com^
 ||trk.souleora.com^
 ||trk.soulmateschets.nl^
@@ -1524,6 +1548,7 @@
 ||unlock.2ndshotmvp.com^
 ||unlock.dermapuris.de^
 ||unlock.lowticketbundle.com^
+||unlock.plainbear.co.uk^
 ||unlock.sellhousefast.com^
 ||v.aboutsmile.lt^
 ||visit.ccbiz-track.com^

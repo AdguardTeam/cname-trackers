@@ -1,12 +1,12 @@
 ; Title: AdGuard CNAME disguised ads list
 ; Description: The list of unique ads domains that disguise the real trackers by using CNAME records.
-; TimeUpdated: 2026-11-30T14:46:21+00:00
+; TimeUpdated: 2026-12-07T16:15:58+00:00
 ; Homepage: https://github.com/AdguardTeam/cname-trackers
 ;
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796049981907        ; Serial
+           1796660158111        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -29,13 +29,11 @@ $TTL 300
 01a3500ed0.3bfff8a34d.com CNAME .
 01c6000639.48cc0c0e07.com CNAME .
 01d449a2ad.26e8841da4.com CNAME .
-0241190085.2b178ee32a.com CNAME .
 0282ecdaf0.5b4c971817.com CNAME .
 02b38ee0a0.fa79b54337.com CNAME .
 03111beda1.28cb84740b.com CNAME .
 035bebe184.c02a1b8438.com CNAME .
 03be2bbfe2.be09b02191.com CNAME .
-03f8e481e5.119dbc9238.com CNAME .
 03h6fpes.xyz CNAME .
 0488531c4b.777ebfeef8.com CNAME .
 054170abb0.5650ea67d8.com CNAME .
@@ -43,12 +41,13 @@ $TTL 300
 058567ee5c.ae5e473975.com CNAME .
 05867500b2.7a28c1843f.com CNAME .
 05a2ac8576.64f5295d06.com CNAME .
-06535ece62.5101c555fc.com CNAME .
+05fb39c2b8.83ed0abe64.com CNAME .
 066b0fa5eb.64980aaffd.com CNAME .
 067a2a55c5.2b3de9e8f4.com CNAME .
 06b36b4508.5813e74b18.com CNAME .
 06df67950b.cd2ef10dae.com CNAME .
 08aa393741.700d5deaa5.com CNAME .
+092dab5c34.ee06d8c0f3.com CNAME .
 09492f25c7.5475a282b8.com CNAME .
 096e812029.f5fee30b56.com CNAME .
 0991cfa662.2aa502e2fe.com CNAME .
@@ -57,17 +56,18 @@ $TTL 300
 0a186254d0.cf25ba90cc.com CNAME .
 0a18ad853c.a77d59b9bb.com CNAME .
 0a4717b2d2.731cf893fe.com CNAME .
+0ac57c747e.8b81ffcb90.com CNAME .
 0aior18v.xyz CNAME .
 0awdiotf.xyz CNAME .
 0b14ec78e5.4a1dcfa305.com CNAME .
 0b8igaax.xyz CNAME .
 0b915ef367.2ccbdf54e8.com CNAME .
 0bd426eab7.13728c1810.com CNAME .
+0bfb38fa62.ad6afd1671.com CNAME .
 0bfba78cbf.95625cabb9.com CNAME .
 0c35bb1b81.030363cc95.com CNAME .
 0c43ec936e.d1e223a9f2.com CNAME .
 0c5ed0eaf6.48f0bc78f9.com CNAME .
-0c6bdc3ecc.cfabf1ef11.com CNAME .
 0cf874fc22.444eccc264.com CNAME .
 0d007b9ed4.e091049a84.com CNAME .
 0d34238250.42299b10ef.com CNAME .
@@ -119,7 +119,6 @@ $TTL 300
 142801df41.ca2865fb41.com CNAME .
 1461ff57a0.3f38ffbdb5.com CNAME .
 147wei5b.2whnf9i15wthlf8.cyou CNAME .
-1492b67edf.1fa25f6cc1.com CNAME .
 14b184caf9.459b6951ca.com CNAME .
 14b560a8cd.fffcb81bb4.com CNAME .
 14e1y82y.7ek4h9l8yqpxtz1.cyou CNAME .
@@ -149,6 +148,7 @@ $TTL 300
 19c1cd4c61.9a8f641701.com CNAME .
 19d28d847e.b3beca4e4a.com CNAME .
 19e408304d.9c867e2056.com CNAME .
+1a0886d72a.0b206686c8.com CNAME .
 1a28484fbe.e452be28aa.com CNAME .
 1a6a20f64d.6f48d808f9.com CNAME .
 1a9cb1c203.7d7a497317.com CNAME .
@@ -189,6 +189,7 @@ $TTL 300
 1g.6zyw1j61pf5tlb1c.cfd CNAME .
 1g.8un3nbur69v8vvnn.cyou CNAME .
 1g.qt3jfqeblhqzrzqt.cyou CNAME .
+1i.i1niv63oyb2z2vth.cyou CNAME .
 1i1.badbunnytheelf.online CNAME .
 1irx.kor54ifwhyrug2.cyou CNAME .
 1k.fn3qzvrbvemon9bl4.cyou CNAME .
@@ -214,6 +215,7 @@ $TTL 300
 1z.x2yf75rzmg8w6mxt73it.cyou CNAME .
 1z8xkl.2fryr8nr12bqbllf.cyou CNAME .
 1zfbtu1.9ovvpjnlh594rm5.cyou CNAME .
+2.1kinl35iw8ry5umobcien7z9e64vb.cfd CNAME .
 2.wlh5qkpyf6ueq8m8q662ceqinxvw.cyou CNAME .
 20.notifysrv.com CNAME .
 2002bdac6b.b6587458ed.com CNAME .
@@ -272,16 +274,19 @@ $TTL 300
 28fe4575ab.fb53d9afaf.com CNAME .
 28hrwelv17kg4.er1kz2j8x3cohtn8npx.cyou CNAME .
 28nx8ohp.u4gh3f136ufozk41nvh4bibl.cfd CNAME .
+29015f64b3.488fbc6ab6.com CNAME .
 292a92eb58.50d46dda05.com CNAME .
 298b7856d1.ea0e8330c0.com CNAME .
 298fb33b69.c51722c218.com CNAME .
 29b0156692.e2d8db7931.com CNAME .
 29pt.7ipjpgy1nz4bzqx4y9q4r45cz4jy.cyou CNAME .
+2a6309815e.ff3e9ccfa0.com CNAME .
 2abfe135a9.16c1717207.com CNAME .
 2b294985f3.900f3c4717.com CNAME .
 2bcf8eac11.ca8ef1ccff.com CNAME .
 2bw4t9b.gh82uommqv3lvpcmgk.cyou CNAME .
 2c0544ed8e.3eb3f81b36.com CNAME .
+2c140b873b.084462b47a.com CNAME .
 2c15e32f3f.7d6958cb00.com CNAME .
 2c89e46236.7b1647aa2c.com CNAME .
 2cb8673686.134f65414c.com CNAME .
@@ -300,6 +305,7 @@ $TTL 300
 2f4cb8b93e.8acd6b63f9.com CNAME .
 2f7cae6ec9.a41ffeba4a.com CNAME .
 2f9.ycxo8vm6n7knnjthy2b5qr.cyou CNAME .
+2fmj.rl5wb5c57v93fcmunj3c7.cyou CNAME .
 2fyzxp40.xyz CNAME .
 2gp.q3gjjlo9ofcyplgqyhi29u9.cyou CNAME .
 2hvtrw.84nzhjc7pen7hr6murjr.cyou CNAME .
@@ -312,6 +318,7 @@ $TTL 300
 2poxtu.2txogljzhxn496hiz1f7i7.cfd CNAME .
 2q4jkmpyygzc2.rc91gizcl1njbiw.cfd CNAME .
 2qgk3qi3p65.bjxoyrb4rouvtuiqk.cfd CNAME .
+2r3xte.u4k77pbxl14be7ioitfx2z.cfd CNAME .
 2t9t.84wovp3lloxn7pnmiezj6hncn.cyou CNAME .
 2u83py.hit4le4oezzyywvx2m51nbz.cyou CNAME .
 2v247j25p15kw.wu5fyol71lmrpftq.cyou CNAME .
@@ -488,6 +495,7 @@ $TTL 300
 3231172.notifysrv.com CNAME .
 3232032.notifysrv.com CNAME .
 3232836.notify6.com CNAME .
+3232836.notifysrv.com CNAME .
 3234742.notifysrv.com CNAME .
 3238124.notifysrv.com CNAME .
 3239522.notifysrv.com CNAME .
@@ -618,6 +626,7 @@ $TTL 300
 3364178.notify6.com CNAME .
 33648b3a5d.ee30f51e20.com CNAME .
 3376753.notifysrv.com CNAME .
+3379h3b2towm1xpwpcy3vp6o.7u3eikn3hqz12ql.cyou CNAME .
 338023da13.39d929a029.com CNAME .
 3383139.notifysrv.com CNAME .
 3385991.notify6.com CNAME .
@@ -649,6 +658,7 @@ $TTL 300
 3410343.notifysrv.com CNAME .
 3414351.notifysrv.com CNAME .
 3416183.notifysrv.com CNAME .
+3416525.notifysrv.com CNAME .
 3419733.notifysrv.com CNAME .
 341nc5fxyvp9pgpejotftb32y.iekbntpibhr5wf.cfd CNAME .
 3420003.notifysrv.com CNAME .
@@ -729,6 +739,7 @@ $TTL 300
 3535661.notify6.com CNAME .
 3538565.notify6.com CNAME .
 3542163.notifysrv.com CNAME .
+3543447.notifysrv.com CNAME .
 3556327.notifysrv.com CNAME .
 3556651.notifysrv.com CNAME .
 3557821.notifysrv.com CNAME .
@@ -752,6 +763,7 @@ $TTL 300
 3572283.notifysrv.com CNAME .
 3572285.notifysrv.com CNAME .
 3572291.notify6.com CNAME .
+3572295.notify6.com CNAME .
 3572299.notify6.com CNAME .
 3572299.notifysrv.com CNAME .
 3572303.notifysrv.com CNAME .
@@ -788,7 +800,6 @@ $TTL 300
 3595711.notifysrv.com CNAME .
 3599613.notifysrv.com CNAME .
 3599727.notify6.com CNAME .
-359ee5b1d7.790e74d0c5.com CNAME .
 35a92e241c.30ea3091fb.com CNAME .
 35b51a2474.5ac36d146b.com CNAME .
 35c785e0ba.db41cbaf55.com CNAME .
@@ -845,6 +856,7 @@ $TTL 300
 36b74609c1.3d358eca33.com CNAME .
 36bd0d2ae3.caf44f3d39.com CNAME .
 36q.l6joi1276ybr6f66coj9vqbghufcb24poww69.cyou CNAME .
+3701725.notifysrv.com CNAME .
 3701939.notify6.com CNAME .
 37021c19ec.1d22c41079.com CNAME .
 3709c398e2.7878ba0587.com CNAME .
@@ -942,6 +954,7 @@ $TTL 300
 3917506.notify6.com CNAME .
 3917528.notify6.com CNAME .
 3917542.notify6.com CNAME .
+3918078.notify6.com CNAME .
 3919748.notify6.com CNAME .
 3920998.notify6.com CNAME .
 3921002.notify6.com CNAME .
@@ -991,6 +1004,7 @@ $TTL 300
 39grbc.jackbarber.co.uk CNAME .
 3a95bf00f8.b7ec509038.com CNAME .
 3ab82e3904.32afe01b57.com CNAME .
+3ac052f536.c7ea335d53.com CNAME .
 3b096653ab.e3ba2130e2.com CNAME .
 3b30612d89.a910d264c4.com CNAME .
 3b70c351db.d487fdd2a5.com CNAME .
@@ -1003,8 +1017,6 @@ $TTL 300
 3c1b7a03b8.1193d6426d.com CNAME .
 3c436c9739.be33c66794.com CNAME .
 3c444cdf78.aa47dc0952.com CNAME .
-3c6c1c8f3e.606f307b0e.com CNAME .
-3c9f5dc29d.6ff38f6d1b.com CNAME .
 3ca2876d82.1e03d2091a.com CNAME .
 3cabf4dbb4.da1b05834d.com CNAME .
 3cae66b6fb.fa7e69f2d7.com CNAME .
@@ -1024,7 +1036,6 @@ $TTL 300
 3f.v8y6q3peumwlz63cw7go5okegzxnpc2.cyou CNAME .
 3f294e48a8.56ad42c3a8.com CNAME .
 3f955df762.3387b76be8.com CNAME .
-3fbb2d8555.bf1ec0c645.com CNAME .
 3i1lkzrgvb5w53k.z9ky5o9j4o3b1j151x7.cyou CNAME .
 3i512v8o.xyz CNAME .
 3i9i83eleqz.ojrbibibynq66y58k4h4on9.cyou CNAME .
@@ -1050,6 +1061,7 @@ $TTL 300
 3vmhwfiy1bo.fnjyke44je42x892o7wy2lgxg8.cfd CNAME .
 3wrvx4e7wg494yzcg.3j4q5cto91qe7x6xm6c5.cyou CNAME .
 3wvn3zttj9jjr2t223b17y.75bg8nhzf4kngjg.cfd CNAME .
+3wy7rb.cnvoet4mwvm151qyfpirjlvn6ot3v9r.cyou CNAME .
 3x49w6.15mxqionfmjc6jowlk1rvbfj25f44vfg.cyou CNAME .
 3y1r1wu8qqguznl.hy1jf5i4nkymqfnm3tqqg7u.cyou CNAME .
 3yprcjti2w6fxm54e1t.659nnfwpupr5j2y83xu.cfd CNAME .
@@ -1155,6 +1167,7 @@ $TTL 300
 4220540.notify6.com CNAME .
 4229036.notify6.com CNAME .
 4231374.notify6.com CNAME .
+4241048.notify6.com CNAME .
 4255510.notify6.com CNAME .
 4259406024.cb60ba1dce.com CNAME .
 4261982.notify6.com CNAME .
@@ -1182,6 +1195,7 @@ $TTL 300
 4367658.notify6.com CNAME .
 43cded0949.4e35c093c9.com CNAME .
 43e5ce970c.7f89d90c6f.com CNAME .
+44.5vj6mblyle2um1n1hu6.cfd CNAME .
 44.notifysrv.com CNAME .
 4407892.notify6.com CNAME .
 444.bussyhunter.com CNAME .
@@ -1201,7 +1215,6 @@ $TTL 300
 450a.feet9.com CNAME .
 4517e0132e.634f8fb116.com CNAME .
 4527824.notify6.com CNAME .
-4533887e53.3999f86b91.com CNAME .
 4539496.notify6.com CNAME .
 4576708.notify6.com CNAME .
 457ce3f7da.aa783adfeb.com CNAME .
@@ -1224,7 +1237,6 @@ $TTL 300
 4680526.notify6.com CNAME .
 4694592.notify6.com CNAME .
 469f5d769b.2c3883cf63.com CNAME .
-46cf2b21c8.f921e4caa3.com CNAME .
 46fe89c5f7.2c0c53f608.com CNAME .
 47106b2a6e.57b3a65c7b.com CNAME .
 4720e937b1.403f258ef0.com CNAME .
@@ -1245,6 +1257,7 @@ $TTL 300
 4795568.notify6.com CNAME .
 4795570.notify6.com CNAME .
 4799078.notify6.com CNAME .
+47jmh2o.2vwe1wkqlivkj2o.cfd CNAME .
 47znj.ypq72b6ningrip8jy.cfd CNAME .
 4801186.notify6.com CNAME .
 4809878.notify6.com CNAME .
@@ -1308,10 +1321,13 @@ $TTL 300
 4jis50fg.xyz CNAME .
 4k.2zlew8ix4zh94er.cyou CNAME .
 4l.vlgtgclmpk95tbf.cyou CNAME .
+4mo.b7zyb7coycfouw.cfd CNAME .
 4mp.xewp5et8izo2eq.cyou CNAME .
 4nm.k1nm7c66rh4fgh.cfd CNAME .
 4nn.uyy3t41kzm36j6.cyou CNAME .
 4o.i9fle6ul2jmjcp29.cfd CNAME .
+4p.gyh4u2mzcvmij3yg.cfd CNAME .
+4ql.hegp775r9qn794f.cyou CNAME .
 4r78.mpptrmrlqkn2pq.cyou CNAME .
 4tdmwljd.xyz CNAME .
 4tp.xzkhpowjz7wty329.cfd CNAME .
@@ -1320,6 +1336,7 @@ $TTL 300
 5.1tb588z5f5o1bwjp6ok9ym29r7i.cyou CNAME .
 5.3pohpyurxxirl1mqtzj1mj2p1ftj.cfd CNAME .
 5.5tvcz6ovxvxxptj71te9ipl7hggw.cyou CNAME .
+5.cu8lu879r6438rrmmkckx7.cfd CNAME .
 5.ey7rgvrtk4x4zhi8ju6v2u.cyou CNAME .
 5.f8gei4t89vvo84g3hu6toe.cfd CNAME .
 5.grb24e28ovlqn5e8m3wohjr.cyou CNAME .
@@ -1349,12 +1366,14 @@ $TTL 300
 51dec28283.2588a5b922.com CNAME .
 51i2q345vn.219veo9vnjle6mouez.cfd CNAME .
 5259e165a5.89f98d087a.com CNAME .
+526ed1e8fa.0ec9b6f69b.com CNAME .
 5276648.notify6.com CNAME .
 5280188.notify6.com CNAME .
 5289086.notify6.com CNAME .
 5289342.notify6.com CNAME .
 52d8c123b5.98f496bbc2.com CNAME .
 52f077e9dc.9e9cb445eb.com CNAME .
+531456c65f.71c6af0052.com CNAME .
 5339253c7f.39448710fa.com CNAME .
 5393432.notify6.com CNAME .
 539584fa42.6718224f1a.com CNAME .
@@ -1407,6 +1426,7 @@ $TTL 300
 59805daf1e.6d8daaf48f.com CNAME .
 59872a166c.a27bdc3357.com CNAME .
 59e6d2b66d.d1e65c72ee.com CNAME .
+59f692e02d.a929b2a873.com CNAME .
 5a0dfab3df.1fd27fc99f.com CNAME .
 5a1cca951c.b34fdbe934.com CNAME .
 5a2f4c6cfb.53c85c64d7.com CNAME .
@@ -1443,7 +1463,11 @@ $TTL 300
 5l4f8bq.2lyikhpb5bigj64nj7.cyou CNAME .
 5leosgto.xyz CNAME .
 5mn7cf73.xyz CNAME .
+5n.3wt6xmq8ey8bzt1q1p4yzq2.cyou CNAME .
+5ng.ncp9jqmtk1mremtjpok5ge.cyou CNAME .
 5o64181trv.w5728b45zg2cb5ob.cyou CNAME .
+5o9t.ihnzjlh8umje164m33he2f.cyou CNAME .
+5p2ie.tk9n49lolbtu1hlp7wgxz.cfd CNAME .
 5p5bb4fuczk.i7zfctrrht2lvop.cyou CNAME .
 5p8kv.kk38h95rfcm7479cnp92u.cfd CNAME .
 5pjf2yh.443zcl1474vye5k843z.cfd CNAME .
@@ -1463,8 +1487,10 @@ $TTL 300
 5tzveee.xxvkyrb388nnn5mwq9cb.cyou CNAME .
 5uh4ibbrew9.jytzgxco5p8zopwj.cyou CNAME .
 5ul19k.emcv4fcvxbefc7ve9wgfq.cfd CNAME .
+5uy9.3pnu24t5o9fqhuzyitwovw4.cyou CNAME .
 5v61.hb72kvmlnbjjxu3zogjbw52.cyou CNAME .
 5ykkruv3c75.qxif497o6q61e2nep.cyou CNAME .
+6.jyhwlxpir7tevqxeuyh3vyfwptv2bjk.cfd CNAME .
 6003ed4af4.947e33602e.com CNAME .
 6012306.notify6.com CNAME .
 6020236.notify6.com CNAME .
@@ -1487,6 +1513,7 @@ $TTL 300
 62606472d4.b2b719b22c.com CNAME .
 62a09202c3.8537b5712c.com CNAME .
 6366d69e41.6a3c31f670.com CNAME .
+637f5b7fbe.7793d9e8ef.com CNAME .
 63bxkz5h6rz5jw6kn4qf.rguyfk7eiek5pl89e.cyou CNAME .
 63dcf0124c.86c67c238d.com CNAME .
 640e9c8809.024d29d539.com CNAME .
@@ -1534,6 +1561,7 @@ $TTL 300
 6buueioe.xyz CNAME .
 6bw5uj.88884zeebz6um74p3qn7eggep.cfd CNAME .
 6c5ca44ad4.d6fc2de2ee.com CNAME .
+6c5rbjx7xtegqimyg.ge3ig2ptp7bz2t.cfd CNAME .
 6c71340b42.4b0541a1c9.com CNAME .
 6c83lr9.gewggyoz8345995717bqkg2e.cyou CNAME .
 6cec1c41da.539daa1a50.com CNAME .
@@ -1559,6 +1587,7 @@ $TTL 300
 6gyo6oz.mj6cio3zwtovi4jkjhx4fp8o4.cyou CNAME .
 6gz2kik2u1.exht7oz1w15zjkrxolfctr.cyou CNAME .
 6hkl6i42r.g6v7mqfy84rhoc53vuuovye.cyou CNAME .
+6hlzb8wolnx1.l63cmh8wpz13c3gf86wf.cyou CNAME .
 6hrcl.rh2yexwirpw7guh1h6fy3e2twn8.cfd CNAME .
 6hre3.3yvfmvymxemboxpq1b8vlo291uc.cyou CNAME .
 6hu1bm6697.j9qz1ekpqtr9l59iq6iw6q.cfd CNAME .
@@ -1571,9 +1600,12 @@ $TTL 300
 6l1urunxgil3lr94u.py2byffhzgvttjmx.cyou CNAME .
 6lmcqj7d.xyz CNAME .
 6mwwun92mc6hwj2c.cmu8y2wm12ooip4nm.cfd CNAME .
+6o2e4grwr.ckkm2ck4p1v7tyy1llkj7w1r3.cyou CNAME .
+6on7.6n5uxtcq1l2ncvr19w44iwhnitu525.cfd CNAME .
 6ovgrmfz8y9voqzjg.vxti515h6fjnfcpbv.cyou CNAME .
 6p7.gy2ur1wmquh2cinw914xbwvi119714m.cyou CNAME .
 6pcyiogp.9n4r1vb2xoqgm5j99ui5l3xori.cyou CNAME .
+6qx7hmkp7l.cgkz1muftqyj3jh854cmc2c8.cyou CNAME .
 6ru92m5g.xyz CNAME .
 6u3ltk36xi.95tfxmtiijq5hh97ubrkbo4t7.cfd CNAME .
 6wb64.z989qkwjq2r12qwyc76bbx7yp5k7cp.cfd CNAME .
@@ -1606,6 +1638,7 @@ $TTL 300
 72qj.q9v729ph1rytx3i.cyou CNAME .
 7301711620.8f0fc8c940.com CNAME .
 737d5238dc.680e6a23f1.com CNAME .
+738qf.wzzo4w1v62qlr2.cfd CNAME .
 73xcl.4zb5xl3twol78b.cfd CNAME .
 74.txkwgkz9kh2yqkk6w.cyou CNAME .
 743f.whypjpt2p4p9gc7.cyou CNAME .
@@ -1613,6 +1646,7 @@ $TTL 300
 7492d39127.1857db6b77.com CNAME .
 74fec94725.ad2f8c6f8e.com CNAME .
 75.5ijle4zi4nhcybq5o.cyou CNAME .
+75.unuqq49vqhwrvjxx9.cfd CNAME .
 753.cpj7g6riuuoq4y9o.cyou CNAME .
 7557c29f3b.d0598b291a.com CNAME .
 758508e4a0.66f5dd9691.com CNAME .
@@ -1679,6 +1713,7 @@ $TTL 300
 7fc3407df0.3b8e4eb36d.com CNAME .
 7fe479ad8f.93423fa56d.com CNAME .
 7gc5.9227giuzyg11g4jg9xy71vqrywopkpi5tulk.cyou CNAME .
+7hy4.ezzb5t89xwnq65pxem3iwfm3hu4j7z4y4nkq.cfd CNAME .
 7i9u8t9ppe.jkx1w6el24tb2fbccq2tz8ltehc4j8.cfd CNAME .
 7iix291mu9lj.2q465zvr5x75bjbm6yrm1i8l2gcp.cyou CNAME .
 7imgl76f9cgpbgnh7ik.fxc5fklv2b43juz3hr35h.cyou CNAME .
@@ -1696,6 +1731,7 @@ $TTL 300
 7xh4.mkrf7h4454loik.cfd CNAME .
 7y5x.tl17lhvvhnpvig.cyou CNAME .
 7yr3.n9tihlxc2p12zc.cfd CNAME .
+8.ci6e45w3ufnmuhjyxigh.cfd CNAME .
 8.l9kqpv4hpbn5l7hpqck9t3.cyou CNAME .
 8.lze1768cg7jxr28mbmxwvb.cyou CNAME .
 8.notify.bizonads-ssp.com CNAME .
@@ -1766,7 +1802,6 @@ $TTL 300
 8edfd4042b.99fb9570e4.com CNAME .
 8enr.29ilxt25vjwn6p4h1.cyou CNAME .
 8f44d514e8.762dd8340d.com CNAME .
-8fdfafe8ad.9b6aa87a81.com CNAME .
 8ff7b25bf4.4920b177cb.com CNAME .
 8h56vxbj.e1t1r6ku3obq3p.cyou CNAME .
 8hl.rxi4wbeji79uwv44vqi.cyou CNAME .
@@ -1784,6 +1819,8 @@ $TTL 300
 8nez1htme.2zllggttjyyx7y.cyou CNAME .
 8nqp2.ur5tyhny69q53nntcz.cyou CNAME .
 8ov48h83.tbmj7q95mbrw5ctv.cfd CNAME .
+8ov84vux.92r37jllx6zzmr2b.cfd CNAME .
+8pb3lq.623lqc2kjm3kwwtn57.cfd CNAME .
 8t968n3q7.6lilx8mohgkbqegl.cfd CNAME .
 8txvx9252.2lwu2vhipe7ok2rc.cyou CNAME .
 8vwp464b.xyz CNAME .
@@ -1794,6 +1831,7 @@ $TTL 300
 8x5v8yg7.21rmuboq2xtyl931uv.cyou CNAME .
 8xp3.wcz8hff2kt7rglyc3xjf5r.cfd CNAME .
 8xykxu7.jfgrpuy5f326nlcovcg.cyou CNAME .
+8yl3zcmkb4mt.3j1rortrvbo998.cfd CNAME .
 8yqqgn5g.xyz CNAME .
 8zft.bv7mt8ifmomphr8yxkv7g1.cyou CNAME .
 8zt4vk.7qehbnzceqi1wqzcnkib.cyou CNAME .
@@ -1822,6 +1860,7 @@ $TTL 300
 93e854d43b.c635e33b2e.com CNAME .
 93e8580522.83b803c2d5.com CNAME .
 93ohv.y7yxmr4j5wjertul2wt7hr9kpgly4o.cfd CNAME .
+93u8o1kkln1ho1pv.3969qjl6jq3m5finrip.cfd CNAME .
 93y.732lli56e5k2fo3zm3fcfbwpq4two7uj.cyou CNAME .
 9414a83955.5a5751fd6a.com CNAME .
 9424311342.c922d888f7.com CNAME .
@@ -1833,6 +1872,7 @@ $TTL 300
 95bfbe548450b30c.clicknplay.to CNAME .
 95fcf61242.290d8227a2.com CNAME .
 95gf4i15ntjp.chc294ry22iru14mx2r3w6h.cyou CNAME .
+95t4kjw78ucxqkcf.vlnpcjrfh51nbcqyk8v.cyou CNAME .
 96307e0351.8123a66c4a.com CNAME .
 9634dfa151.b15a60aea4.com CNAME .
 963a45e65f.7d909fb540.com CNAME .
@@ -1841,6 +1881,7 @@ $TTL 300
 97493ui6.zv5q79v7c599613bb4xgou2ol983.cyou CNAME .
 97f14f526b.6ad4e650c2.com CNAME .
 97gglrj.5grcwkqytkrkyqzfj6p51jhrktgpt.cyou CNAME .
+97kxqulue12uugxw.l4wppeonepuxnu5epui3.cfd CNAME .
 97n8p1jxcobulhor4fy1ej.j8mhuw8noquh6n.cyou CNAME .
 9831bd21d7.8f998710bd.com CNAME .
 984aea54f6.c8aae076f1.com CNAME .
@@ -1850,6 +1891,7 @@ $TTL 300
 99923c5e44.6341e249b2.com CNAME .
 99cc52eda7.ace8fcccda.com CNAME .
 99okku3tu86wz48mznc.ijzufelimlfzuqmky.cyou CNAME .
+9a440fafb6.61c78f2cbe.com CNAME .
 9ab7345d32.eb5e68dd19.com CNAME .
 9acafab517.b18eed6eae.com CNAME .
 9ad9d37bec.5c2b54416a.com CNAME .
@@ -1868,7 +1910,7 @@ $TTL 300
 9czo.r9bq56pjzgq7oql1ofkp8owtl.cfd CNAME .
 9d2cfa4318.9d5d98b241.com CNAME .
 9d3ea2dbe2.5d1c052a11.com CNAME .
-9db2354806.96d2c00b3e.com CNAME .
+9dd3e12b2a.cc5ffcfc7f.com CNAME .
 9e46808d9e.ff12e2369d.com CNAME .
 9e4afffb45.f89c071ed0.com CNAME .
 9e56cf205d.3a3df91b05.com CNAME .
@@ -1899,6 +1941,8 @@ $TTL 300
 9nugb4.orxo5m9nwcy4xk6w2n5jug8ve.cfd CNAME .
 9nxp54lhhoez.vbnji2n837hiogntp6t.cfd CNAME .
 9ohyhwyt4qrh.etzej1fu6q755opovuwz.cyou CNAME .
+9prmr.jyl3b2lgnggvfoeezg3glo5bi6r.cyou CNAME .
+9qoc4257g.8m52zboktgjyie2flxz9zzj.cyou CNAME .
 9tpi9eh2.m5znw75xlt1kkrvh4ki1jw3j4.cyou CNAME .
 9wdjf9va.xyz CNAME .
 9wipvg96g6t7ljh.7woqerclqww6j678em.cfd CNAME .
@@ -2035,6 +2079,7 @@ a.jilar.xyz CNAME .
 a.jiletin.xyz CNAME .
 a.jirot.xyz CNAME .
 a.jlonte.xyz CNAME .
+a.jubres.xyz CNAME .
 a.jumto.xyz CNAME .
 a.juntol.xyz CNAME .
 a.kainpopoy.com CNAME .
@@ -2117,7 +2162,6 @@ a603240d79.1cfc722af4.com CNAME .
 a61b348d4c.4d2e234099.com CNAME .
 a655a74bbc.c5d180e3c3.com CNAME .
 a66fcca10a.fef49e81cc.com CNAME .
-a6a1c6ffd0.35c82e35f3.com CNAME .
 a6f50f55d7.0fbee846c6.com CNAME .
 a7225d1b53.9db168b3bd.com CNAME .
 a73c1d6c00.039858f297.com CNAME .
@@ -2233,7 +2277,6 @@ admin.rocoads.net CNAME .
 admin.traf-gold.com CNAME .
 admin.traffic-gold.com CNAME .
 admin.trafficfactory.com CNAME .
-admin.unlinedsound.com CNAME .
 admin.valuemedia-ltd.com CNAME .
 admin.vrumeads.com CNAME .
 admin1.notifysrv.com CNAME .
@@ -2345,6 +2388,7 @@ ams.lustytube.net CNAME .
 anaconda.venturearc.io CNAME .
 anaconda.webitizeicts.com CNAME .
 anaconda.zephyrus.gg CNAME .
+analytics.amnesty.no CNAME .
 analytics.tbllrej.com CNAME .
 android.notifysrv.com CNAME .
 andy.notifysrv.com CNAME .
@@ -2361,7 +2405,6 @@ anteater.slyvon.com CNAME .
 anteater.stella-projects.de CNAME .
 anteater.ttbwsd.com CNAME .
 anteater.webitize.com CNAME .
-antelope.gabriellaroche.dev CNAME .
 antelope.hoap.dev CNAME .
 antelope.johndbeatty.com CNAME .
 antelope.journeyofanurse.com CNAME .
@@ -2455,6 +2498,7 @@ armadillo.superpeak.dk CNAME .
 artb.b2bstars.com CNAME .
 as.cesioussweats.cyou CNAME .
 as.ebacdn.com CNAME .
+as.ebaloader.com CNAME .
 as.ebalovo.adult CNAME .
 as.facebaroviger.cyou CNAME .
 as.hobby.porn CNAME .
@@ -2524,8 +2568,10 @@ aykuterbay.goasrv.com CNAME .
 ayoberpedia.go-static.info CNAME .
 az6a8nmuz5vbrgd2.exasrv.com CNAME .
 azlej8cdm.pragmaticwebsecurity.com CNAME .
+b.2qbjvejwz7gpuzyhlz7h.cfd CNAME .
 b.72ckgctit6mngwqbbo2ln.cyou CNAME .
 b.comihon.com CNAME .
+b.efvcxevyy9lqbf.cfd CNAME .
 b.eyxerhcpptb8f2.cfd CNAME .
 b.f9jpibcv6ytoh8.cyou CNAME .
 b.filexan.com CNAME .
@@ -2586,6 +2632,7 @@ b76cccd99e.85f964d0c6.com CNAME .
 b78b08af88.dd795a9d50.com CNAME .
 b7a0e0e162.5d52c9bee7.com CNAME .
 b7d021a17f.58abee1628.com CNAME .
+b7e0372583.e39023260f.com CNAME .
 b8165060a5.13874bb1da.com CNAME .
 b8442ed1e4.9365e2dd1f.com CNAME .
 b8797bc051.38458bd578.com CNAME .
@@ -2739,13 +2786,13 @@ beta.tbadni.com CNAME .
 beyondfirewall.goasrv.com CNAME .
 bezpieczenstwo.goaserv.com CNAME .
 bf.hpcuisten.cfd CNAME .
-bf4fa209bf.7a2731790d.com CNAME .
 bf7a65c961.3632ca5b41.com CNAME .
 bf7e9baa53.bf002bbbbb.com CNAME .
 bfa1ecaf8e.077ef2133b.com CNAME .
 bfc28053eb.71df446534.com CNAME .
 bg.962x33zycgfpyk.cfd CNAME .
 bh.93we1illmwwwp1.cyou CNAME .
+bh.latenedkogia.click CNAME .
 bi.coothcapling.cyou CNAME .
 bi.uu4uv9khk6iv4x.cyou CNAME .
 biblyoteka.go-static.info CNAME .
@@ -2828,6 +2875,7 @@ bluejay.wearegray.com CNAME .
 bluemustangs.goasrv.com CNAME .
 blyger.hubhubhub.name CNAME .
 bm.cliquymyowun.cfd CNAME .
+bm.retunedgnomons.cyou CNAME .
 bm5unauv.xyz CNAME .
 bmc.uvvf6lzhlfgmem.cfd CNAME .
 bmm.21gz6c7fxkbehu.cyou CNAME .
@@ -2949,6 +2997,7 @@ bt9.o6q6w648xbzllw9e.cyou CNAME .
 btz.4wank.com CNAME .
 bu48ms35.goasrv.com CNAME .
 bu9.26qqrwuxr7zjz1k9.cyou CNAME .
+bububu.anihq.cc CNAME .
 buddha.go-static.info CNAME .
 buddhissmansa.goaserv.com CNAME .
 budgetbeautea.go-static.info CNAME .
@@ -2997,6 +3046,7 @@ bzpi5.fim7hbcei2vt2gp.cfd CNAME .
 c-h-h.goasrv.com CNAME .
 c.6tuna.com CNAME .
 c.bdutrfpls.com CNAME .
+c.ghr5tbb4cvo1gbyetrb866x.cfd CNAME .
 c.gzupload.com CNAME .
 c.i9evkutlo1v1ezi88gfiqpc.cfd CNAME .
 c.leparisien.fr CNAME .
@@ -3007,13 +3057,13 @@ c0538031ec.05f953e8ed.com CNAME .
 c0dd0fe201.ab0c2e9694.com CNAME .
 c1.e2efj8p53xt7i4b9keemfotzu8.cyou CNAME .
 c149hqjp.koi7l1i9i91n5mipw3ei.cfd CNAME .
+c1503609d6.583f12845c.com CNAME .
 c1d4c9c1ce.2c4b614013.com CNAME .
 c1dfvpyb.xyz CNAME .
 c1u.hir4povo2ez1miczl3plnrbef.cyou CNAME .
 c22x1.xcdn.ovh CNAME .
 c24a85c2-a329-4784-a787-840229949a72.random.goasrv.com CNAME .
 c296565d82.f32bcceea3.com CNAME .
-c2a7e16670.3bc2a6115d.com CNAME .
 c2d770e992.690f8a4082.com CNAME .
 c2dac81ff8.e765b97f5b.com CNAME .
 c2i2zzqtke45x7.xjxqv9b67xqthko.cyou CNAME .
@@ -3022,6 +3072,7 @@ c317acaa11.28dafd89fb.com CNAME .
 c31945ec5c.7550f3b810.com CNAME .
 c35qvq2667pcek.whpi8vmvhpnptxx.cyou CNAME .
 c3c320dc07.3aab2fb96a.com CNAME .
+c3c3859975.1c0fbd6768.com CNAME .
 c3q5.l8eotq2v5olokb7tcgc8h38i1.cyou CNAME .
 c3z7f.lk1vocxv2ctoi7w5hx7cziui.cfd CNAME .
 c418cb406d.5c536d71ba.com CNAME .
@@ -3053,6 +3104,7 @@ c85e842d9d.27bad22e4a.com CNAME .
 c86cynmn6.ulzzexiu8w5p45jhpuwno.cyou CNAME .
 c8gi8hrlp.p6c8ggg8lu8r8o7ynijbp.cfd CNAME .
 c8y.crazyporn.xxx CNAME .
+c9.bwgtqwn7m2fknhkx1nx8zl2nm555.cfd CNAME .
 c91339.goaserv.com CNAME .
 c921585948.goasrv.com CNAME .
 c92a8a2de1.a0d3dd0c89.com CNAME .
@@ -3089,7 +3141,6 @@ calea.go-static.info CNAME .
 calendar.hubhubhub.name CNAME .
 calgary.go-static.info CNAME .
 caliban.goasrv.com CNAME .
-calls.uptownleads.com CNAME .
 camas.goaserv.com CNAME .
 camb.blog.goaserv.com CNAME .
 camel.gastro-plan.app CNAME .
@@ -3330,7 +3381,6 @@ cdn.myth.dev CNAME .
 cdn.namol.xyz CNAME .
 cdn.ncsro.com CNAME .
 cdn.nejxdoy.com CNAME .
-cdn.nelhon.com CNAME .
 cdn.netyra.info CNAME .
 cdn.nlkli.com CNAME .
 cdn.nmkli.com CNAME .
@@ -3383,6 +3433,7 @@ cdn.tahwox.com CNAME .
 cdn.tazlo.cloud CNAME .
 cdn.tbfos.com CNAME .
 cdn.tcwrf.com CNAME .
+cdn.thedailyhorn.com CNAME .
 cdn.thk4.com CNAME .
 cdn.thkkr.com CNAME .
 cdn.throatbulge.com CNAME .
@@ -3464,6 +3515,7 @@ cernamoora.goaserv.com CNAME .
 ces.goaserv.com CNAME .
 ces.goasrv.com CNAME .
 cf-le-test.9to16.io CNAME .
+cf.saas-le-test.h24.news CNAME .
 cf17028b12.3e9861b542.com CNAME .
 cf58f81fe4.1491527f9d.com CNAME .
 cfff1708fa.286608243d.com CNAME .
@@ -3497,7 +3549,6 @@ chicken.alpla.info CNAME .
 chicken.clerklabs.com CNAME .
 chicken.couleur.io CNAME .
 chicken.p2pmarketdata.com CNAME .
-chicken.redbrushart.com CNAME .
 chimpanzee.designerdailyreport.com CNAME .
 chinchilla.68keys.io CNAME .
 chinchillabv.blog97.goaserv.com CNAME .
@@ -3541,6 +3592,8 @@ cjjc.goasrv.com CNAME .
 cjjvjjjg.nbovvhut6yituwec.cyou CNAME .
 cjmoonvibe.go-static.info CNAME .
 cjvoe42li.mf7ptepmopk39h1.cyou CNAME .
+ck.upyhyczh9repu9xkvlhtv3e.cfd CNAME .
+ckc.k8qkl6w9cfc4b98qfb5ujq.cfd CNAME .
 cl.bracesstot.cfd CNAME .
 cl.laicityexhaust.cyou CNAME .
 clam.mglaman.dev CNAME .
@@ -3562,9 +3615,8 @@ click-eu-v4.exmnclk.com CNAME .
 click-eu-v4.exoclkneu.com CNAME .
 click-eu-v4.expclknb.com CNAME .
 click-eu-v4.expdirclk.com CNAME .
-click-eu-v4.explclk.com CNAME .
+click-eu-v4.explmclk.com CNAME .
 click-eu-v4.explodasclksec.com CNAME .
-click-eu-v4.explorclk.com CNAME .
 click-eu-v4.expmclck.com CNAME .
 click-eu-v4.expmidclk.com CNAME .
 click-eu-v4.expmnclick.com CNAME .
@@ -3660,11 +3712,10 @@ click-v4.exoclkneu.com CNAME .
 click-v4.expclknb.com CNAME .
 click-v4.expdirclk.com CNAME .
 click-v4.expilaclkdir.com CNAME .
-click-v4.explclk.com CNAME .
+click-v4.explmclk.com CNAME .
 click-v4.explodasclksec.com CNAME .
 click-v4.explodclikmn.com CNAME .
 click-v4.explodnmainclck.com CNAME .
-click-v4.explorclk.com CNAME .
 click-v4.expmclck.com CNAME .
 click-v4.expmidclk.com CNAME .
 click-v4.expmnclick.com CNAME .
@@ -3718,7 +3769,7 @@ click.exmnclk.com CNAME .
 click.exoclkneu.com CNAME .
 click.expclknb.com CNAME .
 click.expdirclk.com CNAME .
-click.explclk.com CNAME .
+click.explmclk.com CNAME .
 click.explodasclksec.com CNAME .
 click.expmclck.com CNAME .
 click.expmidclk.com CNAME .
@@ -3748,7 +3799,6 @@ click.precmd.com CNAME .
 click.rankcldirect.com CNAME .
 click.yojnclk.com CNAME .
 clickandgo.go-static.info CNAME .
-clicks.uptownleads.com CNAME .
 clickv6.junmediadirect.com CNAME .
 client.h24.news CNAME .
 client.notify6.com CNAME .
@@ -3781,6 +3831,7 @@ cn.go-static.info CNAME .
 cn.hotclips.click CNAME .
 cn.mastagesatrae.cfd CNAME .
 cnlr.thepornstar.com CNAME .
+co.h24.news CNAME .
 co1i1c6com7.j76bzj49x3kiexb.cfd CNAME .
 co3164315.notifysrv.com CNAME .
 co5r3bi.ny3eyunlbmke866c5yq.cyou CNAME .
@@ -3860,6 +3911,7 @@ console.fnch.ch CNAME .
 console.geminipub.com CNAME .
 console.goldseek.com CNAME .
 console.greenspring.com CNAME .
+console.headlinesmart.com CNAME .
 console.hour-media.com CNAME .
 console.imagineobx.com CNAME .
 console.informingnews.com CNAME .
@@ -3893,7 +3945,6 @@ console.walaplusadserver.com CNAME .
 console.worldofshowjumping.com CNAME .
 console.wwoz.org CNAME .
 contact-gloss-production.accelerator.net CNAME .
-contacts.kakuyomu.life CNAME .
 contenedor-digital.goasrv.com CNAME .
 contenido.goaserv.com CNAME .
 content.ingbank.pl CNAME .
@@ -4001,7 +4052,6 @@ cpm.revrtb.com CNAME .
 cpm.rtbanalytica.com CNAME .
 cpm.rtbwire.com CNAME .
 cpm.saroadexchange.com CNAME .
-cpm.servvidisplay.com CNAME .
 cpm.showcasead.com CNAME .
 cpm.smoads.com CNAME .
 cpm.theardent.group CNAME .
@@ -4088,6 +4138,7 @@ czas-na-male-co-nieco.goasrv.com CNAME .
 d.love4porn.com CNAME .
 d00c559d5d.3de9c07b91.com CNAME .
 d07e62e281.510a62f1a2.com CNAME .
+d0f95a1f9c.28d8f2171f.com CNAME .
 d120059013.goasrv.com CNAME .
 d130.goaserv.com CNAME .
 d160009bcd.788facb124.com CNAME .
@@ -4115,6 +4166,7 @@ d7796e8499.bf608c30c9.com CNAME .
 d7c422bada.514df5b14c.com CNAME .
 d7db11a718.7246ae5b07.com CNAME .
 d8d0bc1aa3.fec98ad2c4.com CNAME .
+d8fabfdde3.3f849b392f.com CNAME .
 d983f679b7.d285ff9533.com CNAME .
 d988dc2f32.c3483eeb22.com CNAME .
 d99ec2324b.3a1362b385.com CNAME .
@@ -4122,7 +4174,6 @@ d9b270b258.bf7472b795.com CNAME .
 da5f81183f.a9a1a0fb14.com CNAME .
 da64a767a2.9862271b2d.com CNAME .
 da82658f1f.81aa1f6146.com CNAME .
-da8715ad2d.618856e0bb.com CNAME .
 da8b600d65.1230165f1b.com CNAME .
 daf4199210.745948e29b.com CNAME .
 dafapukewang.goaserv.com CNAME .
@@ -4147,7 +4198,6 @@ dangkyhoc.goaserv.com CNAME .
 danieltakeshi.go-static.info CNAME .
 danielvaz2.go-static.info CNAME .
 darmansyah.weblog.goaserv.com CNAME .
-dash.bloblohub.com CNAME .
 dash.ezmob.com CNAME .
 dashboard-dev.goaserv.com CNAME .
 dashboard.adjux.com CNAME .
@@ -4162,6 +4212,7 @@ dashboard.lookverin.com CNAME .
 dashboard.platformance.io CNAME .
 dashboard.regiealfa.com CNAME .
 dashboard.srmg.com CNAME .
+dashboard.subgothtv.com CNAME .
 dashboard.viewtraff.com CNAME .
 dashboard.xqubemedia.com CNAME .
 dashijieyulechengqukuan.goasrv.com CNAME .
@@ -4180,7 +4231,9 @@ daycolors.goasrv.com CNAME .
 dazhoushibaijiale.goaserv.com CNAME .
 db1.goasrv.com CNAME .
 db27652f6f.4c8b0c080b.com CNAME .
+db63d3d266.64430aeb03.com CNAME .
 db79e8d7fe.18651885bc.com CNAME .
+dbd5fcc1d7.bbb0b3491e.com CNAME .
 dbzwhisrocks.goaserv.com CNAME .
 dc608237a3.d97e3715f9.com CNAME .
 dc7fe69926.99f7022009.com CNAME .
@@ -4203,6 +4256,7 @@ de.h24.news CNAME .
 de.notify6.com CNAME .
 de8bd72412.3cedc8df37.com CNAME .
 dead.azigihome.casa CNAME .
+deadcheck-wc-ff4569cebb86.goasrv.com CNAME .
 deathcaverna.goaserv.com CNAME .
 deathlikecoast22.goaserv.com CNAME .
 debc29e834.73ea13c4fa.com CNAME .
@@ -4229,8 +4283,10 @@ dese.goasrv.com CNAME .
 detallefacturas.go-static.info CNAME .
 dev-ahn.goaserv.com CNAME .
 dev.runtimeflow.net CNAME .
+dev.tbllprem.com CNAME .
 dev2.go-static.info CNAME .
 devicesupport.goasrv.com CNAME .
+df.foramrussian.cyou CNAME .
 df035428b5.d8ff1e73bd.com CNAME .
 df7d4eecab.ccc9c93083.com CNAME .
 dfb523f308.25e664eaff.com CNAME .
@@ -4265,6 +4321,7 @@ djwk.goaserv.com CNAME .
 dk-da.goasrv.com CNAME .
 dk-es.goaserv.com CNAME .
 dk.humbuggaybine.cyou CNAME .
+dk.truckerguises.click CNAME .
 dk1.goasrv.com CNAME .
 dl.baddiesonlyporn.com CNAME .
 dl.love4porn.com CNAME .
@@ -4277,7 +4334,6 @@ dntcl.qualaroo.com CNAME .
 docker.stat.goaserv.com CNAME .
 docscan.pfloans.go-static.info CNAME .
 dog.christinamoore.us CNAME .
-dog.justsketch.me CNAME .
 dog.orbit.love CNAME .
 dog.rejuvenateyouohio.com CNAME .
 dog.streameon.com CNAME .
@@ -4335,6 +4391,7 @@ dsp-west.nativeads.com CNAME .
 dsp.adhunter.media CNAME .
 dsp.adpluto.com CNAME .
 dsp.applabs.live CNAME .
+dsp.appmonsta.ai CNAME .
 dsp.branch.io CNAME .
 dsp.branchdsp.io CNAME .
 dsp.brandlabs.ai CNAME .
@@ -4343,6 +4400,7 @@ dsp.extvlabs.com CNAME .
 dsp.feedad.com CNAME .
 dsp.foremedia.net CNAME .
 dsp.nativeads.com CNAME .
+dsp.programmatics.net CNAME .
 dsp.pushub.net CNAME .
 dsp.qortex.ai CNAME .
 dsp.reacheffect.com CNAME .
@@ -4352,6 +4410,7 @@ dsp.treatmentperspectivesengine.com CNAME .
 dsp.xapads.com CNAME .
 dsp.xaprio.net CNAME .
 dsp.yeesshh.com CNAME .
+dtc-adserver-delivery.reviveservers.com CNAME .
 dtlt.go-static.info CNAME .
 du.lamsterhila.qpon CNAME .
 duanqz.goaserv.com CNAME .
@@ -4391,6 +4450,8 @@ e.cekp9j31krnh4ff2frx4n6ncgbupc7.cyou CNAME .
 e.fe.go-static.info CNAME .
 e.seksohub.com CNAME .
 e.sexbule.xxx CNAME .
+e.ump3hr3k2myr5i8on4n7ixbrx6rn25li2u.cfd CNAME .
+e.vantorix.net CNAME .
 e0.goaserv.com CNAME .
 e00deb1d36.fae0c69b5a.com CNAME .
 e0848bb11f.999aae0fa7.com CNAME .
@@ -4413,6 +4474,7 @@ e2f1f1a158.20a5d573f6.com CNAME .
 e2sqc.go-static.info CNAME .
 e2vtbi53p4bv2zz.k65gbhf6kyy5vht2u34u83.cfd CNAME .
 e2yhui1yef5yljttfq94.xq6q1k6v73yogegb3.cyou CNAME .
+e373f7c531.58f4fd8aa0.com CNAME .
 e3860e0e4d.a4a2f41d76.com CNAME .
 e3olg3z5wvz8m73qj3rw.5ktg114unuupk8xin.cyou CNAME .
 e400d5270d.d58bdec688.com CNAME .
@@ -4423,9 +4485,7 @@ e4ebq63oqrk7uq1rfy.9hn5lvc5m33hfiqy8mo.cfd CNAME .
 e51b914979.4a06d6ab85.com CNAME .
 e51d437ed3.af6ca65844.com CNAME .
 e527ce39bd.dc32ac9846.com CNAME .
-e53d4be454.52cd1a4545.com CNAME .
 e566034813.68383acc91.com CNAME .
-e5824b3f38.76e3d5200b.com CNAME .
 e596ovi4.xyz CNAME .
 e5efd04248.ea5336970a.com CNAME .
 e63c2b7c52.995be54914.com CNAME .
@@ -4438,6 +4498,7 @@ e70cf1a72d.5c0ddac6e3.com CNAME .
 e8.xu95z5e87w5vl4vtozhervozqfbe3qj2v8b7.cyou CNAME .
 e8.xv5w8wipiry424qu8ppt58hcj3nv6f64pw7z.cfd CNAME .
 e828f444c4.6143e5d2b7.com CNAME .
+e8499fc640.8476a9fe7f.com CNAME .
 e84fl29jrmg38.xn9qob2pmzhcnrouylwe4b8q7.cyou CNAME .
 e89348ozhucyjfxwgiffpqfk.r5htv1lygz5crk.cyou CNAME .
 e8936cae54.1233130091.com CNAME .
@@ -4467,6 +4528,7 @@ easycrafts.goaserv.com CNAME .
 easytrader.goasrv.com CNAME .
 easyuploading.go-static.info CNAME .
 easyweb.goaserv.com CNAME .
+eb6125cf98.05f73acfe5.com CNAME .
 eb6908f715.fae299940f.com CNAME .
 eb76d0ea12.7cbb97f2a8.com CNAME .
 eb8163c5ac.bb3d97785c.com CNAME .
@@ -4503,7 +4565,6 @@ ectober-comic.go-static.info CNAME .
 ecuadorpresidencial.goaserv.com CNAME .
 ecudemo93388.goaserv.com CNAME .
 ed3c81eb3a.c83ff46cc3.com CNAME .
-eda3cf1f7e.e4d190f9dd.com CNAME .
 edam.goasrv.com CNAME .
 edasa.goaserv.com CNAME .
 eddiee321.goaserv.com CNAME .
@@ -4590,6 +4651,7 @@ elrcnsysu.goasrv.com CNAME .
 elrincondeayrton.goaserv.com CNAME .
 elrincondelasmelli.goasrv.com CNAME .
 elrincondelsuri.goasrv.com CNAME .
+elt.vy7pnyz57veqk8q4fc5eofiely7ly1.cyou CNAME .
 em7zztbgb2413hvzq.5vguc732gqkcxkbp.cyou CNAME .
 emacsapp.goaserv.com CNAME .
 emacsbinw64.goasrv.com CNAME .
@@ -4605,6 +4667,7 @@ emmiugyfelszolgalat.goaserv.com CNAME .
 emohotties.go-static.info CNAME .
 emperor.go-static.info CNAME .
 empleo.goaserv.com CNAME .
+employeestore.gsrv.dev CNAME .
 emtxknnfii.mtzc88nenz4ftqctnnum64t.cyou CNAME .
 emu.blitzpower.com CNAME .
 emu.cortexfutura.com CNAME .
@@ -4652,6 +4715,7 @@ epsa.goaserv.com CNAME .
 epsilon.goaserv.com CNAME .
 epublikasi.setjen.go-static.info CNAME .
 eq52.zclxvr99xuqzfvo2cvtwi2zf728f4x.cyou CNAME .
+eq8cg5p23.5y85wofteebmn44nl2nkwmb69.cfd CNAME .
 eqope9mmbrenl.vnhjw2obvx3t13i624q28.cfd CNAME .
 equity-dev.hubhubhub.name CNAME .
 er.talkfulscripts.click CNAME .
@@ -4743,6 +4807,7 @@ extranet-it-itsm.goasrv.com CNAME .
 eyigw.goaserv.com CNAME .
 eyj1h6ecupfbze.kmu2rpywcbovz3el7c6zvo.cyou CNAME .
 eymbeeart.goasrv.com CNAME .
+eypu.7j1ybwlxolqm8vbi7fh6ofhxkp7c2pqx.cyou CNAME .
 eyvkuk3n6j737.ugnhc51np9pyhxzh3xjrf38.cyou CNAME .
 ezcl5uexe6weurb4jxrj6.ymjmhzbf96ol4mn.cfd CNAME .
 ezerai.go-static.info CNAME .
@@ -4752,6 +4817,7 @@ ezuluntan.goasrv.com CNAME .
 ezycsflow.com CNAME .
 f-g-l-j.22yy6.com CNAME .
 f.57n51vgw9rtufg4t6w.cyou CNAME .
+f.kv4tzec84ouiv6.cfd CNAME .
 f.kz4uwomq4jnu6h.cfd CNAME .
 f.lf2q14remvrx5i.cfd CNAME .
 f.mkhnjpxt1jnpql.cfd CNAME .
@@ -4776,8 +4842,8 @@ f064f4cd87.51f0f9be28.com CNAME .
 f0e3622a7e.7fae5b3e9c.com CNAME .
 f101.go-static.info CNAME .
 f12a221a9b.349329f8bd.com CNAME .
+f136111cce.42c978b2c6.com CNAME .
 f1b3ff4e52.22712af0b1.com CNAME .
-f1d432e793.40e192673a.com CNAME .
 f1da469dca.628f84ca27.com CNAME .
 f1y.hmobmnw4yhxkq71.cyou CNAME .
 f20a941e08.7bd10d8411.com CNAME .
@@ -4787,6 +4853,7 @@ f235.goasrv.com CNAME .
 f2733405ec.b29b70e3ca.com CNAME .
 f2b20d4144.f53c66b18d.com CNAME .
 f2f38069d7.e918781f38.com CNAME .
+f2guk.z4h856869u8inz.cyou CNAME .
 f2guy.fhoxvw2nxff4tk.cyou CNAME .
 f30d531551.fd5237eac5.com CNAME .
 f30fpad7.xyz CNAME .
@@ -4797,6 +4864,7 @@ f373c4c8d6.cda84af905.com CNAME .
 f3819983.go-static.info CNAME .
 f3t.2v6pb5xbhunnmy8o.cfd CNAME .
 f42aee9897.78f201e862.com CNAME .
+f44dae84c5.5a4870d417.com CNAME .
 f46563a525.5bd3cec305.com CNAME .
 f466d57b45.1154036d79.com CNAME .
 f47c6d911d.70c3a9b44e.com CNAME .
@@ -4935,6 +5003,7 @@ ferret.helpspace.com CNAME .
 ferret.jesper.hk CNAME .
 ferret.linksoftwarellc.com CNAME .
 feyrk8tiop1gerznom92t.gfwpu4re8uxurkkh95.cyou CNAME .
+ff.avacharms.top CNAME .
 ff.buspar.click CNAME .
 ff.dreamanma.buzz CNAME .
 ff.electricoz.life CNAME .
@@ -4952,6 +5021,7 @@ ffbv4cxveoilln2k93x.ceoxl3115ih9j1p4kg39.cfd CNAME .
 ffhc.goasrv.com CNAME .
 ffsfred.go-static.info CNAME .
 fg.hilledrechose.cfd CNAME .
+fg1xzmyblxp96wrn1ll746.44memyyclrtiqk2rju.cyou CNAME .
 fgosimulator.go-static.info CNAME .
 fgritb.goaserv.com CNAME .
 fgv159.goaserv.com CNAME .
@@ -5057,7 +5127,6 @@ filter-eu.foremedia.net CNAME .
 filter-eu.frequency33media.com CNAME .
 filter-eu.fstsrv9.com CNAME .
 filter-eu.globlemath.com CNAME .
-filter-eu.goclickz.net CNAME .
 filter-eu.high-on-ads.com CNAME .
 filter-eu.hueadsxml.com CNAME .
 filter-eu.infinity-info.com CNAME .
@@ -5143,6 +5212,7 @@ filter.acertb.com CNAME .
 filter.ad-maven.com CNAME .
 filter.adbite.com CNAME .
 filter.adcannyxml.com CNAME .
+filter.adconclave.com CNAME .
 filter.adconverge.com CNAME .
 filter.aderbid.co CNAME .
 filter.adexone.com CNAME .
@@ -5257,7 +5327,6 @@ filter.frequency33media.com CNAME .
 filter.fstsrv9.com CNAME .
 filter.giantpanda.media CNAME .
 filter.globlemath.com CNAME .
-filter.goclickz.net CNAME .
 filter.high-on-ads.com CNAME .
 filter.highsea.fun CNAME .
 filter.hotmaracas.fun CNAME .
@@ -5267,6 +5336,7 @@ filter.infinity-info.com CNAME .
 filter.insightadz.com CNAME .
 filter.iplexad.com CNAME .
 filter.jotterads.com CNAME .
+filter.kerntix.com CNAME .
 filter.kraftads.com CNAME .
 filter.kraftiworks.com CNAME .
 filter.kunvertads.com CNAME .
@@ -5460,6 +5530,7 @@ fox.visionaudiovisual.com CNAME .
 foxscoffeetime.goasrv.com CNAME .
 fp.uxi9f4pxvmvzhf.cyou CNAME .
 fpcu.on.goasrv.com CNAME .
+fq.qzzynz76mqrz5w.cfd CNAME .
 fr.h24.news CNAME .
 frankies-pizza-maplevalley.go-static.info CNAME .
 frans-armanto22.go-static.info CNAME .
@@ -5476,11 +5547,13 @@ fss870125.goasrv.com CNAME .
 fsstockholm.goasrv.com CNAME .
 ftp.tsukuba.go-static.info CNAME .
 ftrr.ceidjaq.life CNAME .
+fu.37zv6g8qjx4gx69.cfd CNAME .
 fu.oc263j1v4i76i9l.cyou CNAME .
 fuckers.nieuws.xxx CNAME .
 fuckhard-and-talkdirty.go-static.info CNAME .
 fuckyeahfacial.go-static.info CNAME .
 fuckyeaholderwomen.go-static.info CNAME .
+fuf.51vhkhkjh9yjpe.cyou CNAME .
 fufureport.blog.go-static.info CNAME .
 fujita.go-static.info CNAME .
 fukunishi.go-static.info CNAME .
@@ -5529,6 +5602,7 @@ g679.t27ozz9gomomctb4t9wo28ib.cyou CNAME .
 g69x1vbw.co836cjf9brk7j3455bc.cyou CNAME .
 g6nmrcqlx.qvq6kkeobmqunp4etfg.cyou CNAME .
 g889couw.rhhr8j29prowl23k2xv4.cfd CNAME .
+g89quzcii.p7lzmrb8qx3lvbjqrjg.cyou CNAME .
 g8jy.py9uufcbgt4kuhjn8xnni7r8.cfd CNAME .
 g8nwwiert7lb.jjjfh8y6o9gjhxq9.cyou CNAME .
 g944xcrw.o6cbjty2gb4jcfpv3698.cyou CNAME .
@@ -5662,6 +5736,7 @@ gn.4cu8mvjzlke744y45ltq5.cfd CNAME .
 gncu.go-static.info CNAME .
 gnp.i56ol6mutr7pgxkthbnp.cyou CNAME .
 gnrg9ec.hczjp6o77mm6nhtw.cyou CNAME .
+gnxx4xqf7.xrmo8f2ji3ci4i.cfd CNAME .
 go-v4.savethereef.xyz CNAME .
 go.23aoalmfwinbsstec.com CNAME .
 go.3ds.com CNAME .
@@ -5797,6 +5872,7 @@ gorilla.celcyon.com CNAME .
 gorilla.physio-soft.com CNAME .
 gorokuichi.goasrv.com CNAME .
 goruntu-hayalet-ruh.goaserv.com CNAME .
+gos.tbllad.com CNAME .
 gose.tbllad.com CNAME .
 gossip.h24.news CNAME .
 gostoso-blog-2010.go-static.info CNAME .
@@ -5898,12 +5974,14 @@ gzs.notifysrv.com CNAME .
 gzvn3i4fq.9giu6n7klrgf7pkbg.cyou CNAME .
 h.bj8r7ku483puo91obyev97xcz8mg.cyou CNAME .
 h.jbfwec4rwf8i9qj3nj19e1y1rj1f5.cyou CNAME .
+h.zip65pe9m6opzro1pc97y28fbzinu9quy.cfd CNAME .
 h20168.www2.go-static.info CNAME .
 h3f1fccgc.wlj9l6yziu8etr2euq1ktqv9q8.cyou CNAME .
 h49.go-static.info CNAME .
 h4o565egjgi0v4bz.hubhubhub.name CNAME .
 h4pf6c4t.1zjyvwco2f6iy6jbl6v7b176xnc.cyou CNAME .
 h5pk7qlzw.qo74uhvibbqvzoyqg4xn2x1rgq.cyou CNAME .
+h5vpjmyzf3tjt9yyjlc.pe1vktl4um7ggk6m.cyou CNAME .
 h5x.xwfpomt466bfwx2nour2yh7vvtq6ynio.cyou CNAME .
 h65qjf3tmge.g8zrgmutwh5tn47riwgvuqlei.cyou CNAME .
 h66niuy6.xyz CNAME .
@@ -5960,6 +6038,8 @@ hbjl23w8.xyz CNAME .
 hbk.tllcbgfbg46u7fvtqon3nlm9iy.cyou CNAME .
 hbp516n2mrbeu.35gkj9954pob3i37.cyou CNAME .
 hbshmyo.goasrv.com CNAME .
+hcg21q2quoy67x.huxjtff85xjjfqi.cyou CNAME .
+hci.27c5hkn9lmv5umxlroxmyp5uw6.cfd CNAME .
 he.tirermecati.qpon CNAME .
 hechicerapattsfunatrevida.goasrv.com CNAME .
 hedgehog.fightforthefuture.org CNAME .
@@ -6064,7 +6144,6 @@ hollywoodhotgossip.blog88.go-static.info CNAME .
 holocaust.umd.goasrv.com CNAME .
 holsteijn.goasrv.com CNAME .
 hom.mq6ropmunwzeog5k1kbqrvlxgi6l4.cyou CNAME .
-home.giddyreport.com CNAME .
 home.throne.ink CNAME .
 hookworm.campaignzee.com CNAME .
 hop2croft.goasrv.com CNAME .
@@ -6178,6 +6257,7 @@ hw.6ihuxf4e7o9zw3ibl3ggtkm81twjkiq.cyou CNAME .
 hw.skeeterdecd.cfd CNAME .
 hwkj4ohnfekvux664ex.y5etgevy2wkx91.cyou CNAME .
 hx1.tubepornbase.com CNAME .
+hx4em4wp64q4j.ikrug82kfwpow5ywbmffo.cyou CNAME .
 hx9t83vx.xyz CNAME .
 hy.6wvbolpy598ilbnoj1ocgxwqq6k178jj.cyou CNAME .
 hyadserver-delivery.reviveservers.com CNAME .
@@ -6218,6 +6298,7 @@ i5.qkl5c7b8tg1bwph.cyou CNAME .
 i5e.19gzjg6grxxpty.cyou CNAME .
 i5ixiwch2f.themakersmob.com CNAME .
 i6.ov83pnwrx4vnh4b7.cyou CNAME .
+i6j.gkwphcy2n1ini11.cfd CNAME .
 i7.xz97iyiiiot3x7fo.cyou CNAME .
 i83.mp5wyw11hyuzx82.cyou CNAME .
 i8j.pwbgfclmc5hwuuh.cfd CNAME .
@@ -6277,8 +6358,10 @@ ideaplanet.goasrv.com CNAME .
 idprotect.go-static.info CNAME .
 ids355.go-static.info CNAME .
 ie.h24.news CNAME .
+ie81in.z5jtn5i7c5ivu1x3n5jm692bhqoonkb.cfd CNAME .
 ie8kq.rbhext3oihb55v4nhm1gvfi4fb3zmmih.cfd CNAME .
 ienvyr5v84jrlx.tb7m77nh4jov46qbm2eciw5.cyou CNAME .
+ieypu9nunw.jnefecgfqx7hq14h8figrgjtw6y.cyou CNAME .
 if3o9wb4bxn4w.6joxw2fjmuvowzx7mffw92u1.cfd CNAME .
 ifi.go-static.info CNAME .
 ifolder.goasrv.com CNAME .
@@ -6298,6 +6381,7 @@ ijs.statelinear.com CNAME .
 ik.maulsaughts.cyou CNAME .
 ik928ikvz6841u.b9ff98gtizix1j31vjv7cv6f7.cyou CNAME .
 iki2559yhvz6il.lqjyzbp7rxz9ifmtv6lbu3bwe.cyou CNAME .
+ikqwm.nfr4c95wecmy3g57bc114fu8qnb1422976.cfd CNAME .
 ildr3vij.xyz CNAME .
 illw1u4f5.m5epm48q1een36et9utu4g1ugupc8z.cyou CNAME .
 ilunugnqpnrvro3i1ktnleql.h8j323lxqxkztxu.cyou CNAME .
@@ -6316,7 +6400,6 @@ images.fnch.ch CNAME .
 images.goldseek.com CNAME .
 images.hlipublishing.com CNAME .
 images.hour-media.com CNAME .
-images.informatm.com CNAME .
 images.mannenmedia.nl CNAME .
 images.proxena-adserver.com CNAME .
 images.sacommunications.com CNAME .
@@ -6326,11 +6409,9 @@ images.xtraa.org CNAME .
 imagineyourepregnant.goasrv.com CNAME .
 imagireshop.goasrv.com CNAME .
 imago.blog.goaserv.com CNAME .
-imail.bloblohub.com CNAME .
 imakeworld.goasrv.com CNAME .
 imanrasidi.go-static.info CNAME .
 imap.exagw.com CNAME .
-imap.unlinedsound.com CNAME .
 imbdemfjjduu.cdnvideo3.com CNAME .
 img2044.goaserv.com CNAME .
 img2176.goaserv.com CNAME .
@@ -6363,6 +6444,7 @@ ino.goaserv.com CNAME .
 inoar-kiev.goaserv.com CNAME .
 inone.goaserv.com CNAME .
 inose.go-static.info CNAME .
+inqnmqwlvu8g6zifjfw23.3ev7jufqfloo8h2e36.cfd CNAME .
 inside.oxford.goaserv.com CNAME .
 insight.tax.goaserv.com CNAME .
 inspiradonapalavra.go-static.info CNAME .
@@ -6396,6 +6478,7 @@ ipverifier.additionalmedia.com CNAME .
 iq.pettedalodia.cfd CNAME .
 iq.whoopeddepeche.shop CNAME .
 iqbalanam-11.goaserv.com CNAME .
+ir18m1.q1jzkn6l1bxq6roj1bq155io6kgzoqwhpy.cfd CNAME .
 ircp.anmv.go-static.info CNAME .
 irfu9rmo6uy3m8gerv.bbn9ghmx3b6jk7cvjtqgkr.cyou CNAME .
 irite7h7fqjoxww3y1rbkhnu.pn7k319fqyufmr2t.cyou CNAME .
@@ -6429,6 +6512,7 @@ ix0mws10.xyz CNAME .
 ix2.deepsexvids.com CNAME .
 ix4q97np.xyz CNAME .
 ixia-viridi.go-static.info CNAME .
+iy.auriterebuy.click CNAME .
 iy.bitonalentity.rest CNAME .
 iy.cxtkctckl2qzv2.cyou CNAME .
 iz.8tevgb2z2t2pf9.cyou CNAME .
@@ -6443,14 +6527,17 @@ j.fwme7x2l8czfghmf9x.cyou CNAME .
 j.jikx3jh7vfx3mfy1pk5.cyou CNAME .
 j.k9vg9jt8b29gkvh4ermc.cyou CNAME .
 j.kfy6nw3vlrcp9ieybe7r.cyou CNAME .
+j.n8bnv722qr8bmzcjipke.cfd CNAME .
 j.vf89krpvny7zmnbt384621.cyou CNAME .
 j198zh.r6jbcwwtk47kxnuocx.cyou CNAME .
 j1x.eir8wxft8vcw7gq7hn9w4.cyou CNAME .
 j2lroqu7.kgyniewjoxgngfw8n.cyou CNAME .
 j3.jpibq11kgcwkey61ytpbbfe.cyou CNAME .
+j3bexb2xq4.n722hynfokho77l.cyou CNAME .
 j3gc7vn.7zqzg6zukvm4ny5v1q.cyou CNAME .
 j4x7q.c254jhj7nckrxo4wrkgn.cyou CNAME .
 j6ql5.x4o1ifg2kpyb1zyvf9m9t.cfd CNAME .
+j74togplnb.pkflcexg1pj595b3.cyou CNAME .
 j77x.fwrt695iz5z66vqn84g3tt.cyou CNAME .
 j7e5pffpzp.v26onz7p25v88hju.cfd CNAME .
 j8l.mhug14ni1677k4lhzpn1w6t.cyou CNAME .
@@ -6503,6 +6590,7 @@ jio.ocz3czqghg51qb2lb.cyou CNAME .
 jira.tbadni.com CNAME .
 jj.mammatecanonic.cyou CNAME .
 jkc0idkv.xyz CNAME .
+jl.phylaemurinus.cyou CNAME .
 jlg.cqbxk55j7pxnl69c2q.cfd CNAME .
 jlhs.goasrv.com CNAME .
 jm6.r1ez7cr7k8eo533hub.cyou CNAME .
@@ -6516,6 +6604,7 @@ jo.fapnado.xxx CNAME .
 jo.fapnow.xxx CNAME .
 jo.lesbianbliss.com CNAME .
 jo.transhero.com CNAME .
+jo3w.yp5438pifrzb7e2vkp.cyou CNAME .
 jobs.tokyomansion.online CNAME .
 johnnymarr.go-static.info CNAME .
 joke.goaserv.com CNAME .
@@ -6563,6 +6652,7 @@ jsnd.fapnado.xxx CNAME .
 jssdk.belygylykijife.com CNAME .
 jssdk.bokibugilubivo.com CNAME .
 jssdk.byracucosopenu.com CNAME .
+jssdk.ciwylywyvycazo.com CNAME .
 jssdk.cysyjucymudity.com CNAME .
 jssdk.dezacibesodexi.com CNAME .
 jssdk.donuheridimylo.com CNAME .
@@ -6574,19 +6664,26 @@ jssdk.fubavavibosuta.com CNAME .
 jssdk.gajukogyxywahu.com CNAME .
 jssdk.gogukypynijoxy.com CNAME .
 jssdk.gukimibapasifu.com CNAME .
+jssdk.gydimymecolydy.com CNAME .
+jssdk.hesedunuvacane.com CNAME .
 jssdk.jucibenadyxyso.com CNAME .
 jssdk.juneworewyjyna.com CNAME .
 jssdk.koxuwurutihugi.com CNAME .
+jssdk.lihitulagawenu.com CNAME .
 jssdk.modusygunaciro.com CNAME .
 jssdk.nitydasewuxugy.com CNAME .
 jssdk.panodewexyxibo.com CNAME .
 jssdk.pefimatupajany.com CNAME .
+jssdk.rokavitynagejy.com CNAME .
 jssdk.runative-syndicate.com CNAME .
 jssdk.sivycafybemude.com CNAME .
 jssdk.sixapypyfynela.com CNAME .
+jssdk.tifyjyjisopyse.com CNAME .
 jssdk.tsyndicate.com CNAME .
 jssdk.tubexazimebeze.com CNAME .
+jssdk.tybacogytygogi.com CNAME .
 jssdk.tyzajufezakili.com CNAME .
+jssdk.vesexihutunujo.com CNAME .
 jssdk.vowajafonijove.com CNAME .
 jssdk.wisurajobuliwo.com CNAME .
 jssdk.woheticycehyho.com CNAME .
@@ -6606,6 +6703,7 @@ juraganobatalami100.go-static.info CNAME .
 jurnalvirtual.goasrv.com CNAME .
 justinfamilytime.goasrv.com CNAME .
 jw.melaminembrake.cfd CNAME .
+jw.spundupery.rest CNAME .
 jw.y8mu9iqtrbuxiocow9iig.cyou CNAME .
 jwjmtm2im.rw5retqfgb18c3.cyou CNAME .
 jwm1klv.f72ipkzu8ob5ku15.cyou CNAME .
@@ -6779,6 +6877,7 @@ ktmk.giie442f4bg6yxzihlcyyovvjmw.cyou CNAME .
 ktokuleo.go-static.info CNAME .
 kty9779.goasrv.com CNAME .
 ku.carapussq.cyou CNAME .
+kujjfb8v3nz.7tuixtbtwbrfu993reph.cfd CNAME .
 kumafromtaiwan.go-static.info CNAME .
 kuropanda2006.goaserv.com CNAME .
 kurumaya-cars.goasrv.com CNAME .
@@ -6843,6 +6942,7 @@ l.bon-esprit.fr CNAME .
 l.bourseinside.fr CNAME .
 l.caminteresse.fr CNAME .
 l.capital.fr CNAME .
+l.capsted.com CNAME .
 l.carenews.com CNAME .
 l.centre-presse.fr CNAME .
 l.centrepresseaveyron.fr CNAME .
@@ -6892,6 +6992,7 @@ l.entrenous.fr CNAME .
 l.equidia.fr CNAME .
 l.euronews.com CNAME .
 l.familiscope.fr CNAME .
+l.fapresseetconseils.com CNAME .
 l.femmeactuelle.fr CNAME .
 l.filmstarts.de CNAME .
 l.fip.fr CNAME .
@@ -6993,6 +7094,7 @@ l.lensois.com CNAME .
 l.leparisien.fr CNAME .
 l.lephoceen.fr CNAME .
 l.lepoint.fr CNAME .
+l.lepointveterinaire.fr CNAME .
 l.lepopulaire.fr CNAME .
 l.lequipe.fr CNAME .
 l.lequotidiendelart.com CNAME .
@@ -7032,6 +7134,7 @@ l.melty.fr CNAME .
 l.midilibre.fr CNAME .
 l.minhavida.com.br CNAME .
 l.moarty.com CNAME .
+l.moarty.fr CNAME .
 l.modesettravaux.fr CNAME .
 l.monacomatin.mc CNAME .
 l.moselle.tv CNAME .
@@ -7099,6 +7202,7 @@ l.sciencesetavenir.fr CNAME .
 l.semeur.com CNAME .
 l.sensacine.com CNAME .
 l.sensacine.com.mx CNAME .
+l.solobasket.com CNAME .
 l.sportauto.fr CNAME .
 l.sports.fr CNAME .
 l.sportsmole.co.uk CNAME .
@@ -7124,6 +7228,7 @@ l.touteleurope.eu CNAME .
 l.traxmag.com CNAME .
 l.tribuca.net CNAME .
 l.tribunedelyon.fr CNAME .
+l.trivela.com.br CNAME .
 l.tudogostoso.com.br CNAME .
 l.turbo.fr CNAME .
 l.tvauquotidien.com CNAME .
@@ -7199,7 +7304,6 @@ lcwzz5yioikpr18c74g8.ex9pqpu7jewt7xr.cyou CNAME .
 ldy5.com CNAME .
 le.caaminggnawed.cyou CNAME .
 le.toisondarbs.cfd CNAME .
-leads.uptownleads.com CNAME .
 learnsharewithdp.go-static.info CNAME .
 learntolift.goaserv.com CNAME .
 learth.goaserv.com CNAME .
@@ -7232,7 +7336,9 @@ lewd.ws CNAME .
 lg.farranthants.cfd CNAME .
 lg.xxlvids.online CNAME .
 lg5x95m6xb8t.uxviteyylmlj79jwlbm7kjl6.cfd CNAME .
+lgt6lxnwuxjb.oqq4pjieyegm4yqiz376bf4o.cfd CNAME .
 lh.udsneper.cyou CNAME .
+lh7c62fwo9iz5.eupckier68bqjgzo1nbeqku.cyou CNAME .
 lib.netyra.info CNAME .
 library.notify6.com CNAME .
 lifeofnett.go-static.info CNAME .
@@ -7552,6 +7658,7 @@ lrl56jv4vnnn2bnl3321.k16qbmbpj5luxo54we.cyou CNAME .
 lsn.hqbang.com CNAME .
 lss.notifysrv.com CNAME .
 ltu67n9xrbr.uhwy4vbi5gfizb8ci464j4y29rhm.cfd CNAME .
+ltz9uz37j63uip4nznu4q.9u4hi84rfghy9ybqhj.cfd CNAME .
 lu.v7gilco6oipt7y3ec5ybkpn6t55cf7zwy41zt.cyou CNAME .
 lu2vbbjz4tmmm8.6ygo1wvgfe6f5gg57mr3ggcq4.cyou CNAME .
 lucidesapiens.go-static.info CNAME .
@@ -7563,8 +7670,11 @@ luleburgazdh.goaserv.com CNAME .
 lulusdotcom.goasrv.com CNAME .
 lustfulkitty.goasrv.com CNAME .
 luxjii.goaserv.com CNAME .
+lv.jachtsingey.cfd CNAME .
 lvxuiremkv92e715k2jt.zg6ucmy6jp8tumlo6t4.cfd CNAME .
+lvz5x89eoi3np52uqkcmk38n.qzozgfo9qk12z7e.cfd CNAME .
 lx5.homeporntuber.com CNAME .
+lx9wx995g3r9.zjow97j5ovr7fnzhxi1wlv67izuq.cfd CNAME .
 lxax.com CNAME .
 lxtf635.mogx9kn3pebfx4mtull95kqi9tzmqmwc2.cfd CNAME .
 lxwkl87ff2gyi.cle38jfzoop9fyii8rwgiy59hzi.cfd CNAME .
@@ -7574,6 +7684,7 @@ lynx.inovo.io CNAME .
 lynx.lumy.network CNAME .
 lynx.simpleparish.com CNAME .
 lz.allodiaemprint.click CNAME .
+lz.pirootfaucre.rest CNAME .
 lzoqkmi1y31n892ovon9kfx.oelup71j7mpj6ch4u.cyou CNAME .
 m.1xhutg27xghu8mhl6lnvh.cfd CNAME .
 m.6bnbt9kx42z2lrtz792qj8c.cyou CNAME .
@@ -7607,6 +7718,7 @@ m5.4fl7299p2k1q4woch6n6g.cyou CNAME .
 m52v27tr.5chgvlurltt8vxz.cyou CNAME .
 m5r.hoes.tube CNAME .
 m6i.cvqqvht4z6zlqe3o82fvb.cfd CNAME .
+m6j79w.coyrb75y9nerhbfpeb.cyou CNAME .
 m7hkvwwl.xyz CNAME .
 m7ou9kh5fp.pe78vqq3bcgtny.cfd CNAME .
 m8.iu65v9f18fgifekcv1p3gg.cyou CNAME .
@@ -7627,10 +7739,8 @@ macedonia.go-static.info CNAME .
 machinelearning1.go-static.info CNAME .
 machinevision.dataistrator.net.zooplus.it3440403.notify6.com CNAME .
 mackerel.passiveincome.io CNAME .
-magazine.itabelog.blog CNAME .
 magpie.onething.org CNAME .
 mail-relay.go-static.info CNAME .
-mail.unlinedsound.com CNAME .
 mail10.h24.news CNAME .
 mail11.h24.news CNAME .
 mail17.notifysrv.com CNAME .
@@ -7693,7 +7803,6 @@ media.accdn.dev CNAME .
 media.animenippon.cc CNAME .
 media.masque.com CNAME .
 media.olmiweb.com CNAME .
-media.rabbit.click CNAME .
 media.revive-adserver.com CNAME .
 media.revive-adserver.net CNAME .
 media.tia-tanaka.blog CNAME .
@@ -7724,6 +7833,7 @@ metodichka.goaserv.com CNAME .
 metrics.aspose.com CNAME .
 metrics.groupdocs.com CNAME .
 mezir1nm.xyz CNAME .
+mf.propenesizz.cfd CNAME .
 mf.uk38mhbj7hlehg2.cyou CNAME .
 mfcritic.goasrv.com CNAME .
 mficlyxgvfsp.cdnvideo3.com CNAME .
@@ -7732,6 +7842,7 @@ mgbkt9eckr.xn--mgbkt9eckr.net CNAME .
 mgp.jiroxkqcnymkrgm.cfd CNAME .
 mgtb.ifuckedyourgf.com CNAME .
 mgu6.3urey4vuq7fnpp.cyou CNAME .
+mgw5jk0m.xyz CNAME .
 mibi.goaserv.com CNAME .
 miboo88.go-static.info CNAME .
 micky.cles.goaserv.com CNAME .
@@ -7850,7 +7961,6 @@ mw.numinefidding.cfd CNAME .
 mwjm.ejro4hzkmjcw1zj9p.cfd CNAME .
 mx.g6phvtykhwqukf3qr7g6.cyou CNAME .
 mx.gallaupcoil.cfd CNAME .
-mx.unlinedsound.com CNAME .
 mx.unwelthterai.cyou CNAME .
 mx3.h24.news CNAME .
 mx6.3pornhere.com CNAME .
@@ -7878,13 +7988,11 @@ myway.goaserv.com CNAME .
 myweb.goaserv.com CNAME .
 myzuje.z2c9n81uljvxgv4l.cfd CNAME .
 mz.librmakhzan.cyou CNAME .
-n.bloblohub.com CNAME .
 n.hubhubhub.name CNAME .
 n.qiq84w7jfg2u8i1njgu6v36e783.cyou CNAME .
 n12005d40611.go-static.info CNAME .
 n12007d25948.go-static.info CNAME .
 n2.bvxjmuo6yw5lur5n2uyzg769n8o2z.cfd CNAME .
-n20dj6rv6ru1qewt.analytics.bloblohub.com CNAME .
 n2725f1oq.8u2vt9i5zijbup4qq7ccy3.cyou CNAME .
 n2nc9u5l.xyz CNAME .
 n2w6h8.k3rv9.com CNAME .
@@ -8081,6 +8189,7 @@ obcc-delivery.reviveservers.com CNAME .
 objethos.goaserv.com CNAME .
 obluda.goasrv.com CNAME .
 oc.honkieasiden.qpon CNAME .
+oc.manoterpen.rest CNAME .
 ocean.gigatron.rs CNAME .
 ocelot.anthroquiches.fr CNAME .
 ocelot.pixlwebs.nl CNAME .
@@ -8136,6 +8245,7 @@ olx-pl.owndostawa.store3629895.notifysrv.com CNAME .
 om.agrwelled.cyou CNAME .
 om13c74q.g5g8cojziyg5k3bpmhcvv98243z.cyou CNAME .
 ome4mukj.qm26htyni5ytyutyxjz6oj63j3y.cfd CNAME .
+omigwfzqkwf2khf.blgpe6lme2e1upblf78v.cyou CNAME .
 omm.w93fgll6oghxezykh1mtp8kcbeogw8vy.cyou CNAME .
 ommbid.goaserv.com CNAME .
 omni.goaserv.com CNAME .
@@ -8160,6 +8270,7 @@ oomycetes.goaserv.com CNAME .
 ooomnomnomnom.goaserv.com CNAME .
 ooredoo.goaserv.com CNAME .
 oovnncozruz8bn9.mfwg1299ek6tjegle68fv.cyou CNAME .
+op.cxw5m9z3txtg7x4yk7li8no4m1ere5n9nb.cyou CNAME .
 op.marcheranagap.cfd CNAME .
 opass.goaserv.com CNAME .
 ope.jb7jn7p8icg9njfw33zu81rzl2wpj6pbl.cfd CNAME .
@@ -8167,6 +8278,7 @@ openx.mondiale.co.uk CNAME .
 opp.el2wru5b6xrup1iv7y9ujwkz9o47prev4.cyou CNAME .
 opx.webtool.net CNAME .
 opximages.webtool.net CNAME .
+oq.pwhy8foc2mk7tj6bmw4h6bkgmwyb2tr513.cfd CNAME .
 oq988387x2vhwnpj.y26gv6xwv8t9u2z2v69e.cyou CNAME .
 or.fakofokhatin.cyou CNAME .
 orangehousekofu.x.goasrv.com CNAME .
@@ -8196,6 +8308,7 @@ ourtown.westportjournal.com CNAME .
 ouzhoutouzhubili.go-static.info CNAME .
 ov.eu.bitcoin.com3329496.notify6.com CNAME .
 ov.rubbysirloin.cyou CNAME .
+ov168ltk2e9u3kw.9pmxhcifexr2xruhzi52zt.cfd CNAME .
 ovario.goasrv.com CNAME .
 ovcr.goaserv.com CNAME .
 overkillsoundtracks.goasrv.com CNAME .
@@ -8204,10 +8317,8 @@ owl.gregwolanski.com CNAME .
 owl.gymme.nl CNAME .
 owl.heidipay.com CNAME .
 owl.sentrydiscord.dev CNAME .
-owmedia.rabbit.click CNAME .
 owncloud.tbllzon.com CNAME .
 owpty9m68kunl.il8mxrlp2g39ry5fqjjrb3wc.cyou CNAME .
-owpush.rabbit.click CNAME .
 ox.first-law.com CNAME .
 ox.ines-papert.de CNAME .
 ox.mequoda.com CNAME .
@@ -8225,7 +8336,6 @@ p.4penpv5blklm7u5bk1m7.cyou CNAME .
 p.4xicjlqo4uj9uuhm173p.cyou CNAME .
 p.7keuoze7ctki63r419u4f.cyou CNAME .
 p.7xccjif6mm6zrf7go6y6z.cyou CNAME .
-p.bloblohub.com CNAME .
 p.ck9jg2jb2h7ejb.cyou CNAME .
 p.ef2ktx6834mrhc.cyou CNAME .
 p.eimqxukbomvl5x.cfd CNAME .
@@ -8235,6 +8345,7 @@ p.netork.ru CNAME .
 p.nygu9fhyym9jpzcg.cyou CNAME .
 p.popjanuary.shop CNAME .
 p.vanderplanki.com CNAME .
+p.w2c6oqmo94f96btge4.cyou CNAME .
 p.z4fzmk7f1pn76e38qjk.cyou CNAME .
 p.zqrltzemhxegbw4foef.cyou CNAME .
 p016eshru.kaybe.co.uk CNAME .
@@ -8250,6 +8361,7 @@ p5r6bvm.ll51v9eyyi2npo.cyou CNAME .
 p6n0g0ia.xyz CNAME .
 p6p5.ej8ngv9zu2x7vb56bq.cyou CNAME .
 p6w5tqi4.rhqjre576jfjl1.cyou CNAME .
+p7ww15vf.5xtzotxpwqcobg.cfd CNAME .
 p9c.rt4l1zoucxkbc9f2lpz.cyou CNAME .
 p9rxtik2.2qiqu4i14i24m4.cfd CNAME .
 pa.firefox.com CNAME .
@@ -8393,6 +8505,7 @@ pinniped.quarantinecup.live CNAME .
 pinniped.resist.bot CNAME .
 pinniped.spacecountdown.com CNAME .
 pioneer-wjusd-ca.goasrv.com CNAME .
+piorb6v8.xyz CNAME .
 pipa.topvacuumrobot.com CNAME .
 piranha.jsmobiledev.com CNAME .
 piranha.keenanpayne.com CNAME .
@@ -8407,6 +8520,7 @@ pkup.poland.goaserv.com CNAME .
 pkx.6c3128gnpnxj92.cfd CNAME .
 pl-pay.surf4623404.notify6.com CNAME .
 pl.tbepc.com CNAME .
+pl.tbllem.com CNAME .
 pl.txo6kep3iw54m8z.cyou CNAME .
 pl3432573.notify6.com CNAME .
 planarian.614deals.com CNAME .
@@ -8469,7 +8583,6 @@ portal.h24.news CNAME .
 portal.tastejapan.life CNAME .
 postnl-delivery.reviveservers.com CNAME .
 postnl-images.reviveservers.com CNAME .
-power1.bloblohub.com CNAME .
 pp.m32go1gexgg9cxxw.cyou CNAME .
 ppp8.goasrv.com CNAME .
 pppirate.goasrv.com CNAME .
@@ -8579,15 +8692,14 @@ push.icyads.com CNAME .
 push.mywebqsearch.com CNAME .
 push.newsvot.com CNAME .
 push.pushub.net CNAME .
-push.rabbit.click CNAME .
 push.revrtb.com CNAME .
 push.trafficmoose.com CNAME .
 push.userwave.com CNAME .
 push.webmedxml.com CNAME .
 push.yieldradius.io CNAME .
-pushche.rabbit.click CNAME .
 pushpop.nativeads.com CNAME .
 pv.95bvt11mgwlw1lz8b.cyou CNAME .
+pv.y1zimblqx6vm2jbpw.cyou CNAME .
 pvl.whwxom4lv2qume97.cyou CNAME .
 pvm3t.5c46ugcmb6tlke.cyou CNAME .
 pw.el5mkglr9e8cuxn8f.cyou CNAME .
@@ -8624,6 +8736,7 @@ q8mxbm.loklz8wgfbtcovm75uy3bew3.cyou CNAME .
 q8o8uxtv38.nhh8ue2leutpkj1hziel.cfd CNAME .
 q9mjf.n39vlev579iwl9y34mi6p1gok.cyou CNAME .
 q9mkt.opk62epf3c77vkcuzrxvwkqxb.cyou CNAME .
+qa-metrics.aspose.com CNAME .
 qa.hdclips.fun CNAME .
 qa.ingravefennels.qpon CNAME .
 qa.xxmvideos.club CNAME .
@@ -8695,7 +8808,7 @@ quelea.llresearch.dev CNAME .
 queretaro-city.goasrv.com CNAME .
 questico-ads.reviveservers.com CNAME .
 question.hot-step-mom.com CNAME .
-quote.bloblohub.com CNAME .
+quplflot2oqqr.2qhqbjh9nlvpy5.cfd CNAME .
 quran-sonni.go-static.info CNAME .
 qutmzl.t3gvot8nxp7z3cb9vri8r.cfd CNAME .
 qv.kbxukt3mmjflj7vj3t74gw73t.cyou CNAME .
@@ -8731,6 +8844,7 @@ r2.bzl4ymobfn8j69kog835xvoq7q81olmhl8j.cyou CNAME .
 r34onhix.xyz CNAME .
 r4tn4nop.go-static.info CNAME .
 r5ehlzwm5ltno.w5wwuzeg193x46q1b3c1zo8p.cyou CNAME .
+r61qn4q6vy1c56pvwotf7m1.j9pbrzhw6zrjgut.cyou CNAME .
 r6m5lqwgjvtbjzoleirl3t.q1mb27ixttgn9jpq.cyou CNAME .
 r6rew8t.7mgy2523zo2hotfjrzkgwzctez78yo1.cyou CNAME .
 r8gk19ty4qeu3q6cr.wy7zi79ri3vbkz63zeegr.cfd CNAME .
@@ -8812,7 +8926,6 @@ reporting.notify6.com CNAME .
 reports.globlemath.com CNAME .
 reptile.delopoulos.gr CNAME .
 reptile.o-lit.fr CNAME .
-reryn3ce.com CNAME .
 rescene.goaserv.com CNAME .
 resep-resep-2.go-static.info CNAME .
 resources.netyra.info CNAME .
@@ -8870,6 +8983,7 @@ rmtobu8yj.941nmfbtkfv5t2or4lu1oelc.cfd CNAME .
 rn9o7vpj.5ohjqt8t5hlgeu5nzpew5h78u.cyou CNAME .
 rn9umk1lg.jx7oe5niq74brhowblwvxmq1.cfd CNAME .
 rnb4bxd0.xyz CNAME .
+rnkj86y4gk4kqow24x4.7f9w3nz42yck4p.cfd CNAME .
 rnt.binance.comwaszewiadomosci40.pl3440155.notifysrv.com CNAME .
 roadrunner.ausmv.com.au CNAME .
 robbiewilliams.goasrv.com CNAME .
@@ -8954,7 +9068,6 @@ rtb-apac-v4.revbid.net CNAME .
 rtb-apac-v4.rnkclkres.com CNAME .
 rtb-apac-v4.rtbyield.com CNAME .
 rtb-apac-v4.saroadexchange.com CNAME .
-rtb-apac-v4.servvidisplay.com CNAME .
 rtb-apac-v4.strongmetrics.io CNAME .
 rtb-apac-v4.techdoor.com CNAME .
 rtb-apac-v4.teriflicmedia.com CNAME .
@@ -9016,7 +9129,6 @@ rtb-apac.rtbdemand.com CNAME .
 rtb-apac.rtbflairads.com CNAME .
 rtb-apac.rtbplatform.net CNAME .
 rtb-apac.rtbserve.io CNAME .
-rtb-apac.servvidisplay.com CNAME .
 rtb-apac.unibots.in CNAME .
 rtb-apac.voisetech.com CNAME .
 rtb-apac.wxadserve.xyz CNAME .
@@ -9089,7 +9201,6 @@ rtb-eu-v4.rtbyield.com CNAME .
 rtb-eu-v4.santaads.com CNAME .
 rtb-eu-v4.saroadexchange.com CNAME .
 rtb-eu-v4.search-house.co CNAME .
-rtb-eu-v4.servvidisplay.com CNAME .
 rtb-eu-v4.smartadexchange.net CNAME .
 rtb-eu-v4.techdoor.com CNAME .
 rtb-eu-v4.tenxads.com CNAME .
@@ -9210,7 +9321,6 @@ rtb-eu.rtbserve.io CNAME .
 rtb-eu.rtbyield.com CNAME .
 rtb-eu.santaads.com CNAME .
 rtb-eu.saroadexchange.com CNAME .
-rtb-eu.servvidisplay.com CNAME .
 rtb-eu.showcasead.com CNAME .
 rtb-eu.techdoor.com CNAME .
 rtb-eu.teriflicmedia.com CNAME .
@@ -9311,7 +9421,6 @@ rtb-useast-v4.rnkclkres.com CNAME .
 rtb-useast-v4.rtbyield.com CNAME .
 rtb-useast-v4.santaads.com CNAME .
 rtb-useast-v4.saroadexchange.com CNAME .
-rtb-useast-v4.servvidisplay.com CNAME .
 rtb-useast-v4.smartadexchange.net CNAME .
 rtb-useast-v4.strongmetrics.io CNAME .
 rtb-useast-v4.tenxads.com CNAME .
@@ -9437,7 +9546,6 @@ rtb-useast.rtbserve.io CNAME .
 rtb-useast.rtbyield.com CNAME .
 rtb-useast.santaads.com CNAME .
 rtb-useast.saroadexchange.com CNAME .
-rtb-useast.servvidisplay.com CNAME .
 rtb-useast.smartadexchange.net CNAME .
 rtb-useast.sonital.com CNAME .
 rtb-useast.stringads.com CNAME .
@@ -9587,6 +9695,7 @@ rtb-uswest.webmedxml.com CNAME .
 rtb-uswest.wxadserve.xyz CNAME .
 rtb-uswest.xrtb.io CNAME .
 rtb-uswest.zaimads.com CNAME .
+rtb.adgebra.co CNAME .
 rtb.adjux.com CNAME .
 rtb.adventurefeeds.com CNAME .
 rtb.advertrek.com CNAME .
@@ -9705,6 +9814,7 @@ run.go-track.net CNAME .
 ruradura.com CNAME .
 russia.goaserv.com CNAME .
 rutland.goaserv.com CNAME .
+rv.totteryjinns.cyou CNAME .
 rv5qe4mnu9yrh9e.b1bzltoqjq4eyv41w6j2.cyou CNAME .
 rveuy6j1.776447822241qk4yjjkrj4mrh1z.cfd CNAME .
 rvh3n6zbr8ub45.luwvyzb8f8rfhbn9vor2b.cyou CNAME .
@@ -9741,6 +9851,7 @@ s.anhwdbb.com CNAME .
 s.apfegemz.com CNAME .
 s.aqoxdvtvj.com CNAME .
 s.asvsm.com CNAME .
+s.aubghm.com CNAME .
 s.avqpoezrv.com CNAME .
 s.awryau.com CNAME .
 s.azebzuomgb.com CNAME .
@@ -10008,12 +10119,14 @@ s.dssrbe.com CNAME .
 s.dssryd.com CNAME .
 s.dsswdz.com CNAME .
 s.dssyoq.com CNAME .
+s.dstaca.com CNAME .
 s.dstdff.com CNAME .
 s.dstfrx.com CNAME .
 s.dstinb.com CNAME .
 s.dstmsz.click CNAME .
 s.dstpsd.com CNAME .
 s.dstpwgogbw.com CNAME .
+s.dstqck.com CNAME .
 s.dsttcr.com CNAME .
 s.dsttpi.com CNAME .
 s.dsucet.com CNAME .
@@ -10045,6 +10158,7 @@ s.dswrur.com CNAME .
 s.dswvzs.com CNAME .
 s.dswyio.com CNAME .
 s.dsxcbx.com CNAME .
+s.dsxdxb.com CNAME .
 s.dsxgma.com CNAME .
 s.dsxguh.com CNAME .
 s.dsxilh.com CNAME .
@@ -10083,6 +10197,7 @@ s.dszxic.com CNAME .
 s.dtbwgh.com CNAME .
 s.dtbxnc.com CNAME .
 s.dtcggx.com CNAME .
+s.dteaam.com CNAME .
 s.dteifi.com CNAME .
 s.dtexgc.com CNAME .
 s.dtfmto.com CNAME .
@@ -10342,10 +10457,12 @@ s.sflryh.com CNAME .
 s.simpletonearrival.com CNAME .
 s.sjmhrsauof.com CNAME .
 s.skiqyd.com CNAME .
+s.slngwtk.com CNAME .
 s.smartfloralab.com CNAME .
 s.smazuntm.com CNAME .
 s.srabwiroq.com CNAME .
 s.ssafzpcia.com CNAME .
+s.superporn.online CNAME .
 s.svzpgxz.com CNAME .
 s.sweethorizonwave.com CNAME .
 s.t5z3w0p.com CNAME .
@@ -10455,6 +10572,7 @@ s30.notifysrv.com CNAME .
 s4.everydayporn.co CNAME .
 s4.everydayporn.com CNAME .
 s4donline.goasrv.com CNAME .
+sa.cyathuselogium.click CNAME .
 sa.tummiesterning.cfd CNAME .
 sabobic.go-static.info CNAME .
 safemls.mfrmls.go-static.info CNAME .
@@ -10504,6 +10622,7 @@ scripts.eroticmv.com CNAME .
 sdegwynml.bmaci.me CNAME .
 sdg.desihamster.pro CNAME .
 sdg.fwtrck.com CNAME .
+sdr.ifuckedyourgf.com CNAME .
 sds.goaserv.com CNAME .
 sdsb.goaserv.com CNAME .
 seabd.bco.goaserv.com CNAME .
@@ -10562,6 +10681,7 @@ servedby.cricketworld.com CNAME .
 servedby.engineeringnews.co.za CNAME .
 servedby.everythingcolorado.com CNAME .
 servedby.everythingnevada.com CNAME .
+servedby.falconstudios.com CNAME .
 servedby.filmamo.com CNAME .
 servedby.geminipub.com CNAME .
 servedby.greenspring.com CNAME .
@@ -10644,7 +10764,6 @@ shantousijiazhentan.goasrv.com CNAME .
 shanxiyundingguoji.goaserv.com CNAME .
 share.tbllprem.com CNAME .
 shared.notifysrv.com CNAME .
-shark.rockyourlife.de CNAME .
 shchakim.goasrv.com CNAME .
 sheep.littleboat.digital CNAME .
 sheep.macka.com.au CNAME .
@@ -10703,7 +10822,6 @@ silkworm.westwoodmbc.org CNAME .
 sill-www.go-static.info CNAME .
 silvanosulzarty.goasrv.com CNAME .
 silverfish.djordjevanjek.com CNAME .
-sim.lnsiurd.com CNAME .
 sip2.notifysrv.com CNAME .
 sis.facesittingbbw.com CNAME .
 sit.notifysrv.com CNAME .
@@ -10713,6 +10831,7 @@ sitimasfufastiess.goaserv.com CNAME .
 sjycat9090.go-static.info CNAME .
 sk.429men.com CNAME .
 sk.4wank.com CNAME .
+sk.arthronvalval.cyou CNAME .
 sk.fapnado.xxx CNAME .
 sk.fapnow.xxx CNAME .
 sk.faptor.com CNAME .
@@ -10739,7 +10858,6 @@ smartchickteacher.goaserv.com CNAME .
 smartftp.goaserv.com CNAME .
 smelt.allenpike.com CNAME .
 smtp.mail.h24.news CNAME .
-smtp.unlinedsound.com CNAME .
 smtp2.h24.news CNAME .
 smtp7.go-static.info CNAME .
 smtp7.notifysrv.com CNAME .
@@ -10768,7 +10886,6 @@ softwarelicense.goasrv.com CNAME .
 soin-du-corps.go-static.info CNAME .
 sokolovaolga65.goaserv.com CNAME .
 sol.tlcgher.com CNAME .
-sole.pretto.fr CNAME .
 sole.riverwalkdental.com.au CNAME .
 solo.chinese-sex-tube.com CNAME .
 solo.notifysrv.com CNAME .
@@ -10841,13 +10958,13 @@ sq.wysonprosoma.cyou CNAME .
 sql02.goaserv.com CNAME .
 squid.adart.cc CNAME .
 squid.antevo.com.au CNAME .
-squirrel.laravel-mix.com CNAME .
 sqybrgc6.xyz CNAME .
 srgwrgwqrfqr.bingato.com CNAME .
 srn.goasrv.com CNAME .
 srpskiumg.goasrv.com CNAME .
 srv01.notifysrv.com CNAME .
 ss.dimmerkilly.cfd CNAME .
+ss.hokmnd.com CNAME .
 ss.mndsrv.com CNAME .
 ss.mrmnd.com CNAME .
 ss.nwemnd.com CNAME .
@@ -10866,8 +10983,6 @@ st.lautureforge.cfd CNAME .
 stacy.hubhubhub.name CNAME .
 stage.exartb.com CNAME .
 staging.tbadni.com CNAME .
-staging.unlinedsound.com CNAME .
-staging2.bloblohub.com CNAME .
 starfish.taskflow.io CNAME .
 stark-summer.goaserv.com CNAME .
 starlight01.goasrv.com CNAME .
@@ -11072,7 +11187,6 @@ static.clickvoraads.com CNAME .
 static.clixcrafts.com CNAME .
 static.clixportal.com CNAME .
 static.clixvista.com CNAME .
-static.cloud-suites.xyz CNAME .
 static.come-bid.com CNAME .
 static.consulcesi.it CNAME .
 static.content-sync.xyz CNAME .
@@ -11109,10 +11223,12 @@ static.donkeyhug.com CNAME .
 static.downtherivera.com CNAME .
 static.dynatondata.com CNAME .
 static.e-volution.ai CNAME .
+static.ekn.solutions CNAME .
 static.engineeringnews.co.za CNAME .
 static.environmentalleader.com CNAME .
 static.epeex.com CNAME .
 static.epikads.com CNAME .
+static.ergadx.com CNAME .
 static.everythingcolorado.com CNAME .
 static.everythingnevada.com CNAME .
 static.eximdigital.com CNAME .
@@ -11137,7 +11253,6 @@ static.glcsrv.com CNAME .
 static.globalsun.io CNAME .
 static.goaserv.com CNAME .
 static.goasrv.com CNAME .
-static.goclickz.net CNAME .
 static.good-bid.com CNAME .
 static.goodgamer.gg CNAME .
 static.gravityadnetwork.io CNAME .
@@ -11176,6 +11291,7 @@ static.jotterads.com CNAME .
 static.joytech.us CNAME .
 static.junplatdirect.com CNAME .
 static.kellartv.com CNAME .
+static.kerntix.com CNAME .
 static.kigoras.com CNAME .
 static.kilo-bid.com CNAME .
 static.know-bid.com CNAME .
@@ -11223,6 +11339,7 @@ static.oak.flux.jp CNAME .
 static.omanyrelurl.org CNAME .
 static.onelyandbegan.org CNAME .
 static.openrtb.in CNAME .
+static.otireofhislady.org CNAME .
 static.ovewiththem.com CNAME .
 static.paddlewaver.com CNAME .
 static.padelit.click CNAME .
@@ -11274,6 +11391,7 @@ static.rtbserve.io CNAME .
 static.rtbwire.com CNAME .
 static.rtheyhadgone.org CNAME .
 static.rtxfeed.com CNAME .
+static.rtxplatform.com CNAME .
 static.runs-bid.com CNAME .
 static.saidndamafrai.org CNAME .
 static.santaads.com CNAME .
@@ -11294,6 +11412,7 @@ static.smartadexchange.xyz CNAME .
 static.smoads.com CNAME .
 static.solarad.net CNAME .
 static.sonicplug.com CNAME .
+static.srvglc.com CNAME .
 static.srvqk.com CNAME .
 static.srvqk2.com CNAME .
 static.srvupads.com CNAME .
@@ -11331,11 +11450,11 @@ static.tshipanditlasted.org CNAME .
 static.ultrads.net CNAME .
 static.undandroun.com CNAME .
 static.unibots.in CNAME .
-static.unlinedsound.com CNAME .
 static.userwave.com CNAME .
 static.uzlifat.com CNAME .
 static.vapa.co.in CNAME .
 static.vashoot.com CNAME .
+static.verrippleshiswa.com CNAME .
 static.vewith-bid.com CNAME .
 static.vexa-bid.com CNAME .
 static.vistarsagency.com CNAME .
@@ -11534,6 +11653,7 @@ t.fasttrck.tech CNAME .
 t.flowtrck.uno CNAME .
 t.fluxmetric.website CNAME .
 t.fluxtrck.site CNAME .
+t.gjtyhag.top CNAME .
 t.gridtrck.tech CNAME .
 t.javhd-trk.com CNAME .
 t.k4gumgn5vbu6rc.cyou CNAME .
@@ -11570,6 +11690,7 @@ t.trckforge.site CNAME .
 t.trcktr.com CNAME .
 t.trkav.name CNAME .
 t.vectortrck.uno CNAME .
+t.wgzfeim2fiq88j4l.cyou CNAME .
 t.wintrck.com CNAME .
 t.y2mtitvqrheigbpmr.cyou CNAME .
 t.y6no3j288wblwiub7.cyou CNAME .
@@ -11620,6 +11741,7 @@ tc72vx6m6xqm8jwpoow2yfl9.y7rl72l281fz174.cyou CNAME .
 tcj7q.extxp6lb9rmmz9ptoltmmovzjn4nv3g91f.cfd CNAME .
 tdhvk8we.xyz CNAME .
 te2.t6rce6nnty2y2qewtg3fjvkyf7e88ubrfnt3.cyou CNAME .
+te9jxt34ory487vc.v8g2tfgntjwwn5hmtwb5y16.cfd CNAME .
 tedock.goasrv.com CNAME .
 tee3ozu5n.tq67cmutkh2lm4hci4crlzvozi8tli.cyou CNAME .
 tele.notifysrv.com CNAME .
@@ -11919,6 +12041,7 @@ tq.edit-blaster.online CNAME .
 tq.edit-review.online CNAME .
 tq.extractmalls.online CNAME .
 tq.fallice-desk.info CNAME .
+tq.flow-mark.online CNAME .
 tq.fox-sync.pro CNAME .
 tq.foxbookbound.online CNAME .
 tq.gain-bee.pro CNAME .
@@ -12001,6 +12124,7 @@ tq.valleyspace.online CNAME .
 tq.valuetech-zone.online CNAME .
 tq.vertex-moon.online CNAME .
 tq.vlcosa.online CNAME .
+tq.wave-72ca.info CNAME .
 tq.wealth-rush.pro CNAME .
 tq.xasedformed-a.online CNAME .
 tq.xasedformed-c.online CNAME .
@@ -12009,6 +12133,7 @@ tq.zoomgrid-deck.pro CNAME .
 tr.7vid.net CNAME .
 tr.8zyw4o9hwxbm8v.cfd CNAME .
 tr.letsgoporn.com CNAME .
+tr.stootribston.click CNAME .
 tr.superporn.online CNAME .
 tr9n6lto.xyz CNAME .
 track.adoptim.com CNAME .
@@ -12146,6 +12271,7 @@ u5.k1xw3m4v2mnjml7jiq7z1utu2.cyou CNAME .
 u5.y42izyewz9t2j74fe1bkiw9nw.cyou CNAME .
 u51o6pqk.xyz CNAME .
 u5wmgtmhwc.mutvez6qg329vmoqk.cfd CNAME .
+u6eh6.c2eqhi2xgrtyubzvvpw6b4w.cfd CNAME .
 u6ev4n.m43ly4u7yfq4yx1kg1tnf2.cfd CNAME .
 u6v55oeowc.wqpttcwjnqqxn8tzhe.cfd CNAME .
 u7itz75z.izzjgbob9tpor325jgyv.cyou CNAME .
@@ -12185,7 +12311,6 @@ uj.otp2yym5to9qhqu66qn2.cyou CNAME .
 uj8o8.mzzpm5574l6qw7z7j.cyou CNAME .
 ujlxkxgfl3.creativelandings.xyz CNAME .
 ujpcgbe9.xyz CNAME .
-uk.boffinsoft.com CNAME .
 uk.bv6j46c1vp284x2ctl2ev.cyou CNAME .
 uk.h24.news CNAME .
 uk456blgf.9br5llkimoxjcj.cfd CNAME .
@@ -12200,6 +12325,7 @@ ukrainefinance.go-static.info CNAME .
 uktgg.dev-tester.com CNAME .
 uli4i9.fcfe268pqzlqgxl99.cyou CNAME .
 ulit.goasrv.com CNAME .
+ulxyw61.memciq1yfjiik93w.cyou CNAME .
 um2lnz.evjk5ftl2l2cz54cl.cyou CNAME .
 um2oigsy.xyz CNAME .
 umtpopxcsedc.cdnvideo3.com CNAME .
@@ -12277,6 +12403,7 @@ uy.h24.news CNAME .
 uy.m46ptnfpz8ue3g9neoxktwoh.cyou CNAME .
 uy.t297er76uth9ot8e7moe58i8.cyou CNAME .
 uy2jw.3uz3nno742k8h5t1vnly8.cfd CNAME .
+uybki.8prvx1lf9br7rzo1opx7c.cfd CNAME .
 uzitkove-vozy.go-static.info CNAME .
 uzl8.bkimfvv8gr9ix9uk5oy45t.cyou CNAME .
 v.2bf7wbzkue9b1ixb5i1ehvnkbe2knvn8i7.cyou CNAME .
@@ -12337,8 +12464,10 @@ vda.goaserv.com CNAME .
 vdo.prfmserv.com CNAME .
 vdv.go-static.info CNAME .
 ve.h24.news CNAME .
+ve7no9w.zhnpgvhn2ypxmwngqbomtw.cyou CNAME .
 ve8epyi73.x58c788x48zxnl59g8fe.cyou CNAME .
 veenmedia-ads.reviveservers.com CNAME .
+velnoraviq.com CNAME .
 vemaybayjetstar.goasrv.com CNAME .
 vempraglobo.goaserv.com CNAME .
 venaria-reale.goaserv.com CNAME .
@@ -12357,6 +12486,7 @@ vermeillerose.goasrv.com CNAME .
 vermonkonline.goasrv.com CNAME .
 verscsokor.go-static.info CNAME .
 vesx.jesjes.xyz CNAME .
+vf6nz5vfq.ch2vr9el6im32i9vzzyt.cfd CNAME .
 vfok989.jjpvr1co1gmpfwn1zkwx1h.cyou CNAME .
 vfvj.z4zbj6qip2jmlxqeoh67kb96m.cyou CNAME .
 vgqnyyxv.xyz CNAME .
@@ -12378,7 +12508,6 @@ vid-rtb.xapads.com CNAME .
 vid.prettytube.net CNAME .
 video.adsninja.ca CNAME .
 video.cdnako.com CNAME .
-video.fc2plus.site CNAME .
 video.nipponstay.lat CNAME .
 video.profitsence.com CNAME .
 video.streamtape.com CNAME .
@@ -12421,9 +12550,11 @@ vivreensecurite.goasrv.com CNAME .
 vk.riptidesheen.qpon CNAME .
 vk3nioyj5b1lywfuf.4kqmkqko3h4l1p.cyou CNAME .
 vkabinete.go-static.info CNAME .
+vkl.xcxwejblqe92t2eu6xquc3ntp45i.cyou CNAME .
 vklagu.goasrv.com CNAME .
 vkpcjklenh.6nt35vjcbj4qbyug9y1qr.cyou CNAME .
 vktest.goaserv.com CNAME .
+vktl8lqtzn83lc7h.bcet1rypf3mxwxy.cyou CNAME .
 vl45xz19vt1toghq.kvzz68l2rppz93n.cyou CNAME .
 vlfw.g39gwvvv8em9jbb4735ftvywc8k.cyou CNAME .
 vm.questeracetum.cyou CNAME .
@@ -12474,6 +12605,7 @@ vpn5.goaserv.com CNAME .
 vpn61.goaserv.com CNAME .
 vps1.notifysrv.com CNAME .
 vqhg8wq3qvjf4.63jxvbki8n4ccr3uc6z.cyou CNAME .
+vql.noyhutql6e87r83vt5j7enkkgv21t.cyou CNAME .
 vr.kamawd.qpon CNAME .
 vr1zr1.1xujf1zkc6rt1oz2uey2w4v7jq.cfd CNAME .
 vr5ip6ntb529k.2uhxnrj7qreorju4xfq.cfd CNAME .
@@ -12501,7 +12633,9 @@ vuihoclambanh.go-static.info CNAME .
 vulture.bettershore.com CNAME .
 vulture.lagosdesaliencia.com CNAME .
 vuwjv7sjvg7.zedporn.com CNAME .
+vuxevjtz45.2hmqmu59nulbhhxutpl4ty9.cfd CNAME .
 vv.7vid.net CNAME .
+vv.baithexscind.rest CNAME .
 vw.fizzerbivalve.cfd CNAME .
 vw.tubarexcuses.cfd CNAME .
 vwc9h9.28x81qpf8f3t7jjwbuuz7i169im.cyou CNAME .
@@ -12520,13 +12654,14 @@ w.8bcv9nboc9uum1bw8.cyou CNAME .
 w.freespeech.tube CNAME .
 w.love4porn.com CNAME .
 w.t7xtyw5cwbejmb.cyou CNAME .
+w.tehz4qtki7qzli.cyou CNAME .
 w.tubymn9xqj776q.cyou CNAME .
 w.ugzz11wbwjugkv.cyou CNAME .
 w.uv67mbujg7itg2.cyou CNAME .
 w.wcllterimm88e9.cyou CNAME .
 w.wj6qyqiqvrvffi.cyou CNAME .
 w0973320589.go-static.info CNAME .
-w1.2ch-d.fun CNAME .
+w1.l7vbcj59r8ztxe.cfd CNAME .
 w124.goaserv.com CNAME .
 w2.umv4un51hvzze92.cyou CNAME .
 w206.go-static.info CNAME .
@@ -12609,7 +12744,6 @@ wdzydze-kiszewskie.goasrv.com CNAME .
 weakapp0320.go-static.info CNAME .
 weasel.madebytune.be CNAME .
 weasel.sharethegoods.ca CNAME .
-web.bloblohub.com CNAME .
 web02.notifysrv.com CNAME .
 web111.goaserv.com CNAME .
 web18781.hubhubhub.name CNAME .
@@ -12754,6 +12888,7 @@ wlrmzcfmrg2it9koclnc.63hgwmuu5ozlxornytw.cyou CNAME .
 wly.go-static.info CNAME .
 wm-hijiriko.go-static.info CNAME .
 wmce68.4ikc8g4miq6t723891egjw4p4kfttr8ik.cyou CNAME .
+wmeunbwgh.j24nj14uzbekx7i3zzhmt1762xwpxr.cyou CNAME .
 wn.lainerneedily.cyou CNAME .
 wn24hnu6vnqu256ph.h8kgkbtcj1h8frwxyz9j28.cyou CNAME .
 wn5co8rr8m4fy139urkwoh.7ojze6gy31eprr42y.cfd CNAME .
@@ -12952,6 +13087,7 @@ www.asl2.goasrv.com CNAME .
 www.atab.goaserv.com CNAME .
 www.atev.goaserv.com CNAME .
 www.atlas-3ib.com CNAME .
+www.az.tbllem.com CNAME .
 www.az6a8nmuz5vbrgd2.exasrv.com CNAME .
 www.b.hubhubhub.name CNAME .
 www.banners.geminipub.com CNAME .
@@ -12975,7 +13111,6 @@ www.calgold.goaserv.com CNAME .
 www.campusgotland.go-static.info CNAME .
 www.canalciencia.goaserv.com CNAME .
 www.careers.tbllem.com CNAME .
-www.caringshake.com CNAME .
 www.cartaobndes.goasrv.com CNAME .
 www.casadolago.preac.go-static.info CNAME .
 www.castle.go-static.info CNAME .
@@ -12991,7 +13126,6 @@ www.cmrj.ensino.go-static.info CNAME .
 www.cnjonline.com.php56-17.ord1-1.goasrv.com CNAME .
 www.cnpc.goasrv.com CNAME .
 www.coatesville.go-static.info CNAME .
-www.complicated-power.com CNAME .
 www.console.ad.logic-prod.viasat.io CNAME .
 www.console.ad.logic-test.viasat.io CNAME .
 www.console.ad.logic.viasat.io CNAME .
@@ -13001,6 +13135,7 @@ www.console.cincinnatimagazine.com CNAME .
 www.console.consulcesi.it CNAME .
 www.console.falconstudios.com CNAME .
 www.console.goldseek.com CNAME .
+www.console.insideradverts.com CNAME .
 www.console.leightonbroadcasting.com CNAME .
 www.console.livingmagonline.com CNAME .
 www.console.pinktriangle.ca CNAME .
@@ -13020,10 +13155,10 @@ www.dca-ems.hubhubhub.name CNAME .
 www.declaration.go-static.info CNAME .
 www.degnav.go-static.info CNAME .
 www.demo.tbllem.com CNAME .
+www.dimpled-plan.com CNAME .
 www.directdisplaymarketing.com CNAME .
 www.display.lawbulletin.com CNAME .
 www.drps.go-static.info CNAME .
-www.dry-contact.com CNAME .
 www.dva.goasrv.com CNAME .
 www.eam.goaserv.com CNAME .
 www.easyadscontrol.com CNAME .
@@ -13034,14 +13169,13 @@ www.eventos.goaserv.com CNAME .
 www.evroterm.go-static.info CNAME .
 www.exaapi.com CNAME .
 www.exasrv.com CNAME .
-www.far-great.com CNAME .
 www.fasder12.ru CNAME .
 www.feedback.notifysrv.com CNAME .
 www.finance.tbllem.com CNAME .
-www.forthright-film.com CNAME .
 www.frp.goaserv.com CNAME .
 www.futamatagawa-h.goasrv.com CNAME .
 www.futureoffood.goaserv.com CNAME .
+www.g2.gsrv.dev CNAME .
 www.gabinetecivil.goasrv.com CNAME .
 www.gamesforhumans.net CNAME .
 www.garyl.goaserv.com CNAME .
@@ -13049,8 +13183,8 @@ www.gasolina.go-static.info CNAME .
 www.gecrw.goaserv.com CNAME .
 www.geoadserver.com CNAME .
 www.gestionestrategica.go-static.info CNAME .
-www.giddyreport.com CNAME .
 www.go-static.info CNAME .
+www.go.gsrv.devgo.gsrv.dev CNAME .
 www.go.showmeyouradsnow.com CNAME .
 www.go.tbllad.com CNAME .
 www.go.tbllem.com CNAME .
@@ -13061,11 +13195,11 @@ www.goasrv.com CNAME .
 www.gose.tbllad.com CNAME .
 www.graduacaounead.go-static.info CNAME .
 www.grc.goaserv.com CNAME .
+www.gruesomefuture.com CNAME .
 www.gsrv.dev CNAME .
 www.guarani-odontologia.goaserv.com CNAME .
 www.h24.news CNAME .
 www.h4o565egjgi0v4bz.hubhubhub.name CNAME .
-www.hardtofindsensitive.com CNAME .
 www.harpswell.goaserv.com CNAME .
 www.hd-wallpaper.goasrv.com CNAME .
 www.hrm.go-static.info CNAME .
@@ -13090,6 +13224,7 @@ www.images.fnch.ch CNAME .
 www.images.hour-media.com CNAME .
 www.images.informatm.com CNAME .
 www.images.worldofshowjumping.com CNAME .
+www.insistentdevil.com CNAME .
 www.interim.go-static.info CNAME .
 www.irea.go-static.info CNAME .
 www.iskustvenny-intellekt.ru CNAME .
@@ -13101,15 +13236,12 @@ www.kaira18.com CNAME .
 www.kgvrfn.goasrv.com CNAME .
 www.kiki18.com CNAME .
 www.koleje.goasrv.com CNAME .
-www.kosher-replacement.com CNAME .
 www.lalala.geenstijl.nl CNAME .
 www.le.goaserv.com CNAME .
 www.let.goaserv.com CNAME .
-www.limpingnet.com CNAME .
 www.log.tbllem.com CNAME .
 www.lombard.goasrv.com CNAME .
 www.looksmartppc.com CNAME .
-www.loosesection.com CNAME .
 www.lrb.usace.go-static.info CNAME .
 www.madmagazine.go-static.info CNAME .
 www.mdphenligne.go-static.info CNAME .
@@ -13205,6 +13337,7 @@ www.static.imagineobx.com CNAME .
 www.static.insideradverts.com CNAME .
 www.static.livingmagonline.com CNAME .
 www.static.mannixmarketing.com CNAME .
+www.static.pppmag.com CNAME .
 www.static.proxibid.com CNAME .
 www.static.schrotundkorn.de CNAME .
 www.static.sonicplug.com CNAME .
@@ -13230,14 +13363,12 @@ www.theory.physics.go-static.info CNAME .
 www.torpapa.com CNAME .
 www.tramitacastillayleon.goaserv.com CNAME .
 www.treehouse.wwoz.org CNAME .
-www.uk.boffinsoft.com CNAME .
-www.unlinedsound.com CNAME .
 www.upperoh.hubhubhub.name CNAME .
 www.usagers.goaserv.com CNAME .
 www.utstat.goasrv.com CNAME .
+www.velnoraviq.com CNAME .
 www.verso.news CNAME .
 www.veterantraining.goasrv.com CNAME .
-www.violent-kiss.com CNAME .
 www.voltcp.3323174.notifysrv.com CNAME .
 www.vozesencarnadas.hubhubhub.name CNAME .
 www.warren.go-static.info CNAME .
@@ -13287,8 +13418,10 @@ x.xxxbule.com CNAME .
 x.xxxex.com CNAME .
 x1-24.fin.ovh CNAME .
 x1-p25d.fin.ovh CNAME .
+x14j4.2cw6hbrkoonzr7m3j5n.cfd CNAME .
 x1cdn.fin.ovh CNAME .
 x22nf.u4zjn4ppz5oh95efcwjq.cyou CNAME .
+x26.78u8zko7zy1zhhcxpbbuxl.cfd CNAME .
 x2sfa.javgg.eu CNAME .
 x3b4qvu94nb.3vltgtobi7cm9h.cyou CNAME .
 x3rwrqv3.nenik3x4ffey98oir.cfd CNAME .
@@ -13313,6 +13446,8 @@ xb9.b5bb8qpmmtpmrx2r.cfd CNAME .
 xbnu.whzeop3nvbwoc6l.cfd CNAME .
 xbuqi.ihqm85jbqurbnr.cyou CNAME .
 xcom2.goaserv.com CNAME .
+xd.aromatacolage.cyou CNAME .
+xd.stumerickier.rest CNAME .
 xe.almucestabira.shop CNAME .
 xe.ipomeatiptop.qpon CNAME .
 xen10.goaserv.com CNAME .
@@ -13476,7 +13611,6 @@ xml-eu-v4.gain-bee.pro CNAME .
 xml-eu-v4.gainyellow-pro.online CNAME .
 xml-eu-v4.galaxyideafirst.online CNAME .
 xml-eu-v4.goalvision-box.pro CNAME .
-xml-eu-v4.goclickz.net CNAME .
 xml-eu-v4.gridcode-shop.online CNAME .
 xml-eu-v4.gtmxso-b.online CNAME .
 xml-eu-v4.gtmxso-c.online CNAME .
@@ -13613,6 +13747,7 @@ xml-eu-v4.valleyspace.online CNAME .
 xml-eu-v4.vapa.co.in CNAME .
 xml-eu-v4.veiwers-ships.online CNAME .
 xml-eu-v4.vertex-moon.online CNAME .
+xml-eu-v4.veyloramedia.com CNAME .
 xml-eu-v4.visionpeakmedia.com CNAME .
 xml-eu-v4.vlcosa.online CNAME .
 xml-eu-v4.wave-72ca.info CNAME .
@@ -13704,6 +13839,7 @@ xml-eu.boffoadsfeeds.com CNAME .
 xml-eu.boldthrives.com CNAME .
 xml-eu.bookmarkstar.pro CNAME .
 xml-eu.bringthewaves.xyz CNAME .
+xml-eu.cashlelo.com CNAME .
 xml-eu.cenral-purple.online CNAME .
 xml-eu.cerineas.com CNAME .
 xml-eu.chain7373.online CNAME .
@@ -13884,6 +14020,7 @@ xml-v4.acedigitalads.com CNAME .
 xml-v4.acertb.com CNAME .
 xml-v4.adbite.com CNAME .
 xml-v4.adcannyxml.com CNAME .
+xml-v4.adconclave.com CNAME .
 xml-v4.adconflux.com CNAME .
 xml-v4.adconverge.com CNAME .
 xml-v4.aderbid.co CNAME .
@@ -13901,6 +14038,7 @@ xml-v4.adquint.com CNAME .
 xml-v4.adqva.com CNAME .
 xml-v4.adsaay.com CNAME .
 xml-v4.adscholars.com CNAME .
+xml-v4.adselect.co CNAME .
 xml-v4.adsfloow.net CNAME .
 xml-v4.adsupplyexchange.com CNAME .
 xml-v4.adtapmedia.com CNAME .
@@ -14025,7 +14163,6 @@ xml-v4.galaxyideafirst.online CNAME .
 xml-v4.giantpanda.media CNAME .
 xml-v4.glcsrv.com CNAME .
 xml-v4.goalvision-box.pro CNAME .
-xml-v4.goclickz.net CNAME .
 xml-v4.gridcode-shop.online CNAME .
 xml-v4.gtmxso-b.online CNAME .
 xml-v4.gtmxso-c.online CNAME .
@@ -14047,6 +14184,7 @@ xml-v4.insightadz.com CNAME .
 xml-v4.intellectscoop.com CNAME .
 xml-v4.ironcast-core.pro CNAME .
 xml-v4.jasminreader.online CNAME .
+xml-v4.kerntix.com CNAME .
 xml-v4.kraftads.com CNAME .
 xml-v4.kraftiworks.com CNAME .
 xml-v4.kunvertads.com CNAME .
@@ -14194,6 +14332,7 @@ xml-v4.valuetech-zone.online CNAME .
 xml-v4.vapa.co.in CNAME .
 xml-v4.veiwers-ships.online CNAME .
 xml-v4.vertex-moon.online CNAME .
+xml-v4.veyloramedia.com CNAME .
 xml-v4.visionpeakmedia.com CNAME .
 xml-v4.vlcosa.online CNAME .
 xml-v4.wave-72ca.info CNAME .
@@ -14409,7 +14548,6 @@ xml.getruncathoomes.com CNAME .
 xml.giantpanda.media CNAME .
 xml.glcsrv.com CNAME .
 xml.goalvision-box.pro CNAME .
-xml.goclickz.net CNAME .
 xml.gridcode-shop.online CNAME .
 xml.gtmxso-c.online CNAME .
 xml.gtmxso-v.online CNAME .
@@ -14751,6 +14889,7 @@ y4.97env3zux49c22i1i65tkw1tjnbq2yi.cyou CNAME .
 y4.o2v2nj7l366i9ihty6oq2ofrixm1fly.cyou CNAME .
 y4.zfoo2relcykev7olu9okic9kq34pbye.cfd CNAME .
 y4jcyejire.t91ozbe2q1y32b43b1hqp3q.cyou CNAME .
+y58qj6.tcrupzwo56uhep7v1kybqo2ifcf.cyou CNAME .
 y5qhzz3q.designdetails.fm CNAME .
 y6.8up7k78g1xn7hng2yg4ofzco8q1rcbly.cyou CNAME .
 y7bo6nwk.xyz CNAME .
@@ -14906,6 +15045,7 @@ yykn65te8.hgicbqx18w5p49l7uxegxmk.cfd CNAME .
 yyljflz2w2w.6kpbevjpm9ogxz6gg9bjb.cyou CNAME .
 yz9gv7oczur.b4wfgbr26itlmf12i2nyf.cyou CNAME .
 yzwtz.com CNAME .
+z.239njuhh3v3564.cyou CNAME .
 z.29tj4fufueo4im.cfd CNAME .
 z.2qwjv44wzru9po.cyou CNAME .
 z.3h3e7mfc1g14rk.cyou CNAME .
@@ -14914,6 +15054,7 @@ z.5w1lw7z61lttzp.cyou CNAME .
 z.5xntkn9je414bv.cyou CNAME .
 z.73boj1f7pn7o3u1.cfd CNAME .
 z.8kitpizutoxhjg9.cfd CNAME .
+z.9xeeexhjwjzhe45.cfd CNAME .
 z.bbpo8m4u7lc5gwok6iyvw1w3luinix9ijt.cyou CNAME .
 z.yjhywfmwoxmylw44n451p8n8v9p9jqw6h8blzw3.cyou CNAME .
 z.zcjinuz36b1ukzx1m2h1c7fh66u3kglihwxnigb.cyou CNAME .
@@ -14964,7 +15105,6 @@ zgpfu.ltbockl9zivumiikjm3nq4r7geuqcvk.cfd CNAME .
 zgrupowaniekibicow.go-static.info CNAME .
 zgtvi2inmc9o.fo9wlrmetlec8qkpkmtl216g.cyou CNAME .
 zguj867pwxfn1.pm4f6lilob5wu172thyt6jb.cyou CNAME .
-zh.dry-contact.com CNAME .
 zh.pedia.go-static.info CNAME .
 zhaf-akumenulis.go-static.info CNAME .
 zhaf-akumenulis.goaserv.com CNAME .
@@ -15034,6 +15174,7 @@ zooplus.it3524339.notify6.com CNAME .
 zooplus.it4060008.notify6.com CNAME .
 zpefn218lqnnt9kbt1ctt.ocf9yy5vvwf4xl5ft.cyou CNAME .
 zpvfq.tv5iminugr4xi3v7olowhlrvuc3n35o99.cfd CNAME .
+zq7x8nx.gsrv.dev CNAME .
 zq9lh2mouyohjt54f588ci8.2ik13mvpmnnjtm6.cyou CNAME .
 zre3u5.r3cm882yhur7pchyluz2vrmhxzgil4mv.cyou CNAME .
 zrp.e4h3fuw6cw5tfrijlg6xglxr6orjqhlui8y.cyou CNAME .
@@ -15052,6 +15193,7 @@ zulidoodles.go-static.info CNAME .
 zunptttqzjyr.f7t75ekbtq6mcm4f84h8t6u4fkm.cyou CNAME .
 zur.nomarax.com CNAME .
 zv.7vid.net CNAME .
+zv.layoffpinuela.click CNAME .
 zvm7q8e4gubxu2tol9gifrbie.fkqcl67fljr5t2.cyou CNAME .
 zvtzux6nq1le.pr9hpg9h173eremy8p5q9o29w7r.cyou CNAME .
 zw.mopuslowball.cyou CNAME .

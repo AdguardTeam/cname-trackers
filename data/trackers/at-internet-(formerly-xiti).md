@@ -118,6 +118,7 @@
     * pfhub-petitfute-es-cddc.at-o.net
     * pi-lhotellerie-restauration-fr-cddc.at-o.net
     * piano-n7data-fr-cddc.at-o.net
+    * pianocollection-businesspost-ie-cddc.at-o.net
     * piatra-clickandboat-com-cddc.at-o.net
     * piatra-clickandboat-dev-cddc.at-o.net
     * piatra-nautal-com-cddc.at-o.net
@@ -289,6 +290,7 @@
 | pfhub.petitfute.es | pfhub-petitfute-es-cddc.at-o.net |
 | pi.lhotellerie-restauration.fr | pi-lhotellerie-restauration-fr-cddc.at-o.net |
 | piano.n7data.fr | piano-n7data-fr-cddc.at-o.net |
+| pianocollection.businesspost.ie | pianocollection-businesspost-ie-cddc.at-o.net |
 | piatra.clickandboat.com | piatra-clickandboat-com-cddc.at-o.net |
 | piatra.clickandboat.dev | piatra-clickandboat-dev-cddc.at-o.net |
 | piatra.nautal.com | piatra-nautal-com-cddc.at-o.net |

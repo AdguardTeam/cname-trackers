@@ -296,7 +296,6 @@ stats.centralswindonnorth-pc.gov.uk
 stats.cfcasts.com
 stats.changelog.com
 stats.chronoslabs.net
-stats.clavisaurea.xyz
 stats.cleverdiabetic.com
 stats.coachinghive.com
 stats.code-it-studio.de
@@ -658,7 +657,6 @@ tics.techdirt.com
 tipstats.onepagelove.com
 tock.weg.plus
 track.slickinbox.com
-traffic.taktikal.is
 triton.companyegg.com
 usage.growthbook.io
 varys.asongofzandc.xyz

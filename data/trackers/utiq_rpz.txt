@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796045459380        ; Serial
+           1796655175272        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -14,6 +14,7 @@ $TTL 300
 a1at.mno.link CNAME .
 bgtfr-test.mno.link CNAME .
 bob-a1at.mno.link CNAME .
+dtde-test.mno.link CNAME .
 dtpen-test.mno.link CNAME .
 dtpen.mno.link CNAME .
 esca-test.mno.link CNAME .
@@ -28,6 +29,7 @@ o2de.mno.link CNAME .
 orangefr-test.mno.link CNAME .
 orangefr.mno.link CNAME .
 ores-fixed.mno.link CNAME .
+releases.utiq.com CNAME .
 service.utiq.com CNAME .
 sfr.mno.link CNAME .
 tfes-test.mno.link CNAME .
@@ -151,6 +153,7 @@ utiq.duden.de CNAME .
 utiq.dzfoot.com CNAME .
 utiq.easyvoyage.com CNAME .
 utiq.eatbetter.de CNAME .
+utiq.echo24.de CNAME .
 utiq.edcom.fr CNAME .
 utiq.einbuergerungstest-online.de CNAME .
 utiq.einbuergerungstest-online.eu CNAME .
@@ -601,6 +604,7 @@ vfde-fixed6.mno.link CNAME .
 vfdemsp.mno.link CNAME .
 vfes.mno.link CNAME .
 vfesmsp.mno.link CNAME .
+vfuk-test.mno.link CNAME .
 vfuk.mno.link CNAME .
 vmo2uk.mno.link CNAME .
 yesss-a1at.mno.link CNAME .

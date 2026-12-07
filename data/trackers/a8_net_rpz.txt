@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796036866153        ; Serial
+           1796651044678        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -41,6 +41,7 @@ a8.arrrt-shop.com CNAME .
 a8.au-hikarinet.com CNAME .
 a8.avalon-works.com CNAME .
 a8.b-cafe.net CNAME .
+a8.babyandme.co.jp CNAME .
 a8.bambi-craft.com CNAME .
 a8.bandel.jp CNAME .
 a8.banninkun.com CNAME .
@@ -820,7 +821,6 @@ a8cv.cloudthome.com CNAME .
 a8cv.coco-gourmet.com CNAME .
 a8cv.codmon.com CNAME .
 a8cv.coloris.shop CNAME .
-a8cv.contents-sales.net CNAME .
 a8cv.control.cloudphotobook.com CNAME .
 a8cv.coopnet.or.jp CNAME .
 a8cv.cosmeonline.com CNAME .
@@ -1080,7 +1080,6 @@ a8cv.omobic.com CNAME .
 a8cv.omtogether.jp CNAME .
 a8cv.one-netbook.jp CNAME .
 a8cv.onebride.jp CNAME .
-a8cv.online-mega.com CNAME .
 a8cv.online.aivil.jp CNAME .
 a8cv.online.bell-road.com CNAME .
 a8cv.online.d-school.co CNAME .
@@ -1121,6 +1120,7 @@ a8cv.rank-checker.com CNAME .
 a8cv.rawfood-lohas.com CNAME .
 a8cv.raycop.co.jp CNAME .
 a8cv.rayel.co.jp CNAME .
+a8cv.reds-denki.com CNAME .
 a8cv.rehome-navi.com CNAME .
 a8cv.renoveru.jp CNAME .
 a8cv.repitte.jp CNAME .
@@ -1243,7 +1243,6 @@ a8cv.wakan.shop CNAME .
 a8cv.waterserver.co.jp CNAME .
 a8cv.web-planners.net CNAME .
 a8cv.wedding.mynavi.jp CNAME .
-a8cv.whynot.jp CNAME .
 a8cv.will-agaclinic.com CNAME .
 a8cv.will-gocon.net CNAME .
 a8cv.withcode.tech CNAME .

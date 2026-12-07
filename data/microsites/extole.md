@@ -276,6 +276,7 @@
     * firstleaf.extole.io
     * forddrive-sandbox.extole.io
     * forddrive.extole.io
+    * forgetrust.em.extole.io
     * freshworks.extole.io
     * frontgate.extole.io
     * gainbridge.extole.io
@@ -383,6 +384,7 @@
     * mascaro.extole.io
     * maxxsouth-broadband.extole.io
     * medely.extole.io
+    * mediacomcable.extole.io
     * meriwest.extole.io
     * midlandsb.extole.io
     * midlandusa.extole.io
@@ -514,6 +516,7 @@
     * smashbox.extole.io
     * snap-finance.extole.io
     * soma.extole.io
+    * soundcloud.em.extole.io
     * soundcloud.extole.io
     * spectrum.extole.io
     * spothero.extole.io
@@ -531,7 +534,6 @@
     * studiosashiko.extole.io
     * suffolkcu.extole.io
     * summitcreditunion.extole.io
-    * suncoastcreditunion.xtl.extole.io
     * sundancevacations.extole.io
     * sundaysfordogs.extole.io
     * suneast.extole.io
@@ -616,7 +618,6 @@
     * wombat.extole.io
     * wrangler.extole.io
     * wsecu.extole.io
-    * xfinity.em.extole.io
     * xfinity.extole.io
     * yotoplay.extole.io
     * zenbusiness.extole.io
@@ -888,6 +889,7 @@
 | share.firstleaf.com | firstleaf.extole.io |
 | dev.refer.forddrive.com | forddrive-sandbox.extole.io |
 | refer.forddrive.com | forddrive.extole.io |
+| em767.forgetrust.com | forgetrust.em.extole.io |
 | refer.foodkick.com | freshdirect.extole.com |
 | refer.freshly.com | freshly.extole.com |
 | externalreferral.freshworks.com | freshworks.extole.io |
@@ -1131,6 +1133,7 @@
 | refer.prettyballerinas.es | mascaro.extole.io |
 | refer.maxxsouth.com | maxxsouth-broadband.extole.io |
 | share.medely.com | medely.extole.io |
+| share.mediacomcable.com | mediacomcable.extole.io |
 | share.meriwest.com | meriwest.extole.io |
 | refer.midlandsb.com | midlandsb.extole.io |
 | share.midlandusa.com | midlandusa.extole.io |
@@ -1317,6 +1320,7 @@
 | share.refer-smashbox.com | smashbox.extole.io |
 | refer.snapfinance.com | snap-finance.extole.io |
 | refer.soma.com | soma.extole.io |
+| em8031.soundcloud.com | soundcloud.em.extole.io |
 | invite.soundcloud.com | soundcloud.extole.io |
 | connectandearn.spectrum.com | spectrum.extole.io |
 | refer.spothero.com | spothero.extole.io |
@@ -1335,7 +1339,6 @@
 | share.studiosashiko.com | studiosashiko.extole.io |
 | share.suffolkcu.org | suffolkcu.extole.io |
 | share.summitcreditunion.com | summitcreditunion.extole.io |
-| xtl._domainkey.love.suncoastcreditunion.com | suncoastcreditunion.xtl.extole.io |
 | refer.sundancevacations.com | sundancevacations.extole.io |
 | share.sundaysfordogs.com | sundaysfordogs.extole.io |
 | share.suneast.org | suneast.extole.io |
@@ -1482,7 +1485,6 @@
 | share.worldmarket.com | worldmarket.extole.com |
 | refer.wrangler.com | wrangler.extole.io |
 | share.wsecu.org | wsecu.extole.io |
-| em4504.mail.raf.xfinity.com | xfinity.em.extole.io |
 | propertyperks.xfinity.com | xfinity.extole.io |
 | refer.xfinity.com | xfinity.extole.io |
 | referafriend.comcast.com | xfinity.extole.io |
@@ -1491,6 +1493,7 @@
 | xtl._domainkey.dailypay.com | xtl.domainkey.u82658.wl159.sendgrid.net |
 | xtl._domainkey.forgetrust.com | xtl.domainkey.u82658.wl159.sendgrid.net |
 | xtl._domainkey.hollandamerica.com | xtl.domainkey.u82658.wl159.sendgrid.net |
+| xtl._domainkey.love.suncoastcreditunion.com | xtl.domainkey.u82658.wl159.sendgrid.net |
 | xtl._domainkey.mail.propertyperks.xfinity.com | xtl.domainkey.u82658.wl159.sendgrid.net |
 | xtl._domainkey.mail.raf.xfinity.com | xtl.domainkey.u82658.wl159.sendgrid.net |
 | xtl._domainkey.notifications.acorns.com | xtl.domainkey.u82658.wl159.sendgrid.net |

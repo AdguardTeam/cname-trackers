@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796041005740        ; Serial
+           1796646887625        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -128,6 +128,7 @@ pfhub.petitfute.de CNAME .
 pfhub.petitfute.es CNAME .
 pi.lhotellerie-restauration.fr CNAME .
 piano.n7data.fr CNAME .
+pianocollection.businesspost.ie CNAME .
 piatra.clickandboat.com CNAME .
 piatra.clickandboat.dev CNAME .
 piatra.nautal.com CNAME .

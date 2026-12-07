@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796036866111        ; Serial
+           1796641637245        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -27,9 +27,11 @@ c.leparisien.fr CNAME .
 ca-fr.h24.news CNAME .
 central.us.h24.news CNAME .
 cf-le-test.9to16.io CNAME .
+cf.saas-le-test.h24.news CNAME .
 ch-fr.h24.news CNAME .
 client.h24.news CNAME .
 cms.h24.news CNAME .
+co.h24.news CNAME .
 confluence.h24.news CNAME .
 customer.h24.news CNAME .
 database.h24.news CNAME .
@@ -99,6 +101,7 @@ l.bon-esprit.fr CNAME .
 l.bourseinside.fr CNAME .
 l.caminteresse.fr CNAME .
 l.capital.fr CNAME .
+l.capsted.com CNAME .
 l.carenews.com CNAME .
 l.centre-presse.fr CNAME .
 l.centrepresseaveyron.fr CNAME .
@@ -148,6 +151,7 @@ l.entrenous.fr CNAME .
 l.equidia.fr CNAME .
 l.euronews.com CNAME .
 l.familiscope.fr CNAME .
+l.fapresseetconseils.com CNAME .
 l.femmeactuelle.fr CNAME .
 l.filmstarts.de CNAME .
 l.fip.fr CNAME .
@@ -247,6 +251,7 @@ l.lensois.com CNAME .
 l.leparisien.fr CNAME .
 l.lephoceen.fr CNAME .
 l.lepoint.fr CNAME .
+l.lepointveterinaire.fr CNAME .
 l.lepopulaire.fr CNAME .
 l.lequipe.fr CNAME .
 l.lequotidiendelart.com CNAME .
@@ -285,6 +290,7 @@ l.melty.fr CNAME .
 l.midilibre.fr CNAME .
 l.minhavida.com.br CNAME .
 l.moarty.com CNAME .
+l.moarty.fr CNAME .
 l.modesettravaux.fr CNAME .
 l.monacomatin.mc CNAME .
 l.moselle.tv CNAME .
@@ -351,6 +357,7 @@ l.sciencesetavenir.fr CNAME .
 l.semeur.com CNAME .
 l.sensacine.com CNAME .
 l.sensacine.com.mx CNAME .
+l.solobasket.com CNAME .
 l.sportauto.fr CNAME .
 l.sports.fr CNAME .
 l.sportsmole.co.uk CNAME .
@@ -376,6 +383,7 @@ l.touteleurope.eu CNAME .
 l.traxmag.com CNAME .
 l.tribuca.net CNAME .
 l.tribunedelyon.fr CNAME .
+l.trivela.com.br CNAME .
 l.tudogostoso.com.br CNAME .
 l.turbo.fr CNAME .
 l.tvauquotidien.com CNAME .

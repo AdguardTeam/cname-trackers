@@ -179,6 +179,7 @@
     * 7a20e2ee-zmhmrwhh.cname.ebis.ne.jp
     * 7d014781-4z4kfqrd.cname.ebis.ne.jp
     * 7db5d7fa-6pusefyf.cname.ebis.ne.jp
+    * 7e0d95d8-9lzympqt.cname.ebis.ne.jp
     * 7f2d566c-fwvdyp7a.cname.ebis.ne.jp
     * 7f57baa7-htgnrmwe.cname.ebis.ne.jp
     * 7f8ca691-wrxdhyve.cname.ebis.ne.jp
@@ -259,6 +260,7 @@
     * af119e60-6pusefyf.cname.ebis.ne.jp
     * af715239-g5riys9k.cname.ebis.ne.jp
     * b09ff381-xmxkxrmd.cname.ebis.ne.jp
+    * b116115c-nr8qeuzf.cname.ebis.ne.jp
     * b13df9b0-f6f73qbn.cname.ebis.ne.jp
     * b1716022-scxitlgt.cname.ebis.ne.jp
     * b2a07185-9lzympqt.cname.ebis.ne.jp
@@ -553,6 +555,7 @@
 | cname-adebis.vcube.com | 7a20e2ee-zmhmrwhh.cname.ebis.ne.jp |
 | mcad.mods-clinic.com | 7d014781-4z4kfqrd.cname.ebis.ne.jp |
 | ebis-tracking.tcb-mito.com | 7db5d7fa-6pusefyf.cname.ebis.ne.jp |
+| ae.careerticket.jp | 7e0d95d8-9lzympqt.cname.ebis.ne.jp |
 | matsubun.matsubun.com | 7f2d566c-fwvdyp7a.cname.ebis.ne.jp |
 | ad-ebis.toysub.jp | 7f57baa7-htgnrmwe.cname.ebis.ne.jp |
 | adebis.o-baby.net | 7f8ca691-wrxdhyve.cname.ebis.ne.jp |
@@ -633,6 +636,7 @@
 | ebis-tracking.tcb-shinjuku.com | af119e60-6pusefyf.cname.ebis.ne.jp |
 | adebis.daiwahouse.co.jp | af715239-g5riys9k.cname.ebis.ne.jp |
 | ebis.microdiet.promo | b09ff381-xmxkxrmd.cname.ebis.ne.jp |
+| adebis.prime-keikyu.jp | b116115c-nr8qeuzf.cname.ebis.ne.jp |
 | aaaa.jawfp2.org | b13df9b0-f6f73qbn.cname.ebis.ne.jp |
 | cs2087sbeda.manage-tempstaffing.net | b1716022-scxitlgt.cname.ebis.ne.jp |
 | adebi.hataractive.jp | b2a07185-9lzympqt.cname.ebis.ne.jp |

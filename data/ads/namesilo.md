@@ -245,6 +245,7 @@
 | 3231172.notifysrv.com | tk6if76q.ab1n.net |
 | 3232032.notifysrv.com | tk6if76q.ab1n.net |
 | 3232836.notify6.com | tk6if76q.ab1n.net |
+| 3232836.notifysrv.com | tk6if76q.ab1n.net |
 | 3234742.notifysrv.com | tk6if76q.ab1n.net |
 | 3238124.notifysrv.com | tk6if76q.ab1n.net |
 | 3239522.notifysrv.com | tk6if76q.ab1n.net |
@@ -392,6 +393,7 @@
 | 3410343.notifysrv.com | tk6if76q.ab1n.net |
 | 3414351.notifysrv.com | tk6if76q.ab1n.net |
 | 3416183.notifysrv.com | tk6if76q.ab1n.net |
+| 3416525.notifysrv.com | tk6if76q.ab1n.net |
 | 3419733.notifysrv.com | tk6if76q.ab1n.net |
 | 3420003.notifysrv.com | tk6if76q.ab1n.net |
 | 3420765.notifysrv.com | tk6if76q.ab1n.net |
@@ -468,6 +470,7 @@
 | 3535661.notify6.com | tk6if76q.ab1n.net |
 | 3538565.notify6.com | tk6if76q.ab1n.net |
 | 3542163.notifysrv.com | tk6if76q.ab1n.net |
+| 3543447.notifysrv.com | tk6if76q.ab1n.net |
 | 3556327.notifysrv.com | tk6if76q.ab1n.net |
 | 3556651.notifysrv.com | tk6if76q.ab1n.net |
 | 3557821.notifysrv.com | tk6if76q.ab1n.net |
@@ -490,6 +493,7 @@
 | 3572283.notifysrv.com | tk6if76q.ab1n.net |
 | 3572285.notifysrv.com | tk6if76q.ab1n.net |
 | 3572291.notify6.com | tk6if76q.ab1n.net |
+| 3572295.notify6.com | tk6if76q.ab1n.net |
 | 3572299.notify6.com | tk6if76q.ab1n.net |
 | 3572299.notifysrv.com | tk6if76q.ab1n.net |
 | 3572303.notifysrv.com | tk6if76q.ab1n.net |
@@ -568,6 +572,7 @@
 | 3682181.notify6.com | tk6if76q.ab1n.net |
 | 3682345.notifysrv.com | tk6if76q.ab1n.net |
 | 3684237.notify6.com | tk6if76q.ab1n.net |
+| 3701725.notifysrv.com | tk6if76q.ab1n.net |
 | 3701939.notify6.com | tk6if76q.ab1n.net |
 | 3710069.notify6.com | tk6if76q.ab1n.net |
 | 3710069.notifysrv.com | tk6if76q.ab1n.net |
@@ -650,6 +655,7 @@
 | 3917506.notify6.com | tk6if76q.ab1n.net |
 | 3917528.notify6.com | tk6if76q.ab1n.net |
 | 3917542.notify6.com | tk6if76q.ab1n.net |
+| 3918078.notify6.com | tk6if76q.ab1n.net |
 | 3919748.notify6.com | tk6if76q.ab1n.net |
 | 3920998.notify6.com | tk6if76q.ab1n.net |
 | 3921002.notify6.com | tk6if76q.ab1n.net |
@@ -767,6 +773,7 @@
 | 4220540.notify6.com | tk6if76q.ab1n.net |
 | 4229036.notify6.com | tk6if76q.ab1n.net |
 | 4231374.notify6.com | tk6if76q.ab1n.net |
+| 4241048.notify6.com | tk6if76q.ab1n.net |
 | 4255510.notify6.com | tk6if76q.ab1n.net |
 | 4261982.notify6.com | tk6if76q.ab1n.net |
 | 4266030.notify6.com | tk6if76q.ab1n.net |
@@ -1380,11 +1387,9 @@
 | zooplus.it4060008.notify6.com | tk6if76q.ab1n.net |
 | s.allureanews.com | tk6if76r.ab1n.net |
 | s.exv6.com | tk6if76r.ab1n.net |
-| admin.humnert.com | v3j9t5q9.ab1n.net |
-| admin.paradoxgroup.co | v3j9t5q9.ab1n.net |
+| admin.klico.co | v3j9t5q9.ab1n.net |
+| admin.landingtrk.com | v3j9t5q9.ab1n.net |
 | admin.trafficfactory.com | v3j9t5q9.ab1n.net |
-| admin.vrumeads.com | v3j9t5q9.ab1n.net |
-| manage.optidigital.com | v3j9t5q9.ab1n.net |
 | s.dsjbna.com | viwbpyx6.ad1n.net |
 | s.dsqqnt.com | viwbpyx6.ad1n.net |
 | a.18ramp.com | w2u4v9e1.ab1n.net |
@@ -1398,19 +1403,20 @@
 | a.chmsrv.com | w2u4v9e1.ab1n.net |
 | a.crme7srv.com | w2u4v9e1.ab1n.net |
 | a.eunow4u.com | w2u4v9e1.ab1n.net |
+| a.flirtads.net | w2u4v9e1.ab1n.net |
 | a.gentlefieldpattern.com | w2u4v9e1.ab1n.net |
 | a.happyleafmotion.com | w2u4v9e1.ab1n.net |
-| a.klico.link | w2u4v9e1.ab1n.net |
+| a.humnert.com | w2u4v9e1.ab1n.net |
 | a.ma3ion.com | w2u4v9e1.ab1n.net |
 | a.n4m5x60.com | w2u4v9e1.ab1n.net |
 | a.pinkads.org | w2u4v9e1.ab1n.net |
 | a.playa.to | w2u4v9e1.ab1n.net |
 | a.q88z1s3.com | w2u4v9e1.ab1n.net |
-| a.rocoads.net | w2u4v9e1.ab1n.net |
 | a.rw10srv.com | w2u4v9e1.ab1n.net |
-| a.santabrowser.com | w2u4v9e1.ab1n.net |
 | a.smartfloralab.com | w2u4v9e1.ab1n.net |
+| a.t5z3w0p.com | w2u4v9e1.ab1n.net |
 | a.tf4srv.com | w2u4v9e1.ab1n.net |
+| a.traffic-gold.com | w2u4v9e1.ab1n.net |
 | a.vws4brkfst.com | w2u4v9e1.ab1n.net |
 | delivery.gettopple.com | w2u4v9e1.ab1n.net |
 | *.exaapi.com | x0xmrxm4.ab1n.net |
@@ -1426,15 +1432,12 @@
 | admin.landingtrk.com | x0xmrxm4.ab1n.net |
 | admin.native7.com | x0xmrxm4.ab1n.net |
 | admin.paradoxgroup.co | x0xmrxm4.ab1n.net |
-| admin.paradoxgroup.co | x0xmrxm4.ab1n.net |
 | admin.pinkads.org | x0xmrxm4.ab1n.net |
 | admin.rocoads.net | x0xmrxm4.ab1n.net |
 | admin.traf-gold.com | x0xmrxm4.ab1n.net |
 | admin.traffic-gold.com | x0xmrxm4.ab1n.net |
 | admin.trafficfactory.com | x0xmrxm4.ab1n.net |
-| admin.trafficfactory.com | x0xmrxm4.ab1n.net |
 | admin.valuemedia-ltd.com | x0xmrxm4.ab1n.net |
-| admin.vrumeads.com | x0xmrxm4.ab1n.net |
 | admin.vrumeads.com | x0xmrxm4.ab1n.net |
 | adrepository.opoxv.com | x0xmrxm4.ab1n.net |
 | api.adxnow.com | x0xmrxm4.ab1n.net |
@@ -1454,7 +1457,6 @@
 | gateway.tf4srv.com | x0xmrxm4.ab1n.net |
 | gateway.wearetopple.com | x0xmrxm4.ab1n.net |
 | imap.exagw.com | x0xmrxm4.ab1n.net |
-| manage.optidigital.com | x0xmrxm4.ab1n.net |
 | manage.optidigital.com | x0xmrxm4.ab1n.net |
 | management-boost.exads.com | x0xmrxm4.ab1n.net |
 | management-itsup.exads.com | x0xmrxm4.ab1n.net |

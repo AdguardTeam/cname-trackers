@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796036866111        ; Serial
+           1796651044678        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -25,7 +25,6 @@ analytics.ki-stuttgart.de CNAME .
 analytics.kist-escherich.com CNAME .
 analytics.knowb.io CNAME .
 analytics.meygeneralbau.de CNAME .
-assets.telefonanlage-shop.de CNAME .
 atrdb.laeckerli-huus.ch CNAME .
 auszeichnungen.pokale-nrw.de CNAME .
 b54.bude54.de CNAME .
@@ -62,6 +61,7 @@ data.regale-lbl.de CNAME .
 data.runners-kitchen.com CNAME .
 data.soristudios.de CNAME .
 data.uk.kutchenhaus.com CNAME .
+daten.akademis-internatsberatung.de CNAME .
 debug.onofficeom.com CNAME .
 defabc.black-label-coffee.de CNAME .
 dev.schmutte.com CNAME .
@@ -69,6 +69,7 @@ docker.onofficeom.com CNAME .
 dts.suchmeisterei.de CNAME .
 dzt.germany.travel CNAME .
 e.buechnerbarella.de CNAME .
+e.gabor.com CNAME .
 e.heimat.style CNAME .
 e.mediherz-shop.de CNAME .
 e.medikamente-per-klick.de CNAME .
@@ -99,7 +100,6 @@ et.go-kmu.de CNAME .
 et.goal-based.investments CNAME .
 et.hv-bayern.de CNAME .
 et.immobilien-strobl.de CNAME .
-et.lavita.com CNAME .
 et.lerche-werbemittel.de CNAME .
 et.lioran.de CNAME .
 et.loewen-play.de CNAME .
@@ -284,6 +284,7 @@ s.blickfang.gmbh CNAME .
 s.hamburg.de CNAME .
 s.lotto-hessen.de CNAME .
 s.materna.de CNAME .
+salzburg.sashimson.com CNAME .
 salzburg.semsea.at CNAME .
 sas2.arrowforge.de CNAME .
 services.ch.rotho.com CNAME .
@@ -409,6 +410,7 @@ vault.livisto-shop.de CNAME .
 vault.naturesbest-pferd.de CNAME .
 vault.raiffeisen-bio-brennstoffe.de CNAME .
 vault.raiffeisenmarkt.de CNAME .
+view.flavorpulse.app CNAME .
 wa.heimatlinse.de CNAME .
 wbtr.chgmeridian.com CNAME .
 wcon.eppi.cz CNAME .
@@ -447,6 +449,7 @@ webcontr-magazin.mein-erbe-tut-gutes.de CNAME .
 webcontr.1a-neuware.de CNAME .
 webcontr.4fighter.com CNAME .
 webcontr.4pace.com CNAME .
+webcontr.a-d-design.de CNAME .
 webcontr.algamar.de CNAME .
 webcontr.aquarius-prolife.com CNAME .
 webcontr.aulairenicus.de CNAME .
@@ -458,6 +461,7 @@ webcontr.bet-at-home.com CNAME .
 webcontr.bet-at-home.de CNAME .
 webcontr.bonbonladenundfeines.de CNAME .
 webcontr.borowski-glas.de CNAME .
+webcontr.caravan-center-nord.de CNAME .
 webcontr.cargocover.de CNAME .
 webcontr.caso-design.de CNAME .
 webcontr.chairgo.de CNAME .
@@ -490,7 +494,6 @@ webcontr.jalousiescout.de CNAME .
 webcontr.kabelschuhe-shop.de CNAME .
 webcontr.karbenopenair.de CNAME .
 webcontr.kindergartenbedarf-haidig.de CNAME .
-webcontr.kitchen-concept.de CNAME .
 webcontr.kontor4.de CNAME .
 webcontr.kues-selm.de CNAME .
 webcontr.l.de CNAME .
@@ -504,6 +507,7 @@ webcontr.lotto-hh.de CNAME .
 webcontr.lottosachsenanhalt.de CNAME .
 webcontr.luftwassertechnik.de CNAME .
 webcontr.luxentu.de CNAME .
+webcontr.maas.de CNAME .
 webcontr.madena.de CNAME .
 webcontr.mea-living.de CNAME .
 webcontr.meindienstrad.services CNAME .
@@ -553,6 +557,7 @@ webcontr.wgv.de CNAME .
 webcontr.wnxe.de CNAME .
 webcontr.wolkenlosundheiter.de CNAME .
 webcontr.yourfashionplace.de CNAME .
+webcontre.prokon.energy CNAME .
 webcontrol.brenners-altholz.at CNAME .
 webctr.ayurveda-wagner.de CNAME .
 webctrl.dalimed.de CNAME .
@@ -594,6 +599,7 @@ webstt0035.onofficeom.com CNAME .
 webstt0037.onofficeom.com CNAME .
 webstt0038.onofficeom.com CNAME .
 webstt0039.onofficeom.com CNAME .
+webstt0040.onofficeom.com CNAME .
 webstt0041.onofficeom.com CNAME .
 webstt0042.onofficeom.com CNAME .
 webstt0044.onofficeom.com CNAME .
@@ -601,6 +607,7 @@ webstt0046.onofficeom.com CNAME .
 webstt0048.onofficeom.com CNAME .
 webstt0049.onofficeom.com CNAME .
 webstt0050.onofficeom.com CNAME .
+webstt0051.onofficeom.com CNAME .
 webstt0052.onofficeom.com CNAME .
 webstt0053.onofficeom.com CNAME .
 webstt0056.onofficeom.com CNAME .
@@ -610,6 +617,7 @@ webstt0060.onofficeom.com CNAME .
 webstt0061.onofficeom.com CNAME .
 webstt0063.onofficeom.com CNAME .
 webstt0064.onofficeom.com CNAME .
+webstt0066.onofficeom.com CNAME .
 webstt0067.onofficeom.com CNAME .
 webstt0068.onofficeom.com CNAME .
 webstt0069.onofficeom.com CNAME .
@@ -632,16 +640,20 @@ webstt0089.onofficeom.com CNAME .
 webstt0090.onofficeom.com CNAME .
 webstt0092.onofficeom.com CNAME .
 webstt0094.onofficeom.com CNAME .
+webstt0095.onofficeom.com CNAME .
 webstt0096.onofficeom.com CNAME .
 webstt0100.onofficeom.com CNAME .
 webstt0102.onofficeom.com CNAME .
 webstt0103.onofficeom.com CNAME .
+webstt0105.onofficeom.com CNAME .
 webstt0107.onofficeom.com CNAME .
 webstt0109.onofficeom.com CNAME .
 webstt0111.onofficeom.com CNAME .
 webstt0113.onofficeom.com CNAME .
 webstt0114.onofficeom.com CNAME .
+webstt0116.onofficeom.com CNAME .
 webstt0117.onofficeom.com CNAME .
+webstt0127.onofficeom.com CNAME .
 websy.skillyofficial.com CNAME .
 webtr.cc-egov.de CNAME .
 webtr.codearchitekten.de CNAME .

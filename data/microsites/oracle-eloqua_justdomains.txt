@@ -6,6 +6,7 @@ analytics.neworleanssaints.com
 analytics.pelicans.nba.com
 analytics.uwindsor.ca
 answers.teradata.com
+app.biz.georgiapower.com
 app.care.eisenhowerhealthcares.org
 app.connections.te.com
 app.dg.compair.com
@@ -43,6 +44,7 @@ cookies.wpcarey.com
 covtk.medtronic.com
 ctelqtracking.wolterskluwer.com
 customerjourney.mba.org
+cxtrack.brexa.com
 dbh1.milb.com
 dbh2.milb.com
 dbh3.milb.com
@@ -154,6 +156,7 @@ fpc.golubcapital.com
 fpc.goproposal.com
 fpc.immattersacp.org
 fpc.inventory-planner.com
+fpc.oversuite.com
 fpc.questoraclecommunity.org
 fpc.sage.com
 fpc.sg2.com
@@ -369,6 +372,7 @@ t.gowyo.com
 t.goxavier.com
 t.goyotes.com
 t.gozips.com
+t.gp.oddo-bhf.com
 t.griffinshockey.com
 t.griztix.umt.edu
 t.gseagles.com
@@ -648,6 +652,7 @@ tracking.coloradoavalanche.com
 tracking.coloradomammoth.com
 tracking.comed.com
 tracking.comms.dell.com
+tracking.companyengagement.bnpparibas
 tracking.connect.columbiabank.com
 tracking.connect.dimensiondata.com
 tracking.corplex.com
@@ -680,6 +685,7 @@ tracking.gtc.com.gt
 tracking.hiscox.com
 tracking.hpc-industrial.com
 tracking.iii.com
+tracking.info.bandits.com
 tracking.info.rochesterknighthawks.com
 tracking.info.sabres.com
 tracking.info.shoponebuffalo.com
@@ -693,6 +699,7 @@ tracking.lawinfo.com
 tracking.levelblue.com
 tracking.lseg.com
 tracking.lythouse.com
+tracking.mandginvestments.com
 tracking.mathworks.com
 tracking.matlabexpo.com
 tracking.midlandrockhounds.org
@@ -843,6 +850,7 @@ trck.communications.fluke.com
 trck.communications.fredhutch.org
 trck.comunicaciones.deh.es
 trck.connect.mantracgroup.com
+trck.connect.plasmasource.org
 trck.connect.ricoh-europe.com
 trck.contact.ski-tignes.com
 trck.contact.valdisere.ski
@@ -992,6 +1000,7 @@ trck.news.sencha.com
 trck.news.serrechevalier-domaineskiable.fr
 trck.news.ski-laplagne.com
 trck.news.travis-ci.com
+trck.news.ultraedit.com
 trck.news.webyog.com
 trck.news.wherescape.com
 trck.news.yellowfinbi.com
@@ -1203,6 +1212,7 @@ trk.idwsc.com
 trk.il.hm.com
 trk.info.nb.com
 trk.info.verifi.com
+trk.informafoodserviceexhibitions.com
 trk.informafoodservicemedia.com
 trk.informaretail.com
 trk.ingersollrand.com
@@ -1515,6 +1525,7 @@ create.encore-mx.com
 create.encoreglobal.com
 dbl-content.cadriamarketing.com
 dbl.cadriamarketing.com
+dbl.relationshipone.com
 de.adpinfo.com
 de.secure.sonosite.com
 domorewithless.adp.ca
@@ -1632,10 +1643,13 @@ www.info.avalara.com
 www.infos-experts.adp.com
 www.nationalaccounts.adp.com
 www.plusavecmoins.adp.ca
+www.r1lca.com
 www.tracking.adp.ch
 www.tracking.adp.co.uk
 www.tracking.adp.com.hk
 www.tracking.adp.in
+www.tracking.adp.pl
+www.tracking.adp.sg
 10stepswp.advancedtech.com
 1to1dialogue.thunderhead.com
 a.aer.com
@@ -2074,7 +2088,6 @@ ko-kr.siemensplmevents.com
 kunde.danskespil.dk
 kz.mywd.com
 la.idgenterprise.com
-labs.verticurl.com
 leadmanagement.leads360.com
 leadmanagement.velocify.com
 learn.compellent.com
@@ -2309,10 +2322,11 @@ www.ma-catdealer.com
 www.ma-catinfo.com
 www.msewin.com
 www.mydocusign.com
+www.myhotelpix.biz
+www.myhotelpix.org
 www.mykingsevents.com
 www.mykingstickets.com
 www.networkingexchange.att.com
-www.omega-performance.com.cn
 www.rdalpha.net
 www.resources.att.com
 www.response.tandberg.nl
@@ -2323,13 +2337,16 @@ www.sp-newfunds.com
 www.subscriptions.nokiasiemensnetworks.com
 www.tdsgps.com
 www.tdsip.com
+www.text2heat.com
 www.tsyschoicebusiness.com
 www.us.roche-applied-science.com
 www.webinars.att.com
+www2.enoughproject.com
 www3.americanprogressaction.org
 zh-tw.siemensplmevents.com
 1886.olympia.co.uk
 business-pages.edfenergy.com
+connect.virginmediao2business.co.uk
 constellation.epghealth.com
 eloquatracking.iqvia.com
 event.mazars.nl
@@ -2366,6 +2383,7 @@ app.info.coopenae.fi.cr
 app.updates.digicert.com
 assets.spectrumhealthlakeland.org
 automationhipaapod04-app-hs.eloquademos.com
+clevelcommunitiescontent.gartner.com
 connect.aucmed.edu
 discover.fullsail.edu
 elq-trk.fullsail.edu
@@ -2807,6 +2825,7 @@ economicadvantage.midamerican.com
 elqact.gartner.com
 elqtrack.kubotausa.com
 events.la-z-boy.com
+explore.starlightretailinc.com
 go-elqau.oracle.com
 go.dceoinfo.illinois.gov
 go.engage.alcoaconnection.com
@@ -2875,7 +2894,9 @@ digital.adt.com.br
 digital.adt.com.es
 digital.adt.com.mx
 digital.adt.ie
+email-em.stage-au.jll.com
 email-em.stage-jp.jll.com
+email-em.stage-uk.jll.com
 go.cyberdefense.cisco.com
 hello.geniecompany.com
 info.doorservicescorporation.com
@@ -2886,6 +2907,7 @@ info.todco.com
 info.wayne-dalton.com
 info.wondoor.com
 invitae-marketing.labcorp.com
+invitae-sales.labcorp.com
 lp.labcorp.com
 marketing.overheaddoor.com
 now.catersource.com
@@ -3094,6 +3116,7 @@ images.go.citimortgage.com
 images.go.climate.emerson.com
 images.go.cm.vsp.com
 images.go.consumer.vsp.com
+images.go.cpicardgroup.com
 images.go.cummins.com
 images.go.dentsplysirona.com
 images.go.diverseeducation.com
@@ -3122,6 +3145,7 @@ images.go.zopa.com
 images.grootzakelijk.kpn.com
 images.groupcommunications.royalmail.com
 images.h.analog.com
+images.health.ghvhs.org
 images.health.hendricks.org
 images.health.stlukes-stl.com
 images.holtcat.com
@@ -3422,10 +3446,9 @@ obrazy.dlabiznesu.pracuj.pl
 response.quest.com
 yourporscheimg.nabooda-auto.com
 zzzoraclecloudsupportp01e10-img-enh-cdn.eloquademos.com
-zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
-images.go.cpicardgroup.com
-images.health.ghvhs.org
 zzzoraclecloudsupportp04e10-img-enh-cdn.eloquademos.com
+zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
+images.ask.legalsolutions.thomsonreuters.info
 actnow.elimini.com
 admin.totalpolitics.com
 app.jusnet.pt
@@ -3442,6 +3465,7 @@ global-mktg.transunion.com
 go.sseairtricity.com
 holyrood.totalpolitics.com
 info.aranzadilaley.es
+info.jusnet.pt
 info.laley.es
 int.info.mercedes-benz-trucks.com
 lp.edouarddenis-immobilier.com
@@ -3497,6 +3521,7 @@ go.ultimatesoftware.com
 go.woosox.com
 gr-business.vodafone.com
 hu-business.vodafone.com
+hu-mktg.vodafone.com
 ideas.nanawall.com
 ie-business.vodafone.com
 ie-mktg.vodafone.com
@@ -3524,7 +3549,6 @@ secureforms.icis.com
 sentiment.icis.com
 test.aonunited.com
 tr-business.vodafone.com
-tracking.vodafone.co.uk
 tracking.vodafone.com
 uk-business.vodafone.com
 uk-mktg.vodafone.com
@@ -3852,6 +3876,7 @@ tracking.skolenes.no
 tracking.ssab.ca
 tracking.ssab.cl
 tracking.ssab.co
+tracking.ssab.co.uk
 tracking.ssab.co.za
 tracking.ssab.com
 tracking.ssab.com.br
@@ -4174,6 +4199,7 @@ tiaianalystinfo.geoworkerz.com
 track-e.cypress.com
 track-e.infineon.com
 track-e.infineoncommunity.com
+tracking.connect.virginmediabusiness.co.uk
 tracking.service.just.nl
 tracking.usj.es
 trackside.redbull.racing
@@ -4540,6 +4566,7 @@ news.mapic.com
 news.metalheadconvention.com
 news.mipcancun.com
 news.mipcom.com
+news.mipim-asia.com
 news.mipim.com
 news.mipmarkets.com
 news.parisphoto.com
@@ -4610,6 +4637,7 @@ myprofile.panasonic.eu
 myprofile.technics.eu
 preferencecenter.fticonsulting.com
 redwingforbusiness.redwingsafety.com
+reinsurance.aonunited.com
 retirement.aonunited.com
 risk.aonunited.com
 s362693299.aon.ca
@@ -5000,6 +5028,7 @@ tracking.umbrella.com
 trck.adamembersinsuranceplans.protective.com
 webinars.cigna.com
 www.communicationhealthcare.com
+www.go.web-cast.ro
 your.maas.ptvgroup.com
 your.mapandguide.ptvgroup.com
 your.mapandmarket.ptvgroup.com
@@ -5034,6 +5063,8 @@ connect.dimensiondata.com
 connect.labcorp.com
 email-ap.stage-au.jll.com
 email-ap.stage-de.jll.com
+email-ap.stage-fr.jll.com
+email-ap.stage-uk.jll.com
 email-ap.stage-us.jll.com
 engage2demand.cisco.com
 engagemetrics.cisco.com
@@ -5161,6 +5192,7 @@ inform.cigna.com
 knowledge.fdbhealth.com
 knowledge.fdbprizm.com
 lp.galencollege.edu
+luxury.discoverylandco.com
 microsite.ibi.com
 pages.infofreddiemac.com
 pages.sailgp.com
@@ -5425,7 +5457,6 @@ elqapp.spectrum.com
 elqapp.timewarnercable.com
 firstparty1.dentsplysirona.com
 go.dp.intuit.com
-go.enterprise.spectrum.com
 go.labcorp.com
 hipaa.wellsense.org
 info.cws.cc
@@ -5443,7 +5474,6 @@ register-implants.dentsplysirona.com
 rh.grupoocq.com.br
 rh.ocq.com.br
 rh.vettaquimica.com.br
-secure.dev-plan.intel.com
 sourcing.globality.com
 tracking-qa.veritas.com
 tracking-uat.veritas.com
@@ -5681,6 +5711,9 @@ communication.adpinfo.com
 communications.adpinfo.com
 direct.colfondos.co
 eloqua.renesas.com
+email-cm.stage-cn.jll.com
+email-cm.stage-de.jll.com
+email-cm.stage-fr.jll.com
 email-cm.stage-in.jll.com
 email-cm.stage-jp.jll.com
 events.golubcapital.com
@@ -5970,6 +6003,7 @@ tracking.alexanderstreet.com
 tracking.almax.com
 tracking.almirallmed.co.uk
 tracking.almirallmed.com
+tracking.almirallmed.de
 tracking.almirallmed.es
 tracking.almirallmed.it
 tracking.americas.business.samsung.com
@@ -6104,6 +6138,7 @@ web.info.mymosaiclifecare.org
 web.northwestern.nm.org
 webtracking.medical.rossu.edu
 welcome.floridagators.com
+www.qualfonteam.com
 campaign.cunzite.com
 campaign.taifalemarat.com
 pages.tahaluf.com
@@ -6277,6 +6312,7 @@ go.steelbuilding.com
 go.tegrita.com
 info.revvity.cn
 info.revvity.com
+info.revvity.com.cn
 mktg.gisec.ae
 pages.e.seahawksemail.com
 secure.medtroniclearn.com

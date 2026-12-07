@@ -18,6 +18,7 @@
 ||analytics.law.mohican.com^
 ||analytics.law.sanipueblo.org^
 ||analytics.law.tmchippewa.com^
+||analytics.law.umitribe.org^
 ||analytics.leespace.co^
 ||analytics.nicktreffiletti.com^
 ||analytics.open.law^
@@ -48,12 +49,14 @@
 ||counter.shens.world^
 ||counter.storydragon.nl^
 ||da-stats.sladewatkins.net^
+||dcss.dc.paulonet.eu^
 ||dot-com-stats.sladewatkins.net^
 ||g.beesbuzz.biz^
 ||g.sockpuppet.band^
 ||gc.acut3.net^
 ||gc.grokhard.com^
 ||gc.masqueid.app^
+||gc.mica.lgbt^
 ||gc.miluchacontraeltabaco.com^
 ||gc.mindenugyved.hu^
 ||gc.noscirep.com^
@@ -72,6 +75,7 @@
 ||goat.nallebeorn.se^
 ||goat.neverhill.net^
 ||goat.tailspace.net^
+||goat.tenseventyseven.xyz^
 ||goat.twoistoomany.com^
 ||goatcounter.blu3id.uk^
 ||goatcounter.cad.cx^
@@ -87,13 +91,13 @@
 ||goatcounter.thedave.dev^
 ||goatcounter.thedave.me^
 ||goatcounter.thedave.photos^
+||goats.stoutlabs.com^
 ||goatstats.fiesta.plus^
 ||gtcntr.enamya.me^
 ||kakariko.stats.rogueportmedia.com^
 ||metrics.auspexai.network^
 ||metrixstats.meter.wiki^
 ||moo.geopogs.party^
-||nis.stats.rogueportmedia.com^
 ||novi.webnovi.eu^
 ||nyan.astericy.com^
 ||pageviews.unbegames.com^
@@ -103,6 +107,7 @@
 ||science.ygoprint.org^
 ||statgarden.florinesueur.fr^
 ||statistic.elkobraas.com^
+||statistics.waldzeit-lambsborn.de^
 ||stats-blog.lewsion.com^
 ||stats-ruzickap-github-io.ruzicka.dev^
 ||stats.45rpm.ch^
@@ -113,6 +118,7 @@
 ||stats.alextecplayz.com^
 ||stats.alxwrd.co.uk^
 ||stats.andie.omg.lol^
+||stats.anyvoid.dev^
 ||stats.apitman.com^
 ||stats.applizi.com^
 ||stats.arredofrigo.net^
@@ -148,7 +154,6 @@
 ||stats.cyprien.dev^
 ||stats.dalinwilliams.com^
 ||stats.davidjuhasz.dev^
-||stats.decryptable.dev^
 ||stats.degrandi.dev^
 ||stats.denatlahi.se^
 ||stats.despertando-nihongo.com^
@@ -158,6 +163,7 @@
 ||stats.dronemaps.it^
 ||stats.dwermke.com^
 ||stats.edit.tf^
+||stats.eilu.me^
 ||stats.eithel.org^
 ||stats.enclavia.xyz^
 ||stats.eomoment.com^
@@ -210,7 +216,9 @@
 ||stats.kwanok.me^
 ||stats.lakeloui.se^
 ||stats.lalucira.com^
+||stats.lebendigekrippepaderborn.de^
 ||stats.lena-binkowski.de^
+||stats.liang.today^
 ||stats.linerly.xyz^
 ||stats.lockhart.me^
 ||stats.look.itsmetimotheus.fi^
@@ -227,6 +235,7 @@
 ||stats.mijntool.nl^
 ||stats.mmn.ca^
 ||stats.monoid.free^
+||stats.mrzool.cc^
 ||stats.msakg.com^
 ||stats.msol.io^
 ||stats.mykiwi.blog^
@@ -274,6 +283,7 @@
 ||stats.studiodeerenberg.nl^
 ||stats.svc.lol^
 ||stats.svk.su^
+||stats.svorstol.com^
 ||stats.swimblueprint.com^
 ||stats.szittai.cloud^
 ||stats.szorty.space^
@@ -314,6 +324,7 @@
 ||stats.zgo.at^
 ||stats.zl2edh.com^
 ||stats2.cartoonrecruit.com^
+||stts.crazyplasticine.com^
 ||telemetry.rcw.pt^
 ||tik.terokarvinen.com^
 ||tmchippewa.analytics.open.law^

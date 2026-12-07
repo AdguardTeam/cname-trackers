@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796045475179        ; Serial
+           1796641791302        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -83,6 +83,7 @@ cdn.pinktriangle.ca CNAME .
 cdn.revive-adserver.net CNAME .
 cdn.reviveservers.com CNAME .
 cdn.rlnads.net CNAME .
+cdn.thedailyhorn.com CNAME .
 championads.midtc.com CNAME .
 console-thinkresult.revive-adserver.net CNAME .
 console.ad.logic-prod.viasat.io CNAME .
@@ -114,6 +115,7 @@ console.fnch.ch CNAME .
 console.geminipub.com CNAME .
 console.goldseek.com CNAME .
 console.greenspring.com CNAME .
+console.headlinesmart.com CNAME .
 console.hour-media.com CNAME .
 console.imagineobx.com CNAME .
 console.informingnews.com CNAME .
@@ -153,6 +155,7 @@ delivery.ads.fanta-olimpiadi.com CNAME .
 delivery.ads.fantagiroditalia.it CNAME .
 delivery.ads.fantasanremo.com CNAME .
 display.lawbulletin.com CNAME .
+dtc-adserver-delivery.reviveservers.com CNAME .
 edgeadserver-delivery.reviveservers.com CNAME .
 eo-delivery.reviveservers.com CNAME .
 etnomedia-static.reviveservers.com CNAME .
@@ -169,7 +172,6 @@ images.fnch.ch CNAME .
 images.goldseek.com CNAME .
 images.hlipublishing.com CNAME .
 images.hour-media.com CNAME .
-images.informatm.com CNAME .
 images.mannenmedia.nl CNAME .
 images.proxena-adserver.com CNAME .
 images.sacommunications.com CNAME .
@@ -223,6 +225,7 @@ servedby.cricketworld.com CNAME .
 servedby.engineeringnews.co.za CNAME .
 servedby.everythingcolorado.com CNAME .
 servedby.everythingnevada.com CNAME .
+servedby.falconstudios.com CNAME .
 servedby.filmamo.com CNAME .
 servedby.geminipub.com CNAME .
 servedby.greenspring.com CNAME .
@@ -342,6 +345,7 @@ www.console.cincinnatimagazine.com CNAME .
 www.console.consulcesi.it CNAME .
 www.console.falconstudios.com CNAME .
 www.console.goldseek.com CNAME .
+www.console.insideradverts.com CNAME .
 www.console.leightonbroadcasting.com CNAME .
 www.console.livingmagonline.com CNAME .
 www.console.pinktriangle.ca CNAME .
@@ -387,6 +391,7 @@ www.static.imagineobx.com CNAME .
 www.static.insideradverts.com CNAME .
 www.static.livingmagonline.com CNAME .
 www.static.mannixmarketing.com CNAME .
+www.static.pppmag.com CNAME .
 www.static.proxibid.com CNAME .
 www.static.schrotundkorn.de CNAME .
 www.static.sonicplug.com CNAME .

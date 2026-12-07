@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796041005740        ; Serial
+           1796641791302        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -82,6 +82,7 @@ affil.supervykon.cz CNAME .
 affil.svepomoci.cz CNAME .
 affil.svj-info.cz CNAME .
 affil.tadytuto.cz CNAME .
+affil.tradestreet.cz CNAME .
 affil.triko4u.cz CNAME .
 affil.unuo.cz CNAME .
 affil.unuo.sk CNAME .
@@ -102,7 +103,6 @@ affilbox.gurufinance.cz CNAME .
 affilbox.kronikazivota.cz CNAME .
 affilbox.kronikazivota.sk CNAME .
 affilbox.kvaskovanie.sk CNAME .
-affilbox.stygremvkleci.cz CNAME .
 affilbox.tikoki.com CNAME .
 affilbox.visionbook.sk CNAME .
 affilbox.zdravedesiate.sk CNAME .
@@ -246,7 +246,6 @@ affiliate.sportinator.cz CNAME .
 affiliate.stibio.cz CNAME .
 affiliate.studio51.team CNAME .
 affiliate.susene-maso.cz CNAME .
-affiliate.svarecky-obchod.cz CNAME .
 affiliate.t6power.cz CNAME .
 affiliate.tajomstvozenskejprosperity.sk CNAME .
 affiliate.talkey.com CNAME .
@@ -406,6 +405,7 @@ online.pdfknihovna.cz CNAME .
 partener.aeriumshop.ro CNAME .
 partner-affilbox.telly.cz CNAME .
 partner.2din.cz CNAME .
+partner.active-holiday.cz CNAME .
 partner.aerium.sk CNAME .
 partner.aeriumshop.hr CNAME .
 partner.aeriumshop.nl CNAME .
@@ -457,7 +457,6 @@ partner.cakemarket.eu CNAME .
 partner.candy.cz CNAME .
 partner.caskrmeni.cz CNAME .
 partner.cbdcko.cz CNAME .
-partner.cbdstar.cz CNAME .
 partner.cbdsuperhero.cz CNAME .
 partner.cebia.com CNAME .
 partner.cebia.cz CNAME .
@@ -556,7 +555,6 @@ partner.grandstyl.cz CNAME .
 partner.gurufinance.cz CNAME .
 partner.hanamoneam.com CNAME .
 partner.happy-power.cz CNAME .
-partner.hegesztok-bolt.hu CNAME .
 partner.hizeromop.com CNAME .
 partner.hodinarstvi.cz CNAME .
 partner.hoska-tour.cz CNAME .
@@ -789,7 +787,6 @@ partner.zkontrolujsiauto.cz CNAME .
 partner.zombeek.cz CNAME .
 partner.zonky.cz CNAME .
 partner.zooshopik.cz CNAME .
-partner.zvaracky-obchod.sk CNAME .
 partnerek.aerium.hu CNAME .
 partneri.affiliatevyzva.cz CNAME .
 partneri.alchemistr.cz CNAME .

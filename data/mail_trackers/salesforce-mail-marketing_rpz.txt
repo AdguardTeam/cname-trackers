@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796041005740        ; Serial
+           1796641791302        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -1092,6 +1092,7 @@ $TTL 300
 11401.sock-qa1.marketingcloudqaops.com CNAME .
 11401.view-qa1.sfmc-marketingqa.com CNAME .
 11406.connector-qa1.marketingcloudqaapis.com CNAME .
+11406.editor-qa1.marketingcloudqaapis.com CNAME .
 11406.ftp-qa1.marketingcloudqaops.com CNAME .
 11406.reply-qa1.sfmc-marketingqa.com CNAME .
 11406.sfap-qa1.marketingcloudqaops.com CNAME .
@@ -1932,6 +1933,7 @@ $TTL 300
 12310.sfap-qa1.marketingcloudqaops.com CNAME .
 12310.sock-qa1.marketingcloudqaops.com CNAME .
 12315.connector-qa1.marketingcloudqaapis.com CNAME .
+12315.editor-qa1.marketingcloudqaapis.com CNAME .
 12315.ftp-qa1.marketingcloudqaops.com CNAME .
 12315.reply-qa1.sfmc-marketingqa.com CNAME .
 12315.sfap-qa1.marketingcloudqaops.com CNAME .
@@ -4060,6 +4062,7 @@ $TTL 300
 14828.ftp-qa1.marketingcloudqaops.com CNAME .
 14828.reply-qa1.sfmc-marketingqa.com CNAME .
 14828.sfap-qa1.marketingcloudqaops.com CNAME .
+14828.sock-qa1.marketingcloudqaops.com CNAME .
 14828.view-qa1.sfmc-marketingqa.com CNAME .
 14832.connector-qa1.marketingcloudqaapis.com CNAME .
 14832.editor-qa1.marketingcloudqaapis.com CNAME .
@@ -4490,6 +4493,7 @@ $TTL 300
 15266.sock-qa1.marketingcloudqaops.com CNAME .
 15266.view-qa1.sfmc-marketingqa.com CNAME .
 15295.connector-qa1.marketingcloudqaapis.com CNAME .
+15295.editor-qa1.marketingcloudqaapis.com CNAME .
 15295.ftp-qa1.marketingcloudqaops.com CNAME .
 15295.sfap-qa1.marketingcloudqaops.com CNAME .
 15295.sock-qa1.marketingcloudqaops.com CNAME .
@@ -6488,6 +6492,7 @@ $TTL 300
 17810.sfap-qa1.marketingcloudqaops.com CNAME .
 17810.sock-qa1.marketingcloudqaops.com CNAME .
 17825.connector-qa1.marketingcloudqaapis.com CNAME .
+17825.editor-qa1.marketingcloudqaapis.com CNAME .
 17825.ftp-qa1.marketingcloudqaops.com CNAME .
 17825.reply-qa1.sfmc-marketingqa.com CNAME .
 17825.sfap-qa1.marketingcloudqaops.com CNAME .
@@ -7211,6 +7216,7 @@ $TTL 300
 18822.ftp-qa1.marketingcloudqaops.com CNAME .
 18822.sfap-qa1.marketingcloudqaops.com CNAME .
 18822.sock-qa1.marketingcloudqaops.com CNAME .
+18822.view-qa1.sfmc-marketingqa.com CNAME .
 18823.connector-qa1.marketingcloudqaapis.com CNAME .
 18823.editor-qa1.marketingcloudqaapis.com CNAME .
 18823.ftp-qa1.marketingcloudqaops.com CNAME .
@@ -8073,6 +8079,7 @@ $TTL 300
 20038.reply-qa1.sfmc-marketingqa.com CNAME .
 20038.sfap-qa1.marketingcloudqaops.com CNAME .
 20038.view-qa1.sfmc-marketingqa.com CNAME .
+200608._domainkey.assinatura.samsclub.com.br CNAME .
 200608._domainkey.email.nossoclubegcb.com.br CNAME .
 20071.connector-qa1.marketingcloudqaapis.com CNAME .
 20071.ftp-qa1.marketingcloudqaops.com CNAME .
@@ -8080,6 +8087,7 @@ $TTL 300
 20071.sock-qa1.marketingcloudqaops.com CNAME .
 2008.connector-qa1.marketingcloudqaapis.com CNAME .
 2008.editor-qa1.marketingcloudqaapis.com CNAME .
+2008.ftp-qa1.marketingcloudqaops.com CNAME .
 2008.reply-qa1.sfmc-marketingqa.com CNAME .
 2008.sfap-qa1.marketingcloudqaops.com CNAME .
 2008.sock-qa1.marketingcloudqaops.com CNAME .
@@ -9997,6 +10005,7 @@ $TTL 300
 22421.sfap-qa1.marketingcloudqaops.com CNAME .
 22421.sock-qa1.marketingcloudqaops.com CNAME .
 22421.view-qa1.sfmc-marketingqa.com CNAME .
+22425.editor-qa1.marketingcloudqaapis.com CNAME .
 22425.ftp-qa1.marketingcloudqaops.com CNAME .
 22425.reply-qa1.sfmc-marketingqa.com CNAME .
 22425.sfap-qa1.marketingcloudqaops.com CNAME .
@@ -10692,6 +10701,7 @@ $TTL 300
 23350.ftp-qa1.marketingcloudqaops.com CNAME .
 23350.reply-qa1.sfmc-marketingqa.com CNAME .
 23350.sfap-qa1.marketingcloudqaops.com CNAME .
+23350.sock-qa1.marketingcloudqaops.com CNAME .
 23350.view-qa1.sfmc-marketingqa.com CNAME .
 23363.connector-qa1.marketingcloudqaapis.com CNAME .
 23363.editor-qa1.marketingcloudqaapis.com CNAME .
@@ -11252,6 +11262,7 @@ $TTL 300
 24.reply-qa1.sfmc-marketingqa.com CNAME .
 24.sfap-qa1.marketingcloudqaops.com CNAME .
 24.sock-qa1.marketingcloudqaops.com CNAME .
+24.view-qa1.sfmc-marketingqa.com CNAME .
 2400.connector-qa1.marketingcloudqaapis.com CNAME .
 2400.editor-qa1.marketingcloudqaapis.com CNAME .
 2400.ftp-qa1.marketingcloudqaops.com CNAME .
@@ -11543,6 +11554,7 @@ $TTL 300
 24292.sfap-qa1.marketingcloudqaops.com CNAME .
 24292.sock-qa1.marketingcloudqaops.com CNAME .
 24292.view-qa1.sfmc-marketingqa.com CNAME .
+24294.connector-qa1.marketingcloudqaapis.com CNAME .
 24294.editor-qa1.marketingcloudqaapis.com CNAME .
 24294.ftp-qa1.marketingcloudqaops.com CNAME .
 24294.reply-qa1.sfmc-marketingqa.com CNAME .
@@ -11970,6 +11982,7 @@ $TTL 300
 24793.view-qa1.sfmc-marketingqa.com CNAME .
 248.connector-qa1.marketingcloudqaapis.com CNAME .
 248.editor-qa1.marketingcloudqaapis.com CNAME .
+248.ftp-qa1.marketingcloudqaops.com CNAME .
 248.reply-qa1.sfmc-marketingqa.com CNAME .
 248.sock-qa1.marketingcloudqaops.com CNAME .
 248.view-qa1.sfmc-marketingqa.com CNAME .
@@ -12747,6 +12760,7 @@ $TTL 300
 25720.sfap-qa1.marketingcloudqaops.com CNAME .
 25720.sock-qa1.marketingcloudqaops.com CNAME .
 2573.connector-qa1.marketingcloudqaapis.com CNAME .
+2573.editor-qa1.marketingcloudqaapis.com CNAME .
 2573.ftp-qa1.marketingcloudqaops.com CNAME .
 2573.reply-qa1.sfmc-marketingqa.com CNAME .
 2573.sfap-qa1.marketingcloudqaops.com CNAME .
@@ -15881,6 +15895,7 @@ $TTL 300
 30148.view-qa1.sfmc-marketingqa.com CNAME .
 30151.connector-qa1.marketingcloudqaapis.com CNAME .
 30151.editor-qa1.marketingcloudqaapis.com CNAME .
+30151.ftp-qa1.marketingcloudqaops.com CNAME .
 30151.view-qa1.sfmc-marketingqa.com CNAME .
 30162.connector-qa1.marketingcloudqaapis.com CNAME .
 30162.editor-qa1.marketingcloudqaapis.com CNAME .
@@ -16601,6 +16616,7 @@ $TTL 300
 31160.sock-qa1.marketingcloudqaops.com CNAME .
 31166.connector-qa1.marketingcloudqaapis.com CNAME .
 31166.editor-qa1.marketingcloudqaapis.com CNAME .
+31166.ftp-qa1.marketingcloudqaops.com CNAME .
 31166.sock-qa1.marketingcloudqaops.com CNAME .
 31168.connector-qa1.marketingcloudqaapis.com CNAME .
 31168.editor-qa1.marketingcloudqaapis.com CNAME .
@@ -20228,6 +20244,7 @@ $TTL 300
 6526.sock-qa1.marketingcloudqaops.com CNAME .
 6526.view-qa1.sfmc-marketingqa.com CNAME .
 6536.connector-qa1.marketingcloudqaapis.com CNAME .
+6536.editor-qa1.marketingcloudqaapis.com CNAME .
 6536.ftp-qa1.marketingcloudqaops.com CNAME .
 6536.reply-qa1.sfmc-marketingqa.com CNAME .
 6536.sfap-qa1.marketingcloudqaops.com CNAME .
@@ -22536,6 +22553,7 @@ $TTL 300
 9605.sock-qa1.marketingcloudqaops.com CNAME .
 9610.connector-qa1.marketingcloudqaapis.com CNAME .
 9610.editor-qa1.marketingcloudqaapis.com CNAME .
+9610.ftp-qa1.marketingcloudqaops.com CNAME .
 9610.reply-qa1.sfmc-marketingqa.com CNAME .
 9610.sock-qa1.marketingcloudqaops.com CNAME .
 9610.view-qa1.sfmc-marketingqa.com CNAME .
@@ -22937,6 +22955,7 @@ click-old.email.realestate.com.au CNAME .
 click.013.tmmsg.com CNAME .
 click.1-800-tocover.com CNAME .
 click.1893news.vfb.de CNAME .
+click.20220505-1.qa1s1.sfmc-tlsprovisioningqa.com CNAME .
 click.20250401-1.qa1s4.sfmc-tlsprovisioningqa.com CNAME .
 click.20250408-2.qa1s4.sfmc-tlsprovisioningqa.com CNAME .
 click.20250514.qa1s3.sfmc-tlsprovisioningqa.com CNAME .
@@ -22951,6 +22970,7 @@ click.20260915.qa1s3.sfmc-tlsprovisioningqa.com CNAME .
 click.20260917.qa1s4.sfmc-tlsprovisioningqa.com CNAME .
 click.20260921-1.qa1s4.sfmc-tlsprovisioningqa.com CNAME .
 click.20260923-1.qa1s4.sfmc-tlsprovisioningqa.com CNAME .
+click.20260923.ns1e2e.sfmc-tlsprovisioningqa.com CNAME .
 click.20260924-4.qa1s4.sfmc-tlsprovisioningqa.com CNAME .
 click.20260924-5.qa1s4.sfmc-tlsprovisioningqa.com CNAME .
 click.20260924-6.qa1s4.sfmc-tlsprovisioningqa.com CNAME .
@@ -22963,6 +22983,7 @@ click.absarbb.absa.africa CNAME .
 click.academic.cambridge.org CNAME .
 click.acpnycommunications.com CNAME .
 click.acronis.email CNAME .
+click.act.conservativedirect.com CNAME .
 click.action.shsforgov.com CNAME .
 click.activate.urosario.edu.co CNAME .
 click.adapubs.adamail.org CNAME .
@@ -22986,7 +23007,6 @@ click.alohaunitedway.gives CNAME .
 click.americanhartfordg.com CNAME .
 click.amex.davidjones.com.au CNAME .
 click.amicalolafallslodge-email.com CNAME .
-click.amicommunications.bnymellon.com CNAME .
 click.anbtx-email.com CNAME .
 click.anthem-email.com CNAME .
 click.apac.foodpanda.com CNAME .
@@ -23048,12 +23068,12 @@ click.boletimuol.com.br CNAME .
 click.bookdepoemail.com CNAME .
 click.bounteous-email.com CNAME .
 click.bpgwi-email.com CNAME .
-click.brasstownvalley-email.com CNAME .
 click.breakingmarketalert.com CNAME .
 click.brightnest.angieslist.com CNAME .
 click.brightoncentre.tmm.ticketmaster.co.uk CNAME .
 click.bristangroupnews.com CNAME .
 click.brmobile.app CNAME .
+click.broadcastemail.asco.org CNAME .
 click.brokeremail.vero.com.au CNAME .
 click.bstrong-store.com CNAME .
 click.buch.piper.de CNAME .
@@ -23084,6 +23104,7 @@ click.caixaseguradora.com.br CNAME .
 click.calbaptist.university CNAME .
 click.calcasmail.com CNAME .
 click.calibercarwash-email.com CNAME .
+click.calistogacafe-specials.com CNAME .
 click.callowaycornelius-email.com CNAME .
 click.cameo-email.com CNAME .
 click.campaign.compliancewebinars.com CNAME .
@@ -23134,6 +23155,7 @@ click.circus.tmmsg.com CNAME .
 click.cirroenergy-email.com CNAME .
 click.cirroenergy-service.com CNAME .
 click.citycon-marketing.com CNAME .
+click.civilservicecollege-email.com CNAME .
 click.classicvacationsemail.com CNAME .
 click.clausen-marketing.com CNAME .
 click.click.hermanmiller.com CNAME .
@@ -23153,6 +23175,7 @@ click.cm3-test.sfmctest.com CNAME .
 click.cnectgpo-email.com CNAME .
 click.com.graduateinstitute.ch CNAME .
 click.comedyfestival.tmmsg.com CNAME .
+click.comfort-gallery.kameyakagu.jp CNAME .
 click.comm.americanfunds.com CNAME .
 click.comm.metropolisindia.net CNAME .
 click.comm.priceline.com.au CNAME .
@@ -23169,7 +23192,6 @@ click.comms.gocardless.com CNAME .
 click.comms.gumtree.com CNAME .
 click.comms.homes.co.nz CNAME .
 click.comms.leukaemia.org.nz CNAME .
-click.comms.nzsta.org.nz CNAME .
 click.comms.splservices.com.au CNAME .
 click.comms.utah.gov CNAME .
 click.communication.arbitron.com CNAME .
@@ -23198,7 +23220,9 @@ click.communications.thomaspink.com CNAME .
 click.communications.vetsuccess.com CNAME .
 click.communitye-mail.com CNAME .
 click.company.angieslist.com CNAME .
+click.compassus.info CNAME .
 click.comunica.mdprecatorios.com.br CNAME .
+click.comunicacaolibertyseguros.com.br CNAME .
 click.comunicacion.wibe.com CNAME .
 click.comunicaciones-suraim.com CNAME .
 click.comunicaciones.auna.org CNAME .
@@ -23231,6 +23255,7 @@ click.contact.gvb.nl CNAME .
 click.contact.intellicloudconnect.com CNAME .
 click.contact.shopdisney.com CNAME .
 click.contact.stores-discount.com CNAME .
+click.contact.truecarmail.com CNAME .
 click.contactmyeasysante.com CNAME .
 click.contacto.tec.mx CNAME .
 click.contacto.tumomento.com CNAME .
@@ -23240,7 +23265,6 @@ click.contactosuperxtra.com CNAME .
 click.contato.estadao.com.br CNAME .
 click.contato.serasa.com.br CNAME .
 click.content.carenethealthcare.com CNAME .
-click.content.dorel-juvenile.com CNAME .
 click.content.jdrf.org CNAME .
 click.content.trace.tv CNAME .
 click.contenu-information.com CNAME .
@@ -23281,6 +23305,7 @@ click.crm.virgingalactic.com CNAME .
 click.crmsf.colombo.com.br CNAME .
 click.crownlovehome.com CNAME .
 click.cryptogossip.info CNAME .
+click.cs.alice.style CNAME .
 click.csnpenslsc.ca CNAME .
 click.ctracinfo.com CNAME .
 click.cubcadet-email.com CNAME .
@@ -23299,15 +23324,12 @@ click.dein.alles.auto CNAME .
 click.deliver.lasership.com CNAME .
 click.dermhs.abbvie.com CNAME .
 click.deutscheam.db.com CNAME .
-click.deutscheawm.db.com CNAME .
-click.deutschebankwm.db.com CNAME .
 click.diabetes.roche.com CNAME .
 click.diamondbanc.biz CNAME .
 click.digio-mail.com.au CNAME .
 click.digital-pharlab.com CNAME .
 click.digital.allcare.com.br CNAME .
 click.digital.halldata.com CNAME .
-click.digital.nmg.de CNAME .
 click.digital.sientra.com CNAME .
 click.digitalengagementsolution.com CNAME .
 click.digitaljoevs.com CNAME .
@@ -23343,7 +23365,6 @@ click.e-genins.com CNAME .
 click.e-halldata.com CNAME .
 click.e-lincolnuniversity.com CNAME .
 click.e-mail.christian-aid.org CNAME .
-click.e-mail.crayola.com CNAME .
 click.e-mail.guycarp.com CNAME .
 click.e-mail.lottocap.com.br CNAME .
 click.e-mail.marsh.com CNAME .
@@ -23352,7 +23373,6 @@ click.e-mail.mmc.com CNAME .
 click.e-mail.quillbot.com CNAME .
 click.e-mail.sorteonline.com.br CNAME .
 click.e-mail.specialistholidays.com CNAME .
-click.e-mail.swanson-vitamins.com CNAME .
 click.e-marketing.element14.com CNAME .
 click.e-marriott.com CNAME .
 click.e-meineke.com CNAME .
@@ -23376,11 +23396,10 @@ click.e.bananarepublic.com.au CNAME .
 click.e.bbcmail.co.uk CNAME .
 click.e.bellflight.com CNAME .
 click.e.berlei.com.au CNAME .
-click.e.boeingservices.com CNAME .
+click.e.birdwatching.co.uk CNAME .
 click.e.bosswatches.co.uk CNAME .
 click.e.brookfieldproperties.com CNAME .
 click.e.brookfieldpropertiesretail.com CNAME .
-click.e.bs2.com CNAME .
 click.e.business.officedepot.com CNAME .
 click.e.carlsberg-importers.com CNAME .
 click.e.carsguide.com.au CNAME .
@@ -23400,6 +23419,7 @@ click.e.costar.com CNAME .
 click.e.countryroad.com.au CNAME .
 click.e.cpaaustralia.com.au CNAME .
 click.e.crazydomains.com CNAME .
+click.e.cruilla.cat CNAME .
 click.e.daveramsey.com CNAME .
 click.e.ddc-emails.com CNAME .
 click.e.dettol.pk CNAME .
@@ -23413,6 +23433,7 @@ click.e.email.enfamil.es CNAME .
 click.e.erm.com CNAME .
 click.e.f-secure.com CNAME .
 click.e.f1store.formula1.com CNAME .
+click.e.fairgo.com CNAME .
 click.e.fe.training CNAME .
 click.e.fibr.fit CNAME .
 click.e.finishinfo.com CNAME .
@@ -23465,6 +23486,7 @@ click.e.mascocabinetry.com CNAME .
 click.e.mastercard.com.br CNAME .
 click.e.mediamatters.org CNAME .
 click.e.motorcyclenews.com CNAME .
+click.e.msmode.com CNAME .
 click.e.muface.es CNAME .
 click.e.mwave.com.au CNAME .
 click.e.mychoice.com CNAME .
@@ -23512,6 +23534,7 @@ click.e.snsgrills.com CNAME .
 click.e.spark.co.nz CNAME .
 click.e.starbucks.com.mx CNAME .
 click.e.surveymonkey.com CNAME .
+click.e.suvinil.com.br CNAME .
 click.e.tartecosmetics.com CNAME .
 click.e.thepunch.com.au CNAME .
 click.e.ticketweb.co.uk CNAME .
@@ -23543,7 +23566,6 @@ click.e.xperthr.co.uk CNAME .
 click.e.yelp.com CNAME .
 click.e.zurich.co.uk CNAME .
 click.e1.commentsold.com CNAME .
-click.e2.cgma.org CNAME .
 click.e3.daodao.com CNAME .
 click.e3.tripadvisor.cn CNAME .
 click.eb.rochester.edu CNAME .
@@ -23556,7 +23578,6 @@ click.ecommunication.tpt.org CNAME .
 click.ecommunications-genworth.com CNAME .
 click.econsumerconnection.com CNAME .
 click.edm.carsguide.com.au CNAME .
-click.edm.colonialfirststate.com.au CNAME .
 click.edm.educationmalaysia.gov.my CNAME .
 click.edm.nothing.tech CNAME .
 click.edm.sony.tw CNAME .
@@ -23579,11 +23600,9 @@ click.em.bigassfans.com CNAME .
 click.em.blackburndesign.com CNAME .
 click.em.blizzard.com CNAME .
 click.em.bmwgroup.ca CNAME .
-click.em.calvinklein.com.au CNAME .
 click.em.ci-labo.com CNAME .
 click.em.colorfulimages.com CNAME .
 click.em.currentcatalog.com CNAME .
-click.em.davidsbridal.com CNAME .
 click.em.dometic.com CNAME .
 click.em.freightwaves.com CNAME .
 click.em.fritolay.com CNAME .
@@ -23598,7 +23617,6 @@ click.em.levi.in CNAME .
 click.em.lillianvernon.com CNAME .
 click.em.nestle.com CNAME .
 click.em.outrigger.com CNAME .
-click.em.overwatchleague.com CNAME .
 click.em.personalizationmall.com CNAME .
 click.em.sansar.com CNAME .
 click.em.secondlife.com CNAME .
@@ -23715,6 +23733,7 @@ click.email-starbucksstore.com CNAME .
 click.email-straine.com CNAME .
 click.email-sugarbugdental.com CNAME .
 click.email-surprise.katespade.com CNAME .
+click.email-thrivemeals.com.au CNAME .
 click.email-tlclasik.ca CNAME .
 click.email-townandcountrybank.com CNAME .
 click.email-tuftshealth.com CNAME .
@@ -23790,6 +23809,7 @@ click.email.bigconcerts.co.za CNAME .
 click.email.bikkembergs.com CNAME .
 click.email.bitz.com.br CNAME .
 click.email.bizjournals.com CNAME .
+click.email.blackanddecker.com CNAME .
 click.email.bountyhunterrarewine.com CNAME .
 click.email.bridgestonegolf.com CNAME .
 click.email.britisheventing.com CNAME .
@@ -23805,6 +23825,7 @@ click.email.cabelas.com CNAME .
 click.email.caesars.co.uk CNAME .
 click.email.callcommand.com CNAME .
 click.email.cameronchell.com CNAME .
+click.email.canadadrives.ca CNAME .
 click.email.capalphadc.com CNAME .
 click.email.capstone-companies.com CNAME .
 click.email.carclarity.com.au CNAME .
@@ -23832,7 +23853,6 @@ click.email.chervo.com CNAME .
 click.email.choice.com.au CNAME .
 click.email.choice.no CNAME .
 click.email.churchofengland.org CNAME .
-click.email.churchofjesuschrist.org CNAME .
 click.email.churchome.org CNAME .
 click.email.cignahk.com CNAME .
 click.email.citi.com.ph CNAME .
@@ -23841,7 +23861,6 @@ click.email.citibank.com.sg CNAME .
 click.email.cmpmedica-usa.com CNAME .
 click.email.commercialrealestate.com.au CNAME .
 click.email.comms.barclays.com CNAME .
-click.email.compassion.com.au CNAME .
 click.email.compusystems.com CNAME .
 click.email.computer2000.co.uk CNAME .
 click.email.confluence.fr CNAME .
@@ -23899,6 +23918,7 @@ click.email.eurolympic.org CNAME .
 click.email.europavillage.com CNAME .
 click.email.events.canadarunningseries.com CNAME .
 click.email.eventsqed.com CNAME .
+click.email.eveonline.com CNAME .
 click.email.everydayrewards.com.au CNAME .
 click.email.exoduscapitalcre.com CNAME .
 click.email.expressnews.com CNAME .
@@ -23917,9 +23937,9 @@ click.email.floridarealtors.org CNAME .
 click.email.folletto-vorwerk.it CNAME .
 click.email.footlocker.com.au CNAME .
 click.email.fortuneloungemail.com CNAME .
+click.email.forumdeshalles.fr.westfield.com CNAME .
 click.email.four-paws.org.za CNAME .
 click.email.foxsports.com CNAME .
-click.email.frameworkhomeownership.org CNAME .
 click.email.francebillet.com CNAME .
 click.email.freemedicare101guide.com CNAME .
 click.email.fseonline.it CNAME .
@@ -23950,10 +23970,10 @@ click.email.greyhound.com CNAME .
 click.email.grupoperfecta.com.py CNAME .
 click.email.gskhealthpartner.com CNAME .
 click.email.guess.com CNAME .
+click.email.guideline.com CNAME .
 click.email.guidewellconnect.com CNAME .
 click.email.hallmark.com CNAME .
 click.email.harklinikken.com CNAME .
-click.email.hartmann.info CNAME .
 click.email.hatley.com CNAME .
 click.email.hbpizza.com CNAME .
 click.email.healthnet.com CNAME .
@@ -23973,6 +23993,7 @@ click.email.hoteles.com CNAME .
 click.email.houstonchronicle.com CNAME .
 click.email.hsfcu.com CNAME .
 click.email.ibuypower.com CNAME .
+click.email.iconfitness.com CNAME .
 click.email.ifyc.org CNAME .
 click.email.iheart.com CNAME .
 click.email.ilfattosocialclub.it CNAME .
@@ -24000,12 +24021,12 @@ click.email.koeln-arcaden.de CNAME .
 click.email.konnect.com CNAME .
 click.email.kortingscode.nl CNAME .
 click.email.ksenukai.lv CNAME .
-click.email.lamudi.com CNAME .
 click.email.lasvegas.com CNAME .
 click.email.latimes.com CNAME .
 click.email.laurelroad.com CNAME .
 click.email.lawson.jp CNAME .
 click.email.ldschurch.org CNAME .
+click.email.leetchi.com CNAME .
 click.email.leiturinha.com.br CNAME .
 click.email.leprosy.org CNAME .
 click.email.lidl.be CNAME .
@@ -24025,6 +24046,7 @@ click.email.livenation.me CNAME .
 click.email.liveparallel.com CNAME .
 click.email.loblaws.ca CNAME .
 click.email.logitech.com CNAME .
+click.email.luminessair.com CNAME .
 click.email.lunii.com CNAME .
 click.email.magairports.net CNAME .
 click.email.mainstartrust.com CNAME .
@@ -24056,8 +24078,10 @@ click.email.millenniumphysician.com CNAME .
 click.email.milletsports.co.uk CNAME .
 click.email.mktagilidade.pt CNAME .
 click.email.moldsoft.com.br CNAME .
+click.email.mormon.org CNAME .
 click.email.mountaindesigns.com CNAME .
 click.email.movemove.com CNAME .
+click.email.mrinetwork.com CNAME .
 click.email.msn.americangreetings.com CNAME .
 click.email.mtw.aaa.com CNAME .
 click.email.multiaires.com.ar CNAME .
@@ -24082,7 +24106,7 @@ click.email.ngsmedicare.com CNAME .
 click.email.nikkihaley.com CNAME .
 click.email.niumba.com CNAME .
 click.email.nn-group.com CNAME .
-click.email.nnnpro.com CNAME .
+click.email.noodles.com CNAME .
 click.email.northeast.aaa.com CNAME .
 click.email.novartis.es CNAME .
 click.email.nrsc-news.com CNAME .
@@ -24091,7 +24115,6 @@ click.email.nuvisionautoglass.com CNAME .
 click.email.nwohio.aaa.com CNAME .
 click.email.nwslsoccer.com CNAME .
 click.email.nwtel.ca CNAME .
-click.email.nzz.ch CNAME .
 click.email.oberlo.com CNAME .
 click.email.oka.com CNAME .
 click.email.oklahoma.aaa.com CNAME .
@@ -24128,16 +24151,15 @@ click.email.ppgac.com CNAME .
 click.email.practicefusion.com CNAME .
 click.email.prenatal.nl CNAME .
 click.email.prezzorestaurants.co.uk CNAME .
-click.email.primonialreim.com CNAME .
 click.email.printingforless.com CNAME .
 click.email.progressivedigitalmedia.com CNAME .
 click.email.proplanvetdirect.com CNAME .
 click.email.prosourcewholesale.com CNAME .
 click.email.protectwell.uhg.com CNAME .
+click.email.psychiatry.org CNAME .
 click.email.publicismedia.com CNAME .
 click.email.purduealumni.org CNAME .
 click.email.pyramidhc.com CNAME .
-click.email.qobuz.com CNAME .
 click.email.quickcredit.com CNAME .
 click.email.quiveutdufromage.com CNAME .
 click.email.radins.com CNAME .
@@ -24163,7 +24185,6 @@ click.email.roots.com CNAME .
 click.email.roster.runottawa.ca CNAME .
 click.email.ryugaku-johokan.com CNAME .
 click.email.sacesimest.it CNAME .
-click.email.safeauto.com CNAME .
 click.email.salaryfinance.com CNAME .
 click.email.salvationarmysouthernterritory.com CNAME .
 click.email.sandersondesigngroup.com CNAME .
@@ -24205,6 +24226,7 @@ click.email.teachersoftomorrow.org CNAME .
 click.email.techdata.co.uk CNAME .
 click.email.techdata.no CNAME .
 click.email.technology.fairfax.com.au CNAME .
+click.email.tego.fr CNAME .
 click.email.telepass.com CNAME .
 click.email.terlato.com CNAME .
 click.email.tesla.com CNAME .
@@ -24232,7 +24254,6 @@ click.email.ticketmaster.it CNAME .
 click.email.ticketmaster.nl CNAME .
 click.email.ticketmaster.se CNAME .
 click.email.ticketweb.com CNAME .
-click.email.tige.com CNAME .
 click.email.timesunion.com CNAME .
 click.email.titletown.com CNAME .
 click.email.toinsure.me CNAME .
@@ -24240,17 +24261,18 @@ click.email.tonya.co.jp CNAME .
 click.email.totalwellbeingdiet.com CNAME .
 click.email.transfix.io CNAME .
 click.email.truecapitalmgmt.com CNAME .
-click.email.truhearing.com CNAME .
 click.email.uhgrd.com CNAME .
 click.email.uhsm.org CNAME .
 click.email.uk.westfield.com CNAME .
 click.email.unexpected-shopping.com CNAME .
 click.email.unifi.com.my CNAME .
+click.email.upcycleandcompany.com CNAME .
 click.email.usa.avon.com CNAME .
+click.email.usabluebook.com CNAME .
 click.email.usengagement.com CNAME .
 click.email.ussoccer.com CNAME .
 click.email.utthc.com CNAME .
-click.email.uwci.online CNAME .
+click.email.vai.eu.com CNAME .
 click.email.vakantiediscounter.nl CNAME .
 click.email.vanorden4congress.com CNAME .
 click.email.vans.com CNAME .
@@ -24279,9 +24301,11 @@ click.email.wvstateparks.com CNAME .
 click.email.wwf.it CNAME .
 click.email.yammer.com CNAME .
 click.email.yeezy.gap.com CNAME .
+click.email.yellowstonenationalparklodges.com CNAME .
 click.email.youngkinforgovernor.com CNAME .
 click.email.yourhairnews.com CNAME .
 click.email.zalando-lounge.com CNAME .
+click.email.zizzi.co.uk CNAME .
 click.email1.dairyqueen.com CNAME .
 click.email1.gazelle.com CNAME .
 click.email1.teachdoctors.com CNAME .
@@ -24302,6 +24326,7 @@ click.emailfocustreatment.com CNAME .
 click.emailgo-upc.com CNAME .
 click.emailhimss.org CNAME .
 click.emailinfo.mail.hpe.com CNAME .
+click.emailing-connectamericas.com CNAME .
 click.emaillouisianadermatology.com CNAME .
 click.emailmarketing.casafreitas.com.br CNAME .
 click.emailmobiloans.com CNAME .
@@ -24318,6 +24343,7 @@ click.emails.airportrentalcars.com CNAME .
 click.emails.bakerhughes.com CNAME .
 click.emails.boots.com CNAME .
 click.emails.brooksbrothers.com CNAME .
+click.emails.budgettravel.com CNAME .
 click.emails.burberry.com CNAME .
 click.emails.business.com CNAME .
 click.emails.businessinteriors.com.au CNAME .
@@ -24329,9 +24355,12 @@ click.emails.disneydestinations.com CNAME .
 click.emails.disneyworld.com CNAME .
 click.emails.entertainmentbenefits.com CNAME .
 click.emails.evertonfc.com CNAME .
+click.emails.fenwick.co.uk CNAME .
 click.emails.golo.com CNAME .
 click.emails.heartsoulscrubs.com CNAME .
+click.emails.infinityscrubs.com CNAME .
 click.emails.karmaloop.com CNAME .
+click.emails.lenoxtools.com CNAME .
 click.emails.lifeisgood.com CNAME .
 click.emails.mancity.com CNAME .
 click.emails.marshallheadphones.com CNAME .
@@ -24352,11 +24381,11 @@ click.emails.tgifridays.co.uk CNAME .
 click.emails.themobileshop.ca CNAME .
 click.emails.ticketmaster.com.mx CNAME .
 click.emails.trip.com CNAME .
+click.emails.turbodebitcard.intuit.com CNAME .
 click.emails.urbanears.com CNAME .
 click.emails.vermontlaw.edu CNAME .
 click.emails.vermontteddybear.com CNAME .
 click.emails.vikingcruises.com.au CNAME .
-click.emails.volotea.com CNAME .
 click.emails.wyndhamhotelgroup.com CNAME .
 click.emailsabcautoinsurance.com CNAME .
 click.emailsemlerderm.com CNAME .
@@ -24392,12 +24421,10 @@ click.enews.kkpfg.com CNAME .
 click.enews.palaceresorts.com CNAME .
 click.enews.telekom.de CNAME .
 click.enews.tinyprints.com CNAME .
-click.enews.wkcda.hk CNAME .
 click.engage-upsmychoicedeals.com CNAME .
 click.engage.absa.africa CNAME .
 click.engage.microsoftband.com CNAME .
 click.engage.minecraft.net CNAME .
-click.engage.surface.com CNAME .
 click.engage.virginia.edu CNAME .
 click.engage.windows.com CNAME .
 click.engage.xbox.com CNAME .
@@ -24412,6 +24439,7 @@ click.eodb.integrityagent.com CNAME .
 click.epost.mestergronn.no CNAME .
 click.eprizemail.com CNAME .
 click.erewards.marks.com CNAME .
+click.escada.news CNAME .
 click.esfa.coursedirectory.org.uk CNAME .
 click.espoounited.net CNAME .
 click.esporte.ativo.com CNAME .
@@ -24425,6 +24453,7 @@ click.eu.page.com CNAME .
 click.eupdates.53.com CNAME .
 click.ev.org.br CNAME .
 click.event.microsofttheater.com CNAME .
+click.event.staplescenter.com CNAME .
 click.events.afr.com CNAME .
 click.events.axs.com CNAME .
 click.evobanco-email.com CNAME .
@@ -24432,6 +24461,7 @@ click.ex.doctorondemand.com CNAME .
 click.exact.gaf.com CNAME .
 click.exact.gilt.com CNAME .
 click.exacttarget.fr CNAME .
+click.exacttarget.squaretrade.com CNAME .
 click.experience.geely.co.il CNAME .
 click.experience.goldengatefields.com CNAME .
 click.experience.gulfstreampark.com CNAME .
@@ -24442,7 +24472,7 @@ click.expert-bayer.com CNAME .
 click.expertvisit.bt.com CNAME .
 click.explore.c21.com CNAME .
 click.f-semparar.com.br CNAME .
-click.f.flynas-emails.com CNAME .
+click.fairmail.fairus.org CNAME .
 click.familia.ptvtelecom.com CNAME .
 click.familygroup.cl CNAME .
 click.familysearch.ldschurch.org CNAME .
@@ -24493,6 +24523,7 @@ click.gardenforwildlife.email CNAME .
 click.gavleteater.com CNAME .
 click.gbt-email.com CNAME .
 click.gcsr.bankofamerica.com CNAME .
+click.gecu.com CNAME .
 click.generac-email.com CNAME .
 click.genesisfs.email CNAME .
 click.georgiaswarm.us CNAME .
@@ -24543,6 +24574,7 @@ click.harley-davidsonaustralia.com.au CNAME .
 click.hayemails.com CNAME .
 click.hcp.karyopharm.com CNAME .
 click.hcp.morphosys.incyte.com CNAME .
+click.hcp.nurtec.com CNAME .
 click.hctps.info CNAME .
 click.hcv.abbvie.com CNAME .
 click.health.grandrounds.com CNAME .
@@ -24590,6 +24622,7 @@ click.htlmail.com CNAME .
 click.hubspotemail.com CNAME .
 click.hwahomewarranty-email.com CNAME .
 click.i.aramex.com CNAME .
+click.i.hepsiburada.com CNAME .
 click.i.myofer.co.il CNAME .
 click.i.selinafinance.co.uk CNAME .
 click.i.southwesternrailway.com CNAME .
@@ -24620,6 +24653,7 @@ click.info.ashoka.org CNAME .
 click.info.audi.es CNAME .
 click.info.autoeurope.com CNAME .
 click.info.barclayswealth.com CNAME .
+click.info.beautyupdate.email CNAME .
 click.info.birchwood.ca CNAME .
 click.info.bkportugal.pt CNAME .
 click.info.burgerkingencasa.es CNAME .
@@ -24645,6 +24679,7 @@ click.info.fisherfunds.co.nz CNAME .
 click.info.fleurancenature.fr CNAME .
 click.info.fredmangroup.com CNAME .
 click.info.funmed.se CNAME .
+click.info.fxnutrition.com CNAME .
 click.info.galliardhomes.com CNAME .
 click.info.genesis.com CNAME .
 click.info.getaroommarketing.com CNAME .
@@ -24718,7 +24753,6 @@ click.inquiry.mt-pharma-america.com CNAME .
 click.insideindianabusiness.news CNAME .
 click.insights.business.vic.gov.au CNAME .
 click.insights.spotwebinars.com CNAME .
-click.institute.caringeveryday.asia CNAME .
 click.insurance.bmsgroup.com CNAME .
 click.insure-247.com CNAME .
 click.international.celebritycruises.com CNAME .
@@ -24762,6 +24796,7 @@ click.latam.invisalign.com CNAME .
 click.lavilin-australia.com CNAME .
 click.le1.foxrentacar.com CNAME .
 click.lead.connectjc.com.br CNAME .
+click.leadamerica24.com CNAME .
 click.leasing.bankofamerica.com CNAME .
 click.legacyscs-mail.com CNAME .
 click.legendboats-email.com CNAME .
@@ -24772,7 +24807,6 @@ click.lenovo-comms.lenovo.com CNAME .
 click.leolandiadigital.it CNAME .
 click.linksys-email.com CNAME .
 click.linnateatteri.info CNAME .
-click.list.lonelyplanet.com CNAME .
 click.lists.biblegateway.com CNAME .
 click.livingwell-email.com CNAME .
 click.lizhobbs.tmmsg.com CNAME .
@@ -24802,6 +24836,7 @@ click.m.rizap.jp CNAME .
 click.m.solarturbines.com CNAME .
 click.m.tidewatertechtrades.edu CNAME .
 click.m.wereldhave.com CNAME .
+click.m30.mileonedlr.com CNAME .
 click.m5shop.email CNAME .
 click.ma.alba.co.jp CNAME .
 click.ma.fightingroad.co.jp CNAME .
@@ -24842,6 +24877,7 @@ click.mail-loanme.com CNAME .
 click.mail-myallurerewardssupport.com CNAME .
 click.mail-pennmutual.com CNAME .
 click.mail-pennsquare.com CNAME .
+click.mail-pensionmark.com CNAME .
 click.mail-planetwin365.com CNAME .
 click.mail-powerscore.com CNAME .
 click.mail-rushcard.com CNAME .
@@ -24873,14 +24909,15 @@ click.mail.bbvacontinental.pe CNAME .
 click.mail.bellhop.com CNAME .
 click.mail.betterview.ch CNAME .
 click.mail.bfwpub.com CNAME .
+click.mail.bigsllc.com CNAME .
 click.mail.blue.ch CNAME .
 click.mail.brands4friends.de CNAME .
 click.mail.britishgasevolve.co.uk CNAME .
+click.mail.bt.se CNAME .
 click.mail.bullish.com CNAME .
 click.mail.buyagift.co.uk CNAME .
 click.mail.calvinklein.com CNAME .
 click.mail.casper.com CNAME .
-click.mail.cedyna.co.jp CNAME .
 click.mail.champneys.com CNAME .
 click.mail.chaseb2b.com CNAME .
 click.mail.chefcookit.com CNAME .
@@ -24890,7 +24927,6 @@ click.mail.commsec.com.au CNAME .
 click.mail.creditreform-nuernberg.de CNAME .
 click.mail.cryptobriefing.com CNAME .
 click.mail.curve.com CNAME .
-click.mail.dermoskinbeauty.com.mx CNAME .
 click.mail.disneystore.asia CNAME .
 click.mail.donorschoose.org CNAME .
 click.mail.e-wie-einfach.de CNAME .
@@ -24919,10 +24955,11 @@ click.mail.is24.at CNAME .
 click.mail.justfab.com CNAME .
 click.mail.keops.fi CNAME .
 click.mail.kurser.se CNAME .
-click.mail.lastminutegolfer.com CNAME .
 click.mail.leaguepick6.kayosports.com.au CNAME .
 click.mail.linebiz.com CNAME .
+click.mail.lombardbusinesshub.com CNAME .
 click.mail.macmillan.com CNAME .
+click.mail.maczfit.pl CNAME .
 click.mail.mamanoko.jp CNAME .
 click.mail.manashop.club CNAME .
 click.mail.manncardmannings.hk CNAME .
@@ -24931,12 +24968,10 @@ click.mail.melco.com CNAME .
 click.mail.menmd.com CNAME .
 click.mail.metropolismusic.com CNAME .
 click.mail.mimfg.org CNAME .
-click.mail.msdanz.com CNAME .
-click.mail.msnbc.com CNAME .
 click.mail.myeva.com CNAME .
 click.mail.myhousedeals.com CNAME .
 click.mail.myoptions.org CNAME .
-click.mail.nbcnews.com CNAME .
+click.mail.nautica.com CNAME .
 click.mail.nicematin.fr CNAME .
 click.mail.nissen.fi CNAME .
 click.mail.nocuffs.com CNAME .
@@ -24944,6 +24979,7 @@ click.mail.nsk.se CNAME .
 click.mail.numinus.com CNAME .
 click.mail.nurturebynaps.com CNAME .
 click.mail.oddset.de CNAME .
+click.mail.offprem.tech CNAME .
 click.mail.oi.com.br CNAME .
 click.mail.one-insurance.com CNAME .
 click.mail.onedrive.com CNAME .
@@ -24953,7 +24989,6 @@ click.mail.p-antiaging.co.jp CNAME .
 click.mail.p1fcu.org CNAME .
 click.mail.palibrio.com CNAME .
 click.mail.parkccu.com CNAME .
-click.mail.patient-message.com CNAME .
 click.mail.payscale.com CNAME .
 click.mail.phelpsgamecalls.com CNAME .
 click.mail.pilltime.co.uk CNAME .
@@ -24974,6 +25009,7 @@ click.mail.service.optus.com.au CNAME .
 click.mail.shacombank.com.hk CNAME .
 click.mail.shopdisney.asia CNAME .
 click.mail.skyperfectv.co.jp CNAME .
+click.mail.sling.com CNAME .
 click.mail.smarttrader.com CNAME .
 click.mail.smrholding.com CNAME .
 click.mail.solveiq.com CNAME .
@@ -24998,6 +25034,8 @@ click.mail.wehkamp.nl CNAME .
 click.mail.woolworths.co.za CNAME .
 click.mail.yandy.com CNAME .
 click.mail.zoover.com CNAME .
+click.mail03.rail-nation.com CNAME .
+click.mail03.travian.com CNAME .
 click.mail2.agsfinancialgroup.com.au CNAME .
 click.mail2.fotolivro.com.br CNAME .
 click.mail2.greyco.com CNAME .
@@ -25012,7 +25050,6 @@ click.mailer.denondj.com CNAME .
 click.mailer.hoteltonight.com CNAME .
 click.mailer.inmusicbrands.com CNAME .
 click.mailer.ionaudio.com CNAME .
-click.mailer.kent.edu CNAME .
 click.mailer.lemonaidhealth.com CNAME .
 click.mailer.mixmeister.com CNAME .
 click.mailer.mojo.nl CNAME .
@@ -25045,7 +25082,6 @@ click.mailroom.lincolncenter.org CNAME .
 click.mails.autoscout24.fr CNAME .
 click.mails.glenans.asso.fr CNAME .
 click.mails.woow.com.uy CNAME .
-click.mailsf.coinpayments.net CNAME .
 click.mailusa.coca-cola.com CNAME .
 click.mailvicpark.com CNAME .
 click.manchester.livenation.co.uk CNAME .
@@ -25100,7 +25136,6 @@ click.marketing.hermitage.nl CNAME .
 click.marketing.hiltermann.nl CNAME .
 click.marketing.honmagolf.com CNAME .
 click.marketing.hyundai-ce.com CNAME .
-click.marketing.ischoolinitiative.com CNAME .
 click.marketing.kfc.co.in CNAME .
 click.marketing.kimberamerica.com CNAME .
 click.marketing.kws.fr CNAME .
@@ -25145,13 +25180,13 @@ click.mc.christiesdirect.com CNAME .
 click.mc.condoconta.com.br CNAME .
 click.mc.digitalmass.com CNAME .
 click.mc.ecotricity.co.uk CNAME .
+click.mc.emporiavakoa.com CNAME .
 click.mc.emporonline.com CNAME .
 click.mc.epson.jp CNAME .
 click.mc.financeit.io CNAME .
 click.mc.fleischwirtschaft.de CNAME .
 click.mc.innovation.co.jp CNAME .
 click.mc.jandh.com CNAME .
-click.mc.kellogg.northwestern.edu CNAME .
 click.mc.kyusai.co.jp CNAME .
 click.mc.meliuz.com.br CNAME .
 click.mc.nrlmortgage.com CNAME .
@@ -25197,7 +25232,6 @@ click.message.promega.com CNAME .
 click.message.sclhealth.org CNAME .
 click.message.uvm.edu CNAME .
 click.messages.fwaction.org CNAME .
-click.messages.postmates.com CNAME .
 click.messages.scanaenergy.com CNAME .
 click.messaging.allwellmedicare.com CNAME .
 click.messaging.logicool.co.jp CNAME .
@@ -25228,6 +25262,7 @@ click.mkt.demillus.com.br CNAME .
 click.mkt.elo7.com.br CNAME .
 click.mkt.f1experiences.com CNAME .
 click.mkt.iotmart.com CNAME .
+click.mkt.lesmills.mx CNAME .
 click.mkt.lojadomecanico.com.br CNAME .
 click.mkt.lojasmarisa.com.br CNAME .
 click.mkt.looxloo.com CNAME .
@@ -25255,7 +25290,6 @@ click.mon-club.totalenergies.fr CNAME .
 click.moneynamericas.com CNAME .
 click.montefiorecmo.com CNAME .
 click.mortgage.arvest.com CNAME .
-click.motorcar.motordlr.com CNAME .
 click.motorpoint-email.co.uk CNAME .
 click.motosport-email.com CNAME .
 click.mp.spreadshirt.com CNAME .
@@ -25290,7 +25324,6 @@ click.n.skin-stories.com CNAME .
 click.nanaco-net.jp CNAME .
 click.naspa.org CNAME .
 click.nava-email.com CNAME .
-click.network.unitedway.org CNAME .
 click.neureca.ucb.com CNAME .
 click.news-aidexa.com CNAME .
 click.news-h5g.com CNAME .
@@ -25331,16 +25364,15 @@ click.news.gruppofarmacieitaliane.it CNAME .
 click.news.homegate.ch CNAME .
 click.news.integralmedica.com.br CNAME .
 click.news.jeffersonsbourbon.com CNAME .
-click.news.kfzteile24.de CNAME .
 click.news.kookai.fr CNAME .
 click.news.lidl.co.uk CNAME .
 click.news.lidl.pt CNAME .
 click.news.lidl.sk CNAME .
 click.news.loft.com.br CNAME .
 click.news.mambomerge.app CNAME .
+click.news.mediosmasivos.com.mx CNAME .
 click.news.merkur-sports.de CNAME .
 click.news.mini.de CNAME .
-click.news.moneyhouse.ch CNAME .
 click.news.niumba.com CNAME .
 click.news.osiander.de CNAME .
 click.news.osklen.com CNAME .
@@ -25357,6 +25389,7 @@ click.news.start-confort.fr CNAME .
 click.news.student-factory.com CNAME .
 click.news.superbid.com.co CNAME .
 click.news.superbid.com.pe CNAME .
+click.news.swift.com.br CNAME .
 click.news.szigetfestival.com CNAME .
 click.news.thalia.at CNAME .
 click.news.thalia.de CNAME .
@@ -25374,6 +25407,7 @@ click.newsletter.madavor.com CNAME .
 click.newsletter.medscape.fr CNAME .
 click.newsletter.on-running.com CNAME .
 click.newsletter.rakuten.com CNAME .
+click.newsletter.smarteyes.com CNAME .
 click.newsletter.spell.co CNAME .
 click.newsletter.worldvision.org CNAME .
 click.newsletteroasishoteles.com CNAME .
@@ -25448,6 +25482,7 @@ click.oulunkarpat.info CNAME .
 click.outreach.barclays.com CNAME .
 click.ow.chalhoub.com CNAME .
 click.ownerservices.onstar.com CNAME .
+click.ozwin-news.com CNAME .
 click.pagatodo.co CNAME .
 click.page-contenu.com CNAME .
 click.pages.s11.sfmc-osl.com CNAME .
@@ -25460,6 +25495,7 @@ click.partnerapp1.myworld.com CNAME .
 click.partnerapp2.myworld.com CNAME .
 click.partnerexchange.att-mail.com CNAME .
 click.passholder.disneyparks.com CNAME .
+click.patient.nurtec.com CNAME .
 click.pc-test.sfmctest.com CNAME .
 click.pendleton-usa.com CNAME .
 click.peoples-gas-emails.com CNAME .
@@ -25513,7 +25549,6 @@ click.promo.beautynews.cz CNAME .
 click.promocionesoh.pe CNAME .
 click.promotions.hertz.com CNAME .
 click.promotions.hrblock.com CNAME .
-click.promotions.sprouts.com CNAME .
 click.promoviasat.com CNAME .
 click.proni.abbvie.com CNAME .
 click.proonc.abbvie.com CNAME .
@@ -25544,7 +25579,6 @@ click.redprofitsreports.com CNAME .
 click.redstagnews.com CNAME .
 click.reedexpo-email.com CNAME .
 click.refer.mail.fidelity.com CNAME .
-click.regions.sncf.com CNAME .
 click.registrar.mun.ca CNAME .
 click.regular-music.com CNAME .
 click.relacionamento-ifoodbeneficios.ifood.com.br CNAME .
@@ -25564,6 +25598,7 @@ click.reply.agoda-rewards.com CNAME .
 click.reply.eastwestresorts.com CNAME .
 click.reply.email-alamo.com CNAME .
 click.reply.fridays.com CNAME .
+click.reply.ien.com CNAME .
 click.reply.marketingsherpa.com CNAME .
 click.reply.mktmarathonkids.org CNAME .
 click.reply.royalcaribbeanint.com CNAME .
@@ -25586,6 +25621,7 @@ click.ruhcp.abbottnutrition.com CNAME .
 click.run.akronmarathon.org CNAME .
 click.run.thepittsburghmarathon.com CNAME .
 click.rutlandcyclingmail.com CNAME .
+click.s.asu.edu CNAME .
 click.s.humana.com CNAME .
 click.s1-1.s1.sfmc-tlsprovisioning.com CNAME .
 click.s1.qa1.deeplinking.sfmctest.com CNAME .
@@ -25593,6 +25629,7 @@ click.s1.sfmctest.com CNAME .
 click.s11.candymcnall.com CNAME .
 click.s11.sfmc-osl.com CNAME .
 click.s11.sfmctest.com CNAME .
+click.s11.subscribertestdomain.com CNAME .
 click.s12.candymcnall.com CNAME .
 click.s12.sfmctest.com CNAME .
 click.s13.candymcnall.com CNAME .
@@ -25601,12 +25638,16 @@ click.s13.sfmctest.com CNAME .
 click.s2.glambox.com.br CNAME .
 click.s2.qa3.deeplinking.sfmctest.com CNAME .
 click.s3.qa1.customertestdomain.com CNAME .
+click.s3.qa1.subscribertestdomain.com CNAME .
 click.s4.qa1.deeplinking.sfmctest.com CNAME .
+click.s4.subscribertestdomain.com CNAME .
 click.s5.deeplinking.sfmctest.com CNAME .
 click.s5.sfmctest.com CNAME .
 click.s50.candymcnall.com CNAME .
 click.s50.sfmctest.com CNAME .
 click.s51.sfmctest.com CNAME .
+click.s51.subscribertestdomain.com CNAME .
+click.s7.inboundtestdomain.com CNAME .
 click.s8test.candymcnall.com CNAME .
 click.sa.bazaarvoice.com CNAME .
 click.saepioemail.com CNAME .
@@ -25696,6 +25737,8 @@ click.sfmc-staging.upstart.com CNAME .
 click.sfmc.negociosenlinea.egade.tec.mx CNAME .
 click.sfmc.onlinehealth.arcadia.edu CNAME .
 click.sfmc.onlinemba.du.edu CNAME .
+click.sfmc.onlinenursing.sjfc.edu CNAME .
+click.sfmc.onlinepharmd.sjfc.edu CNAME .
 click.sfmcdradvice.asia CNAME .
 click.sfmcemail.digitalturbine.com CNAME .
 click.sfmceu.propellerhealth.com CNAME .
@@ -25705,6 +25748,7 @@ click.ship.vercel.com CNAME .
 click.shop.lids.com CNAME .
 click.shop.mlsstore.com CNAME .
 click.shpteam.com CNAME .
+click.simplify.vivint.com CNAME .
 click.sinfultradess.com CNAME .
 click.site.securethemails.com CNAME .
 click.sk.mercedes-benz.eu CNAME .
@@ -25719,7 +25763,7 @@ click.sls.petness.pt CNAME .
 click.smartfitco.com.co CNAME .
 click.smartusa-email.com CNAME .
 click.smc.gilt.jp CNAME .
-click.smc.saneibd.com CNAME .
+click.smc.number26.de CNAME .
 click.smc2.spectrumhealth.org CNAME .
 click.smcemail.zynga.com CNAME .
 click.smiles.menchies.com CNAME .
@@ -25744,6 +25788,7 @@ click.ss.eneos-cl.com CNAME .
 click.ssi-training.com CNAME .
 click.starlike-email.com.tw CNAME .
 click.statelife.oneamericaemailservices.com CNAME .
+click.steambus.motordlr.com CNAME .
 click.stg-transactions.canadapost-postescanada.ca CNAME .
 click.stockholmsmassan-email.se CNAME .
 click.stockmarketsresearch.com CNAME .
@@ -25799,7 +25844,6 @@ click.tecnichenuove.info CNAME .
 click.telenorarena.info CNAME .
 click.telerik.com CNAME .
 click.telethonkids-email.org CNAME .
-click.teliab2b.no CNAME .
 click.telusmail.telus.com CNAME .
 click.terriers.sfc.edu CNAME .
 click.test.mc.salesforce.com CNAME .
@@ -25881,6 +25925,7 @@ click.unitedwaydm-email.org CNAME .
 click.unitedwayem-email.ca CNAME .
 click.unitedwayoc-email.org CNAME .
 click.unitedwayofnyc.org CNAME .
+click.uol.ac.cy CNAME .
 click.update.just-eat.ch CNAME .
 click.update.just-eat.fr CNAME .
 click.update.lieferando.at CNAME .
@@ -25897,11 +25942,12 @@ click.updates.incyte.com CNAME .
 click.updates.nist.gov CNAME .
 click.updates.privatemoneygoldmine.com CNAME .
 click.updates.seek-now.com CNAME .
-click.updates.tea.texas.gov CNAME .
 click.updates.tntdrama.com CNAME .
 click.updates.tuckercarlson.com CNAME .
 click.uq.uniqlo.com.my CNAME .
 click.uq.uniqlo.com.sg CNAME .
+click.urgn-mailer02.com CNAME .
+click.us-news.absolut.com CNAME .
 click.us-news.absolutelyx.com CNAME .
 click.us-news.chivas.com CNAME .
 click.us-news.jamesonwhiskey.com CNAME .
@@ -25952,7 +25998,6 @@ click.wakasa-seikatsu.com CNAME .
 click.wamos.info CNAME .
 click.waphyto-info.com CNAME .
 click.warnermusiclive.info CNAME .
-click.warranty.aig.com CNAME .
 click.wausauhomes-cloud.com CNAME .
 click.wawa-email.com CNAME .
 click.wealthymarketupdates.com CNAME .
@@ -26080,6 +26125,7 @@ cloud.bettanews-bettabets.com CNAME .
 cloud.betterbiome-mail.com CNAME .
 cloud.bh-pages-ja.fujifilm.com CNAME .
 cloud.bitira.com CNAME .
+cloud.bless.ifcj.org CNAME .
 cloud.blog.trivago.com CNAME .
 cloud.bluefetchfast.com CNAME .
 cloud.botanicalinterests-email.com CNAME .
@@ -26174,6 +26220,7 @@ cloud.corp.nurtec.com CNAME .
 cloud.correspondence.carlyle.com CNAME .
 cloud.corrigansports-email.com CNAME .
 cloud.covu.com CNAME .
+cloud.cp.ts3card.com CNAME .
 cloud.credabl-email.com CNAME .
 cloud.crm-brahma-ar.com CNAME .
 cloud.crm-cervezacorona-ar.com CNAME .
@@ -26201,6 +26248,7 @@ cloud.devry.edu CNAME .
 cloud.diamondbanc.biz CNAME .
 cloud.digital-jetaviation.com CNAME .
 cloud.digital-pharlab.com CNAME .
+cloud.digital.shoulder.com.br CNAME .
 cloud.digital.unifarco.com CNAME .
 cloud.digitalengagementsolution.com CNAME .
 cloud.dio-clinic.com CNAME .
@@ -26285,11 +26333,14 @@ cloud.e.seasonsretirement.com CNAME .
 cloud.e.snowbasin.com CNAME .
 cloud.e.solgar.com CNAME .
 cloud.e.stocktonkings.com CNAME .
+cloud.e.swoop.com.au CNAME .
+cloud.e.tcufinancialgroup.com CNAME .
 cloud.e.teakdecking.com CNAME .
 cloud.e.thealcott.com.au CNAME .
 cloud.e.themrggroup.com CNAME .
 cloud.e.trustedshops.com CNAME .
 cloud.e.uptown-news.com CNAME .
+cloud.e.us.partycity.com CNAME .
 cloud.e.vascogroup.com CNAME .
 cloud.e.westgatehotel.com CNAME .
 cloud.e.yelp.com CNAME .
@@ -26306,6 +26357,7 @@ cloud.eider.com CNAME .
 cloud.elcompanies.com CNAME .
 cloud.em-parallelwireless.com CNAME .
 cloud.em.aplazo.mx CNAME .
+cloud.em.atlanticairways.com CNAME .
 cloud.em.bigassfans.com CNAME .
 cloud.em.boltbus.com CNAME .
 cloud.em.currentcatalog.com CNAME .
@@ -26399,9 +26451,11 @@ cloud.email.aftrs.edu.au CNAME .
 cloud.email.airwick.co.uk CNAME .
 cloud.email.akam.com CNAME .
 cloud.email.akrikks.com CNAME .
+cloud.email.aldersonloop.com CNAME .
 cloud.email.alert360.com CNAME .
 cloud.email.alfiobardolla.com CNAME .
 cloud.email.am.mufg.jp CNAME .
+cloud.email.asrinvest.com CNAME .
 cloud.email.attainbyaetna.com CNAME .
 cloud.email.atus.com CNAME .
 cloud.email.azgfd.gov CNAME .
@@ -26416,6 +26470,7 @@ cloud.email.careercert.com CNAME .
 cloud.email.cavpac.com CNAME .
 cloud.email.cellularsales.com CNAME .
 cloud.email.centriahealthcare.com CNAME .
+cloud.email.centro.de CNAME .
 cloud.email.centrumcernymost.cz CNAME .
 cloud.email.chervo.com CNAME .
 cloud.email.churchome.org CNAME .
@@ -26432,6 +26487,7 @@ cloud.email.coursera.org CNAME .
 cloud.email.damafinancial.com CNAME .
 cloud.email.delfriscos.com CNAME .
 cloud.email.dewalt.ca CNAME .
+cloud.email.dewalt.com CNAME .
 cloud.email.dewalt.com.au CNAME .
 cloud.email.directenergy.com CNAME .
 cloud.email.disney.com.au CNAME .
@@ -26448,6 +26504,7 @@ cloud.email.energywatch.com.au CNAME .
 cloud.email.eqbank.ca CNAME .
 cloud.email.ergotron.com CNAME .
 cloud.email.euralille.fr.westfield.com CNAME .
+cloud.email.eveonline.com CNAME .
 cloud.email.ezra.com CNAME .
 cloud.email.fei.com.br CNAME .
 cloud.email.floenergy.sg CNAME .
@@ -26457,6 +26514,7 @@ cloud.email.fuerte-group.com CNAME .
 cloud.email.galeriawilenska.pl CNAME .
 cloud.email.gitlab.cn CNAME .
 cloud.email.glories.es.westfield.com CNAME .
+cloud.email.goutalparis.com CNAME .
 cloud.email.greyhound.com CNAME .
 cloud.email.groupefsg.com CNAME .
 cloud.email.guaranteedrateinsurance.com CNAME .
@@ -26522,6 +26580,7 @@ cloud.email.review-schools.com CNAME .
 cloud.email.riemarcaden.de CNAME .
 cloud.email.rocksolidfunding.com CNAME .
 cloud.email.rondesantis.com CNAME .
+cloud.email.ryugaku-johokan.com CNAME .
 cloud.email.scs.at.westfield.com CNAME .
 cloud.email.smartline.com.au CNAME .
 cloud.email.solartechonline.com CNAME .
@@ -26534,6 +26593,7 @@ cloud.email.stfrancismedical.org CNAME .
 cloud.email.studio.co.uk CNAME .
 cloud.email.stylepit.com CNAME .
 cloud.email.t-fal.com.mx CNAME .
+cloud.email.tabycentrum.se.westfield.com CNAME .
 cloud.email.taggermedia.com CNAME .
 cloud.email.tcmevents.org CNAME .
 cloud.email.techdata.co.uk CNAME .
@@ -26704,6 +26764,7 @@ cloud.hello.byu.id CNAME .
 cloud.hello.falconx.com CNAME .
 cloud.hello.shopplaya.com CNAME .
 cloud.hello.teachable.com CNAME .
+cloud.hello.way2b1.com CNAME .
 cloud.help.apnlodge.com CNAME .
 cloud.herbalifenutritionindependentdistributor.com CNAME .
 cloud.herbicepsmail.com CNAME .
@@ -26784,6 +26845,7 @@ cloud.infomuverang.com CNAME .
 cloud.infourbvan.com CNAME .
 cloud.innatpatricksquare-email.com CNAME .
 cloud.insider.lionsgate.com CNAME .
+cloud.insights.business.vic.gov.au CNAME .
 cloud.insure-247.com CNAME .
 cloud.intel.getswift.co CNAME .
 cloud.invesco.com CNAME .
@@ -26815,6 +26877,7 @@ cloud.leadership.cognizant.com CNAME .
 cloud.legacyscs-mail.com CNAME .
 cloud.legendboats-email.com CNAME .
 cloud.lendlease-email.co.uk CNAME .
+cloud.leolandiadigital.it CNAME .
 cloud.lidlplus.ch CNAME .
 cloud.linnateatteri.info CNAME .
 cloud.littleocmulgeelodge-email.com CNAME .
@@ -26874,10 +26937,12 @@ cloud.mail.advanblack.com CNAME .
 cloud.mail.aig.com CNAME .
 cloud.mail.ampmpharmacy.com CNAME .
 cloud.mail.autopets.com CNAME .
+cloud.mail.axcesscredit.com CNAME .
 cloud.mail.b1.com CNAME .
 cloud.mail.baars-bloemhoff.nl CNAME .
 cloud.mail.barometern.se CNAME .
 cloud.mail.betmgm.com CNAME .
+cloud.mail.blt.se CNAME .
 cloud.mail.brands4friends.at CNAME .
 cloud.mail.brands4friends.com CNAME .
 cloud.mail.brands4friends.es CNAME .
@@ -26886,6 +26951,7 @@ cloud.mail.carconnect.com.au CNAME .
 cloud.mail.chefcookit.com CNAME .
 cloud.mail.citi.co.th CNAME .
 cloud.mail.colmex.co.il CNAME .
+cloud.mail.coloramaesmaltes.com.br CNAME .
 cloud.mail.constructor.university CNAME .
 cloud.mail.creditreform-kiel.de CNAME .
 cloud.mail.creditreform-nuernberg.de CNAME .
@@ -26944,6 +27010,7 @@ cloud.mailer.stage32.com CNAME .
 cloud.mailer.upiq.com CNAME .
 cloud.mailing-globtrex.com CNAME .
 cloud.mailing.blokker.be CNAME .
+cloud.mailing.omoda.com CNAME .
 cloud.mailingcarroya.com CNAME .
 cloud.mailingclasificados.com CNAME .
 cloud.mailingelempleo.com CNAME .
@@ -26951,9 +27018,9 @@ cloud.mailingeltiempo.com CNAME .
 cloud.mailingloencontraste.com CNAME .
 cloud.mailingmetrocuadrado.com CNAME .
 cloud.mailings.vso.nl CNAME .
-cloud.mailings.walterscott.com CNAME .
 cloud.mailkoelnmessenafta.com CNAME .
 cloud.mailmysg.unicharm.com CNAME .
+cloud.mailndb.bbva.com CNAME .
 cloud.mails.autoscout24.at CNAME .
 cloud.mails.autoscout24.be CNAME .
 cloud.mails.autoscout24.es CNAME .
@@ -26982,6 +27049,7 @@ cloud.marketing.americasbestracing.net CNAME .
 cloud.marketing.atcu.com CNAME .
 cloud.marketing.coininvest.com CNAME .
 cloud.marketing.dish.co CNAME .
+cloud.marketing.ekmtc.com CNAME .
 cloud.marketing.felina.com CNAME .
 cloud.marketing.freistil-rolfbenz.com CNAME .
 cloud.marketing.hellolanding.com CNAME .
@@ -26995,7 +27063,6 @@ cloud.marketing.meridianbet.rs CNAME .
 cloud.marketing.myorbit.id CNAME .
 cloud.marketing.palacasino.com CNAME .
 cloud.marketing.renuar.co.il CNAME .
-cloud.marketing.saveto.com CNAME .
 cloud.marketing.sccu.com.au CNAME .
 cloud.marketing.shamir.pt CNAME .
 cloud.marketing.tess.no CNAME .
@@ -27115,11 +27182,14 @@ cloud.news.daraz.com.np CNAME .
 cloud.news.daraz.lk CNAME .
 cloud.news.daraz.pk CNAME .
 cloud.news.edel.com CNAME .
+cloud.news.giuseppezanotti.com CNAME .
 cloud.news.integralmedica.com.br CNAME .
 cloud.news.jameda.de CNAME .
+cloud.news.kookai.fr CNAME .
 cloud.news.loft.com.br CNAME .
 cloud.news.lucas-nuelle.com CNAME .
 cloud.news.medela.ca CNAME .
+cloud.news.medela.com.au CNAME .
 cloud.news.medela.de CNAME .
 cloud.news.mini.de CNAME .
 cloud.news.nutrify.com.br CNAME .
@@ -27168,6 +27238,7 @@ cloud.paraiso-peru.com CNAME .
 cloud.partner-offer.com CNAME .
 cloud.partner.nianticlabs.com CNAME .
 cloud.partnerexchange.att-mail.com CNAME .
+cloud.partners.root.com CNAME .
 cloud.pawtree-email.com CNAME .
 cloud.pc-test.sfmctest.com CNAME .
 cloud.pdrelacionamento.com CNAME .
@@ -27408,7 +27479,6 @@ cloud.update.just-eat.co.uk CNAME .
 cloud.updates.foxmovies.com CNAME .
 cloud.updates.funko.com CNAME .
 cloud.updates.mightyhive.com CNAME .
-cloud.updates.tea.texas.gov CNAME .
 cloud.updates.tuckercarlson.com CNAME .
 cloud.upl-naconnect.com CNAME .
 cloud.us.chiesi.com CNAME .
@@ -27486,6 +27556,7 @@ content-globalid3.click.s11.sfmc-osl.com CNAME .
 content.barclayswealth.com CNAME .
 content.falconi.com CNAME .
 content.info.barclayswealth.com CNAME .
+content.oliverhume.com.au CNAME .
 contest.marks.com CNAME .
 conteudos.neoway.com.br CNAME .
 cook.click.s11.sfmc-osl.com CNAME .
@@ -27499,6 +27570,8 @@ cyclone.click.s11.sfmc-osl.com CNAME .
 db01lobalid3.click.s11.sfmc-osl.com CNAME .
 dbadmin-14.cloud.s11.sfmc-osl.com CNAME .
 dds-globalid3.click.s11.sfmc-osl.com CNAME .
+deadcheck-wc-3199446ae07d.cloud.s11.sfmc-osl.com CNAME .
+deadcheck-wc-46f75ad8a35c.pages.s11.sfmc-osl.com CNAME .
 demo7-0.cloud.s11.sfmc-osl.com CNAME .
 demo8.cloud.s11.sfmc-osl.com CNAME .
 denis.click.s11.sfmc-osl.com CNAME .
@@ -27531,7 +27604,6 @@ e.delmarvanow.com CNAME .
 e.desmoinesregister.com CNAME .
 e.floridatoday.com CNAME .
 e.guampdn.com CNAME .
-e.nimble.com.au CNAME .
 e.pal-item.com CNAME .
 e.theadvertiser.com CNAME .
 e.thejournalnews.com CNAME .
@@ -27547,6 +27619,7 @@ email.argusleader.com CNAME .
 email.bristan.com CNAME .
 email.chiroone.net CNAME .
 email.coloradoan.com CNAME .
+email.datarati.com.au CNAME .
 email.detnews.com CNAME .
 email.detroitnews.com CNAME .
 email.dnj.com CNAME .
@@ -28161,6 +28234,8 @@ iilvi5ifuoi43i96.click.s11.sfmc-osl.com CNAME .
 ils.click.s11.sfmc-osl.com CNAME .
 image.cloud.s11.sfmc-osl.com CNAME .
 image.s2.qa2.sfmctest.com CNAME .
+image.s3.qa1.subscribertestdomain.com CNAME .
+image.s4.qa3.subscribertestdomain.com CNAME .
 imapd.view.s11.sfmc-osl.com CNAME .
 indonesia.click.s11.sfmc-osl.com CNAME .
 info.allinclusivemarketing.com CNAME .
@@ -28349,6 +28424,8 @@ pages.alerts.quotewizard.com CNAME .
 pages.alhambradunfermline.tmm.ticketmaster.co.uk CNAME .
 pages.alidays.digital CNAME .
 pages.allerganaestheticsanz.com CNAME .
+pages.allerganaestheticsca.com CNAME .
+pages.allerganaestheticsde.com CNAME .
 pages.allerganaestheticsgulf.com CNAME .
 pages.allerganaestheticsmexico.com CNAME .
 pages.allerganaestheticsnordics.com CNAME .
@@ -28524,6 +28601,7 @@ pages.clausen-marketing.com CNAME .
 pages.click-services.total.be CNAME .
 pages.client.portdebarcelona.cat CNAME .
 pages.clientes.caser.es CNAME .
+pages.clinics.penfolds.com CNAME .
 pages.cloud.flowfact.de CNAME .
 pages.clubdelsole.news CNAME .
 pages.clubil.nespresso.com CNAME .
@@ -28532,7 +28610,6 @@ pages.cm.oberalp.com CNAME .
 pages.cmmedicalinfo.com CNAME .
 pages.cn.vw.com CNAME .
 pages.cnectgpo-email.com CNAME .
-pages.coautilities.com CNAME .
 pages.coindesk-email.com CNAME .
 pages.coles.suppliercentral.colesgroup.com.au CNAME .
 pages.college.citizensbank.com CNAME .
@@ -28645,6 +28722,7 @@ pages.crm.ba.com CNAME .
 pages.crm.bentleymotors.com CNAME .
 pages.crm.bmw-motorrad.ca CNAME .
 pages.crm.consorciojohndeere.com.br CNAME .
+pages.crm.dermaclub.com.br CNAME .
 pages.crm.hotmart.com CNAME .
 pages.crm.lexus.ie CNAME .
 pages.crm.lexus.ru CNAME .
@@ -29278,6 +29356,7 @@ pages.email.foxsports.com CNAME .
 pages.email.gap.co.jp CNAME .
 pages.email.gap.com CNAME .
 pages.email.gap.eu CNAME .
+pages.email.gapcanada.ca CNAME .
 pages.email.gapinc.com CNAME .
 pages.email.genhealthy.com CNAME .
 pages.email.getgo.trade CNAME .
@@ -29341,6 +29420,7 @@ pages.email.merial.com CNAME .
 pages.email.microsoftonline.com CNAME .
 pages.email.midstates.aaa.com CNAME .
 pages.email.miovision.com CNAME .
+pages.email.mkt.meo.pt CNAME .
 pages.email.mlg.com CNAME .
 pages.email.mtw.aaa.com CNAME .
 pages.email.myccmortgage.com CNAME .
@@ -29364,6 +29444,7 @@ pages.email.nyse.com CNAME .
 pages.email.oberlo.com CNAME .
 pages.email.oculusvr.com CNAME .
 pages.email.oklahoma.aaa.com CNAME .
+pages.email.oldnavy.ca CNAME .
 pages.email.olympusamerica.com CNAME .
 pages.email.onduo.com CNAME .
 pages.email.opentable.co.uk CNAME .
@@ -29811,6 +29892,7 @@ pages.info.amerisourcebergen.com CNAME .
 pages.info.arcelik.com.tr CNAME .
 pages.info.beko.com.tr CNAME .
 pages.info.berkley.com CNAME .
+pages.info.bmwhk.com CNAME .
 pages.info.br.fiserv.com CNAME .
 pages.info.business.myhermes.de CNAME .
 pages.info.centauro.com.br CNAME .
@@ -30055,6 +30137,7 @@ pages.mail.immobilienscout24.de CNAME .
 pages.mail.insights.natwest.com CNAME .
 pages.mail.insights.rbs.co.uk CNAME .
 pages.mail.insights.ulsterbank.co.uk CNAME .
+pages.mail.isetanmitsukoshi.co.jp CNAME .
 pages.mail.itcosmetics.ca CNAME .
 pages.mail.kerastase.ca CNAME .
 pages.mail.kick.com CNAME .
@@ -30161,7 +30244,6 @@ pages.mails.autoscout24.nl CNAME .
 pages.mails.leasingmarkt.de CNAME .
 pages.mails.schwab.com CNAME .
 pages.mails.takealot.com CNAME .
-pages.mailsf.coinpayments.net CNAME .
 pages.mailvicpark.com CNAME .
 pages.mallconfirmation.com CNAME .
 pages.malmoarena.net CNAME .
@@ -30602,6 +30684,7 @@ pages.prosn.abbvie.com CNAME .
 pages.protectionplus.sel.sony.com CNAME .
 pages.protective-email.com CNAME .
 pages.psepr-mail.com CNAME .
+pages.pts.southwest.com CNAME .
 pages.publicissapient.com CNAME .
 pages.pull-ups-enews.com CNAME .
 pages.purepointemail.com CNAME .
@@ -30711,6 +30794,7 @@ pages.s6.deeplinking.sfmctest.com CNAME .
 pages.s6.sfmctest.com CNAME .
 pages.s6.subscribertestdomain.com CNAME .
 pages.s7.deeplinking.sfmctest.com CNAME .
+pages.s7.inboundtestdomain.com CNAME .
 pages.s7.sfmc-demo.com CNAME .
 pages.s7.sfmctest.com CNAME .
 pages.s7.subscribertestdomain.com CNAME .
@@ -31263,6 +31347,7 @@ pub.emails.trip.com CNAME .
 pub.emails.underarmour.com CNAME .
 pub.emailsf.boatus.com CNAME .
 pub.emarketing.sixers.com CNAME .
+pub.eml.johnlewisfinance.com CNAME .
 pub.endopro.abbvie.com CNAME .
 pub.engage.surface.com CNAME .
 pub.epicmarketing-email.com CNAME .
@@ -31455,6 +31540,7 @@ sandbox-trk.cloud.s11.sfmc-osl.com CNAME .
 sandbox4-7.cloud.s11.sfmc-osl.com CNAME .
 scottlobalid3.click.s11.sfmc-osl.com CNAME .
 secured.click.s11.sfmc-osl.com CNAME .
+serv2-10.cloud.s11.sfmc-osl.com CNAME .
 service.cheryls.com CNAME .
 sfalobalid3.click.s11.sfmc-osl.com CNAME .
 sfmc.cashback.net CNAME .
@@ -31484,6 +31570,7 @@ staging-administrators.cloud.s11.sfmc-osl.com CNAME .
 staging-confluent.cloud.s11.sfmc-osl.com CNAME .
 staging-cron.cloud.s11.sfmc-osl.com CNAME .
 staging-devsql.cloud.s11.sfmc-osl.com CNAME .
+staging-francecentral.cloud.s11.sfmc-osl.com CNAME .
 staging-mirror.cloud.s11.sfmc-osl.com CNAME .
 staging-pgweb.cloud.s11.sfmc-osl.com CNAME .
 staging-proxy-stg.cloud.s11.sfmc-osl.com CNAME .
@@ -31537,7 +31624,9 @@ tl-b7h23h244jh1b9pt-j7k25vzq.click-sap.sfmc-marketing.com CNAME .
 tl-bjpgsm4mrfj1dw1qw1hc62lk8.view-sap.sfmc-marketing.com CNAME .
 tl-bprbb044rwy605sgn4g07ttz4.cp-sap.sfmc-content.com CNAME .
 tl-d-2z8cyzyg055vrvpklrqh8p4.cp-sap.sfmc-content.com CNAME .
+tl-d2mpy89026spxjmnhnhppbqj0.click-sap.sfmc-marketing.com CNAME .
 tl-f9my19ttgnxpvyxd4t2nfv5ly.cp-sap.sfmc-content.com CNAME .
+tl-gfkfzql0qch53x5-5rkq6ckp8.click-sap.sfmc-marketing.com CNAME .
 tl-gx6rf103f58lm7gvqbdmkpn80.cp-sap.sfmc-content.com CNAME .
 tl-h50-w3j-1xdy4z47mpj1-qbbq.view-sap.sfmc-marketing.com CNAME .
 tl-hphy6t11qh0kj633f42w630my.cp-sap.sfmc-content.com CNAME .
@@ -31573,6 +31662,7 @@ tl0lrq1057k473mh56z3z3fr32mq.view-sap.sfmc-marketing.com CNAME .
 tl0m0mxtrjwv3f9w-k7fkdxmdqh4.cp-sap.sfmc-content.com CNAME .
 tl0mh4mb0zyd4346w5xfj27jp210.cp-sap.sfmc-content.com CNAME .
 tl0ms9-n6spdznmx3538wz028x38.cp-sap.sfmc-content.com CNAME .
+tl0p--s1tmg30fj8sfxhgbl2rd-y.view-sap.sfmc-marketing.com CNAME .
 tl0pls3x4b-3hxjcqsdkx2744q74.cp-sap.sfmc-content.com CNAME .
 tl0pt1n55pp93mzjvjdpmy1yzr20.click-sap.sfmc-marketing.com CNAME .
 tl0px2j0w0fnddhjtxzxgl4twtyq.cp-sap.sfmc-content.com CNAME .
@@ -31660,6 +31750,7 @@ tl3zgbzrcs7tgrbdhzwvwx51hw60.click-sap.sfmc-marketing.com CNAME .
 tl3ztt5s728rhskfpqs15wvs67w4.view-sap.sfmc-marketing.com CNAME .
 tl40hbc3pvlyrh91s7g573wtwrw8.click-sap.sfmc-marketing.com CNAME .
 tl41qgqtym9y-fhffqz20b4h61vm.view-sap.sfmc-marketing.com CNAME .
+tl41rhq29vzwvx5zzw87t115tbym.view-sap.sfmc-marketing.com CNAME .
 tl42401gm589vbh2vv5lwtk0z2w4.cp-sap.sfmc-content.com CNAME .
 tl42z9z9vhwv7tv5n-qct7k4swxm.view-sap.sfmc-marketing.com CNAME .
 tl43ddmfgzdy3n-mjfkkpkrgbwn8.view-sap.sfmc-marketing.com CNAME .
@@ -31687,6 +31778,7 @@ tl56njl6yjb0m7kw6yrl9p4l7s80.cp-sap.sfmc-content.com CNAME .
 tl579yvkbs8fqn2bxkq8g5hg5161.cp-sap.sfmc-content.com CNAME .
 tl57w1v2-lrps3yn70kt50gcyct4.view-sap.sfmc-marketing.com CNAME .
 tl57zy3wtjqlj3f9tn7gtxfv7y70.click-sap.sfmc-marketing.com CNAME .
+tl59vyv84p027wrq4d0w31fhmnlm.view-sap.sfmc-marketing.com CNAME .
 tl59vz0m50twcyzrsn3k35b0c6ry.view-sap.sfmc-marketing.com CNAME .
 tl5bzr31nv92lyfrfj804l254l4m.click-sap.sfmc-marketing.com CNAME .
 tl5dg8k4j8-bclh59tb798htb3k4.cp-sap.sfmc-content.com CNAME .
@@ -31735,6 +31827,7 @@ tl74m35s1xqtpzqvy2v3ltq9-xwq.click-sap.sfmc-marketing.com CNAME .
 tl75xt59f91mtmzjsnnphtxplmxq.click-sap.sfmc-marketing.com CNAME .
 tl76cvk9c0t778-3lt2kbzl13x4m.click-sap.sfmc-marketing.com CNAME .
 tl77qr9rpwf9st--1gy537h3vtq4.cp-sap.sfmc-content.com CNAME .
+tl7cxbmztjy6sxpvr42chzh0fbmy.click-sap.sfmc-marketing.com CNAME .
 tl7kbwnnxpbx7ydg3q8v1mf8dcvq.cp-sap.sfmc-content.com CNAME .
 tl7kft48tpblt5nh3x2yj44bg9g1.click-sap.sfmc-marketing.com CNAME .
 tl7l8pm0pl5zb8pnjwxmh5dzg7q4.cp-sap.sfmc-content.com CNAME .
@@ -31743,6 +31836,8 @@ tl7t5jhyq0nqy7xldbzkw0yhhcj4.cp-sap.sfmc-content.com CNAME .
 tl7tmr1qql5d0hhx0sycn-2thd54.click-sap.sfmc-marketing.com CNAME .
 tl7trpkh-5gq89454mz524gy6b3q.click-sap.sfmc-marketing.com CNAME .
 tl7tryzcgm1mp55q6y128b2bhynm.click-sap.sfmc-marketing.com CNAME .
+tl7vmzjwp47nzfqbx40s41w16cd4.view-sap.sfmc-marketing.com CNAME .
+tl7w-3j-xx8wyyc2rp5b6xl488s0.click-sap.sfmc-marketing.com CNAME .
 tl7wss9trgg4lr-91ljkmd8h5b1y.click-sap.sfmc-marketing.com CNAME .
 tl7ysp2qfn3xyrzdnyssvlssqcq0.view-sap.sfmc-marketing.com CNAME .
 tl7yxcdkcz6hc3gb1nvcwb749x74.cp-sap.sfmc-contentqa.com CNAME .
@@ -31764,7 +31859,6 @@ tl8fdrq4qm418-hdjy2lnbyf53-0.cp-sap.sfmc-content.com CNAME .
 tl8k2jk4qnxkbhc3347lfg711xhq.cp-sap.sfmc-content.com CNAME .
 tl8kmyyftz10xj9433l93hr9k-cq.click-sap.sfmc-marketing.com CNAME .
 tl8lqgr61kz0ccz-yjbb1qtrrpn0.view-sap.sfmc-marketing.com CNAME .
-tl8m6xvgjt9yrr2gl6xlswplqqj8.click-sap.sfmc-marketing.com CNAME .
 tl8rd559hd3n711rxdpb-qq0xsq4.cp-sap.sfmc-content.com CNAME .
 tl8s279f2z6h5wl-h0jm6fxr2s71.cp-sap.sfmc-content.com CNAME .
 tl8s8kgr1wyczglqfpy4yrw-9tpm.view-sap.sfmc-marketing.com CNAME .
@@ -31800,8 +31894,8 @@ tlb090q21gyvb7c9pf8qf82wz688.cp-sap.sfmc-content.com CNAME .
 tlb3f541-x2rd6ywms7gs03mb784.cp-sap.sfmc-content.com CNAME .
 tlb43ycsb7h-8xrrhn83fhsj9tn8.cp-sap.sfmc-content.com CNAME .
 tlb5hncj9h30zmq2tzbc7b1nxcl8.cp-sap.sfmc-content.com CNAME .
+tlb682y3tmk4c0rtblj1g7bzd-z4.click-sap.sfmc-marketing.com CNAME .
 tlb7ypmf-thh8pr25gt6mj8xrp04.view-sap.sfmc-marketing.com CNAME .
-tlb8-p6bv0xm07w21bhhb8p-ng-4.click-sap.sfmc-marketing.com CNAME .
 tlb8k60wx49cw1224-4gl38h9dv0.click-sap.sfmc-marketing.com CNAME .
 tlb9ycx2chhh7c747nj7p1cwc481.cp-sap.sfmc-content.com CNAME .
 tlbc8tbxp8ltvb6bwhhr3h7kr7p4.cp-sap.sfmc-content.com CNAME .
@@ -31820,7 +31914,6 @@ tlbpw8q61fmn567zx1g6-nvqwtk4.click-sap.sfmc-marketing.com CNAME .
 tlbq2skm-pyj3lzkm-d42d0smzk4.click-sap.sfmc-marketing.com CNAME .
 tlbqyb7vy59hvx3h5l7v10414jzy.cp-sap.sfmc-content.com CNAME .
 tlbrf2-z74lfd5-3bqtclc0547z1.click-sap.sfmc-marketing.com CNAME .
-tlbrynp7l4g66hwzsr1sbsb-lj74.click-sap.sfmc-marketing.com CNAME .
 tlbt8357ms5ys0v06xd2pz-3znfy.cp-sap.sfmc-content.com CNAME .
 tlbtgxkw96wj8f1yyp1wjv0-69b1.cp-sap.sfmc-content.com CNAME .
 tlbv93m73076f2jtv42q8jhf-438.view-sap.sfmc-marketing.com CNAME .
@@ -31829,6 +31922,7 @@ tlc1zzgq97shvgn9bw3-lr2mr-r0.cp-sap.sfmc-content.com CNAME .
 tlc2bpy13dkz547rp1t1bkcvpsk1.view-sap.sfmc-marketing.com CNAME .
 tlc9cwf38fz6ysxk14k-3dbkkx11.cp-sap.sfmc-content.com CNAME .
 tlcd8rnpb3w512631vtgpn9wbxwy.click-sap.sfmc-marketing.com CNAME .
+tlcdpkdnw6n68cg-7-h5g3y8b148.cp-sap.sfmc-content.com CNAME .
 tlcfxsq2drtrgd0rr8cx0wkk82g1.view-sap.sfmc-marketing.com CNAME .
 tlcgjk9y5rjmx7lq7v5j655frtj4.cp-sap.sfmc-content.com CNAME .
 tlch7cv0lmj755m9zz7xnfbl2w-4.cp-sap.sfmc-contentqa.com CNAME .
@@ -31879,6 +31973,7 @@ tlf13h42b6lx2lcsp8szm5hhy-x4.click-sap.sfmc-marketing.com CNAME .
 tlf2cz-xw519hrmjl43zq1lst450.click-sap.sfmc-marketing.com CNAME .
 tlf4sksc3wflygbj9pf8--db86w1.click-sap.sfmc-marketing.com CNAME .
 tlf6-sr4gnvvwh2mxp3mjyg5wqvy.click-sap.sfmc-marketing.com CNAME .
+tlf7-nzp6vnjspq4x2xvr-sdw5m4.click-sap.sfmc-marketing.com CNAME .
 tlf7cvcwx72y533zc9hyf9c-myn0.cp-sap.sfmc-content.com CNAME .
 tlf8nnc2xz06n0kpwdlhdlx20-c8.cp-sap.sfmc-content.com CNAME .
 tlfc7qsxwxlpf-h0slpvvvhtmps1.cp-sap.sfmc-content.com CNAME .
@@ -31920,8 +32015,6 @@ tlgwb64qs9b-rq6kjkx6t-hrdkb1.cp-sap.sfmc-content.com CNAME .
 tlgwjrkk7wd86804rpbq015nld94.click-sap.sfmc-marketing.com CNAME .
 tlgx1wd47bf1sv5hlqmpyyvxg8d4.view-sap.sfmc-marketing.com CNAME .
 tlgycz8wd2s2g35xz74mffrz3fny.cp-sap.sfmc-content.com CNAME .
-tlgygnd-ws-tgxthwmppf5nph4y1.click-sap.sfmc-marketing.com CNAME .
-tlh-dn4gwrcc-3slnzt51xyds7-4.click-sap.sfmc-marketing.com CNAME .
 tlh-kg0r7f5y-0z7y7x6p9h8g6-4.cp-sap.sfmc-content.com CNAME .
 tlh0rk78ldqxgm9pn9rkvql4c384.click-sap.sfmc-marketing.com CNAME .
 tlh3-m2jktzmscxq2g35t-brnhr1.cp-sap.sfmc-content.com CNAME .
@@ -31930,16 +32023,19 @@ tlh6sbwzjm6b7z06xvvw9k90js08.click-sap.sfmc-marketing.com CNAME .
 tlh6xh--ql2n5qnx-2j4m5hs5pc4.click-sap.sfmc-marketing.com CNAME .
 tlh8bjgj766q70956mvk2-ymrqn1.view-sap.sfmc-marketing.com CNAME .
 tlhc120sr66t9wtjqc8-3f3-66q1.cp-sap.sfmc-content.com CNAME .
+tlhf9k9mzdqybvv2sysxhjvy1tf1.view-sap.sfmc-marketing.com CNAME .
 tlhfhygs1qpg620ckm40z0dc44b0.cp-sap.sfmc-content.com CNAME .
 tlhg4fwhnn4m78bm1t1x2wcy1nv4.click-sap.sfmc-marketing.com CNAME .
 tlhh8l9kcx68756jwxytw6g6dl90.click-sap.sfmc-marketing.com CNAME .
 tlhhgy75v6ds6f5yqjg80sr0jdbm.cp-sap.sfmc-content.com CNAME .
+tlhjbqj4dzk28r55lpm7g6z-jd7m.click-sap.sfmc-marketing.com CNAME .
 tlhl0pw1twtgw56-xmfw-wgg5701.click-sap.sfmc-marketing.com CNAME .
 tlhl94l6bdg10023557-mlv08v-4.cp-sap.sfmc-contentqa.com CNAME .
 tlhlvx-227-kdfwyxwc91cw32hc0.cp-sap.sfmc-content.com CNAME .
 tlhqz77dxvqf1ggz0k-wcmwks9wm.view-sap.sfmc-marketing.com CNAME .
 tlhrcfxq6qylrbhkwm-g88z5rwfm.cp-sap.sfmc-content.com CNAME .
 tlhrhpg-kwc8wzf0vhds-h4px6jm.cp-sap.sfmc-content.com CNAME .
+tlhs7t3knknky2z2njhsx7q9xs-4.cp-sap.sfmc-content.com CNAME .
 tlhsbh94dz904-676-6vcd33q478.click-sap.sfmc-marketing.com CNAME .
 tlhsqnjsd06yn620th2xd2gjqbv0.click-sap.sfmc-marketing.com CNAME .
 tlhx2yk9nl3d0mf7d81q2th9hdkm.view-sap.sfmc-marketing.com CNAME .
@@ -31948,6 +32044,7 @@ tlhzqkt6kdg2ljb2wnp7g6wndxb1.cp-sap.sfmc-content.com CNAME .
 tlj-90ml8bsd3sg7r9v8f77-0kz8.view-sap.sfmc-marketing.com CNAME .
 tlj0c1n-tbb805cpmny1mh4nbb3y.cp-sap.sfmc-contentqa.com CNAME .
 tlj0psrpw6byr-v6gmmdd5pq3bn4.click-sap.sfmc-marketing.com CNAME .
+tlj1msvpn9htq2g-lr278lxn0vrq.cp-sap.sfmc-content.com CNAME .
 tlj1ncqfzdm21smglk4lhkd-m28m.click-sap.sfmc-marketing.com CNAME .
 tlj24gg8kdz137r8c5kf1wmq32dy.view-sap.sfmc-marketing.com CNAME .
 tlj34r-7vrrxpmh1q98r98zly-y4.view-sap.sfmc-marketing.com CNAME .
@@ -32000,7 +32097,6 @@ tlkcxkbzyfjzy41tzgrmlfd0-5x8.cp-sap.sfmc-content.com CNAME .
 tlkgy5xpmqjvj-54v098kf4ktj38.click-sap.sfmc-marketing.com CNAME .
 tlkh0nnzl0jtq29zssp3dsfmwy9y.click-sap.sfmc-marketing.com CNAME .
 tlkjx6dpd6nlltb0c40cwsc9nf2m.cp-sap.sfmc-content.com CNAME .
-tlkkch75dvj7gjb7s1vzcpz0x0qq.view-sap.sfmc-marketing.com CNAME .
 tlkl-w2ybr9tv49pdx3mbzx8xcxy.cp-sap.sfmc-content.com CNAME .
 tlkl6--gqzt8m20gh4jp0xkcw338.click-sap.sfmc-marketing.com CNAME .
 tlkmm-3xy0lzcj3nf035d9dl00r1.click-sap.sfmc-marketing.com CNAME .
@@ -32020,10 +32116,12 @@ tll0szhf269r4stslm-104zr41q4.cp-sap.sfmc-content.com CNAME .
 tll0ywsnvj-yx8bf1nxf0w0nstk8.view-sap.sfmc-marketing.com CNAME .
 tll30fmthlnrghqtsvfqqpn3r3km.cp-sap.sfmc-content.com CNAME .
 tll43lrsq7yz29092w5xvq983x9y.cp-sap.sfmc-content.com CNAME .
+tll6vzcx4bb3bs0lkwd73s8cbvhq.view-sap.sfmc-marketing.com CNAME .
 tll7s5z8hgfxsbl81yvqsj9hr5h1.cp-sap.sfmc-content.com CNAME .
 tll92cmfm9szlbd-m5fl1911vmny.view-sap.sfmc-marketing.com CNAME .
 tll98h8n5bc59kj9rb120p-80-71.view-sap.sfmc-marketing.com CNAME .
 tll9bzyq7z28t2c8d5b0-zkzn7zq.cp-sap.sfmc-content.com CNAME .
+tllc90fp086ydqcs9r-6kj9zvtq1.cp-sap.sfmc-content.com CNAME .
 tllhdst9fq7c6w29hbrf-9vfxtx1.click-sap.sfmc-marketing.com CNAME .
 tllkq6jsx--r5tjz79bwpqy68hd0.view-sap.sfmc-marketing.com CNAME .
 tlll9m5ms5ysxsgv6clps4w5j3jy.cp-sap.sfmc-content.com CNAME .
@@ -32032,6 +32130,7 @@ tlllsgf55d7c6s654jgsdxpgbqjy.cp-sap.sfmc-content.com CNAME .
 tlllzxhk4pgr9y727qgwjg-0ftb4.cp-sap.sfmc-contentqa.com CNAME .
 tllm7lyc0gq89mqjjb6w5m1fdgj8.click-sap.sfmc-marketing.com CNAME .
 tllmv-0qp5wjb3b55pwjjk7-stx0.view-sap.sfmc-marketing.com CNAME .
+tllp0yg86sdp42tf3t1f862kp828.cp-sap.sfmc-content.com CNAME .
 tllphz9s3d67xvbd-0qzlwgw5l70.cp-sap.sfmc-content.com CNAME .
 tllps8x3npgwyvrxb-8tq2dkhps8.cp-sap.sfmc-content.com CNAME .
 tllpvxy1b8p9qlfyzvr1ykdr5-80.cp-sap.sfmc-content.com CNAME .
@@ -32051,6 +32150,7 @@ tlm42-91gvhy3ldn54t7q5wf94j1.cp-sap.sfmc-content.com CNAME .
 tlm4dw5z456x8lj8yhz2kwxf5sj4.click-sap.sfmc-marketing.com CNAME .
 tlm75xfh5f68ztcr2jt85j4qnfc4.cp-sap.sfmc-content.com CNAME .
 tlm98qklxjv6q18b97ctcq445vh8.cp-sap.sfmc-contentqa.com CNAME .
+tlmbs7zr2l7g2nv40s24d6hkxkl8.cp-sap.sfmc-content.com CNAME .
 tlmbt4fz0c9b2w25t6kbbzg8-jz8.cp-sap.sfmc-content.com CNAME .
 tlmdj3r2l1t9q594135wl43n92pq.cp-sap.sfmc-content.com CNAME .
 tlmfg62fgfl9sw08q066r1375h8m.cp-sap.sfmc-content.com CNAME .
@@ -32068,6 +32168,7 @@ tlms0nfy357t8pb382vmvj9-nkm4.cp-sap.sfmc-content.com CNAME .
 tlmt3n5j5bcz-99ylj45hp8918c4.cp-sap.sfmc-content.com CNAME .
 tlmvp2h5753wqfpx4w5wvcmjn0x0.cp-sap.sfmc-content.com CNAME .
 tlmvqjfhc3wsx11p52vpg-gl2pwq.click-sap.sfmc-marketing.com CNAME .
+tlmx6g191d9g9-ptbfncvz9y468q.click-sap.sfmc-marketing.com CNAME .
 tlmyncym1t41sz29pgvw4cq2c800.cp-sap.sfmc-content.com CNAME .
 tln0qn9mv1091jljvccvx8zn2qs4.view-sap.sfmc-marketing.com CNAME .
 tln1-kyt88czbvwz7vct3v3s9-wm.click-sap.sfmc-marketing.com CNAME .
@@ -32111,6 +32212,7 @@ tlp-mk6q92b89ttrylkpjvj-0yw8.click-sap.sfmc-marketing.com CNAME .
 tlp12b-jztrqvl6s7myzk1bfzqf4.cp-sap.sfmc-content.com CNAME .
 tlp14sb4f4m66nrfgy1wzrnntb31.cp-sap.sfmc-content.com CNAME .
 tlp1mjkt4c9s60whjllj20qsj8zm.click-sap.sfmc-marketing.com CNAME .
+tlp2g3fknj1g7c8hydh409dh2v88.cp-sap.sfmc-contentqa.com CNAME .
 tlp2w5ls37nbxkn-1-gg-81sgj3q.cp-sap.sfmc-content.com CNAME .
 tlp4413ktwd-8g-t6ft8vmxn5sn8.cp-sap.sfmc-content.com CNAME .
 tlp4tfrv7y8lcrss8ynkj1n9wbb0.cp-sap.sfmc-contentqa.com CNAME .
@@ -32122,15 +32224,21 @@ tlpgl32x96dgwdst-06rjky494m1.click-sap.sfmc-marketing.com CNAME .
 tlphb7939hn2mb24kd9hrtcghgfy.view-sap.sfmc-marketing.com CNAME .
 tlpj2s4kvcjzj58znn73fby232fm.view-sap.sfmc-marketing.com CNAME .
 tlpjfhq3wmpl1j10gl1bj9898rt8.cp-sap.sfmc-content.com CNAME .
+tlpkb7zlgjv58ftggx03l1cshkq8.cp-sap.sfmc-content.com CNAME .
 tlpkg7b4943ccf2xr-gq1vdxvzg8.cp-sap.sfmc-contentqa.com CNAME .
 tlpl5s7w1h3p6z9zbv1j1tl5nmzq.cp-sap.sfmc-content.com CNAME .
 tlpqhggmbgkdd155mvgknd2plrcq.view-sap.sfmc-marketing.com CNAME .
 tlpsjjcf61gbqmh3kl97-q1wb708.cp-sap.sfmc-content.com CNAME .
+tlpsn8v6zgstvl6dm6sblcw-2q04.cp-sap.sfmc-content.com CNAME .
 tlpthsrlxp4r8mscng4jt40b3344.click-sap.sfmc-marketing.com CNAME .
 tlptm-c7999y1c7glh6vcngdxxdy.cp-sap.sfmc-content.com CNAME .
+tlptxl637jqy24m31lqmq7bbnyv4.cp-sap.sfmc-content.com CNAME .
+tlpvbqrj8q32cxtqh89fr6mn733y.cp-sap.sfmc-content.com CNAME .
+tlpvsc2v4hpnw9y9vpfmrw40gd5y.click-sap.sfmc-marketing.com CNAME .
 tlpwdly0bq3t25djwtrpl-zwms-8.click-sap.sfmc-marketing.com CNAME .
 tlpxz-21r4kjcjn59lbfvp0v4tyq.click-sap.sfmc-marketing.com CNAME .
 tlpy0mmcm-bcpbhybs54wwppd248.cp-sap.sfmc-content.com CNAME .
+tlq-dwlyqzrpwchs0x13v93rk4zy.cp-sap.sfmc-content.com CNAME .
 tlq00dm3y-14hr-18zv1xrl7wtzq.cp-sap.sfmc-contentqa.com CNAME .
 tlq0d5jn0xn63h0zjqyywj1lwwl4.cp-sap.sfmc-content.com CNAME .
 tlq299qw6td4wmhm20nbc7dqnj60.view-sap.sfmc-marketing.com CNAME .
@@ -32147,7 +32255,6 @@ tlq9qv7f-yzfw2dhj026s1hp2dpm.cp-sap.sfmc-content.com CNAME .
 tlqd6lby2stqfn57wf7nks61lknq.click-sap.sfmc-marketing.com CNAME .
 tlqdnd5wc217br11z307qvghm7h4.view-sap.sfmc-marketing.com CNAME .
 tlqf1s15rjs203wbslqtsmm-z3w0.cp-sap.sfmc-content.com CNAME .
-tlqf7cg-tbvk2b8scsndlx34-m2q.click-sap.sfmc-marketingqa.com CNAME .
 tlqfj96t940j18szc572rmm9gfxy.view-sap.sfmc-marketing.com CNAME .
 tlqh0tdk8ddr67cnnys9kpwvmdr4.cp-sap.sfmc-content.com CNAME .
 tlqhjchw-qjnp2yl3hjgpn-c07-4.cp-sap.sfmc-content.com CNAME .
@@ -32173,6 +32280,7 @@ tlqx22ry05h93-qbzh6qw9d9my6q.click-sap.sfmc-marketing.com CNAME .
 tlqxqdc8n38x2gqmg3ldy7j0jb4q.view-sap.sfmc-marketing.com CNAME .
 tlr-ns9sxvrhb8t3l8tp9-kvsybm.cp-sap.sfmc-content.com CNAME .
 tlr-p7xfkgb7hkg0j2c4rr1s23dq.click-sap.sfmc-marketing.com CNAME .
+tlr03f7y0xn8kdgt1cd6yftrh794.cp-sap.sfmc-content.com CNAME .
 tlr144jw2-mk0b42z4lf4n92dgyy.cp-sap.sfmc-content.com CNAME .
 tlr14tmchhfd9nw8g5fvxnn4w4q4.cp-sap.sfmc-content.com CNAME .
 tlr1tvylsdmx-8pblks3v2p9jj08.cp-sap.sfmc-content.com CNAME .
@@ -32225,6 +32333,7 @@ tlsmq90-sp2hzjpvfjg440l19sh0.cp-sap.sfmc-content.com CNAME .
 tlsq7cl-lhj6c0jj6w0yzhxl79k4.click-sap.sfmc-marketing.com CNAME .
 tlsq8lqxxbp0f8g4hxl4pv0tt9wm.cp-sap.sfmc-content.com CNAME .
 tlsqdbp0nz9147wb-jvwnc5w7g7m.cp-sap.sfmc-content.com CNAME .
+tlsqyq-4g308yh2n3rnjfb2mv5j1.cp-sap.sfmc-content.com CNAME .
 tlsryndcjfbpqy-f76-wm6ctqkw4.cp-sap.sfmc-contentqa.com CNAME .
 tlss4dmv8r9x23frl1nnllspz8-4.view-sap.sfmc-marketing.com CNAME .
 tlt2hw05yc42l85lcf8rmq3q2ffm.cp-sap.sfmc-content.com CNAME .
@@ -32238,8 +32347,10 @@ tltd0mz8xhxhs4xwfjcr5zn15l64.cp-sap.sfmc-content.com CNAME .
 tltfr81pmlhpjhy62mf363j8p774.click-sap.sfmc-marketing.com CNAME .
 tltfrp600cfs0l5r2lttyv3h3m0m.cp-sap.sfmc-content.com CNAME .
 tltgh7qc6bq632sz43jh5423t7qq.view-sap.sfmc-marketing.com CNAME .
+tlthcg9z-9fsl6zcn91q7-mv4wr4.click-sap.sfmc-marketing.com CNAME .
 tltjlfcfk9tt2cvhc-s4tx6p-9d4.cp-sap.sfmc-content.com CNAME .
 tltl72mb4bvhqsn55dmf5xvymtmy.cp-sap.sfmc-contentqa.com CNAME .
+tltmm4x-415988344v2dpxw52bf0.cp-sap.sfmc-content.com CNAME .
 tltn0nn4bb8-v8dl3gmtfh3h3j38.click-sap.sfmc-marketing.com CNAME .
 tltnk63gbqc4207kz6zk5tmvnjk4.click-sap.sfmc-marketing.com CNAME .
 tltpjgpsgkmcz-tc674qzfszqfcq.view-sap.sfmc-marketing.com CNAME .
@@ -32276,6 +32387,7 @@ tlvw9b2q0v6y-mjx3x0tj7jd6251.cp-sap.sfmc-content.com CNAME .
 tlvx0srcdfw7gmqg3f2b9-pt28s1.click-sap.sfmc-marketing.com CNAME .
 tlvzgjv40pds2s12y-nycylqvr-0.cp-sap.sfmc-content.com CNAME .
 tlw-956w0720jmcksbnzjv162vy8.view-sap.sfmc-marketing.com CNAME .
+tlw-j09g6kh117lz2n5yrxv0b5w8.cp-sap.sfmc-content.com CNAME .
 tlw-l8d0g1016bs09nxrdd604sc1.cp-sap.sfmc-content.com CNAME .
 tlw13j29rqgtvvn9cx-w9wb6-fb4.click-sap.sfmc-marketing.com CNAME .
 tlw1df9spdz4kjymfrrhcqkfk2z0.cp-sap.sfmc-content.com CNAME .
@@ -32308,6 +32420,7 @@ tlwyjnlgb9r9jqx6-wpxjbnxzjnq.view-sap.sfmc-marketing.com CNAME .
 tlx-xd1qb-wdv8dfs2lyt195rfp8.cp-sap.sfmc-content.com CNAME .
 tlx-z1ld5-qwf-l5dpjp49dfzz-m.click-sap.sfmc-marketing.com CNAME .
 tlx47n566nkb9kpyq3cljlfpjdn1.view-sap.sfmc-marketing.com CNAME .
+tlx759mgs7v9b04vssd2c7spyy88.cp-sap.sfmc-content.com CNAME .
 tlx816gj2jp1pllqcdfn39pzmr34.cp-sap.sfmc-content.com CNAME .
 tlx8c04w38gyk8qyyjczl8z913jm.view-sap.sfmc-marketing.com CNAME .
 tlx8cy8zby5bfjzckq1cq24yxlq0.view-sap.sfmc-marketing.com CNAME .
@@ -32323,7 +32436,6 @@ tlxfhnmkdvh8v9g-x09t1b26dhr1.click-sap.sfmc-marketing.com CNAME .
 tlxgsmmjyhsq-x-flhcpqjh5h918.click-sap.sfmc-marketing.com CNAME .
 tlxkjdbyjcwwpnv0xtbhx8c890j0.cp-sap.sfmc-content.com CNAME .
 tlxlm5f6xrm9njnplfxnymwz2s74.view-sap.sfmc-marketing.com CNAME .
-tlxmk2yzzmdmrzjg0hzkmm164mk1.click-sap.sfmc-marketing.com CNAME .
 tlxnn9lrp3vdtqnyp7tg8s-fjn04.click-sap.sfmc-marketing.com CNAME .
 tlxs99xwt1y49kxrp4gthbdzln4y.click-sap.sfmc-marketing.com CNAME .
 tlxsj25p2ks13gtds9smgtd3w5h0.click-sap.sfmc-marketing.com CNAME .
@@ -32347,6 +32459,7 @@ tlyc5l5f0t6szp357zvrt1z8vkd4.cp-sap.sfmc-contentqa.com CNAME .
 tlygd-7bdlkdvrkd3vg2bpy2lws0.cp-sap.sfmc-content.com CNAME .
 tlyhjxk099fyv4p75sfbv67zzjh1.cp-sap.sfmc-content.com CNAME .
 tlyjjwl3n-5hd46xxspk9gr3p4c1.cp-sap.sfmc-content.com CNAME .
+tlyjp0jt4pfhqz548-l40wmsmrg4.cp-sap.sfmc-content.com CNAME .
 tlyk4zc4db53vwdx0dz2sxwz7br4.click-sap.sfmc-marketing.com CNAME .
 tlyk6w7rm443rmm9f7gmnqvd-qjq.view-sap.sfmc-marketing.com CNAME .
 tlyktrkbdbqb3w2zncvp937q68qm.click-sap.sfmc-marketing.com CNAME .
@@ -32362,6 +32475,7 @@ tlz-p46q081dw3n14ks3nwddrc-y.cp-sap.sfmc-content.com CNAME .
 tlz14nbxgc-x60smx10wjc9ptv1q.click-sap.sfmc-marketing.com CNAME .
 tlz31t48f-3w2y-p69dfl-3-d8hq.click-sap.sfmc-marketing.com CNAME .
 tlz374ssxlzrk0974-3142c6-x81.cp-sap.sfmc-content.com CNAME .
+tlz38nt13ltvyjtnqz5wyczhj7d4.cp-sap.sfmc-content.com CNAME .
 tlz53jd1dvrtx2r1g2r3k4c4tn94.click-sap.sfmc-marketing.com CNAME .
 tlz5h-1s2d07sckpgxtzs7r6cwdq.cp-sap.sfmc-content.com CNAME .
 tlz5wwcrhhcz0-yyw00dql21yx14.cp-sap.sfmc-content.com CNAME .
@@ -32379,7 +32493,6 @@ tlznjzmlk1mycf919hc84glxjsq4.cp-sap.sfmc-content.com CNAME .
 tlzs7q-tcnbpnmz9ll-vfzjxb2q4.cp-sap.sfmc-content.com CNAME .
 tlzvtp2bkz12z1sm22b46f4qzdy4.click-sap.sfmc-marketing.com CNAME .
 tlzy2s3p56rdnxcfb72mpy9-mx3q.view-sap.sfmc-marketing.com CNAME .
-tmm.straps1-qa.sfmctest.com CNAME .
 tst0-0.cloud.s11.sfmc-osl.com CNAME .
 tun-7.cloud.s11.sfmc-osl.com CNAME .
 u0kdpg5kyv224qtf.click.s11.sfmc-osl.com CNAME .
@@ -32421,6 +32534,7 @@ view.20250520.qa1s4.sfmc-tlsprovisioningqa.com CNAME .
 view.20260704.qa1s3.sfmc-tlsprovisioningqa.com CNAME .
 view.20260728.dom.sfmc-tlsprovisioningqa.com CNAME .
 view.20260827-hosted.qa1s3.sfmc-tlsprovisioningqa.com CNAME .
+view.20260915.ns1e2e.sfmc-tlsprovisioningqa.com CNAME .
 view.20260915.qa1s3.sfmc-tlsprovisioningqa.com CNAME .
 view.20260921-1.qa1s4.sfmc-tlsprovisioningqa.com CNAME .
 view.20260923-1.qa1s4.sfmc-tlsprovisioningqa.com CNAME .
@@ -32485,6 +32599,7 @@ view.arrisemail.com CNAME .
 view.arrowheadgolfnaples-email.com CNAME .
 view.arsenal.com.mx CNAME .
 view.artikaforliving.ca CNAME .
+view.aruba.mail.hpe.com CNAME .
 view.ascrm.nissan.in CNAME .
 view.aspentreemail.com CNAME .
 view.assetmanagement.perpetual.com.au CNAME .
@@ -32562,7 +32677,6 @@ view.bulls.com CNAME .
 view.business-email.gmu.edu CNAME .
 view.business.angieslist.com CNAME .
 view.business.neteller.com CNAME .
-view.business.tstt.co.tt CNAME .
 view.buzzpoints-email.com CNAME .
 view.c.gladd.jp CNAME .
 view.c.kenco.co.uk CNAME .
@@ -32579,6 +32693,7 @@ view.calzedoniagroup-email.com CNAME .
 view.cameo-email.com CNAME .
 view.campaign.simplivlearning.co CNAME .
 view.campaigns.neckermann.be CNAME .
+view.campanhas.telesenaemail.com.br CNAME .
 view.candy.itmtatest.org CNAME .
 view.canondigital.com.br CNAME .
 view.capitalonlineauctionsmail.com CNAME .
@@ -32613,6 +32728,7 @@ view.charingcrosstheatre.com CNAME .
 view.charleskeith.jp CNAME .
 view.chasing-fireflies-email.com CNAME .
 view.chemicalguys-email.com CNAME .
+view.chick-fil-ainsiders.com CNAME .
 view.choc-childrens.org CNAME .
 view.chrysler-email.com CNAME .
 view.chsanfernando.com CNAME .
@@ -32646,6 +32762,7 @@ view.commonsense-email.org CNAME .
 view.comms.9saver.com.au CNAME .
 view.comms.bsf.co.nz CNAME .
 view.comms.c21.com CNAME .
+view.comms.carlett.com CNAME .
 view.comms.electricireland.com CNAME .
 view.comms.gocardless.com CNAME .
 view.comms.gumtree.com CNAME .
@@ -32817,12 +32934,15 @@ view.e-cpaontario.ca CNAME .
 view.e-genins.com CNAME .
 view.e-halldata.com CNAME .
 view.e-lincolnuniversity.com CNAME .
+view.e-mail.christian-aid.org CNAME .
 view.e-mail.crayola.com CNAME .
 view.e-mail.guycarp.com CNAME .
 view.e-mail.lottocap.com.br CNAME .
 view.e-mail.mercermarshbenefits.com CNAME .
+view.e-mail.mmc.com CNAME .
 view.e-mail.quillbot.com CNAME .
 view.e-mail.sorteonline.com.br CNAME .
+view.e-marketing.element14.com CNAME .
 view.e-marketing.premierfarnell.com CNAME .
 view.e-marriott.com CNAME .
 view.e-meineke.com CNAME .
@@ -32859,14 +32979,17 @@ view.e.cloroxpool.com CNAME .
 view.e.coh.org CNAME .
 view.e.community.twitch.tv CNAME .
 view.e.countryroad.com.au CNAME .
+view.e.cruilla.cat CNAME .
+view.e.daveramsey.com CNAME .
+view.e.ddc-emails.com CNAME .
 view.e.dettol.co.uk CNAME .
 view.e.dettol.com.au CNAME .
 view.e.digital-rb.com CNAME .
 view.e.draftkings.com CNAME .
-view.e.dreyfus.com CNAME .
 view.e.durexcanada.com CNAME .
 view.e.elfcosmetics.co.uk CNAME .
 view.e.envisionhealth.com CNAME .
+view.e.erm.com CNAME .
 view.e.f-secure.com CNAME .
 view.e.fanatics.com CNAME .
 view.e.fox13news.com CNAME .
@@ -32938,6 +33061,7 @@ view.e.pxg.com CNAME .
 view.e.q13fox.com CNAME .
 view.e.reclamador.es CNAME .
 view.e.reddsummit.com CNAME .
+view.e.revolutiongolf.com CNAME .
 view.e.risd.edu CNAME .
 view.e.rivian.com CNAME .
 view.e.rivierapartners.com CNAME .
@@ -32950,6 +33074,7 @@ view.e.seniormarketadvisors.com CNAME .
 view.e.sensaria.com CNAME .
 view.e.slwofc.ca CNAME .
 view.e.starbucks.com.mx CNAME .
+view.e.stichd.com CNAME .
 view.e.surveymonkey.com CNAME .
 view.e.synergystaffing.org CNAME .
 view.e.tcufinancialgroup.com CNAME .
@@ -32964,6 +33089,7 @@ view.e.underarmour.com.sg CNAME .
 view.e.uslawshield.com CNAME .
 view.e.uspatriot.com CNAME .
 view.e.vascogroup.com CNAME .
+view.e.viega.com CNAME .
 view.e.vinsolutions.com CNAME .
 view.e.virginvoyages.com CNAME .
 view.e.vitalminsandyou.com CNAME .
@@ -32985,6 +33111,7 @@ view.ebsco-email.com CNAME .
 view.ecampustours-email.com CNAME .
 view.ecmcnews.org CNAME .
 view.ecole-rubika-edu.com CNAME .
+view.ecom.napoleonperdis.com CNAME .
 view.ecommunications-genworth.com CNAME .
 view.edm.carsguide.com.au CNAME .
 view.edm.colonialfirststate.com.au CNAME .
@@ -32992,6 +33119,7 @@ view.edm.dhlparcel.nl CNAME .
 view.edm.envirobank.com.au CNAME .
 view.edm.nothing.tech CNAME .
 view.edm.theage.com.au CNAME .
+view.edm.virginmoney.com.au CNAME .
 view.edu.companhiadasletras.com.br CNAME .
 view.education.dispatchhealth.com CNAME .
 view.egencia-email.com CNAME .
@@ -33203,6 +33331,7 @@ view.email.betfair.com.au CNAME .
 view.email.bigheartpetbrands.com CNAME .
 view.email.bizjournals.com CNAME .
 view.email.blackanddecker.ca CNAME .
+view.email.blackanddecker.com CNAME .
 view.email.blackanddecker.com.au CNAME .
 view.email.bloombergbriefs.com CNAME .
 view.email.bountyhunterrarewine.com CNAME .
@@ -33277,6 +33406,7 @@ view.email.floenergy.sg CNAME .
 view.email.foxsports.com CNAME .
 view.email.freemedicare101guide.com CNAME .
 view.email.genhealthy.com CNAME .
+view.email.getsporttrade.com CNAME .
 view.email.gigroup.inf.br CNAME .
 view.email.gitlab.cn CNAME .
 view.email.glories.com CNAME .
@@ -33330,10 +33460,12 @@ view.email.les4temps.fr.westfield.com CNAME .
 view.email.lexisnexis.com CNAME .
 view.email.lge.pl CNAME .
 view.email.lidl.cz CNAME .
+view.email.lidl.fr CNAME .
 view.email.lightspeed.co.uk CNAME .
 view.email.linksys.com CNAME .
 view.email.littlebluehouse.com CNAME .
 view.email.littleleague.org CNAME .
+view.email.littlevillage.johnsonsbaby.com CNAME .
 view.email.live-it-training.com CNAME .
 view.email.lively.com CNAME .
 view.email.livenation.me CNAME .
@@ -33342,6 +33474,7 @@ view.email.logitech.com CNAME .
 view.email.lookout.com CNAME .
 view.email.lotteryplus.com CNAME .
 view.email.louismartini.com CNAME .
+view.email.madcofcu.org CNAME .
 view.email.magairports.net CNAME .
 view.email.mainstartrust.com CNAME .
 view.email.mainstreet.com CNAME .
@@ -33385,6 +33518,7 @@ view.email.mypharmacy.shoppersdrugmart.ca CNAME .
 view.email.na.cision.com CNAME .
 view.email.nackaforum.se CNAME .
 view.email.nationalofficefurniture.com CNAME .
+view.email.nauticstarboats.com CNAME .
 view.email.ncbc.com CNAME .
 view.email.nestpick.com CNAME .
 view.email.neupro.com CNAME .
@@ -33490,6 +33624,7 @@ view.email.smartfoodservice.com CNAME .
 view.email.smartline.com.au CNAME .
 view.email.smh.com.au CNAME .
 view.email.snow.com CNAME .
+view.email.socialthinking.com CNAME .
 view.email.solarbuzz.com CNAME .
 view.email.soriana.com CNAME .
 view.email.southdakota.aaa.com CNAME .
@@ -33512,6 +33647,7 @@ view.email.swiftly.com CNAME .
 view.email.sylvanlearning.com CNAME .
 view.email.tabycentrum.se CNAME .
 view.email.taggermedia.com CNAME .
+view.email.tandon.nyu.edu CNAME .
 view.email.techdata.de CNAME .
 view.email.techdata.no CNAME .
 view.email.technology.fairfax.com.au CNAME .
@@ -33532,6 +33668,7 @@ view.email.titleboxing.com CNAME .
 view.email.tpreducation.com CNAME .
 view.email.trimega.org CNAME .
 view.email.trustedpals.com CNAME .
+view.email.twill.net CNAME .
 view.email.uberdebitcard.com CNAME .
 view.email.uhsm.org CNAME .
 view.email.uk.westfield.com CNAME .
@@ -33544,6 +33681,7 @@ view.email.usifund.com CNAME .
 view.email.ussoccer.com CNAME .
 view.email.vakantiediscounter.nl CNAME .
 view.email.vans.com CNAME .
+view.email.veet.com CNAME .
 view.email.vegas.com CNAME .
 view.email.velizy2.fr.westfield.com CNAME .
 view.email.verybestbaking.com CNAME .
@@ -33574,6 +33712,7 @@ view.email.xrite.com CNAME .
 view.email.yammer.com CNAME .
 view.email.yeezy.gap.com CNAME .
 view.email.yeshearing.com CNAME .
+view.email.yourhairnews.com CNAME .
 view.email.zalando-lounge.com CNAME .
 view.email.zappos.com CNAME .
 view.email.zennioptical.com CNAME .
@@ -33625,6 +33764,7 @@ view.emails.business.com CNAME .
 view.emails.careisma.com CNAME .
 view.emails.comparethemarket.com CNAME .
 view.emails.connect4learning.com CNAME .
+view.emails.craftsman.com CNAME .
 view.emails.dim.fr CNAME .
 view.emails.disneydestinations.com CNAME .
 view.emails.disneyworld.com CNAME .
@@ -33635,6 +33775,7 @@ view.emails.golo.com CNAME .
 view.emails.heartsoulscrubs.com CNAME .
 view.emails.infinityscrubs.com CNAME .
 view.emails.irwintools.com CNAME .
+view.emails.laura.ca CNAME .
 view.emails.mancity.com CNAME .
 view.emails.nbcsports.com CNAME .
 view.emails.orange-business.com CNAME .
@@ -33647,7 +33788,9 @@ view.emails.priceline.com CNAME .
 view.emails.purch.com CNAME .
 view.emails.rbs.co.uk CNAME .
 view.emails.silverts.com CNAME .
+view.emails.spectrumbusiness.spectrum.com CNAME .
 view.emails.tgifridays.co.uk CNAME .
+view.emails.the1foru.com CNAME .
 view.emails.themobileshop.ca CNAME .
 view.emails.ticketmaster.com.mx CNAME .
 view.emails.trip.com CNAME .
@@ -33967,6 +34110,7 @@ view.info.kiausa.com CNAME .
 view.info.lightship.dev CNAME .
 view.info.livenation.co.uk CNAME .
 view.info.livenation.no CNAME .
+view.info.livenation.se CNAME .
 view.info.logistadis.com CNAME .
 view.info.lululemon.com CNAME .
 view.info.lyconet.com CNAME .
@@ -34158,6 +34302,7 @@ view.mail.ampmpharmacy.com CNAME .
 view.mail.angelcity.com CNAME .
 view.mail.aramarkparks.com CNAME .
 view.mail.ariahealth.com CNAME .
+view.mail.ashleyhinsonforia.com CNAME .
 view.mail.automobili-pininfarina.com CNAME .
 view.mail.b1.com CNAME .
 view.mail.bancodelsol.com CNAME .
@@ -34206,6 +34351,7 @@ view.mail.familysearch.org CNAME .
 view.mail.gerbergear.com CNAME .
 view.mail.gomedigap.com CNAME .
 view.mail.gottman.com CNAME .
+view.mail.guardian.co.uk CNAME .
 view.mail.h-l.nl CNAME .
 view.mail.heforshe.org CNAME .
 view.mail.herocycles.com CNAME .
@@ -34280,6 +34426,7 @@ view.mail.zoover.com CNAME .
 view.mail03.travian.com CNAME .
 view.mail5.spokeo.com CNAME .
 view.mailer.23andme.com CNAME .
+view.mailer.airmusictech.com CNAME .
 view.mailer.akaipro.com CNAME .
 view.mailer.alesis.com CNAME .
 view.mailer.altoprofessional.com CNAME .
@@ -34321,7 +34468,6 @@ view.mailmkt.kappabrasil.com.br CNAME .
 view.mailmkt.viladosantos.com.br CNAME .
 view.mailonsiteworkshops.com CNAME .
 view.mails.autoscout24.fr CNAME .
-view.mailsf.coinpayments.net CNAME .
 view.mailusa.coca-cola.com CNAME .
 view.mailvicpark.com CNAME .
 view.majesticholdingco.com CNAME .
@@ -34378,10 +34524,10 @@ view.marketing.meridianbet.com.cy CNAME .
 view.marketing.meridianbet.pe CNAME .
 view.marketing.meridianbet.rs CNAME .
 view.marketing.myorbit.id CNAME .
+view.marketing.n8tactical.com CNAME .
 view.marketing.nomura.com CNAME .
 view.marketing.palacasino.com CNAME .
 view.marketing.renuar.co.il CNAME .
-view.marketing.saveto.com CNAME .
 view.marketing.shamir.pt CNAME .
 view.marketing.shophumm.com CNAME .
 view.marketing.triumph-adler.net CNAME .
@@ -34391,6 +34537,7 @@ view.marketing.zellepay.com CNAME .
 view.marketing2.alliancehcm.com CNAME .
 view.marketingbmdp.org CNAME .
 view.marketingcloud.akavia.se CNAME .
+view.marketingcloud.atfx.com CNAME .
 view.marketingcloud.htopgroup.net CNAME .
 view.marketingcloud.valuepaymentsystems.com CNAME .
 view.marketingcloud.velasresorts.com CNAME .
@@ -34417,6 +34564,7 @@ view.mc.costar.com CNAME .
 view.mc.digitalmass.com CNAME .
 view.mc.ecotricity.co.uk CNAME .
 view.mc.epson.jp CNAME .
+view.mc.floydfamilycampground.com CNAME .
 view.mc.food-service.de CNAME .
 view.mc.hitachi-sunrockers.co.jp CNAME .
 view.mc.innquest.com CNAME .
@@ -34457,6 +34605,7 @@ view.memories.bluemountain.ca CNAME .
 view.menolippu.net CNAME .
 view.mercadeoemaileltiempo.com CNAME .
 view.merzaestheticsbrasil.com CNAME .
+view.merzaestheticsmexico.com CNAME .
 view.message.cvshealth.com CNAME .
 view.messages.plymouth.edu CNAME .
 view.messages.postmates.com CNAME .
@@ -34488,6 +34637,7 @@ view.mkt.elo7.com.br CNAME .
 view.mkt.evolutionwellness.com CNAME .
 view.mkt.grupoemporium.com.mx CNAME .
 view.mkt.inflor.com CNAME .
+view.mkt.internationalao.com CNAME .
 view.mkt.iotmart.com CNAME .
 view.mkt.lesmills.mx CNAME .
 view.mkt.lojadomecanico.com.br CNAME .
@@ -34508,6 +34658,7 @@ view.mktgmtdcanada.ca CNAME .
 view.mktsf.clubamerica.com.mx CNAME .
 view.mktsf.liggatelecom.com.br CNAME .
 view.ml.takara-standard.co.jp CNAME .
+view.mlc.mlcam.com.au CNAME .
 view.mobeetravel-email.com CNAME .
 view.momentuminfo.com CNAME .
 view.moneynamericas.com CNAME .
@@ -34695,7 +34846,9 @@ view.pages.trimble.com CNAME .
 view.palaistheatre.co CNAME .
 view.panerabreadnews.com CNAME .
 view.papajohns-special.com CNAME .
+view.papajohnspizza.net CNAME .
 view.partner.nianticlabs.com CNAME .
+view.partnerapp1.myworld.com CNAME .
 view.partnerexchange.att-mail.com CNAME .
 view.passholder.disneyparks.com CNAME .
 view.paths.inboxcredit.com CNAME .
@@ -34834,15 +34987,18 @@ view.s.asu.edu CNAME .
 view.s1.qa1.deeplinking.sfmctest.com CNAME .
 view.s1.qa1.subscribertestdomain.com CNAME .
 view.s1.sfmctest.com CNAME .
+view.s1.subscribertestdomain.com CNAME .
 view.s10.customertestdomain.com CNAME .
 view.s10test.candymcnall.com CNAME .
 view.s11.candymcnall.com CNAME .
 view.s11.sfmc-osl.com CNAME .
 view.s11.sfmctest.com CNAME .
+view.s11.subscribertestdomain.com CNAME .
 view.s12.deeplinking.sfmctest.com CNAME .
 view.s12.sfmctest.com CNAME .
 view.s13.sfmc-tlsprovisioning.com CNAME .
 view.s13.sfmctest.com CNAME .
+view.s13.subscribertestdomain.com CNAME .
 view.s2.glambox.com.br CNAME .
 view.s2.qa2.sfmctest.com CNAME .
 view.s2.qa3.deeplinking.sfmctest.com CNAME .
@@ -34854,6 +35010,7 @@ view.s5.deeplinking.sfmctest.com CNAME .
 view.s5.sfmctest.com CNAME .
 view.s50.candymcnall.com CNAME .
 view.s50.sfmctest.com CNAME .
+view.s50.subscribertestdomain.com CNAME .
 view.s51.sfmctest.com CNAME .
 view.s7.sfmc-demo.com CNAME .
 view.s7.subscribertestdomain.com CNAME .
@@ -34935,6 +35092,7 @@ view.sfemail.layeronemedia.com CNAME .
 view.sfitrucksfinancing.com CNAME .
 view.sfm.bebeboutik.com CNAME .
 view.sfmail.indo.es CNAME .
+view.sfmail.napp.co.uk CNAME .
 view.sfmc-itmta.com CNAME .
 view.sfmc-osl.com CNAME .
 view.sfmc-staging.upstart.com CNAME .
@@ -34945,6 +35103,7 @@ view.sfmc.negociosenlinea.egade.tec.mx CNAME .
 view.sfmc.onlinehealth.arcadia.edu CNAME .
 view.sfmc.onlinemba.du.edu CNAME .
 view.sfmc.onlinenursing.sjfc.edu CNAME .
+view.sfmc.onlinepharmd.sjfc.edu CNAME .
 view.sfmc.onlinepublichealth.tufts.edu CNAME .
 view.sfmcdradvice.asia CNAME .
 view.sfmcemail.digitalturbine.com CNAME .
@@ -34970,10 +35129,12 @@ view.skinmedicaemails.com CNAME .
 view.sknemail.co.uk CNAME .
 view.sleepcountrycanada.com CNAME .
 view.slotscapital-news.com CNAME .
+view.sls.miscota.com CNAME .
 view.smartusa-email.com CNAME .
 view.smc.adore2005.com CNAME .
 view.smc.bake.co.jp CNAME .
 view.smc.centraide.org CNAME .
+view.smc.humanwoman.net CNAME .
 view.smc.masterplan.com CNAME .
 view.smc.mix.tokyo CNAME .
 view.smc.tokyostyle.co.jp CNAME .
@@ -35030,6 +35191,7 @@ view.t.zoro.com CNAME .
 view.ta1.foxrentacar.com CNAME .
 view.tachipalaceclub.com CNAME .
 view.tacomahousing.email CNAME .
+view.talk.baldinini.it CNAME .
 view.tapecase-email.com CNAME .
 view.tapit-email.com.co CNAME .
 view.tappara.me CNAME .
@@ -35230,6 +35392,7 @@ view.wukong-email.com CNAME .
 view.wundermanthompson-demo.com CNAME .
 view.wupay.westernunion.com CNAME .
 view.wwmarquis.com CNAME .
+view.www.prspirits.com CNAME .
 view.xcaret.vacations CNAME .
 view.xpress.memberemail.com CNAME .
 view.xpsegurosnews.com.br CNAME .
@@ -35297,11 +35460,13 @@ www.envoymarketing.com CNAME .
 www.esamples-7.cloud.s11.sfmc-osl.com CNAME .
 www.eu-west-b12b.cloud.s11.sfmc-osl.com CNAME .
 www.exacttarget.co.uk CNAME .
+www.exacttarget.com.sg CNAME .
 www.exacttarget.de CNAME .
 www.exacttarget.dk CNAME .
 www.exacttarget.fr CNAME .
 www.exacttarget.nl CNAME .
 www.exacttarget.se CNAME .
+www.exacttarget.sg CNAME .
 www.exacttargetfoundation.org CNAME .
 www.externalid3.click.s11.sfmc-osl.com CNAME .
 www.fileserv-globalid3.click.s11.sfmc-osl.com CNAME .
@@ -35342,6 +35507,7 @@ www.network.click.s11.sfmc-osl.com CNAME .
 www.news.icemiller.com CNAME .
 www.nexussummit.com CNAME .
 www.out-globalid3.click.s11.sfmc-osl.com CNAME .
+www.proudlyuc.com CNAME .
 www.qa-intranet.cloud.s11.sfmc-osl.com CNAME .
 www.qa-promotions.cloud.s11.sfmc-osl.com CNAME .
 www.s-10.cloud.s11.sfmc-osl.com CNAME .
@@ -35350,6 +35516,7 @@ www.sandbox-intro.cloud.s11.sfmc-osl.com CNAME .
 www.sglobalid3.click.s11.sfmc-osl.com CNAME .
 www.shoppinglobalid3.click.s11.sfmc-osl.com CNAME .
 www.smtp.cloud.s11.sfmc-osl.com CNAME .
+www.staging-checkpoint.cloud.s11.sfmc-osl.com CNAME .
 www.staging-db3.cloud.s11.sfmc-osl.com CNAME .
 www.staging-profiles.cloud.s11.sfmc-osl.com CNAME .
 www.startupba.com.br CNAME .
@@ -35357,6 +35524,7 @@ www.stat.cloud.s11.sfmc-osl.com CNAME .
 www.stg-terminal.cloud.s11.sfmc-osl.com CNAME .
 www.streaming.view.s11.sfmc-osl.com CNAME .
 www.sys-14.cloud.s11.sfmc-osl.com CNAME .
+www.uhpride.com CNAME .
 www.unitedhealthoneplans.com CNAME .
 www.us-east-schedule.cloud.s11.sfmc-osl.com CNAME .
 www.webconfglobalid3.click.s11.sfmc-osl.com CNAME .
@@ -35397,8 +35565,8 @@ click.r202312a2.s8.sfmc-tlsprovisioning.com CNAME .
 click.r20250819-1.s8.sfmc-tlsprovisioning.com CNAME .
 click.sfmc-tlsprovisioning.com CNAME .
 email.doublevpartners.com CNAME .
-click.20220505-1.qa1s1.sfmc-tlsprovisioningqa.com CNAME .
 image.s1.qa1.inboundtestdomain.com CNAME .
+tlqf7cg-tbvk2b8scsndlx34-m2q.click-sap.sfmc-marketingqa.com CNAME .
 click.a.realinsurance.com.au CNAME .
 click.a32.amsidlr.com CNAME .
 click.a33.asburydlr.com CNAME .
@@ -35410,6 +35578,7 @@ click.annestreetpartners-email.com.au CNAME .
 click.arrowheadgolfnaples-email.com CNAME .
 click.autobus.motordlr.com CNAME .
 click.automobility.motordlr.com CNAME .
+click.brasstownvalley-email.com CNAME .
 click.buggy.motordlr.com CNAME .
 click.bulldogsmail.com.au CNAME .
 click.business-email.gmu.edu CNAME .
@@ -35435,15 +35604,16 @@ click.cm.lohaco.jp CNAME .
 click.cmail.nokia.com CNAME .
 click.combustion.motordlr.com CNAME .
 click.comms-ioof.com.au CNAME .
+click.comms.nzsta.org.nz CNAME .
 click.communications.deserres.ca CNAME .
 click.communications.sunnova.com CNAME .
 click.communications.trustpower.co.nz CNAME .
 click.comunica.unifor.br CNAME .
-click.comunicacaolibertyseguros.com.br CNAME .
 click.comunicaciones.liberty.cl CNAME .
 click.contact.abodo.com CNAME .
 click.contact.qredits.nl CNAME .
 click.contacts.pagesjaunes.fr CNAME .
+click.content.dorel-juvenile.com CNAME .
 click.coralhospitality-email.com CNAME .
 click.correoselempleo.com CNAME .
 click.correoseltiempo.com CNAME .
@@ -35453,12 +35623,17 @@ click.crm-cervezapatagonia-ar.com CNAME .
 click.crossriverbank-email.com CNAME .
 click.customerlicensing.transport.nsw.gov.au CNAME .
 click.delivery.magazinediscountcenter.com CNAME .
+click.deutscheawm.db.com CNAME .
+click.deutschebankwm.db.com CNAME .
 click.dexcom-email.com CNAME .
 click.diesel.motordlr.com CNAME .
 click.digital.citylink.com.au CNAME .
 click.digital.govia.com.au CNAME .
+click.digital.nmg.de CNAME .
 click.discover.questel.com CNAME .
 click.disney-email.com CNAME .
+click.e-mail.crayola.com CNAME .
+click.e-mail.swanson-vitamins.com CNAME .
 click.e-nastygal.com CNAME .
 click.e-natsem.com CNAME .
 click.e.aceuae.com CNAME .
@@ -35468,6 +35643,7 @@ click.e.audi.nl CNAME .
 click.e.austin360.com CNAME .
 click.e.bauer-media.com.au CNAME .
 click.e.bgca.org CNAME .
+click.e.boeingservices.com CNAME .
 click.e.brighton.com CNAME .
 click.e.carnet.vw.com CNAME .
 click.e.cervejariacolorado.com.br CNAME .
@@ -35479,7 +35655,6 @@ click.e.gamingmails.com CNAME .
 click.e.groupsuper.com.au CNAME .
 click.e.libertytravel.com CNAME .
 click.e.metricon.com.au CNAME .
-click.e.msmode.com CNAME .
 click.e.mygmfprotection.com CNAME .
 click.e.nationwidefinancial.com CNAME .
 click.e.oranjefonds.nl CNAME .
@@ -35500,11 +35675,16 @@ click.e.universaltraveller.com.au CNAME .
 click.e.wineaccess.com CNAME .
 click.e.winsightmedia.com CNAME .
 click.e.woolloo.com CNAME .
+click.e2.cgma.org CNAME .
+click.edm.colonialfirststate.com.au CNAME .
 click.efashion-wholesaleronline.com CNAME .
 click.ekit.connectmiles.com CNAME .
 click.elektrowagen.motordlr.com CNAME .
 click.em-hmrboston.com CNAME .
+click.em.calvinklein.com.au CNAME .
+click.em.davidsbridal.com CNAME .
 click.em.ftd.com CNAME .
+click.em.overwatchleague.com CNAME .
 click.em.sassoon-salon.com CNAME .
 click.email-a.stern.nyu.edu CNAME .
 click.email-americanscholarships.com CNAME .
@@ -35534,13 +35714,14 @@ click.email.byui.edu CNAME .
 click.email.calphalon.com CNAME .
 click.email.calvinklein.com CNAME .
 click.email.campbellskitchen.com CNAME .
-click.email.canadadrives.ca CNAME .
 click.email.cappex.com CNAME .
 click.email.casting.cirquedusoleil.com CNAME .
 click.email.ccm.com CNAME .
+click.email.churchofjesuschrist.org CNAME .
 click.email.codicisconto.gazzetta.it CNAME .
 click.email.collaw.com CNAME .
 click.email.comeuntochrist.org CNAME .
+click.email.compassion.com.au CNAME .
 click.email.coupons.nine.com.au CNAME .
 click.email.craftsman.ca CNAME .
 click.email.crazy8.com CNAME .
@@ -35552,17 +35733,18 @@ click.email.doddle.it CNAME .
 click.email.eintracht-frankfurt.de CNAME .
 click.email.eminza.com CNAME .
 click.email.esker.net CNAME .
-click.email.eveonline.com CNAME .
 click.email.exetel.com.au CNAME .
 click.email.expomarkers.com CNAME .
 click.email.externaled.hms.harvard.edu CNAME .
 click.email.familyprotect.com CNAME .
 click.email.fastmed.com CNAME .
+click.email.frameworkhomeownership.org CNAME .
 click.email.freescoreonline.com CNAME .
 click.email.greyhoundaustralia.com.au CNAME .
 click.email.growingminds.nl CNAME .
 click.email.handshake.com CNAME .
 click.email.harristeeterbymarianos.com CNAME .
+click.email.hartmann.info CNAME .
 click.email.hirezstudios.net CNAME .
 click.email.hoegaarden.com CNAME .
 click.email.id90travel.com CNAME .
@@ -35573,28 +35755,29 @@ click.email.irwintools.ca CNAME .
 click.email.kameramann.de CNAME .
 click.email.keno.com.au CNAME .
 click.email.kitandace.com CNAME .
-click.email.leetchi.com CNAME .
+click.email.lamudi.com CNAME .
 click.email.leffe.com CNAME .
 click.email.levande.com.au CNAME .
 click.email.littlevillage.johnsonsbaby.com CNAME .
 click.email.lomadee.com CNAME .
-click.email.luminessair.com CNAME .
 click.email.mathseeds.com CNAME .
 click.email.merial.com CNAME .
 click.email.mlg.com CNAME .
-click.email.mormon.org CNAME .
 click.email.my.creditcards.com CNAME .
 click.email.myccmortgage.com CNAME .
 click.email.nau.edu CNAME .
 click.email.nextu.com CNAME .
+click.email.nnnpro.com CNAME .
 click.email.novartis.ch CNAME .
 click.email.novartis.fr CNAME .
+click.email.nzz.ch CNAME .
 click.email.origamiowl.com CNAME .
 click.email.page-online.de CNAME .
 click.email.pcplus.ca CNAME .
 click.email.porch.com CNAME .
 click.email.pricesmart.com CNAME .
 click.email.pvhba.com CNAME .
+click.email.qobuz.com CNAME .
 click.email.quickattach.com CNAME .
 click.email.raise.com CNAME .
 click.email.revolutiongolf.com CNAME .
@@ -35608,9 +35791,10 @@ click.email.stanleytools.ca CNAME .
 click.email.stanleytools.com CNAME .
 click.email.sylvanlearning.com CNAME .
 click.email.tab.co.nz CNAME .
-click.email.tego.fr CNAME .
+click.email.tige.com CNAME .
 click.email.timeincuk.co.uk CNAME .
 click.email.toms.com CNAME .
+click.email.truhearing.com CNAME .
 click.email.twusuper.com.au CNAME .
 click.email.uwcil.org CNAME .
 click.email.visitbloomington.com CNAME .
@@ -35625,20 +35809,20 @@ click.email2.microsoft.com CNAME .
 click.emailgpp.bauer.uh.edu CNAME .
 click.emailladbrokes.com CNAME .
 click.emails.broadwaygaming.com CNAME .
-click.emails.budgettravel.com CNAME .
 click.emails.novartisotc.com CNAME .
-click.emails.turbodebitcard.intuit.com CNAME .
+click.emails.volotea.com CNAME .
 click.emkt.disalconsorcio.com.br CNAME .
 click.emktabbvie.com.br CNAME .
 click.enews.visitcalifornia.com CNAME .
+click.enews.wkcda.hk CNAME .
 click.engage.cee.novartis.com CNAME .
 click.engage.ferris.edu CNAME .
 click.engage.frontiersin.net CNAME .
 click.engage.microfocus.com CNAME .
 click.engage.pharma.novartis.ca CNAME .
+click.engage.surface.com CNAME .
 click.envios.cityexpress.com CNAME .
 click.es.abbvie.com CNAME .
-click.escada.news CNAME .
 click.et.cheaptickets.com CNAME .
 click.et.lids.com CNAME .
 click.et.mail.hockeytv.com CNAME .
@@ -35652,7 +35836,6 @@ click.f38.fdautodealer.com CNAME .
 click.f39.fdautodealer.com CNAME .
 click.f40.fdautodealer.com CNAME .
 click.fahrfreude.bmw-dielsdorf.ch CNAME .
-click.fairmail.fairus.org CNAME .
 click.famehouse-em.com CNAME .
 click.fcb-mail.com CNAME .
 click.fff-email.com CNAME .
@@ -35661,7 +35844,6 @@ click.foundationone.roche.com CNAME .
 click.fourcycle.motordlr.com CNAME .
 click.freestyleprovider.abbott.us CNAME .
 click.gala-bingo-email.com CNAME .
-click.gecu.com CNAME .
 click.geniusu.tech CNAME .
 click.georgetbagbylodge-email.com CNAME .
 click.georgiaswarm.net CNAME .
@@ -35678,7 +35860,6 @@ click.homecreditus-mail.com CNAME .
 click.homestarfc-connect.com CNAME .
 click.hotel.orbitz.com CNAME .
 click.huckaufnews.de CNAME .
-click.i.hepsiburada.com CNAME .
 click.ie.abbvie.com CNAME .
 click.imoveis.zapimoveis.com.br CNAME .
 click.induction.motordlr.com CNAME .
@@ -35699,32 +35880,39 @@ click.info.tresor-bijoux.fr CNAME .
 click.infos.sncf.com CNAME .
 click.innatpatricksquare-email.com CNAME .
 click.inspire.integrativenutrition.com CNAME .
+click.institute.caringeveryday.asia CNAME .
 click.jp.novartis.com CNAME .
 click.lakeblackshearresort-email.com CNAME .
+click.list.lonelyplanet.com CNAME .
 click.littleocmulgeelodge-email.com CNAME .
 click.lottery.ohio.gov CNAME .
 click.m.mos.jp CNAME .
-click.m30.mileonedlr.com CNAME .
 click.mabproperty.com CNAME .
 click.mag.bluenote.co.jp CNAME .
 click.magneto.motordlr.com CNAME .
+click.mail.cedyna.co.jp CNAME .
+click.mail.dermoskinbeauty.com.mx CNAME .
 click.mail.evino.com.br CNAME .
 click.mail.gerbergear.com CNAME .
 click.mail.grupovaughan.com CNAME .
 click.mail.itcosmetics.cl CNAME .
 click.mail.laroche-posay.cl CNAME .
+click.mail.lastminutegolfer.com CNAME .
 click.mail.lepape.com CNAME .
 click.mail.listerine-jp.com CNAME .
 click.mail.mattel.com CNAME .
 click.mail.mcarthurglen.com CNAME .
 click.mail.mimodelo.com.mx CNAME .
 click.mail.modelo.com.mx CNAME .
+click.mail.msdanz.com CNAME .
+click.mail.msnbc.com CNAME .
+click.mail.nbcnews.com CNAME .
+click.mail.patient-message.com CNAME .
 click.mail.pflege.de CNAME .
 click.mail.playstation.com.cn CNAME .
 click.mail.prodigyfinance.com CNAME .
 click.mail.resona-gr.co.jp CNAME .
 click.mail.sho.com CNAME .
-click.mail.sling.com CNAME .
 click.mail.stylistbeauty-centroamerica.com CNAME .
 click.mail.sunglasswarehouse.com CNAME .
 click.mail.tommy.com CNAME .
@@ -35734,9 +35922,9 @@ click.mail.wefox.com CNAME .
 click.mail.wyzant.com CNAME .
 click.mail03.goalunited.org CNAME .
 click.mail03.kingdoms.travian.com CNAME .
-click.mail03.travian.com CNAME .
 click.mail03.traviangames.com CNAME .
 click.mailer.fideliscare.org CNAME .
+click.mailer.kent.edu CNAME .
 click.mailer.lebara.com CNAME .
 click.mailing.leenbakker.nl CNAME .
 click.mailing.omoda.com CNAME .
@@ -35748,11 +35936,13 @@ click.marellaorders.com CNAME .
 click.marketing-sportsmansguide.com CNAME .
 click.marketing.bubbleroom.com CNAME .
 click.marketing.halens.com CNAME .
+click.marketing.ischoolinitiative.com CNAME .
 click.marketingcloud.valuepaymentsystems.com CNAME .
 click.marketplace.gm.com CNAME .
 click.mba.grupo-primo.com CNAME .
 click.mc-taylormadeproducts.com CNAME .
 click.mc.blacklane.com CNAME .
+click.mc.kellogg.northwestern.edu CNAME .
 click.mc.livable.jp CNAME .
 click.mc2.3plearning.com CNAME .
 click.mcemail.renterswarehouse.com CNAME .
@@ -35762,6 +35952,7 @@ click.member.kylottery.com CNAME .
 click.merck.com CNAME .
 click.message.vanityfairlingerie.com CNAME .
 click.messages.plymouth.edu CNAME .
+click.messages.postmates.com CNAME .
 click.miniclipmail.com CNAME .
 click.mktg.cwfncl.com CNAME .
 click.morning7.theskimm.com CNAME .
@@ -35774,6 +35965,7 @@ click.n.ebookers.com CNAME .
 click.ncs-email.co.uk CNAME .
 click.ndbhealth.com CNAME .
 click.nestlewatersbrands.com CNAME .
+click.network.unitedway.org CNAME .
 click.news-legrand.fr CNAME .
 click.news.adairs.com.au CNAME .
 click.news.bioritmo.com.br CNAME .
@@ -35788,15 +35980,16 @@ click.news.gordonbrothers.com CNAME .
 click.news.hrmri.com CNAME .
 click.news.instantluxe.com CNAME .
 click.news.jnjmedicaldevicescompaniescommslatam.com CNAME .
+click.news.kfzteile24.de CNAME .
 click.news.loggi.com CNAME .
 click.news.medela.ca CNAME .
 click.news.medela.co.uk CNAME .
 click.news.medela.com.au CNAME .
 click.news.medela.de CNAME .
 click.news.medela.it CNAME .
+click.news.moneyhouse.ch CNAME .
 click.news.netpincer.hu CNAME .
 click.news.pimkie.com CNAME .
-click.news.swift.com.br CNAME .
 click.newsfromted.com CNAME .
 click.newsletter.icesports.com CNAME .
 click.newsletter.kanui.com.br CNAME .
@@ -35819,14 +36012,14 @@ click.playeagleridge-email.com CNAME .
 click.pokercentralemail.com CNAME .
 click.polmail.dk CNAME .
 click.post.utilitiesjobinsider.com CNAME .
+click.promotions.sprouts.com CNAME .
 click.pulley.motordlr.com CNAME .
 click.quattro.motordlr.com CNAME .
 click.redrover-alerts.org CNAME .
+click.regions.sncf.com CNAME .
 click.reply.calpol.co.uk CNAME .
-click.reply.ien.com CNAME .
 click.reply.regaine.co.uk CNAME .
 click.rotary.motordlr.com CNAME .
-click.s7.inboundtestdomain.com CNAME .
 click.s7.sfmc-demo.com CNAME .
 click.salesforce.thaiunion.com CNAME .
 click.santaluciapromociones.es CNAME .
@@ -35856,23 +36049,22 @@ click.sfmcmail.vanwagenen.com CNAME .
 click.sfxii-em.com CNAME .
 click.shokuiki.tokiomarine-nichido.co.jp CNAME .
 click.simedarbymotors.com.sg CNAME .
-click.simplify.vivint.com CNAME .
 click.smarteyes.com CNAME .
 click.smartpower.vivintsolar.com CNAME .
 click.smc.centraide.org CNAME .
 click.smc.cordvida.com.br CNAME .
 click.smc.humanwoman.net CNAME .
 click.smc.margarethowell.jp CNAME .
-click.smc.number26.de CNAME .
 click.smc.otpn.jp CNAME .
+click.smc.saneibd.com CNAME .
 click.smc.us-onlinestore.com CNAME .
 click.sp.mdj.jp CNAME .
-click.steambus.motordlr.com CNAME .
 click.store.fiskars.com CNAME .
 click.support.bualuang.co.th CNAME .
 click.t.connect.transportnsw.info CNAME .
 click.tapit-email.com.co CNAME .
 click.teamzakelijk.essent.nl CNAME .
+click.teliab2b.no CNAME .
 click.test-accu-chek-email.com CNAME .
 click.thriftbooks-email.com CNAME .
 click.tim.sf.celulardireto.com.br CNAME .
@@ -35912,15 +36104,17 @@ tl275vgsxyth4w-rfnk9nr1b4j70.click-sap.sfmc-marketing.com CNAME .
 tl5hyg4zgfjvcgl3hmf23t4zm5f8.click-sap.sfmc-marketing.com CNAME .
 tl6jf5jw59qnsxlvh86qk-0kzbkq.click-sap.sfmc-marketing.com CNAME .
 tl790ndlm8w2kfbwy6kxdxqs8l00.click-sap.sfmc-marketing.com CNAME .
-tl7cxbmztjy6sxpvr42chzh0fbmy.click-sap.sfmc-marketing.com CNAME .
 tl7jx72jmd5q55trm1ksdq77hs41.click-sap.sfmc-marketing.com CNAME .
+tl8m6xvgjt9yrr2gl6xlswplqqj8.click-sap.sfmc-marketing.com CNAME .
 tl967l29wn4h92sbtwmx1f4w53v0.click-sap.sfmc-marketing.com CNAME .
 tlb6-l5yn6r4l98w05484-0lb3f0.click-sap.sfmc-marketing.com CNAME .
 tlbn5090-2gmw0lct0bq717vfg14.click-sap.sfmc-marketing.com CNAME .
+tlbrynp7l4g66hwzsr1sbsb-lj74.click-sap.sfmc-marketing.com CNAME .
 tldtt8kj41klrk430x3r0s8mvpjq.click-sap.sfmc-marketing.com CNAME .
 tlf2cytzsmgykvttt1zb2dnlz9b4.click-sap.sfmc-marketing.com CNAME .
 tlf76jk17gz68vr6jhh8p7j79qwq.click-sap.sfmc-marketing.com CNAME .
 tlgvz8r5p9l-yzsd95qpm922lm71.click-sap.sfmc-marketing.com CNAME .
+tlh-dn4gwrcc-3slnzt51xyds7-4.click-sap.sfmc-marketing.com CNAME .
 tlhb6bbxxbvrqj9f52g78qd-ns91.click-sap.sfmc-marketing.com CNAME .
 tlhx-r7s82jj8w-cdwj0z1w-pnmy.click-sap.sfmc-marketing.com CNAME .
 tlm03w78z9r2y9t-h39wm2d9sh8q.click-sap.sfmc-marketing.com CNAME .
@@ -35928,7 +36122,6 @@ tlm059kf-yj606k5w13527cnghdq.click-sap.sfmc-marketing.com CNAME .
 tlpcb0n9vb7dtj0xdpmxzwzdmvsm.click-sap.sfmc-marketing.com CNAME .
 tlpfb4vzcm96vh5j2q0lpmk-c-vq.click-sap.sfmc-marketing.com CNAME .
 tlpj211lbds17x16xh58l52qc9-4.click-sap.sfmc-marketing.com CNAME .
-tlpvsc2v4hpnw9y9vpfmrw40gd5y.click-sap.sfmc-marketing.com CNAME .
 tlq05c08gcdnkj-q7gmsxk6m3xm1.click-sap.sfmc-marketing.com CNAME .
 tlq797wznl8r3vl0p85s4rxvz6z0.click-sap.sfmc-marketing.com CNAME .
 tls78j1vb6ppvq2hcy-nqf14jz00.click-sap.sfmc-marketing.com CNAME .
@@ -35942,6 +36135,7 @@ tlw5-zjh2wthp07h9bljv2yyyt60.click-sap.sfmc-marketing.com CNAME .
 tlx0yz28wq0mgqj3fn5mf8qyhck1.click-sap.sfmc-marketing.com CNAME .
 tlx640bx93-t3fvw0vw9g8x3pr-4.click-sap.sfmc-marketing.com CNAME .
 tlx74195-s439xl4hhdrqr524mgq.click-sap.sfmc-marketing.com CNAME .
+tlxmk2yzzmdmrzjg0hzkmm164mk1.click-sap.sfmc-marketing.com CNAME .
 tlxp9ry3nm916mpbgft114df5kly.click-sap.sfmc-marketing.com CNAME .
 tlynv7j4kj-6jks081hk5r6y42v4.click-sap.sfmc-marketing.com CNAME .
 click.agy.newyorklife.com CNAME .
@@ -35969,13 +36163,13 @@ cloud.em.calusatravel.com CNAME .
 cloud.ieb.es CNAME .
 cloud.university.haifa.ac.il CNAME .
 go.el-al.info CNAME .
-image.s3.qa1.subscribertestdomain.com CNAME .
 image.s4.qa1.customertestdomain.com CNAME .
 image.s4.qa1.subscribertestdomain.com CNAME .
-image.s4.qa3.subscribertestdomain.com CNAME .
 images.emails.united.com CNAME .
 mktcloud.imagin.com CNAME .
 pages.canatc.ca CNAME .
+tmm.straps1-qa.sfmctest.com CNAME .
+view.business.tstt.co.tt CNAME .
 view.comunicacao.casasbahiapay.com.br CNAME .
 view.email.aircairo.com CNAME .
 view.eml.farmersgroupselect.com CNAME .

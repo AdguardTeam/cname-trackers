@@ -30,6 +30,7 @@ a8.arrrt-shop.com
 a8.au-hikarinet.com
 a8.avalon-works.com
 a8.b-cafe.net
+a8.babyandme.co.jp
 a8.bambi-craft.com
 a8.bandel.jp
 a8.banninkun.com
@@ -809,7 +810,6 @@ a8cv.cloudthome.com
 a8cv.coco-gourmet.com
 a8cv.codmon.com
 a8cv.coloris.shop
-a8cv.contents-sales.net
 a8cv.control.cloudphotobook.com
 a8cv.coopnet.or.jp
 a8cv.cosmeonline.com
@@ -1069,7 +1069,6 @@ a8cv.omobic.com
 a8cv.omtogether.jp
 a8cv.one-netbook.jp
 a8cv.onebride.jp
-a8cv.online-mega.com
 a8cv.online.aivil.jp
 a8cv.online.bell-road.com
 a8cv.online.d-school.co
@@ -1110,6 +1109,7 @@ a8cv.rank-checker.com
 a8cv.rawfood-lohas.com
 a8cv.raycop.co.jp
 a8cv.rayel.co.jp
+a8cv.reds-denki.com
 a8cv.rehome-navi.com
 a8cv.renoveru.jp
 a8cv.repitte.jp
@@ -1232,7 +1232,6 @@ a8cv.wakan.shop
 a8cv.waterserver.co.jp
 a8cv.web-planners.net
 a8cv.wedding.mynavi.jp
-a8cv.whynot.jp
 a8cv.will-agaclinic.com
 a8cv.will-gocon.net
 a8cv.withcode.tech

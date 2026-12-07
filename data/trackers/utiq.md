@@ -23,6 +23,7 @@
 | o2de.mno.link | frontend.prod.utiq-aws.net |
 | orangefr.mno.link | frontend.prod.utiq-aws.net |
 | ores-fixed.mno.link | frontend.prod.utiq-aws.net |
+| releases.utiq.com | frontend.prod.utiq-aws.net |
 | service.utiq.com | frontend.prod.utiq-aws.net |
 | sfr.mno.link | frontend.prod.utiq-aws.net |
 | timit.mno.link | frontend.prod.utiq-aws.net |
@@ -141,6 +142,7 @@
 | utiq.dzfoot.com | frontend.prod.utiq-aws.net |
 | utiq.easyvoyage.com | frontend.prod.utiq-aws.net |
 | utiq.eatbetter.de | frontend.prod.utiq-aws.net |
+| utiq.echo24.de | frontend.prod.utiq-aws.net |
 | utiq.edcom.fr | frontend.prod.utiq-aws.net |
 | utiq.einbuergerungstest-online.de | frontend.prod.utiq-aws.net |
 | utiq.einbuergerungstest-online.eu | frontend.prod.utiq-aws.net |
@@ -587,6 +589,7 @@
 | vfuk.mno.link | frontend.prod.utiq-aws.net |
 | yesss-a1at.mno.link | frontend.prod.utiq-aws.net |
 | bgtfr-test.mno.link | frontend.test.utiq-aws.net |
+| dtde-test.mno.link | frontend.test.utiq-aws.net |
 | dtpen-test.mno.link | frontend.test.utiq-aws.net |
 | esca-test.mno.link | frontend.test.utiq-aws.net |
 | fakexa-test.mno.link | frontend.test.utiq-aws.net |
@@ -603,5 +606,6 @@
 | utiq.utest3.work | frontend.test.utiq-aws.net |
 | vfdemsp.mno.link | frontend.test.utiq-aws.net |
 | vfesmsp.mno.link | frontend.test.utiq-aws.net |
+| vfuk-test.mno.link | frontend.test.utiq-aws.net |
 | vfde-fixed6.mno.link | frontend6.prod.utiq-aws.net |
 | vmo2uk.mno.link | vmo2uk.frontend.prod.utiq-aws.net |

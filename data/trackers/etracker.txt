@@ -14,7 +14,6 @@
 ||analytics.kist-escherich.com^
 ||analytics.knowb.io^
 ||analytics.meygeneralbau.de^
-||assets.telefonanlage-shop.de^
 ||atrdb.laeckerli-huus.ch^
 ||auszeichnungen.pokale-nrw.de^
 ||b54.bude54.de^
@@ -51,6 +50,7 @@
 ||data.runners-kitchen.com^
 ||data.soristudios.de^
 ||data.uk.kutchenhaus.com^
+||daten.akademis-internatsberatung.de^
 ||debug.onofficeom.com^
 ||defabc.black-label-coffee.de^
 ||dev.schmutte.com^
@@ -58,6 +58,7 @@
 ||dts.suchmeisterei.de^
 ||dzt.germany.travel^
 ||e.buechnerbarella.de^
+||e.gabor.com^
 ||e.heimat.style^
 ||e.mediherz-shop.de^
 ||e.medikamente-per-klick.de^
@@ -88,7 +89,6 @@
 ||et.goal-based.investments^
 ||et.hv-bayern.de^
 ||et.immobilien-strobl.de^
-||et.lavita.com^
 ||et.lerche-werbemittel.de^
 ||et.lioran.de^
 ||et.loewen-play.de^
@@ -273,6 +273,7 @@
 ||s.hamburg.de^
 ||s.lotto-hessen.de^
 ||s.materna.de^
+||salzburg.sashimson.com^
 ||salzburg.semsea.at^
 ||sas2.arrowforge.de^
 ||services.ch.rotho.com^
@@ -398,6 +399,7 @@
 ||vault.naturesbest-pferd.de^
 ||vault.raiffeisen-bio-brennstoffe.de^
 ||vault.raiffeisenmarkt.de^
+||view.flavorpulse.app^
 ||wa.heimatlinse.de^
 ||wbtr.chgmeridian.com^
 ||wcon.eppi.cz^
@@ -436,6 +438,7 @@
 ||webcontr.1a-neuware.de^
 ||webcontr.4fighter.com^
 ||webcontr.4pace.com^
+||webcontr.a-d-design.de^
 ||webcontr.algamar.de^
 ||webcontr.aquarius-prolife.com^
 ||webcontr.aulairenicus.de^
@@ -447,6 +450,7 @@
 ||webcontr.bet-at-home.de^
 ||webcontr.bonbonladenundfeines.de^
 ||webcontr.borowski-glas.de^
+||webcontr.caravan-center-nord.de^
 ||webcontr.cargocover.de^
 ||webcontr.caso-design.de^
 ||webcontr.chairgo.de^
@@ -479,7 +483,6 @@
 ||webcontr.kabelschuhe-shop.de^
 ||webcontr.karbenopenair.de^
 ||webcontr.kindergartenbedarf-haidig.de^
-||webcontr.kitchen-concept.de^
 ||webcontr.kontor4.de^
 ||webcontr.kues-selm.de^
 ||webcontr.l.de^
@@ -493,6 +496,7 @@
 ||webcontr.lottosachsenanhalt.de^
 ||webcontr.luftwassertechnik.de^
 ||webcontr.luxentu.de^
+||webcontr.maas.de^
 ||webcontr.madena.de^
 ||webcontr.mea-living.de^
 ||webcontr.meindienstrad.services^
@@ -542,6 +546,7 @@
 ||webcontr.wnxe.de^
 ||webcontr.wolkenlosundheiter.de^
 ||webcontr.yourfashionplace.de^
+||webcontre.prokon.energy^
 ||webcontrol.brenners-altholz.at^
 ||webctr.ayurveda-wagner.de^
 ||webctrl.dalimed.de^
@@ -583,6 +588,7 @@
 ||webstt0037.onofficeom.com^
 ||webstt0038.onofficeom.com^
 ||webstt0039.onofficeom.com^
+||webstt0040.onofficeom.com^
 ||webstt0041.onofficeom.com^
 ||webstt0042.onofficeom.com^
 ||webstt0044.onofficeom.com^
@@ -590,6 +596,7 @@
 ||webstt0048.onofficeom.com^
 ||webstt0049.onofficeom.com^
 ||webstt0050.onofficeom.com^
+||webstt0051.onofficeom.com^
 ||webstt0052.onofficeom.com^
 ||webstt0053.onofficeom.com^
 ||webstt0056.onofficeom.com^
@@ -599,6 +606,7 @@
 ||webstt0061.onofficeom.com^
 ||webstt0063.onofficeom.com^
 ||webstt0064.onofficeom.com^
+||webstt0066.onofficeom.com^
 ||webstt0067.onofficeom.com^
 ||webstt0068.onofficeom.com^
 ||webstt0069.onofficeom.com^
@@ -621,16 +629,20 @@
 ||webstt0090.onofficeom.com^
 ||webstt0092.onofficeom.com^
 ||webstt0094.onofficeom.com^
+||webstt0095.onofficeom.com^
 ||webstt0096.onofficeom.com^
 ||webstt0100.onofficeom.com^
 ||webstt0102.onofficeom.com^
 ||webstt0103.onofficeom.com^
+||webstt0105.onofficeom.com^
 ||webstt0107.onofficeom.com^
 ||webstt0109.onofficeom.com^
 ||webstt0111.onofficeom.com^
 ||webstt0113.onofficeom.com^
 ||webstt0114.onofficeom.com^
+||webstt0116.onofficeom.com^
 ||webstt0117.onofficeom.com^
+||webstt0127.onofficeom.com^
 ||websy.skillyofficial.com^
 ||webtr.cc-egov.de^
 ||webtr.codearchitekten.de^

@@ -99,6 +99,7 @@
 | affil.svepomoci.cz | cz.affilbox.cz |
 | affil.svj-info.cz | cz.affilbox.cz |
 | affil.tadytuto.cz | cz.affilbox.cz |
+| affil.tradestreet.cz | cz.affilbox.cz |
 | affil.triko4u.cz | cz.affilbox.cz |
 | affil.unuo.cz | cz.affilbox.cz |
 | affil.unuo.sk | cz.affilbox.cz |
@@ -119,7 +120,6 @@
 | affilbox.kronikazivota.cz | cz.affilbox.cz |
 | affilbox.kronikazivota.sk | cz.affilbox.cz |
 | affilbox.kvaskovanie.sk | cz.affilbox.cz |
-| affilbox.stygremvkleci.cz | cz.affilbox.cz |
 | affilbox.tikoki.com | cz.affilbox.cz |
 | affilbox.visionbook.sk | cz.affilbox.cz |
 | affilbox.zdravedesiate.sk | cz.affilbox.cz |
@@ -263,7 +263,6 @@
 | affiliate.stibio.cz | cz.affilbox.cz |
 | affiliate.studio51.team | cz.affilbox.cz |
 | affiliate.susene-maso.cz | cz.affilbox.cz |
-| affiliate.svarecky-obchod.cz | cz.affilbox.cz |
 | affiliate.t6power.cz | cz.affilbox.cz |
 | affiliate.tajomstvozenskejprosperity.sk | cz.affilbox.cz |
 | affiliate.talkey.com | cz.affilbox.cz |
@@ -423,6 +422,7 @@
 | partener.aeriumshop.ro | cz.affilbox.cz |
 | partner-affilbox.telly.cz | cz.affilbox.cz |
 | partner.2din.cz | cz.affilbox.cz |
+| partner.active-holiday.cz | cz.affilbox.cz |
 | partner.aerium.sk | cz.affilbox.cz |
 | partner.aeriumshop.hr | cz.affilbox.cz |
 | partner.aeriumshop.nl | cz.affilbox.cz |
@@ -474,7 +474,6 @@
 | partner.candy.cz | cz.affilbox.cz |
 | partner.caskrmeni.cz | cz.affilbox.cz |
 | partner.cbdcko.cz | cz.affilbox.cz |
-| partner.cbdstar.cz | cz.affilbox.cz |
 | partner.cbdsuperhero.cz | cz.affilbox.cz |
 | partner.cebia.com | cz.affilbox.cz |
 | partner.cebia.cz | cz.affilbox.cz |
@@ -573,7 +572,6 @@
 | partner.gurufinance.cz | cz.affilbox.cz |
 | partner.hanamoneam.com | cz.affilbox.cz |
 | partner.happy-power.cz | cz.affilbox.cz |
-| partner.hegesztok-bolt.hu | cz.affilbox.cz |
 | partner.hizeromop.com | cz.affilbox.cz |
 | partner.hodinarstvi.cz | cz.affilbox.cz |
 | partner.hoska-tour.cz | cz.affilbox.cz |
@@ -806,7 +804,6 @@
 | partner.zombeek.cz | cz.affilbox.cz |
 | partner.zonky.cz | cz.affilbox.cz |
 | partner.zooshopik.cz | cz.affilbox.cz |
-| partner.zvaracky-obchod.sk | cz.affilbox.cz |
 | partnerek.aerium.hu | cz.affilbox.cz |
 | partneri.affiliatevyzva.cz | cz.affilbox.cz |
 | partneri.alchemistr.cz | cz.affilbox.cz |

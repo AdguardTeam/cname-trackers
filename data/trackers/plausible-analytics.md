@@ -308,7 +308,6 @@
 | stats.cfcasts.com | custom.plausible.io |
 | stats.changelog.com | custom.plausible.io |
 | stats.chronoslabs.net | custom.plausible.io |
-| stats.clavisaurea.xyz | custom.plausible.io |
 | stats.cleverdiabetic.com | custom.plausible.io |
 | stats.coachinghive.com | custom.plausible.io |
 | stats.code-it-studio.de | custom.plausible.io |
@@ -670,7 +669,6 @@
 | tipstats.onepagelove.com | custom.plausible.io |
 | tock.weg.plus | custom.plausible.io |
 | track.slickinbox.com | custom.plausible.io |
-| traffic.taktikal.is | custom.plausible.io |
 | triton.companyegg.com | custom.plausible.io |
 | usage.growthbook.io | custom.plausible.io |
 | varys.asongofzandc.xyz | custom.plausible.io |

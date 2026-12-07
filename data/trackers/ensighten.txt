@@ -113,8 +113,6 @@
 ||assets1.vero.com.au^
 ||attribution.batesfootwear.com^
 ||attribution.grasshoppers.com^
-||attribution.hushpuppies.com^
-||attribution.keds.com^
 ||attribution.lebara.com^
 ||attribution.sperry.com^
 ||attribution.tescomobile.com^
@@ -252,7 +250,6 @@
 ||ensighten.maurices.com^
 ||ensighten.norton.com^
 ||ensighten.postoffice.co.uk^
-||ensighten.safeauto.com^
 ||ensighten.staging2.cedar.digital^
 ||ensightenone.danskespil.dk^
 ||fctms.demo-charitablegift.com^

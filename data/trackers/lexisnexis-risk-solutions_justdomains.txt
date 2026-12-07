@@ -324,6 +324,7 @@ compliance.mohegansuncasino.com
 condition.applause.com
 connect.briopay.com
 connect.everywherepaycard.com
+connect.everywherereward.com
 connect.moneynetwork.com
 connect.premieraccesscard.com
 connect.solspark.com
@@ -344,6 +345,7 @@ content.amerantbank.com
 content.apruvd.com
 content.asurion53.com
 content.atmosphere.ca
+content.aurasvc.io
 content.b-social.io
 content.backend-capital.com
 content.bangkokabayan.com
@@ -384,6 +386,7 @@ content.dstv.com
 content.dwd.wisconsin.gov
 content.ebanking-services.com
 content.ecampus.com
+content.echocredit.com
 content.egyptair.com
 content.energbank.com
 content.espace-client.hellobank.fr
@@ -713,6 +716,7 @@ fp.homeessentials.co.uk
 fp.jacamo.co.uk
 fp.jdwilliams.co.uk
 fp.joyobank.chance.co.jp
+fp.liverpool.com.mx
 fp.marisota.co.uk
 fp.nypti.org
 fp.premierman.com
@@ -1080,7 +1084,6 @@ px.islandsbanki.is
 qfp.intuit.com
 qrimages.qatarairways.com
 query.capitalontap.com
-r.hokodo.co
 r7s.scl.swisscom.ch
 ranzg.agribank.co.nz
 ranzg.agribank.com.au
@@ -1167,12 +1170,9 @@ secure.freshbooks.com
 secure.idbank.it
 secure.jumia.ci
 secure.jumia.co.ke
-secure.jumia.com.dz
 secure.jumia.com.eg
 secure.jumia.com.gh
 secure.jumia.com.ng
-secure.jumia.com.tn
-secure.jumia.dz
 secure.jumia.ma
 secure.jumia.sn
 secure.jumia.ug
@@ -1217,7 +1217,6 @@ srv.squaretrade.se
 ssafp.samsclub.com
 ssl.payjustnow.com
 st10.sofi.com
-stat.bluorbank.lv
 static.bc-cdn.io
 static.fairstone.ca
 static.sb-cdn.io
@@ -1382,6 +1381,7 @@ tm.uship.com
 tm4.debsdemo.com
 tmboi.365online.com
 tmboi.bol-na.bankofirelanddigital.com
+tmboi.businessonline-boi.com
 tmboi.sepa-commercial.boigroup.net
 tmcdn.7sultanscasino.com
 tmcdn.alljackpotscasino.com

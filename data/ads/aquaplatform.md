@@ -157,6 +157,7 @@
 | Disguise | Tracker |
 | ---- | ---- |
 | console.conservativestar.com | adaptigo-console.aquaplatform.com |
+| console.headlinesmart.com | adaptigo-console.aquaplatform.com |
 | console.informingnews.com | adaptigo-console.aquaplatform.com |
 | console.thedailyhorn.com | adaptigo-console.aquaplatform.com |
 | by.addrecipes.com | adaptigo-delivery.aquaplatform.com |
@@ -164,6 +165,7 @@
 | www.by.informingnews.com | adaptigo-delivery.aquaplatform.com |
 | cdn.conservativestar.com | adaptigo-static.aquaplatform.com |
 | cdn.headlinesmart.com | adaptigo-static.aquaplatform.com |
+| cdn.thedailyhorn.com | adaptigo-static.aquaplatform.com |
 | console.adbility-media.com | adbility-console.aquaplatform.com |
 | servedby.adbility-media.com | adbility-delivery.aquaplatform.com |
 | revive.ahk.de | ahk-delivery.aquaplatform.com |
@@ -306,6 +308,7 @@
 | www.banners.geminipub.com | hourmedia-static.aquaplatform.com |
 | www.images.hour-media.com | hourmedia-static.aquaplatform.com |
 | console.insideradverts.com | im-console.aquaplatform.com |
+| www.console.insideradverts.com | im-console.aquaplatform.com |
 | servedby.insideradverts.com | im-delivery.aquaplatform.com |
 | static.insideradverts.com | im-static.aquaplatform.com |
 | www.static.insideradverts.com | im-static.aquaplatform.com |
@@ -376,7 +379,6 @@
 | images.addurance.com | platformiq-cdn.aquaplatform.com |
 | images.etnomedia.nl | platformiq-cdn.aquaplatform.com |
 | images.hlipublishing.com | platformiq-cdn.aquaplatform.com |
-| images.informatm.com | platformiq-cdn.aquaplatform.com |
 | images.mannenmedia.nl | platformiq-cdn.aquaplatform.com |
 | images.proxena-adserver.com | platformiq-cdn.aquaplatform.com |
 | images.xtraa.org | platformiq-cdn.aquaplatform.com |
@@ -401,6 +403,7 @@
 | adserver.rtvutrechtreclame.nl | platformiq-del.aquaplatform.com |
 | adztech-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | brandmovers-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
+| dtc-adserver-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | edgeadserver-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | eo-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | growthtrac-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
@@ -471,6 +474,7 @@
 | adserver.sniffies.com | revivehosted-delivery.aquaplatform.com |
 | servedby-thinkresult.revive-adserver.net | revivehosted-delivery.aquaplatform.com |
 | servedby.cricketworld.com | revivehosted-delivery.aquaplatform.com |
+| servedby.falconstudios.com | revivehosted-delivery.aquaplatform.com |
 | servedby.isn.nl | revivehosted-delivery.aquaplatform.com |
 | servedby.revive-adserver.net | revivehosted-delivery.aquaplatform.com |
 | servedby.thinkresult.in | revivehosted-delivery.aquaplatform.com |
@@ -485,6 +489,7 @@
 | servedby.medlabmag.com | ridgewood-delivery.aquaplatform.com |
 | servedby.pppmag.com | ridgewood-delivery.aquaplatform.com |
 | static.pppmag.com | ridgewood-static.aquaplatform.com |
+| www.static.pppmag.com | ridgewood-static.aquaplatform.com |
 | console.cavalier-romand.ch | romand-console.aquaplatform.com |
 | ads.cavalier-romand.ch | romand-delivery.aquaplatform.com |
 | images.cavalier-romand.ch | romand-static.aquaplatform.com |

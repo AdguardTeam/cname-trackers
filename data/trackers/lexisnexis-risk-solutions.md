@@ -173,6 +173,7 @@
     * h-6719uhzs.online-metrix.net
     * h-68mv9954.online-metrix.net
     * h-69glwtrs.online-metrix.net
+    * h-69ylyxbe.online-metrix.net
     * h-6a6y6kka.online-metrix.net
     * h-6bp8wff7.online-metrix.net
     * h-6cmk1gw7.online-metrix.net
@@ -180,6 +181,7 @@
     * h-6ej4o5iw.online-metrix.net
     * h-6fg6rcgd.online-metrix.net
     * h-6hpsl0li-3.online-metrix.net
+    * h-6hpsl0li-4.online-metrix.net
     * h-6hpsl0li.online-metrix.net
     * h-6i24djkv.online-metrix.net
     * h-6jfhwoo3.online-metrix.net
@@ -215,7 +217,6 @@
     * h-76ussz09.online-metrix.net
     * h-77i6ozsw.online-metrix.net
     * h-7aid6tml.online-metrix.net
-    * h-7bugohi5.online-metrix.net
     * h-7dqfcaj0.online-metrix.net
     * h-7f5tkjoc.online-metrix.net
     * h-7gmzrj2o.online-metrix.net
@@ -402,7 +403,6 @@
     * h-bjrekxkm.online-metrix.net
     * h-bk85c11s.online-metrix.net
     * h-blp4gupl.online-metrix.net
-    * h-blueorangebank.online-metrix.net
     * h-bluevine.online-metrix.net
     * h-bmfe8lje.online-metrix.net
     * h-bmo.online-metrix.net
@@ -1243,12 +1243,9 @@
 | metrics.boatsgroup.com | h-5pjetc2s.online-metrix.net |
 | secure.jumia.ci | h-5pxao9h8.online-metrix.net |
 | secure.jumia.co.ke | h-5pxao9h8.online-metrix.net |
-| secure.jumia.com.dz | h-5pxao9h8.online-metrix.net |
 | secure.jumia.com.eg | h-5pxao9h8.online-metrix.net |
 | secure.jumia.com.gh | h-5pxao9h8.online-metrix.net |
 | secure.jumia.com.ng | h-5pxao9h8.online-metrix.net |
-| secure.jumia.com.tn | h-5pxao9h8.online-metrix.net |
-| secure.jumia.dz | h-5pxao9h8.online-metrix.net |
 | secure.jumia.ma | h-5pxao9h8.online-metrix.net |
 | secure.jumia.sn | h-5pxao9h8.online-metrix.net |
 | secure.jumia.ug | h-5pxao9h8.online-metrix.net |
@@ -1272,6 +1269,7 @@
 | content.otpinternetbanking.md | h-6719uhzs.online-metrix.net |
 | fms-dev.citysavings.net.ph | h-68mv9954.online-metrix.net |
 | contents.healthfirst.org | h-69glwtrs.online-metrix.net |
+| content.aurasvc.io | h-69ylyxbe.online-metrix.net |
 | dev-rmscheck.sbifxt.co.jp | h-6a6y6kka.online-metrix.net |
 | device.register.greenlight.com | h-6bp8wff7.online-metrix.net |
 | asset.nomura.co.jp | h-6cmk1gw7.online-metrix.net |
@@ -1279,6 +1277,7 @@
 | content.affinityfcu.com | h-6ej4o5iw.online-metrix.net |
 | provider-services.openbank.mx | h-6fg6rcgd.online-metrix.net |
 | tmboi.365online.com | h-6hpsl0li-3.online-metrix.net |
+| tmboi.businessonline-boi.com | h-6hpsl0li-4.online-metrix.net |
 | tmboi.bol-na.bankofirelanddigital.com | h-6hpsl0li.online-metrix.net |
 | cdle-prof.clouduim.cdle.state.co.us | h-6i24djkv.online-metrix.net |
 | lnthxsvc.tsp.gov | h-6jfhwoo3.online-metrix.net |
@@ -1321,7 +1320,6 @@
 | analyze.central1.cc | h-76ussz09.online-metrix.net |
 | shield.smileapi.io | h-77i6ozsw.online-metrix.net |
 | apps.shift.com.au | h-7aid6tml.online-metrix.net |
-| r.hokodo.co | h-7bugohi5.online-metrix.net |
 | telem.astro.space | h-7dqfcaj0.online-metrix.net |
 | analytics.inteflow.com.au | h-7f5tkjoc.online-metrix.net |
 | content.thebankoflondon.com | h-7gmzrj2o.online-metrix.net |
@@ -1712,7 +1710,6 @@
 | custprof.t-mobile.com | h-bjrekxkm.online-metrix.net |
 | continuum.ford.com | h-bk85c11s.online-metrix.net |
 | checkout.walz.de | h-blp4gupl.online-metrix.net |
-| stat.bluorbank.lv | h-blueorangebank.online-metrix.net |
 | tm-analytics.bluevine.com | h-bluevine.online-metrix.net |
 | tmx.idp.eu.safenetid.com | h-bmfe8lje.online-metrix.net |
 | tmx.idp.safenetid.com | h-bmfe8lje.online-metrix.net |
@@ -1749,6 +1746,7 @@
 | securecheckout.halloweencostumes.com | h-buyfun.online-metrix.net |
 | tmxjs.tokyodisneyresort.jp | h-bw1fkozp.online-metrix.net |
 | content-48.cnb.com | h-bw1uup65.online-metrix.net |
+| content.echocredit.com | h-bznjuzam.online-metrix.net |
 | content.joracredit.com | h-bznjuzam.online-metrix.net |
 | content.quickcredit.com | h-bznjuzam.online-metrix.net |
 | consortium.adib.ae | h-c3ar8i1r.online-metrix.net |
@@ -1934,6 +1932,7 @@
 | tags.dazn.com | h-dazn.online-metrix.net |
 | connect.briopay.com | h-ddqvf3r9.online-metrix.net |
 | connect.everywherepaycard.com | h-ddqvf3r9.online-metrix.net |
+| connect.everywherereward.com | h-ddqvf3r9.online-metrix.net |
 | connect.moneynetwork.com | h-ddqvf3r9.online-metrix.net |
 | connect.premieraccesscard.com | h-ddqvf3r9.online-metrix.net |
 | connect.solspark.com | h-ddqvf3r9.online-metrix.net |
@@ -2501,6 +2500,7 @@
 | df.fragrancex.com | h.online-metrix.net |
 | fp.avatrade.com | h.online-metrix.net |
 | fp.gucci.com | h.online-metrix.net |
+| fp.liverpool.com.mx | h.online-metrix.net |
 | gateway.jmbullion.com | h.online-metrix.net |
 | h.greenmangaming.com | h.online-metrix.net |
 | metrix.motosport.com | h.online-metrix.net |

@@ -16,9 +16,11 @@
 ||ca-fr.h24.news^
 ||central.us.h24.news^
 ||cf-le-test.9to16.io^
+||cf.saas-le-test.h24.news^
 ||ch-fr.h24.news^
 ||client.h24.news^
 ||cms.h24.news^
+||co.h24.news^
 ||confluence.h24.news^
 ||customer.h24.news^
 ||database.h24.news^
@@ -88,6 +90,7 @@
 ||l.bourseinside.fr^
 ||l.caminteresse.fr^
 ||l.capital.fr^
+||l.capsted.com^
 ||l.carenews.com^
 ||l.centre-presse.fr^
 ||l.centrepresseaveyron.fr^
@@ -137,6 +140,7 @@
 ||l.equidia.fr^
 ||l.euronews.com^
 ||l.familiscope.fr^
+||l.fapresseetconseils.com^
 ||l.femmeactuelle.fr^
 ||l.filmstarts.de^
 ||l.fip.fr^
@@ -236,6 +240,7 @@
 ||l.leparisien.fr^
 ||l.lephoceen.fr^
 ||l.lepoint.fr^
+||l.lepointveterinaire.fr^
 ||l.lepopulaire.fr^
 ||l.lequipe.fr^
 ||l.lequotidiendelart.com^
@@ -274,6 +279,7 @@
 ||l.midilibre.fr^
 ||l.minhavida.com.br^
 ||l.moarty.com^
+||l.moarty.fr^
 ||l.modesettravaux.fr^
 ||l.monacomatin.mc^
 ||l.moselle.tv^
@@ -340,6 +346,7 @@
 ||l.semeur.com^
 ||l.sensacine.com^
 ||l.sensacine.com.mx^
+||l.solobasket.com^
 ||l.sportauto.fr^
 ||l.sports.fr^
 ||l.sportsmole.co.uk^
@@ -365,6 +372,7 @@
 ||l.traxmag.com^
 ||l.tribuca.net^
 ||l.tribunedelyon.fr^
+||l.trivela.com.br^
 ||l.tudogostoso.com.br^
 ||l.turbo.fr^
 ||l.tvauquotidien.com^

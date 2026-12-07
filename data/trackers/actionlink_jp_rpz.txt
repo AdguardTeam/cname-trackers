@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796045459380        ; Serial
+           1796651044678        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -83,7 +83,6 @@ al.maikon.jp CNAME .
 al.marukajozo-shop.jp CNAME .
 al.masuyone.com CNAME .
 al.megumistory.jp CNAME .
-al.mikegray.jp CNAME .
 al.mitsubachi-note.com CNAME .
 al.mizunoes.com CNAME .
 al.morigaku.jp CNAME .

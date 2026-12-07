@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796045459380        ; Serial
+           1796646860601        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -183,6 +183,7 @@ $TTL 300
 3231172.notifysrv.com CNAME .
 3232032.notifysrv.com CNAME .
 3232836.notify6.com CNAME .
+3232836.notifysrv.com CNAME .
 3234742.notifysrv.com CNAME .
 3238124.notifysrv.com CNAME .
 3239522.notifysrv.com CNAME .
@@ -330,6 +331,7 @@ $TTL 300
 3410343.notifysrv.com CNAME .
 3414351.notifysrv.com CNAME .
 3416183.notifysrv.com CNAME .
+3416525.notifysrv.com CNAME .
 3419733.notifysrv.com CNAME .
 3420003.notifysrv.com CNAME .
 3420765.notifysrv.com CNAME .
@@ -406,6 +408,7 @@ $TTL 300
 3535661.notify6.com CNAME .
 3538565.notify6.com CNAME .
 3542163.notifysrv.com CNAME .
+3543447.notifysrv.com CNAME .
 3556327.notifysrv.com CNAME .
 3556651.notifysrv.com CNAME .
 3557821.notifysrv.com CNAME .
@@ -428,6 +431,7 @@ $TTL 300
 3572283.notifysrv.com CNAME .
 3572285.notifysrv.com CNAME .
 3572291.notify6.com CNAME .
+3572295.notify6.com CNAME .
 3572299.notify6.com CNAME .
 3572299.notifysrv.com CNAME .
 3572303.notifysrv.com CNAME .
@@ -506,6 +510,7 @@ $TTL 300
 3682181.notify6.com CNAME .
 3682345.notifysrv.com CNAME .
 3684237.notify6.com CNAME .
+3701725.notifysrv.com CNAME .
 3701939.notify6.com CNAME .
 3710069.notify6.com CNAME .
 3710069.notifysrv.com CNAME .
@@ -588,6 +593,7 @@ $TTL 300
 3917506.notify6.com CNAME .
 3917528.notify6.com CNAME .
 3917542.notify6.com CNAME .
+3918078.notify6.com CNAME .
 3919748.notify6.com CNAME .
 3920998.notify6.com CNAME .
 3921002.notify6.com CNAME .
@@ -705,6 +711,7 @@ $TTL 300
 4220540.notify6.com CNAME .
 4229036.notify6.com CNAME .
 4231374.notify6.com CNAME .
+4241048.notify6.com CNAME .
 4255510.notify6.com CNAME .
 4261982.notify6.com CNAME .
 4266030.notify6.com CNAME .
@@ -839,9 +846,10 @@ a.cant3am.com CNAME .
 a.chmsrv.com CNAME .
 a.crme7srv.com CNAME .
 a.eunow4u.com CNAME .
+a.flirtads.net CNAME .
 a.gentlefieldpattern.com CNAME .
 a.happyleafmotion.com CNAME .
-a.klico.link CNAME .
+a.humnert.com CNAME .
 a.ma3ion.com CNAME .
 a.mx.notifysrv.com CNAME .
 a.n4m5x60.com CNAME .
@@ -849,11 +857,11 @@ a.ns.notifysrv.com CNAME .
 a.pinkads.org CNAME .
 a.playa.to CNAME .
 a.q88z1s3.com CNAME .
-a.rocoads.net CNAME .
 a.rw10srv.com CNAME .
-a.santabrowser.com CNAME .
 a.smartfloralab.com CNAME .
+a.t5z3w0p.com CNAME .
 a.tf4srv.com CNAME .
+a.traffic-gold.com CNAME .
 a.vws4brkfst.com CNAME .
 aapi.b2bstars.com CNAME .
 abc.notifysrv.com CNAME .
@@ -1414,8 +1422,7 @@ a.adsession.com CNAME .
 a.advertrek.com CNAME .
 a.bizonads-ssp.com CNAME .
 a.etology.com CNAME .
-a.flirtads.net CNAME .
-a.humnert.com CNAME .
+a.klico.link CNAME .
 a.r8lnet.com CNAME .
-a.t5z3w0p.com CNAME .
-a.traffic-gold.com CNAME .
+a.rocoads.net CNAME .
+a.santabrowser.com CNAME .

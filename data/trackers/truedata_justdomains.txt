@@ -3,7 +3,6 @@
 td.deepsync.com
 td.eatwsk.com
 td.milkjamcreamery.com
-td.myrthada.com
 td.bestproducts.com
 td.bicycling.com
 td.caranddriver.com
@@ -17,6 +16,7 @@ td.goodhousekeeping.com
 td.harpersbazaar.com
 td.housebeautiful.com
 td.menshealth.com
+td.myrthada.com
 td.oprahdaily.com
 td.popularmechanics.com
 td.prevention.com

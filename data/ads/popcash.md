@@ -13,6 +13,7 @@
 * ads-bndlapi.b-cdn.net
 * bs-adserver.b-cdn.net
 * video-ad.b-cdn.net
+* matomo-k8s.b-cdn.net
 * bannieres.b-cdn.net
 * cpmstar.b-cdn.net
 * mythdev.b-cdn.net
@@ -165,7 +166,6 @@
 | anteater.stella-projects.de | deprecated-custom-domains.b-cdn.net |
 | anteater.ttbwsd.com | deprecated-custom-domains.b-cdn.net |
 | anteater.webitize.com | deprecated-custom-domains.b-cdn.net |
-| antelope.gabriellaroche.dev | deprecated-custom-domains.b-cdn.net |
 | antelope.hoap.dev | deprecated-custom-domains.b-cdn.net |
 | antelope.johndbeatty.com | deprecated-custom-domains.b-cdn.net |
 | antelope.journeyofanurse.com | deprecated-custom-domains.b-cdn.net |
@@ -281,7 +281,6 @@
 | chicken.clerklabs.com | deprecated-custom-domains.b-cdn.net |
 | chicken.couleur.io | deprecated-custom-domains.b-cdn.net |
 | chicken.p2pmarketdata.com | deprecated-custom-domains.b-cdn.net |
-| chicken.redbrushart.com | deprecated-custom-domains.b-cdn.net |
 | chimpanzee.designerdailyreport.com | deprecated-custom-domains.b-cdn.net |
 | chinchilla.68keys.io | deprecated-custom-domains.b-cdn.net |
 | chipmunk.sqltoapi.com | deprecated-custom-domains.b-cdn.net |
@@ -326,7 +325,6 @@
 | deer.m1x.co | deprecated-custom-domains.b-cdn.net |
 | deer.ray.io | deprecated-custom-domains.b-cdn.net |
 | dog.christinamoore.us | deprecated-custom-domains.b-cdn.net |
-| dog.justsketch.me | deprecated-custom-domains.b-cdn.net |
 | dog.orbit.love | deprecated-custom-domains.b-cdn.net |
 | dog.rejuvenateyouohio.com | deprecated-custom-domains.b-cdn.net |
 | dog.streameon.com | deprecated-custom-domains.b-cdn.net |
@@ -741,7 +739,6 @@
 | sdegwynml.bmaci.me | deprecated-custom-domains.b-cdn.net |
 | seahorse.brightwayhealth.org | deprecated-custom-domains.b-cdn.net |
 | seahorse.dexterityvisuals.com | deprecated-custom-domains.b-cdn.net |
-| shark.rockyourlife.de | deprecated-custom-domains.b-cdn.net |
 | sheep.littleboat.digital | deprecated-custom-domains.b-cdn.net |
 | sheep.macka.com.au | deprecated-custom-domains.b-cdn.net |
 | sheep.peterfowler.com | deprecated-custom-domains.b-cdn.net |
@@ -759,7 +756,6 @@
 | smelt.allenpike.com | deprecated-custom-domains.b-cdn.net |
 | snipe.mfaber.at | deprecated-custom-domains.b-cdn.net |
 | snipe.mizzuu.co | deprecated-custom-domains.b-cdn.net |
-| sole.pretto.fr | deprecated-custom-domains.b-cdn.net |
 | sole.riverwalkdental.com.au | deprecated-custom-domains.b-cdn.net |
 | sparrow.carol.gg | deprecated-custom-domains.b-cdn.net |
 | sparrow.uitvaartzorg-vanraemdonck.be | deprecated-custom-domains.b-cdn.net |
@@ -770,7 +766,6 @@
 | spider.storiesofchang.com | deprecated-custom-domains.b-cdn.net |
 | squid.adart.cc | deprecated-custom-domains.b-cdn.net |
 | squid.antevo.com.au | deprecated-custom-domains.b-cdn.net |
-| squirrel.laravel-mix.com | deprecated-custom-domains.b-cdn.net |
 | starfish.taskflow.io | deprecated-custom-domains.b-cdn.net |
 | starman-jack.fathomdns.com | deprecated-custom-domains.b-cdn.net |
 | starman-new.fathomdns.com | deprecated-custom-domains.b-cdn.net |
@@ -927,10 +922,12 @@
 | icon.eu.sbxmnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.twrmnd.com | impressions-ico-eu.b-cdn.net |
 | media.masque.com | masque-ads.b-cdn.net |
+| analytics.amnesty.no | matomo-k8s.b-cdn.net |
 | matomo.ramsalt.com | matomo-k8s.b-cdn.net |
 | a.nanoq.org | matomo.b-cdn.net |
 | matomo-cdn-bunny.ramsalt.com | matomo.b-cdn.net |
 | metrics.aspose.com | metrics-aspose-com.b-cdn.net |
+| qa-metrics.aspose.com | metrics-aspose-com.b-cdn.net |
 | metrics.groupdocs.com | metrics-groupdocs-com.b-cdn.net |
 | pa.firefox.com | mozilla-analytics.b-cdn.net |
 | cache.myth.dev | mythdev.b-cdn.net |
@@ -1006,7 +1003,6 @@
 | cdn.mwrgi.com | popcashjs.b-cdn.net |
 | cdn.namol.xyz | popcashjs.b-cdn.net |
 | cdn.nejxdoy.com | popcashjs.b-cdn.net |
-| cdn.nelhon.com | popcashjs.b-cdn.net |
 | cdn.nlkli.com | popcashjs.b-cdn.net |
 | cdn.nmkli.com | popcashjs.b-cdn.net |
 | cdn.npcta.xyz | popcashjs.b-cdn.net |
@@ -1065,6 +1061,7 @@
 | sp.lenspk.com | spixel.b-cdn.net |
 | sp.theladyshop.pk | spixel.b-cdn.net |
 | msrvt.net | ss-mndsrv.b-cdn.net |
+| ss.hokmnd.com | ss-mndsrv.b-cdn.net |
 | ss.mndsrv.com | ss-mndsrv.b-cdn.net |
 | ss.mrmnd.com | ss-mndsrv.b-cdn.net |
 | ss.nwemnd.com | ss-mndsrv.b-cdn.net |

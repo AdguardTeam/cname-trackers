@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796045459380        ; Serial
+           1796641637245        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -106,6 +106,7 @@ adebis.o-baby.net CNAME .
 adebis.palatinose.jp CNAME .
 adebis.perfect-space.jp CNAME .
 adebis.pikaichi.co.jp CNAME .
+adebis.prime-keikyu.jp CNAME .
 adebis.qeee.jp CNAME .
 adebis.real-style.co.jp CNAME .
 adebis.report.clinic CNAME .
@@ -152,6 +153,7 @@ adtrack.alchemy-web.jp CNAME .
 adtrack.kireibiz.jp CNAME .
 adtrack.loracle.jp CNAME .
 adtrack.maisonlexia.com CNAME .
+ae.careerticket.jp CNAME .
 ae.kango-oshigoto.jp CNAME .
 analyse.hinemos.info CNAME .
 analytics.pcnext.shop CNAME .

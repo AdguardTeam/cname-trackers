@@ -10,7 +10,6 @@
 * shortener.bp01.net
 * 145656177.group0.sites.hscoscdn-eu1.net
 * tracking-solo.bp01.net
-* forms.bp01.net
 * web-ro.np6.com
 
 ## Cloaking domains
@@ -27,7 +26,6 @@
 | infojeux.paris.fr | form.bp01.net |
 | lbv5.mperf.com | form.bp01.net |
 | www.bfc-mp.caisse-epargne.fr | form.bp01.net |
-| www.jeu.heliades.fr | forms.bp01.net |
 | m.uneo.fr | shortener.bp01.net |
 | s.allopneus.com | shortener.bp01.net |
 | s.gemy.fr | shortener.bp01.net |
@@ -177,6 +175,7 @@
 | tr.asp2078.espmp-nifr.net | tracking.bp01.net |
 | tr.asp207e.espmp-nifr.net | tracking.bp01.net |
 | tr.asp207f.espmp-cufr.net | tracking.bp01.net |
+| tr.asp207m.espmp-nifr.net | tracking.bp01.net |
 | tr.audi-fs-email.fr | tracking.bp01.net |
 | tr.avisecheance.maaf.fr | tracking.bp01.net |
 | tr.axa-millesimes.espmp-aufr.net | tracking.bp01.net |
@@ -403,6 +402,7 @@
 | tr.ebusiness.moethennessy.com | tracking.bp01.net |
 | tr.ecolab-france.fr | tracking.bp01.net |
 | tr.ecologie-shop.espmp-agfr.net | tracking.bp01.net |
+| tr.education-usa.moethennessy.com | tracking.bp01.net |
 | tr.elections.simplivote.fr | tracking.bp01.net |
 | tr.em.cdiscount-pro.com | tracking.bp01.net |
 | tr.em.cdiscountpro.com | tracking.bp01.net |
@@ -482,6 +482,7 @@
 | tr.finance.coheris.com | tracking.bp01.net |
 | tr.finance.moethennessy.com | tracking.bp01.net |
 | tr.fleetmatics.vraaguwofferte.be | tracking.bp01.net |
+| tr.formations.chapsvision.com | tracking.bp01.net |
 | tr.fortuneo.com | tracking.bp01.net |
 | tr.forum.veuveclicquot.fr | tracking.bp01.net |
 | tr.fr.pro.accor.com | tracking.bp01.net |
@@ -705,7 +706,6 @@
 | tr.mailing.lvmhappening.com | tracking.bp01.net |
 | tr.mailmp.macif.net | tracking.bp01.net |
 | tr.mailperf.institut-de-la-protection-sociale.fr | tracking.bp01.net |
-| tr.mailperf.ngt-services.com | tracking.bp01.net |
 | tr.mailperformance.com | tracking.bp01.net |
 | tr.mailperformance.fr | tracking.bp01.net |
 | tr.maisonsdumonde.com | tracking.bp01.net |
@@ -1238,6 +1238,7 @@
 | tr1.bp09.net | tracking.bp01.net |
 | tr1.bp26.net | tracking.bp01.net |
 | tr1.citroen-ipsos.com | tracking.bp01.net |
+| tr1.hisurveys.com | tracking.bp01.net |
 | tr1.lr001.net | tracking.bp01.net |
 | tr1.lr002.net | tracking.bp01.net |
 | tr1.lr003.net | tracking.bp01.net |

@@ -24,6 +24,7 @@
 ||t.flowtrck.uno^
 ||t.fluxmetric.website^
 ||t.fluxtrck.site^
+||t.gjtyhag.top^
 ||t.gridtrck.tech^
 ||t.javhd-trk.com^
 ||t.loantrck.com^

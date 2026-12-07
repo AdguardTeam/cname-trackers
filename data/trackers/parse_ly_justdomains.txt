@@ -17,6 +17,7 @@ fpa-api.travelpulse.ca
 fpa-api.travelpulse.com
 fpa-api.travelpulsequebec.ca
 fpa-api.travelweekly.com
+fpa-cdn.abovethelaw.com
 fpa-cdn.adweek.com
 fpa-cdn.amimagazine.global
 fpa-cdn.amontalenti.com
@@ -40,12 +41,14 @@ fpa-cdn.hip2keto.com
 fpa-cdn.hip2save.com
 fpa-cdn.jta.org
 fpa-cdn.kveller.com
+fpa-cdn.medcitynews.com
 fpa-cdn.meetings-conventions.com
 fpa-cdn.missionlocal.org
 fpa-cdn.myjewishlearning.com
 fpa-cdn.nbcnews.com
 fpa-cdn.newsday.com
 fpa-cdn.newsweek.com
+fpa-cdn.northstartravelgroup.com
 fpa-cdn.olympic.ca
 fpa-cdn.olympique.ca
 fpa-cdn.pewresearch.org
@@ -68,11 +71,14 @@ fpa-cdn.thinkglobalhealth.org
 fpa-cdn.today.com
 fpa-cdn.travelagentacademy.com
 fpa-cdn.travelagewest.com
+fpa-cdn.travelweekly-asia.com
 fpa-cdn.votebeat.org
+fpa-events.abovethelaw.com
 fpa-events.adweek.com
 fpa-events.apollo-magazine.com
 fpa-events.arstechnica.com
 fpa-events.atozsports.com
+fpa-events.breakingdefense.com
 fpa-events.centralmaine.com
 fpa-events.cfr.org
 fpa-events.chalkbeat.org
@@ -88,6 +94,7 @@ fpa-events.hip2keto.com
 fpa-events.hip2save.com
 fpa-events.jta.org
 fpa-events.kveller.com
+fpa-events.medcitynews.com
 fpa-events.missionlocal.org
 fpa-events.mitmagazine.co.uk
 fpa-events.myjewishlearning.com
@@ -99,8 +106,10 @@ fpa-events.olympic.ca
 fpa-events.olympique.ca
 fpa-events.pewresearch.org
 fpa-events.phocuswright.com
+fpa-events.polksports.com
 fpa-events.pressherald.com
 fpa-events.prideofdetroit.com
+fpa-events.propublica.org
 fpa-events.rollingstone.com
 fpa-events.slate.com
 fpa-events.spectator.com.au

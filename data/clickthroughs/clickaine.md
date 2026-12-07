@@ -15,8 +15,6 @@
 | a3.hotpornfile.org | api.clickaine.com |
 | a4.hotpornfile.org | api.clickaine.com |
 | aabclkane.bachelorarchive.com | api.clickaine.com |
-| add.luffy.my.id | api.clickaine.com |
-| ads.luffy.my.id | api.clickaine.com |
 | adsv.cki.name | api.clickaine.com |
 | api.ngamgaixinh.art | api.clickaine.com |
 | api.rtnews.pro | api.clickaine.com |
@@ -72,8 +70,7 @@
 | drt.cliomovies.com | api.clickaine.com |
 | ejjjkil2121.gimmeporn.xyz | api.clickaine.com |
 | en.rtnews.pro | api.clickaine.com |
-| excavajo68.gimmeporn.xyz | api.clickaine.com |
-| excavajo69.gimmeporn.xyz | api.clickaine.com |
+| excavajo71.gimmeporn.xyz | api.clickaine.com |
 | faq.brandnewapp.pro | api.clickaine.com |
 | flw.camcaps.ac | api.clickaine.com |
 | fotos.brandnewapp.pro | api.clickaine.com |
@@ -121,6 +118,7 @@
 | www.api.rtnews.pro | api.clickaine.com |
 | www.app.rtnews.pro | api.clickaine.com |
 | www.brandnewapp.pro | api.clickaine.com |
+| www.cza4wopwcvdiq6sg.brandnewapp.pro | api.clickaine.com |
 | www.daws4-3.brandnewapp.pro | api.clickaine.com |
 | www.faq.brandnewapp.pro | api.clickaine.com |
 | www.hapenny.brandnewapp.pro | api.clickaine.com |
@@ -135,8 +133,9 @@
 | www.telford.brandnewapp.pro | api.clickaine.com |
 | www.web5603.brandnewapp.pro | api.clickaine.com |
 | www.wp.brandnewapp.pro | api.clickaine.com |
+| www.xn--www-hn0a.rtnews.pro | api.clickaine.com |
 | xd3r.javgg.eu | api.clickaine.com |
-| yandex.31vaktiamp.pp.ua | api.clickaine.com |
 | z37.web.core.brandnewapp.pro | api.clickaine.com |
+| zheng.brandnewapp.pro | api.clickaine.com |
 | zone1.bestbdsm24.com | api.clickaine.com |
 | zone1.bestporn24.com | api.clickaine.com |

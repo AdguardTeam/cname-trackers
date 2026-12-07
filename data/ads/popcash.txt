@@ -69,7 +69,6 @@
 ||cdn.mwrgi.com^
 ||cdn.namol.xyz^
 ||cdn.nejxdoy.com^
-||cdn.nelhon.com^
 ||cdn.nlkli.com^
 ||cdn.nmkli.com^
 ||cdn.npcta.xyz^
@@ -161,7 +160,6 @@
 ||anteater.stella-projects.de^
 ||anteater.ttbwsd.com^
 ||anteater.webitize.com^
-||antelope.gabriellaroche.dev^
 ||antelope.hoap.dev^
 ||antelope.johndbeatty.com^
 ||antelope.journeyofanurse.com^
@@ -277,7 +275,6 @@
 ||chicken.clerklabs.com^
 ||chicken.couleur.io^
 ||chicken.p2pmarketdata.com^
-||chicken.redbrushart.com^
 ||chimpanzee.designerdailyreport.com^
 ||chinchilla.68keys.io^
 ||chipmunk.sqltoapi.com^
@@ -322,7 +319,6 @@
 ||deer.m1x.co^
 ||deer.ray.io^
 ||dog.christinamoore.us^
-||dog.justsketch.me^
 ||dog.orbit.love^
 ||dog.rejuvenateyouohio.com^
 ||dog.streameon.com^
@@ -737,7 +733,6 @@
 ||sdegwynml.bmaci.me^
 ||seahorse.brightwayhealth.org^
 ||seahorse.dexterityvisuals.com^
-||shark.rockyourlife.de^
 ||sheep.littleboat.digital^
 ||sheep.macka.com.au^
 ||sheep.peterfowler.com^
@@ -755,7 +750,6 @@
 ||smelt.allenpike.com^
 ||snipe.mfaber.at^
 ||snipe.mizzuu.co^
-||sole.pretto.fr^
 ||sole.riverwalkdental.com.au^
 ||sparrow.carol.gg^
 ||sparrow.uitvaartzorg-vanraemdonck.be^
@@ -766,7 +760,6 @@
 ||spider.storiesofchang.com^
 ||squid.adart.cc^
 ||squid.antevo.com.au^
-||squirrel.laravel-mix.com^
 ||starfish.taskflow.io^
 ||starman-jack.fathomdns.com^
 ||starman-new.fathomdns.com^
@@ -963,6 +956,8 @@
 ||tourism.cowboystatedaily.com^
 ||yourarlington.streetinteractive.com^
 ||adserve.bongocdn.com^
+||analytics.amnesty.no^
+||matomo.ramsalt.com^
 ||assets.diagomics.com^
 ||bcdn.cpmstar.com^
 ||cache.myth.dev^
@@ -1024,7 +1019,6 @@
 ||load.sstrk.green-acres.hr^
 ||log.ads-m.net^
 ||matomo.netrange.com^
-||matomo.ramsalt.com^
 ||matomo.turkifsahub.com^
 ||media.masque.com^
 ||metrics.aspose.com^
@@ -1035,8 +1029,10 @@
 ||ompe2.7u6h8.xyz^
 ||p.vanderplanki.com^
 ||pa.firefox.com^
+||qa-metrics.aspose.com^
 ||sp.lenspk.com^
 ||sp.theladyshop.pk^
+||ss.hokmnd.com^
 ||ss.mndsrv.com^
 ||ss.mrmnd.com^
 ||ss.nwemnd.com^

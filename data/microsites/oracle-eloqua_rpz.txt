@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796036866153        ; Serial
+           1796646860601        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -17,6 +17,7 @@ analytics.neworleanssaints.com CNAME .
 analytics.pelicans.nba.com CNAME .
 analytics.uwindsor.ca CNAME .
 answers.teradata.com CNAME .
+app.biz.georgiapower.com CNAME .
 app.care.eisenhowerhealthcares.org CNAME .
 app.connections.te.com CNAME .
 app.dg.compair.com CNAME .
@@ -54,6 +55,7 @@ cookies.wpcarey.com CNAME .
 covtk.medtronic.com CNAME .
 ctelqtracking.wolterskluwer.com CNAME .
 customerjourney.mba.org CNAME .
+cxtrack.brexa.com CNAME .
 dbh1.milb.com CNAME .
 dbh2.milb.com CNAME .
 dbh3.milb.com CNAME .
@@ -165,6 +167,7 @@ fpc.golubcapital.com CNAME .
 fpc.goproposal.com CNAME .
 fpc.immattersacp.org CNAME .
 fpc.inventory-planner.com CNAME .
+fpc.oversuite.com CNAME .
 fpc.questoraclecommunity.org CNAME .
 fpc.sage.com CNAME .
 fpc.sg2.com CNAME .
@@ -380,6 +383,7 @@ t.gowyo.com CNAME .
 t.goxavier.com CNAME .
 t.goyotes.com CNAME .
 t.gozips.com CNAME .
+t.gp.oddo-bhf.com CNAME .
 t.griffinshockey.com CNAME .
 t.griztix.umt.edu CNAME .
 t.gseagles.com CNAME .
@@ -659,6 +663,7 @@ tracking.coloradoavalanche.com CNAME .
 tracking.coloradomammoth.com CNAME .
 tracking.comed.com CNAME .
 tracking.comms.dell.com CNAME .
+tracking.companyengagement.bnpparibas CNAME .
 tracking.connect.columbiabank.com CNAME .
 tracking.connect.dimensiondata.com CNAME .
 tracking.corplex.com CNAME .
@@ -691,6 +696,7 @@ tracking.gtc.com.gt CNAME .
 tracking.hiscox.com CNAME .
 tracking.hpc-industrial.com CNAME .
 tracking.iii.com CNAME .
+tracking.info.bandits.com CNAME .
 tracking.info.rochesterknighthawks.com CNAME .
 tracking.info.sabres.com CNAME .
 tracking.info.shoponebuffalo.com CNAME .
@@ -704,6 +710,7 @@ tracking.lawinfo.com CNAME .
 tracking.levelblue.com CNAME .
 tracking.lseg.com CNAME .
 tracking.lythouse.com CNAME .
+tracking.mandginvestments.com CNAME .
 tracking.mathworks.com CNAME .
 tracking.matlabexpo.com CNAME .
 tracking.midlandrockhounds.org CNAME .
@@ -854,6 +861,7 @@ trck.communications.fluke.com CNAME .
 trck.communications.fredhutch.org CNAME .
 trck.comunicaciones.deh.es CNAME .
 trck.connect.mantracgroup.com CNAME .
+trck.connect.plasmasource.org CNAME .
 trck.connect.ricoh-europe.com CNAME .
 trck.contact.ski-tignes.com CNAME .
 trck.contact.valdisere.ski CNAME .
@@ -1003,6 +1011,7 @@ trck.news.sencha.com CNAME .
 trck.news.serrechevalier-domaineskiable.fr CNAME .
 trck.news.ski-laplagne.com CNAME .
 trck.news.travis-ci.com CNAME .
+trck.news.ultraedit.com CNAME .
 trck.news.webyog.com CNAME .
 trck.news.wherescape.com CNAME .
 trck.news.yellowfinbi.com CNAME .
@@ -1214,6 +1223,7 @@ trk.idwsc.com CNAME .
 trk.il.hm.com CNAME .
 trk.info.nb.com CNAME .
 trk.info.verifi.com CNAME .
+trk.informafoodserviceexhibitions.com CNAME .
 trk.informafoodservicemedia.com CNAME .
 trk.informaretail.com CNAME .
 trk.ingersollrand.com CNAME .
@@ -1526,6 +1536,7 @@ create.encore-mx.com CNAME .
 create.encoreglobal.com CNAME .
 dbl-content.cadriamarketing.com CNAME .
 dbl.cadriamarketing.com CNAME .
+dbl.relationshipone.com CNAME .
 de.adpinfo.com CNAME .
 de.secure.sonosite.com CNAME .
 domorewithless.adp.ca CNAME .
@@ -1643,10 +1654,13 @@ www.info.avalara.com CNAME .
 www.infos-experts.adp.com CNAME .
 www.nationalaccounts.adp.com CNAME .
 www.plusavecmoins.adp.ca CNAME .
+www.r1lca.com CNAME .
 www.tracking.adp.ch CNAME .
 www.tracking.adp.co.uk CNAME .
 www.tracking.adp.com.hk CNAME .
 www.tracking.adp.in CNAME .
+www.tracking.adp.pl CNAME .
+www.tracking.adp.sg CNAME .
 10stepswp.advancedtech.com CNAME .
 1to1dialogue.thunderhead.com CNAME .
 a.aer.com CNAME .
@@ -2085,7 +2099,6 @@ ko-kr.siemensplmevents.com CNAME .
 kunde.danskespil.dk CNAME .
 kz.mywd.com CNAME .
 la.idgenterprise.com CNAME .
-labs.verticurl.com CNAME .
 leadmanagement.leads360.com CNAME .
 leadmanagement.velocify.com CNAME .
 learn.compellent.com CNAME .
@@ -2320,10 +2333,11 @@ www.ma-catdealer.com CNAME .
 www.ma-catinfo.com CNAME .
 www.msewin.com CNAME .
 www.mydocusign.com CNAME .
+www.myhotelpix.biz CNAME .
+www.myhotelpix.org CNAME .
 www.mykingsevents.com CNAME .
 www.mykingstickets.com CNAME .
 www.networkingexchange.att.com CNAME .
-www.omega-performance.com.cn CNAME .
 www.rdalpha.net CNAME .
 www.resources.att.com CNAME .
 www.response.tandberg.nl CNAME .
@@ -2334,13 +2348,16 @@ www.sp-newfunds.com CNAME .
 www.subscriptions.nokiasiemensnetworks.com CNAME .
 www.tdsgps.com CNAME .
 www.tdsip.com CNAME .
+www.text2heat.com CNAME .
 www.tsyschoicebusiness.com CNAME .
 www.us.roche-applied-science.com CNAME .
 www.webinars.att.com CNAME .
+www2.enoughproject.com CNAME .
 www3.americanprogressaction.org CNAME .
 zh-tw.siemensplmevents.com CNAME .
 1886.olympia.co.uk CNAME .
 business-pages.edfenergy.com CNAME .
+connect.virginmediao2business.co.uk CNAME .
 constellation.epghealth.com CNAME .
 eloquatracking.iqvia.com CNAME .
 event.mazars.nl CNAME .
@@ -2377,6 +2394,7 @@ app.info.coopenae.fi.cr CNAME .
 app.updates.digicert.com CNAME .
 assets.spectrumhealthlakeland.org CNAME .
 automationhipaapod04-app-hs.eloquademos.com CNAME .
+clevelcommunitiescontent.gartner.com CNAME .
 connect.aucmed.edu CNAME .
 discover.fullsail.edu CNAME .
 elq-trk.fullsail.edu CNAME .
@@ -2818,6 +2836,7 @@ economicadvantage.midamerican.com CNAME .
 elqact.gartner.com CNAME .
 elqtrack.kubotausa.com CNAME .
 events.la-z-boy.com CNAME .
+explore.starlightretailinc.com CNAME .
 go-elqau.oracle.com CNAME .
 go.dceoinfo.illinois.gov CNAME .
 go.engage.alcoaconnection.com CNAME .
@@ -2886,7 +2905,9 @@ digital.adt.com.br CNAME .
 digital.adt.com.es CNAME .
 digital.adt.com.mx CNAME .
 digital.adt.ie CNAME .
+email-em.stage-au.jll.com CNAME .
 email-em.stage-jp.jll.com CNAME .
+email-em.stage-uk.jll.com CNAME .
 go.cyberdefense.cisco.com CNAME .
 hello.geniecompany.com CNAME .
 info.doorservicescorporation.com CNAME .
@@ -2897,6 +2918,7 @@ info.todco.com CNAME .
 info.wayne-dalton.com CNAME .
 info.wondoor.com CNAME .
 invitae-marketing.labcorp.com CNAME .
+invitae-sales.labcorp.com CNAME .
 lp.labcorp.com CNAME .
 marketing.overheaddoor.com CNAME .
 now.catersource.com CNAME .
@@ -3105,6 +3127,7 @@ images.go.citimortgage.com CNAME .
 images.go.climate.emerson.com CNAME .
 images.go.cm.vsp.com CNAME .
 images.go.consumer.vsp.com CNAME .
+images.go.cpicardgroup.com CNAME .
 images.go.cummins.com CNAME .
 images.go.dentsplysirona.com CNAME .
 images.go.diverseeducation.com CNAME .
@@ -3133,6 +3156,7 @@ images.go.zopa.com CNAME .
 images.grootzakelijk.kpn.com CNAME .
 images.groupcommunications.royalmail.com CNAME .
 images.h.analog.com CNAME .
+images.health.ghvhs.org CNAME .
 images.health.hendricks.org CNAME .
 images.health.stlukes-stl.com CNAME .
 images.holtcat.com CNAME .
@@ -3433,10 +3457,9 @@ obrazy.dlabiznesu.pracuj.pl CNAME .
 response.quest.com CNAME .
 yourporscheimg.nabooda-auto.com CNAME .
 zzzoraclecloudsupportp01e10-img-enh-cdn.eloquademos.com CNAME .
-zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com CNAME .
-images.go.cpicardgroup.com CNAME .
-images.health.ghvhs.org CNAME .
 zzzoraclecloudsupportp04e10-img-enh-cdn.eloquademos.com CNAME .
+zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com CNAME .
+images.ask.legalsolutions.thomsonreuters.info CNAME .
 actnow.elimini.com CNAME .
 admin.totalpolitics.com CNAME .
 app.jusnet.pt CNAME .
@@ -3453,6 +3476,7 @@ global-mktg.transunion.com CNAME .
 go.sseairtricity.com CNAME .
 holyrood.totalpolitics.com CNAME .
 info.aranzadilaley.es CNAME .
+info.jusnet.pt CNAME .
 info.laley.es CNAME .
 int.info.mercedes-benz-trucks.com CNAME .
 lp.edouarddenis-immobilier.com CNAME .
@@ -3508,6 +3532,7 @@ go.ultimatesoftware.com CNAME .
 go.woosox.com CNAME .
 gr-business.vodafone.com CNAME .
 hu-business.vodafone.com CNAME .
+hu-mktg.vodafone.com CNAME .
 ideas.nanawall.com CNAME .
 ie-business.vodafone.com CNAME .
 ie-mktg.vodafone.com CNAME .
@@ -3535,7 +3560,6 @@ secureforms.icis.com CNAME .
 sentiment.icis.com CNAME .
 test.aonunited.com CNAME .
 tr-business.vodafone.com CNAME .
-tracking.vodafone.co.uk CNAME .
 tracking.vodafone.com CNAME .
 uk-business.vodafone.com CNAME .
 uk-mktg.vodafone.com CNAME .
@@ -3863,6 +3887,7 @@ tracking.skolenes.no CNAME .
 tracking.ssab.ca CNAME .
 tracking.ssab.cl CNAME .
 tracking.ssab.co CNAME .
+tracking.ssab.co.uk CNAME .
 tracking.ssab.co.za CNAME .
 tracking.ssab.com CNAME .
 tracking.ssab.com.br CNAME .
@@ -4185,6 +4210,7 @@ tiaianalystinfo.geoworkerz.com CNAME .
 track-e.cypress.com CNAME .
 track-e.infineon.com CNAME .
 track-e.infineoncommunity.com CNAME .
+tracking.connect.virginmediabusiness.co.uk CNAME .
 tracking.service.just.nl CNAME .
 tracking.usj.es CNAME .
 trackside.redbull.racing CNAME .
@@ -4551,6 +4577,7 @@ news.mapic.com CNAME .
 news.metalheadconvention.com CNAME .
 news.mipcancun.com CNAME .
 news.mipcom.com CNAME .
+news.mipim-asia.com CNAME .
 news.mipim.com CNAME .
 news.mipmarkets.com CNAME .
 news.parisphoto.com CNAME .
@@ -4621,6 +4648,7 @@ myprofile.panasonic.eu CNAME .
 myprofile.technics.eu CNAME .
 preferencecenter.fticonsulting.com CNAME .
 redwingforbusiness.redwingsafety.com CNAME .
+reinsurance.aonunited.com CNAME .
 retirement.aonunited.com CNAME .
 risk.aonunited.com CNAME .
 s362693299.aon.ca CNAME .
@@ -5011,6 +5039,7 @@ tracking.umbrella.com CNAME .
 trck.adamembersinsuranceplans.protective.com CNAME .
 webinars.cigna.com CNAME .
 www.communicationhealthcare.com CNAME .
+www.go.web-cast.ro CNAME .
 your.maas.ptvgroup.com CNAME .
 your.mapandguide.ptvgroup.com CNAME .
 your.mapandmarket.ptvgroup.com CNAME .
@@ -5045,6 +5074,8 @@ connect.dimensiondata.com CNAME .
 connect.labcorp.com CNAME .
 email-ap.stage-au.jll.com CNAME .
 email-ap.stage-de.jll.com CNAME .
+email-ap.stage-fr.jll.com CNAME .
+email-ap.stage-uk.jll.com CNAME .
 email-ap.stage-us.jll.com CNAME .
 engage2demand.cisco.com CNAME .
 engagemetrics.cisco.com CNAME .
@@ -5172,6 +5203,7 @@ inform.cigna.com CNAME .
 knowledge.fdbhealth.com CNAME .
 knowledge.fdbprizm.com CNAME .
 lp.galencollege.edu CNAME .
+luxury.discoverylandco.com CNAME .
 microsite.ibi.com CNAME .
 pages.infofreddiemac.com CNAME .
 pages.sailgp.com CNAME .
@@ -5436,7 +5468,6 @@ elqapp.spectrum.com CNAME .
 elqapp.timewarnercable.com CNAME .
 firstparty1.dentsplysirona.com CNAME .
 go.dp.intuit.com CNAME .
-go.enterprise.spectrum.com CNAME .
 go.labcorp.com CNAME .
 hipaa.wellsense.org CNAME .
 info.cws.cc CNAME .
@@ -5454,7 +5485,6 @@ register-implants.dentsplysirona.com CNAME .
 rh.grupoocq.com.br CNAME .
 rh.ocq.com.br CNAME .
 rh.vettaquimica.com.br CNAME .
-secure.dev-plan.intel.com CNAME .
 sourcing.globality.com CNAME .
 tracking-qa.veritas.com CNAME .
 tracking-uat.veritas.com CNAME .
@@ -5692,6 +5722,9 @@ communication.adpinfo.com CNAME .
 communications.adpinfo.com CNAME .
 direct.colfondos.co CNAME .
 eloqua.renesas.com CNAME .
+email-cm.stage-cn.jll.com CNAME .
+email-cm.stage-de.jll.com CNAME .
+email-cm.stage-fr.jll.com CNAME .
 email-cm.stage-in.jll.com CNAME .
 email-cm.stage-jp.jll.com CNAME .
 events.golubcapital.com CNAME .
@@ -5981,6 +6014,7 @@ tracking.alexanderstreet.com CNAME .
 tracking.almax.com CNAME .
 tracking.almirallmed.co.uk CNAME .
 tracking.almirallmed.com CNAME .
+tracking.almirallmed.de CNAME .
 tracking.almirallmed.es CNAME .
 tracking.almirallmed.it CNAME .
 tracking.americas.business.samsung.com CNAME .
@@ -6115,6 +6149,7 @@ web.info.mymosaiclifecare.org CNAME .
 web.northwestern.nm.org CNAME .
 webtracking.medical.rossu.edu CNAME .
 welcome.floridagators.com CNAME .
+www.qualfonteam.com CNAME .
 campaign.cunzite.com CNAME .
 campaign.taifalemarat.com CNAME .
 pages.tahaluf.com CNAME .
@@ -6288,6 +6323,7 @@ go.steelbuilding.com CNAME .
 go.tegrita.com CNAME .
 info.revvity.cn CNAME .
 info.revvity.com CNAME .
+info.revvity.com.cn CNAME .
 mktg.gisec.ae CNAME .
 pages.e.seahawksemail.com CNAME .
 secure.medtroniclearn.com CNAME .

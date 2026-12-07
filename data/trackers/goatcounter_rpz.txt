@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796036866111        ; Serial
+           1796655175272        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -29,6 +29,7 @@ analytics.law.lco-nsn.gov CNAME .
 analytics.law.mohican.com CNAME .
 analytics.law.sanipueblo.org CNAME .
 analytics.law.tmchippewa.com CNAME .
+analytics.law.umitribe.org CNAME .
 analytics.leespace.co CNAME .
 analytics.nicktreffiletti.com CNAME .
 analytics.open.law CNAME .
@@ -59,12 +60,14 @@ counter.koesma.biz.id CNAME .
 counter.shens.world CNAME .
 counter.storydragon.nl CNAME .
 da-stats.sladewatkins.net CNAME .
+dcss.dc.paulonet.eu CNAME .
 dot-com-stats.sladewatkins.net CNAME .
 g.beesbuzz.biz CNAME .
 g.sockpuppet.band CNAME .
 gc.acut3.net CNAME .
 gc.grokhard.com CNAME .
 gc.masqueid.app CNAME .
+gc.mica.lgbt CNAME .
 gc.miluchacontraeltabaco.com CNAME .
 gc.mindenugyved.hu CNAME .
 gc.noscirep.com CNAME .
@@ -83,6 +86,7 @@ goat.invisibledragonltd.com CNAME .
 goat.nallebeorn.se CNAME .
 goat.neverhill.net CNAME .
 goat.tailspace.net CNAME .
+goat.tenseventyseven.xyz CNAME .
 goat.twoistoomany.com CNAME .
 goatcounter.blu3id.uk CNAME .
 goatcounter.cad.cx CNAME .
@@ -98,13 +102,13 @@ goatcounter.repozitor.com CNAME .
 goatcounter.thedave.dev CNAME .
 goatcounter.thedave.me CNAME .
 goatcounter.thedave.photos CNAME .
+goats.stoutlabs.com CNAME .
 goatstats.fiesta.plus CNAME .
 gtcntr.enamya.me CNAME .
 kakariko.stats.rogueportmedia.com CNAME .
 metrics.auspexai.network CNAME .
 metrixstats.meter.wiki CNAME .
 moo.geopogs.party CNAME .
-nis.stats.rogueportmedia.com CNAME .
 novi.webnovi.eu CNAME .
 nyan.astericy.com CNAME .
 pageviews.unbegames.com CNAME .
@@ -114,6 +118,7 @@ s.mpanel.biz CNAME .
 science.ygoprint.org CNAME .
 statgarden.florinesueur.fr CNAME .
 statistic.elkobraas.com CNAME .
+statistics.waldzeit-lambsborn.de CNAME .
 stats-blog.lewsion.com CNAME .
 stats-ruzickap-github-io.ruzicka.dev CNAME .
 stats.45rpm.ch CNAME .
@@ -124,6 +129,7 @@ stats.alanscoops.co.uk CNAME .
 stats.alextecplayz.com CNAME .
 stats.alxwrd.co.uk CNAME .
 stats.andie.omg.lol CNAME .
+stats.anyvoid.dev CNAME .
 stats.apitman.com CNAME .
 stats.applizi.com CNAME .
 stats.arredofrigo.net CNAME .
@@ -159,7 +165,6 @@ stats.cynicalsignals.com CNAME .
 stats.cyprien.dev CNAME .
 stats.dalinwilliams.com CNAME .
 stats.davidjuhasz.dev CNAME .
-stats.decryptable.dev CNAME .
 stats.degrandi.dev CNAME .
 stats.denatlahi.se CNAME .
 stats.despertando-nihongo.com CNAME .
@@ -169,6 +174,7 @@ stats.docs.semio-tech.com CNAME .
 stats.dronemaps.it CNAME .
 stats.dwermke.com CNAME .
 stats.edit.tf CNAME .
+stats.eilu.me CNAME .
 stats.eithel.org CNAME .
 stats.enclavia.xyz CNAME .
 stats.eomoment.com CNAME .
@@ -221,7 +227,9 @@ stats.ksr.onl CNAME .
 stats.kwanok.me CNAME .
 stats.lakeloui.se CNAME .
 stats.lalucira.com CNAME .
+stats.lebendigekrippepaderborn.de CNAME .
 stats.lena-binkowski.de CNAME .
+stats.liang.today CNAME .
 stats.linerly.xyz CNAME .
 stats.lockhart.me CNAME .
 stats.look.itsmetimotheus.fi CNAME .
@@ -238,6 +246,7 @@ stats.merrell.dev CNAME .
 stats.mijntool.nl CNAME .
 stats.mmn.ca CNAME .
 stats.monoid.free CNAME .
+stats.mrzool.cc CNAME .
 stats.msakg.com CNAME .
 stats.msol.io CNAME .
 stats.mykiwi.blog CNAME .
@@ -285,6 +294,7 @@ stats.stegzero.com CNAME .
 stats.studiodeerenberg.nl CNAME .
 stats.svc.lol CNAME .
 stats.svk.su CNAME .
+stats.svorstol.com CNAME .
 stats.swimblueprint.com CNAME .
 stats.szittai.cloud CNAME .
 stats.szorty.space CNAME .
@@ -325,6 +335,7 @@ stats.zbahn.de CNAME .
 stats.zgo.at CNAME .
 stats.zl2edh.com CNAME .
 stats2.cartoonrecruit.com CNAME .
+stts.crazyplasticine.com CNAME .
 telemetry.rcw.pt CNAME .
 tik.terokarvinen.com CNAME .
 tmchippewa.analytics.open.law CNAME .

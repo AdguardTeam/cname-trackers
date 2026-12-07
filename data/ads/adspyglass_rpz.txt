@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796045459380        ; Serial
+           1796646860601        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -185,6 +185,7 @@ a.jilar.xyz CNAME .
 a.jiletin.xyz CNAME .
 a.jirot.xyz CNAME .
 a.jlonte.xyz CNAME .
+a.jubres.xyz CNAME .
 a.jumto.xyz CNAME .
 a.juntol.xyz CNAME .
 a.kainpopoy.com CNAME .
@@ -316,6 +317,7 @@ arabs.pornarabi.net CNAME .
 arabs.sexalarbda.com CNAME .
 arabs.sexarbda.com CNAME .
 as.ebacdn.com CNAME .
+as.ebaloader.com CNAME .
 as.ebalovo.adult CNAME .
 as.hobby.porn CNAME .
 as.lencdn.com CNAME .
@@ -391,6 +393,7 @@ brm68.xnxx-hindi.com CNAME .
 brutus.clicknplay.to CNAME .
 brzz.starwank.com CNAME .
 btz.4wank.com CNAME .
+bububu.anihq.cc CNAME .
 budlite.hubhubhub.name CNAME .
 build.hubhubhub.name CNAME .
 bundle.ppass.xyz CNAME .
@@ -454,7 +457,6 @@ cn.hotclips.click CNAME .
 cnlr.thepornstar.com CNAME .
 community.washokufinder.lol CNAME .
 concession072925.shop CNAME .
-contacts.kakuyomu.life CNAME .
 content.scrollx.org CNAME .
 conuber.getyoursafelink.com CNAME .
 cool.gaygo.tv CNAME .
@@ -663,7 +665,6 @@ m.kireibox.xyz CNAME .
 m10.hoes.tube CNAME .
 m5r.hoes.tube CNAME .
 m7hkvwwl.xyz CNAME .
-magazine.itabelog.blog CNAME .
 maimun.coremetricsapp.com CNAME .
 makumva.all-usanomination.com CNAME .
 mamamia.vintageporno.stream CNAME .
@@ -681,6 +682,7 @@ mficlyxgvfsp.cdnvideo3.com CNAME .
 mfr9n3o8.xyz CNAME .
 mgbkt9eckr.xn--mgbkt9eckr.net CNAME .
 mgtb.ifuckedyourgf.com CNAME .
+mgw5jk0m.xyz CNAME .
 mil.ebonyhour.com CNAME .
 minus.akirashentai.com CNAME .
 mnqh.429men.com CNAME .
@@ -769,6 +771,7 @@ phe.amraha-3iw.com CNAME .
 pho.heo69.name CNAME .
 pickard.hubhubhub.name CNAME .
 pihu.xxxpornhd.pro CNAME .
+piorb6v8.xyz CNAME .
 pipa.topvacuumrobot.com CNAME .
 play.rooski.net CNAME .
 pnpjceawvmeu.cdnvideo3.com CNAME .
@@ -858,6 +861,7 @@ s.mangoporn.site CNAME .
 s.oralblow.com CNAME .
 s.playxxx.cc CNAME .
 s.relax-sex.me CNAME .
+s.superporn.online CNAME .
 s.thesuperporn.com CNAME .
 s.tubemoa.xyz CNAME .
 s.ultratube.cc CNAME .
@@ -873,6 +877,7 @@ scottk.hubhubhub.name CNAME .
 scripts.eroticmv.com CNAME .
 sdg.desihamster.pro CNAME .
 sdg.fwtrck.com CNAME .
+sdr.ifuckedyourgf.com CNAME .
 seccc.jasjas.xyz CNAME .
 ser.everydayporn.co CNAME .
 serve.bdsmstreak.com CNAME .
@@ -881,7 +886,6 @@ setimodia.hubhubhub.name CNAME .
 sg.xclick24.com CNAME .
 shitblimp.gasm.ninja CNAME .
 showmethat.click CNAME .
-sim.lnsiurd.com CNAME .
 sis.facesittingbbw.com CNAME .
 sk.429men.com CNAME .
 sk.4wank.com CNAME .
@@ -914,7 +918,6 @@ ssp.semuadisini.xyz CNAME .
 st.asiaxbit.com CNAME .
 stacy.hubhubhub.name CNAME .
 static.bucketflare.xyz CNAME .
-static.cloud-suites.xyz CNAME .
 static.content-sync.xyz CNAME .
 static.donkeyhug.com CNAME .
 static.javxxx.me CNAME .
@@ -970,7 +973,6 @@ ui.videojav.com CNAME .
 uisa.radargaymen.com CNAME .
 ujlxkxgfl3.creativelandings.xyz CNAME .
 ujpcgbe9.xyz CNAME .
-uk.boffinsoft.com CNAME .
 ukoiao8x.xyz CNAME .
 um2oigsy.xyz CNAME .
 umtpopxcsedc.cdnvideo3.com CNAME .
@@ -985,11 +987,11 @@ vads.stellaplus.xyz CNAME .
 vault.hubhubhub.name CNAME .
 vb.mapappdl.click CNAME .
 vd.7vid.net CNAME .
+velnoraviq.com CNAME .
 vesx.jesjes.xyz CNAME .
 vgqnyyxv.xyz CNAME .
 vi1.prettytube.net CNAME .
 vid.prettytube.net CNAME .
-video.fc2plus.site CNAME .
 video.nipponstay.lat CNAME .
 video.streamtape.com CNAME .
 vo.turbocap.net CNAME .
@@ -1003,7 +1005,6 @@ vy9fwpl1.xyz CNAME .
 vz.7vid.net CNAME .
 w.freespeech.tube CNAME .
 w.love4porn.com CNAME .
-w1.2ch-d.fun CNAME .
 w7u31ox8.xyz CNAME .
 wb2b.shyzljdxyu.lol CNAME .
 web18781.hubhubhub.name CNAME .
@@ -1048,8 +1049,8 @@ www.setimodia.hubhubhub.name CNAME .
 www.stacy.hubhubhub.name CNAME .
 www.sybille.hubhubhub.name CNAME .
 www.torpapa.com CNAME .
-www.uk.boffinsoft.com CNAME .
 www.upperoh.hubhubhub.name CNAME .
+www.velnoraviq.com CNAME .
 www.vozesencarnadas.hubhubhub.name CNAME .
 www.web18781.hubhubhub.name CNAME .
 www.wisej1355.com CNAME .
@@ -1121,13 +1122,3 @@ perfectvids.com CNAME .
 store4porn.com CNAME .
 topsexmovs.com CNAME .
 video.cdnako.com CNAME .
-dash.bloblohub.com CNAME .
-imail.bloblohub.com CNAME .
-n.bloblohub.com CNAME .
-n20dj6rv6ru1qewt.analytics.bloblohub.com CNAME .
-p.bloblohub.com CNAME .
-power1.bloblohub.com CNAME .
-quote.bloblohub.com CNAME .
-reryn3ce.com CNAME .
-staging2.bloblohub.com CNAME .
-web.bloblohub.com CNAME .

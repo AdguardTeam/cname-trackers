@@ -15,6 +15,7 @@
 ||dashboard.platformance.io^
 ||dashboard.regiealfa.com^
 ||dashboard.srmg.com^
+||dashboard.subgothtv.com^
 ||dashboard.viewtraff.com^
 ||dashboard.xqubemedia.com^
 ||player.collectiveaudience.co^

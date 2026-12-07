@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796045475179        ; Serial
+           1796646860601        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -307,7 +307,6 @@ stats.centralswindonnorth-pc.gov.uk CNAME .
 stats.cfcasts.com CNAME .
 stats.changelog.com CNAME .
 stats.chronoslabs.net CNAME .
-stats.clavisaurea.xyz CNAME .
 stats.cleverdiabetic.com CNAME .
 stats.coachinghive.com CNAME .
 stats.code-it-studio.de CNAME .
@@ -669,7 +668,6 @@ tics.techdirt.com CNAME .
 tipstats.onepagelove.com CNAME .
 tock.weg.plus CNAME .
 track.slickinbox.com CNAME .
-traffic.taktikal.is CNAME .
 triton.companyegg.com CNAME .
 usage.growthbook.io CNAME .
 varys.asongofzandc.xyz CNAME .

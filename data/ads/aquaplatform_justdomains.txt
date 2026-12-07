@@ -72,6 +72,7 @@ cdn.pinktriangle.ca
 cdn.revive-adserver.net
 cdn.reviveservers.com
 cdn.rlnads.net
+cdn.thedailyhorn.com
 championads.midtc.com
 console-thinkresult.revive-adserver.net
 console.ad.logic-prod.viasat.io
@@ -103,6 +104,7 @@ console.fnch.ch
 console.geminipub.com
 console.goldseek.com
 console.greenspring.com
+console.headlinesmart.com
 console.hour-media.com
 console.imagineobx.com
 console.informingnews.com
@@ -142,6 +144,7 @@ delivery.ads.fanta-olimpiadi.com
 delivery.ads.fantagiroditalia.it
 delivery.ads.fantasanremo.com
 display.lawbulletin.com
+dtc-adserver-delivery.reviveservers.com
 edgeadserver-delivery.reviveservers.com
 eo-delivery.reviveservers.com
 etnomedia-static.reviveservers.com
@@ -158,7 +161,6 @@ images.fnch.ch
 images.goldseek.com
 images.hlipublishing.com
 images.hour-media.com
-images.informatm.com
 images.mannenmedia.nl
 images.proxena-adserver.com
 images.sacommunications.com
@@ -212,6 +214,7 @@ servedby.cricketworld.com
 servedby.engineeringnews.co.za
 servedby.everythingcolorado.com
 servedby.everythingnevada.com
+servedby.falconstudios.com
 servedby.filmamo.com
 servedby.geminipub.com
 servedby.greenspring.com
@@ -331,6 +334,7 @@ www.console.cincinnatimagazine.com
 www.console.consulcesi.it
 www.console.falconstudios.com
 www.console.goldseek.com
+www.console.insideradverts.com
 www.console.leightonbroadcasting.com
 www.console.livingmagonline.com
 www.console.pinktriangle.ca
@@ -376,6 +380,7 @@ www.static.imagineobx.com
 www.static.insideradverts.com
 www.static.livingmagonline.com
 www.static.mannixmarketing.com
+www.static.pppmag.com
 www.static.proxibid.com
 www.static.schrotundkorn.de
 www.static.sonicplug.com

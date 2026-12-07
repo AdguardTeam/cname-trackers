@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796036866111        ; Serial
+           1796651044678        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -14,7 +14,6 @@ $TTL 300
 td.deepsync.com CNAME .
 td.eatwsk.com CNAME .
 td.milkjamcreamery.com CNAME .
-td.myrthada.com CNAME .
 td.bestproducts.com CNAME .
 td.bicycling.com CNAME .
 td.caranddriver.com CNAME .
@@ -28,6 +27,7 @@ td.goodhousekeeping.com CNAME .
 td.harpersbazaar.com CNAME .
 td.housebeautiful.com CNAME .
 td.menshealth.com CNAME .
+td.myrthada.com CNAME .
 td.oprahdaily.com CNAME .
 td.popularmechanics.com CNAME .
 td.prevention.com CNAME .

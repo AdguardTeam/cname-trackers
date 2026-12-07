@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796045475179        ; Serial
+           1796641637245        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -80,7 +80,6 @@ cdn.munilf.com CNAME .
 cdn.mwrgi.com CNAME .
 cdn.namol.xyz CNAME .
 cdn.nejxdoy.com CNAME .
-cdn.nelhon.com CNAME .
 cdn.nlkli.com CNAME .
 cdn.nmkli.com CNAME .
 cdn.npcta.xyz CNAME .
@@ -172,7 +171,6 @@ anteater.slyvon.com CNAME .
 anteater.stella-projects.de CNAME .
 anteater.ttbwsd.com CNAME .
 anteater.webitize.com CNAME .
-antelope.gabriellaroche.dev CNAME .
 antelope.hoap.dev CNAME .
 antelope.johndbeatty.com CNAME .
 antelope.journeyofanurse.com CNAME .
@@ -288,7 +286,6 @@ chicken.alpla.info CNAME .
 chicken.clerklabs.com CNAME .
 chicken.couleur.io CNAME .
 chicken.p2pmarketdata.com CNAME .
-chicken.redbrushart.com CNAME .
 chimpanzee.designerdailyreport.com CNAME .
 chinchilla.68keys.io CNAME .
 chipmunk.sqltoapi.com CNAME .
@@ -333,7 +330,6 @@ damselfly.vegenook.com CNAME .
 deer.m1x.co CNAME .
 deer.ray.io CNAME .
 dog.christinamoore.us CNAME .
-dog.justsketch.me CNAME .
 dog.orbit.love CNAME .
 dog.rejuvenateyouohio.com CNAME .
 dog.streameon.com CNAME .
@@ -748,7 +744,6 @@ scorpion.gamedao.co CNAME .
 sdegwynml.bmaci.me CNAME .
 seahorse.brightwayhealth.org CNAME .
 seahorse.dexterityvisuals.com CNAME .
-shark.rockyourlife.de CNAME .
 sheep.littleboat.digital CNAME .
 sheep.macka.com.au CNAME .
 sheep.peterfowler.com CNAME .
@@ -766,7 +761,6 @@ skunk.gameworkersolidarity.com CNAME .
 smelt.allenpike.com CNAME .
 snipe.mfaber.at CNAME .
 snipe.mizzuu.co CNAME .
-sole.pretto.fr CNAME .
 sole.riverwalkdental.com.au CNAME .
 sparrow.carol.gg CNAME .
 sparrow.uitvaartzorg-vanraemdonck.be CNAME .
@@ -777,7 +771,6 @@ spider.hoomie.online CNAME .
 spider.storiesofchang.com CNAME .
 squid.adart.cc CNAME .
 squid.antevo.com.au CNAME .
-squirrel.laravel-mix.com CNAME .
 starfish.taskflow.io CNAME .
 starman-jack.fathomdns.com CNAME .
 starman-new.fathomdns.com CNAME .
@@ -974,6 +967,8 @@ supporters.redbankgreen.com CNAME .
 tourism.cowboystatedaily.com CNAME .
 yourarlington.streetinteractive.com CNAME .
 adserve.bongocdn.com CNAME .
+analytics.amnesty.no CNAME .
+matomo.ramsalt.com CNAME .
 assets.diagomics.com CNAME .
 bcdn.cpmstar.com CNAME .
 cache.myth.dev CNAME .
@@ -1035,7 +1030,6 @@ load.sstrk.green-acres.gr CNAME .
 load.sstrk.green-acres.hr CNAME .
 log.ads-m.net CNAME .
 matomo.netrange.com CNAME .
-matomo.ramsalt.com CNAME .
 matomo.turkifsahub.com CNAME .
 media.masque.com CNAME .
 metrics.aspose.com CNAME .
@@ -1046,8 +1040,10 @@ n2w6h8.k3rv9.com CNAME .
 ompe2.7u6h8.xyz CNAME .
 p.vanderplanki.com CNAME .
 pa.firefox.com CNAME .
+qa-metrics.aspose.com CNAME .
 sp.lenspk.com CNAME .
 sp.theladyshop.pk CNAME .
+ss.hokmnd.com CNAME .
 ss.mndsrv.com CNAME .
 ss.mrmnd.com CNAME .
 ss.nwemnd.com CNAME .

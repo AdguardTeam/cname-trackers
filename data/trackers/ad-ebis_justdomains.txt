@@ -95,6 +95,7 @@ adebis.o-baby.net
 adebis.palatinose.jp
 adebis.perfect-space.jp
 adebis.pikaichi.co.jp
+adebis.prime-keikyu.jp
 adebis.qeee.jp
 adebis.real-style.co.jp
 adebis.report.clinic
@@ -141,6 +142,7 @@ adtrack.alchemy-web.jp
 adtrack.kireibiz.jp
 adtrack.loracle.jp
 adtrack.maisonlexia.com
+ae.careerticket.jp
 ae.kango-oshigoto.jp
 analyse.hinemos.info
 analytics.pcnext.shop

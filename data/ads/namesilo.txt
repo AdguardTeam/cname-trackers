@@ -172,6 +172,7 @@
 ||3231172.notifysrv.com^
 ||3232032.notifysrv.com^
 ||3232836.notify6.com^
+||3232836.notifysrv.com^
 ||3234742.notifysrv.com^
 ||3238124.notifysrv.com^
 ||3239522.notifysrv.com^
@@ -319,6 +320,7 @@
 ||3410343.notifysrv.com^
 ||3414351.notifysrv.com^
 ||3416183.notifysrv.com^
+||3416525.notifysrv.com^
 ||3419733.notifysrv.com^
 ||3420003.notifysrv.com^
 ||3420765.notifysrv.com^
@@ -395,6 +397,7 @@
 ||3535661.notify6.com^
 ||3538565.notify6.com^
 ||3542163.notifysrv.com^
+||3543447.notifysrv.com^
 ||3556327.notifysrv.com^
 ||3556651.notifysrv.com^
 ||3557821.notifysrv.com^
@@ -417,6 +420,7 @@
 ||3572283.notifysrv.com^
 ||3572285.notifysrv.com^
 ||3572291.notify6.com^
+||3572295.notify6.com^
 ||3572299.notify6.com^
 ||3572299.notifysrv.com^
 ||3572303.notifysrv.com^
@@ -495,6 +499,7 @@
 ||3682181.notify6.com^
 ||3682345.notifysrv.com^
 ||3684237.notify6.com^
+||3701725.notifysrv.com^
 ||3701939.notify6.com^
 ||3710069.notify6.com^
 ||3710069.notifysrv.com^
@@ -577,6 +582,7 @@
 ||3917506.notify6.com^
 ||3917528.notify6.com^
 ||3917542.notify6.com^
+||3918078.notify6.com^
 ||3919748.notify6.com^
 ||3920998.notify6.com^
 ||3921002.notify6.com^
@@ -694,6 +700,7 @@
 ||4220540.notify6.com^
 ||4229036.notify6.com^
 ||4231374.notify6.com^
+||4241048.notify6.com^
 ||4255510.notify6.com^
 ||4261982.notify6.com^
 ||4266030.notify6.com^
@@ -828,9 +835,10 @@
 ||a.chmsrv.com^
 ||a.crme7srv.com^
 ||a.eunow4u.com^
+||a.flirtads.net^
 ||a.gentlefieldpattern.com^
 ||a.happyleafmotion.com^
-||a.klico.link^
+||a.humnert.com^
 ||a.ma3ion.com^
 ||a.mx.notifysrv.com^
 ||a.n4m5x60.com^
@@ -838,11 +846,11 @@
 ||a.pinkads.org^
 ||a.playa.to^
 ||a.q88z1s3.com^
-||a.rocoads.net^
 ||a.rw10srv.com^
-||a.santabrowser.com^
 ||a.smartfloralab.com^
+||a.t5z3w0p.com^
 ||a.tf4srv.com^
+||a.traffic-gold.com^
 ||a.vws4brkfst.com^
 ||aapi.b2bstars.com^
 ||abc.notifysrv.com^
@@ -1403,8 +1411,7 @@
 ||a.advertrek.com^
 ||a.bizonads-ssp.com^
 ||a.etology.com^
-||a.flirtads.net^
-||a.humnert.com^
+||a.klico.link^
 ||a.r8lnet.com^
-||a.t5z3w0p.com^
-||a.traffic-gold.com^
+||a.rocoads.net^
+||a.santabrowser.com^

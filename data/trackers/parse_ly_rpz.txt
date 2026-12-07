@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796045459380        ; Serial
+           1796655175272        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -28,6 +28,7 @@ fpa-api.travelpulse.ca CNAME .
 fpa-api.travelpulse.com CNAME .
 fpa-api.travelpulsequebec.ca CNAME .
 fpa-api.travelweekly.com CNAME .
+fpa-cdn.abovethelaw.com CNAME .
 fpa-cdn.adweek.com CNAME .
 fpa-cdn.amimagazine.global CNAME .
 fpa-cdn.amontalenti.com CNAME .
@@ -51,12 +52,14 @@ fpa-cdn.hip2keto.com CNAME .
 fpa-cdn.hip2save.com CNAME .
 fpa-cdn.jta.org CNAME .
 fpa-cdn.kveller.com CNAME .
+fpa-cdn.medcitynews.com CNAME .
 fpa-cdn.meetings-conventions.com CNAME .
 fpa-cdn.missionlocal.org CNAME .
 fpa-cdn.myjewishlearning.com CNAME .
 fpa-cdn.nbcnews.com CNAME .
 fpa-cdn.newsday.com CNAME .
 fpa-cdn.newsweek.com CNAME .
+fpa-cdn.northstartravelgroup.com CNAME .
 fpa-cdn.olympic.ca CNAME .
 fpa-cdn.olympique.ca CNAME .
 fpa-cdn.pewresearch.org CNAME .
@@ -79,11 +82,14 @@ fpa-cdn.thinkglobalhealth.org CNAME .
 fpa-cdn.today.com CNAME .
 fpa-cdn.travelagentacademy.com CNAME .
 fpa-cdn.travelagewest.com CNAME .
+fpa-cdn.travelweekly-asia.com CNAME .
 fpa-cdn.votebeat.org CNAME .
+fpa-events.abovethelaw.com CNAME .
 fpa-events.adweek.com CNAME .
 fpa-events.apollo-magazine.com CNAME .
 fpa-events.arstechnica.com CNAME .
 fpa-events.atozsports.com CNAME .
+fpa-events.breakingdefense.com CNAME .
 fpa-events.centralmaine.com CNAME .
 fpa-events.cfr.org CNAME .
 fpa-events.chalkbeat.org CNAME .
@@ -99,6 +105,7 @@ fpa-events.hip2keto.com CNAME .
 fpa-events.hip2save.com CNAME .
 fpa-events.jta.org CNAME .
 fpa-events.kveller.com CNAME .
+fpa-events.medcitynews.com CNAME .
 fpa-events.missionlocal.org CNAME .
 fpa-events.mitmagazine.co.uk CNAME .
 fpa-events.myjewishlearning.com CNAME .
@@ -110,8 +117,10 @@ fpa-events.olympic.ca CNAME .
 fpa-events.olympique.ca CNAME .
 fpa-events.pewresearch.org CNAME .
 fpa-events.phocuswright.com CNAME .
+fpa-events.polksports.com CNAME .
 fpa-events.pressherald.com CNAME .
 fpa-events.prideofdetroit.com CNAME .
+fpa-events.propublica.org CNAME .
 fpa-events.rollingstone.com CNAME .
 fpa-events.slate.com CNAME .
 fpa-events.spectator.com.au CNAME .

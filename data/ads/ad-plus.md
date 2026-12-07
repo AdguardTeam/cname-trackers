@@ -24,6 +24,7 @@
 | dashboard.platformance.io | dashboard.stat-rock.com |
 | dashboard.regiealfa.com | dashboard.stat-rock.com |
 | dashboard.srmg.com | dashboard.stat-rock.com |
+| dashboard.subgothtv.com | dashboard.stat-rock.com |
 | dashboard.viewtraff.com | dashboard.stat-rock.com |
 | dashboard.xqubemedia.com | dashboard.stat-rock.com |
 | video.profitsence.com | dashboard.stat-rock.com |

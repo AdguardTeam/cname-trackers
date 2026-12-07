@@ -142,6 +142,7 @@
 ||tr.asp2078.espmp-nifr.net^
 ||tr.asp207e.espmp-nifr.net^
 ||tr.asp207f.espmp-cufr.net^
+||tr.asp207m.espmp-nifr.net^
 ||tr.audi-fs-email.fr^
 ||tr.avisecheance.maaf.fr^
 ||tr.axa-millesimes.espmp-aufr.net^
@@ -368,6 +369,7 @@
 ||tr.ebusiness.moethennessy.com^
 ||tr.ecolab-france.fr^
 ||tr.ecologie-shop.espmp-agfr.net^
+||tr.education-usa.moethennessy.com^
 ||tr.elections.simplivote.fr^
 ||tr.em.cdiscount-pro.com^
 ||tr.em.cdiscountpro.com^
@@ -447,6 +449,7 @@
 ||tr.finance.coheris.com^
 ||tr.finance.moethennessy.com^
 ||tr.fleetmatics.vraaguwofferte.be^
+||tr.formations.chapsvision.com^
 ||tr.fortuneo.com^
 ||tr.forum.veuveclicquot.fr^
 ||tr.fr.pro.accor.com^
@@ -670,7 +673,6 @@
 ||tr.mailing.lvmhappening.com^
 ||tr.mailmp.macif.net^
 ||tr.mailperf.institut-de-la-protection-sociale.fr^
-||tr.mailperf.ngt-services.com^
 ||tr.mailperformance.com^
 ||tr.mailperformance.fr^
 ||tr.maisonsdumonde.com^
@@ -1203,6 +1205,7 @@
 ||tr1.bp09.net^
 ||tr1.bp26.net^
 ||tr1.citroen-ipsos.com^
+||tr1.hisurveys.com^
 ||tr1.lr001.net^
 ||tr1.lr002.net^
 ||tr1.lr003.net^

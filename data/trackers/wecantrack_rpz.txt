@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796045459380        ; Serial
+           1796646887625        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -17,6 +17,7 @@ api.datingxperten.de CNAME .
 api.eltjek24.dk CNAME .
 api.findenkaereste.dk CNAME .
 api.nettjek24.dk CNAME .
+product.asmodee.nl CNAME .
 w.revenuegeeks.com CNAME .
 w.vpnalert.com CNAME .
 wct.compari.se CNAME .

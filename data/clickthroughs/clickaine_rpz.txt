@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796036866111        ; Serial
+           1796641637245        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -18,8 +18,6 @@ a2.hotpornfile.org CNAME .
 a3.hotpornfile.org CNAME .
 a4.hotpornfile.org CNAME .
 aabclkane.bachelorarchive.com CNAME .
-add.luffy.my.id CNAME .
-ads.luffy.my.id CNAME .
 adsv.cki.name CNAME .
 api.ngamgaixinh.art CNAME .
 api.rtnews.pro CNAME .
@@ -75,8 +73,7 @@ ddd.sexstories69.com CNAME .
 drt.cliomovies.com CNAME .
 ejjjkil2121.gimmeporn.xyz CNAME .
 en.rtnews.pro CNAME .
-excavajo68.gimmeporn.xyz CNAME .
-excavajo69.gimmeporn.xyz CNAME .
+excavajo71.gimmeporn.xyz CNAME .
 faq.brandnewapp.pro CNAME .
 flw.camcaps.ac CNAME .
 fotos.brandnewapp.pro CNAME .
@@ -124,6 +121,7 @@ www.1qrsumhcuudhkt4c.brandnewapp.pro CNAME .
 www.api.rtnews.pro CNAME .
 www.app.rtnews.pro CNAME .
 www.brandnewapp.pro CNAME .
+www.cza4wopwcvdiq6sg.brandnewapp.pro CNAME .
 www.daws4-3.brandnewapp.pro CNAME .
 www.faq.brandnewapp.pro CNAME .
 www.hapenny.brandnewapp.pro CNAME .
@@ -138,8 +136,9 @@ www.station54k.brandnewapp.pro CNAME .
 www.telford.brandnewapp.pro CNAME .
 www.web5603.brandnewapp.pro CNAME .
 www.wp.brandnewapp.pro CNAME .
+www.xn--www-hn0a.rtnews.pro CNAME .
 xd3r.javgg.eu CNAME .
-yandex.31vaktiamp.pp.ua CNAME .
 z37.web.core.brandnewapp.pro CNAME .
+zheng.brandnewapp.pro CNAME .
 zone1.bestbdsm24.com CNAME .
 zone1.bestporn24.com CNAME .

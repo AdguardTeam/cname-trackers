@@ -71,6 +71,7 @@ affil.supervykon.cz
 affil.svepomoci.cz
 affil.svj-info.cz
 affil.tadytuto.cz
+affil.tradestreet.cz
 affil.triko4u.cz
 affil.unuo.cz
 affil.unuo.sk
@@ -91,7 +92,6 @@ affilbox.gurufinance.cz
 affilbox.kronikazivota.cz
 affilbox.kronikazivota.sk
 affilbox.kvaskovanie.sk
-affilbox.stygremvkleci.cz
 affilbox.tikoki.com
 affilbox.visionbook.sk
 affilbox.zdravedesiate.sk
@@ -235,7 +235,6 @@ affiliate.sportinator.cz
 affiliate.stibio.cz
 affiliate.studio51.team
 affiliate.susene-maso.cz
-affiliate.svarecky-obchod.cz
 affiliate.t6power.cz
 affiliate.tajomstvozenskejprosperity.sk
 affiliate.talkey.com
@@ -395,6 +394,7 @@ online.pdfknihovna.cz
 partener.aeriumshop.ro
 partner-affilbox.telly.cz
 partner.2din.cz
+partner.active-holiday.cz
 partner.aerium.sk
 partner.aeriumshop.hr
 partner.aeriumshop.nl
@@ -446,7 +446,6 @@ partner.cakemarket.eu
 partner.candy.cz
 partner.caskrmeni.cz
 partner.cbdcko.cz
-partner.cbdstar.cz
 partner.cbdsuperhero.cz
 partner.cebia.com
 partner.cebia.cz
@@ -545,7 +544,6 @@ partner.grandstyl.cz
 partner.gurufinance.cz
 partner.hanamoneam.com
 partner.happy-power.cz
-partner.hegesztok-bolt.hu
 partner.hizeromop.com
 partner.hodinarstvi.cz
 partner.hoska-tour.cz
@@ -778,7 +776,6 @@ partner.zkontrolujsiauto.cz
 partner.zombeek.cz
 partner.zonky.cz
 partner.zooshopik.cz
-partner.zvaracky-obchod.sk
 partnerek.aerium.hu
 partneri.affiliatevyzva.cz
 partneri.alchemistr.cz

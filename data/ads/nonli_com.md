@@ -56,9 +56,11 @@
 | ca-fr.h24.news | tls.non.li |
 | central.us.h24.news | tls.non.li |
 | cf-le-test.9to16.io | tls.non.li |
+| cf.saas-le-test.h24.news | tls.non.li |
 | ch-fr.h24.news | tls.non.li |
 | client.h24.news | tls.non.li |
 | cms.h24.news | tls.non.li |
+| co.h24.news | tls.non.li |
 | confluence.h24.news | tls.non.li |
 | customer.h24.news | tls.non.li |
 | database.h24.news | tls.non.li |
@@ -124,6 +126,7 @@
 | l.bourseinside.fr | tls.non.li |
 | l.caminteresse.fr | tls.non.li |
 | l.capital.fr | tls.non.li |
+| l.capsted.com | tls.non.li |
 | l.carenews.com | tls.non.li |
 | l.centre-presse.fr | tls.non.li |
 | l.centrepresseaveyron.fr | tls.non.li |
@@ -172,6 +175,7 @@
 | l.equidia.fr | tls.non.li |
 | l.euronews.com | tls.non.li |
 | l.familiscope.fr | tls.non.li |
+| l.fapresseetconseils.com | tls.non.li |
 | l.femmeactuelle.fr | tls.non.li |
 | l.filmstarts.de | tls.non.li |
 | l.fip.fr | tls.non.li |
@@ -268,6 +272,7 @@
 | l.lensois.com | tls.non.li |
 | l.leparisien.fr | tls.non.li |
 | l.lepoint.fr | tls.non.li |
+| l.lepointveterinaire.fr | tls.non.li |
 | l.lepopulaire.fr | tls.non.li |
 | l.lequipe.fr | tls.non.li |
 | l.lequotidiendelart.com | tls.non.li |
@@ -305,6 +310,7 @@
 | l.melty.fr | tls.non.li |
 | l.midilibre.fr | tls.non.li |
 | l.minhavida.com.br | tls.non.li |
+| l.moarty.fr | tls.non.li |
 | l.modesettravaux.fr | tls.non.li |
 | l.moselle.tv | tls.non.li |
 | l.motorpasion.com.mx | tls.non.li |
@@ -366,6 +372,7 @@
 | l.semeur.com | tls.non.li |
 | l.sensacine.com | tls.non.li |
 | l.sensacine.com.mx | tls.non.li |
+| l.solobasket.com | tls.non.li |
 | l.sportauto.fr | tls.non.li |
 | l.sports.fr | tls.non.li |
 | l.sportsmole.co.uk | tls.non.li |
@@ -389,6 +396,7 @@
 | l.touteleurope.eu | tls.non.li |
 | l.tribuca.net | tls.non.li |
 | l.tribunedelyon.fr | tls.non.li |
+| l.trivela.com.br | tls.non.li |
 | l.tudogostoso.com.br | tls.non.li |
 | l.turbo.fr | tls.non.li |
 | l.tvauquotidien.com | tls.non.li |

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796045459380        ; Serial
+           1796651044678        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -53,6 +53,7 @@ ugkupyk.lifeblud.co CNAME .
 ujyloty.kingofchristmas.com CNAME .
 untrhhc.veneera.co.uk CNAME .
 uqnnvhk.ericjavits.com CNAME .
+vsgermh.juvenon.com CNAME .
 wioaavu.enkay.com CNAME .
 wvykoqi.kobocandles.com CNAME .
 xjoipse.vivarawpets.com CNAME .
