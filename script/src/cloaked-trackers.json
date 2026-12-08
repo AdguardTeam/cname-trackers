@@ -486,6 +486,13 @@
         ]
     },
     {
+        "company_name": "Sourei",
+        "type": "tracker",
+        "domains": [
+            "soureicdn.com"
+        ]
+    },
+    {
         "company_name": "Stape",
         "type": "tracker",
         "domains": [
@@ -498,6 +505,13 @@
         "type": "microsite",
         "domains": [
             "white-label.stripchat.com"
+        ]
+    },
+    {
+        "company_name": "Tag Manager Server Side (TMSS)",
+        "type": "tracker",
+        "domains": [
+            "tagmanagerserverside.it"
         ]
     },
     {
