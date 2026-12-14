@@ -161,7 +161,6 @@ anteater.stella-projects.de
 anteater.ttbwsd.com
 anteater.webitize.com
 antelope.hoap.dev
-antelope.johndbeatty.com
 antelope.journeyofanurse.com
 antelope.targetinternet.com
 antelope.u3a.com.au
@@ -274,7 +273,6 @@ chickadee.serverlessfirst.com
 chicken.alpla.info
 chicken.clerklabs.com
 chicken.couleur.io
-chicken.p2pmarketdata.com
 chimpanzee.designerdailyreport.com
 chinchilla.68keys.io
 chipmunk.sqltoapi.com
@@ -359,7 +357,6 @@ emu.cortexfutura.com
 emu.pin13.net
 eu.fathomdns.com
 eu.usefathom.com
-falcon.designed.org
 falcon.executeprogram.com
 falcon.rowanmanning.com
 fancyrat.calebporzio.com
@@ -388,7 +385,6 @@ fowl.teamyap.app
 fox.visionaudiovisual.com
 frog.borgs.app
 gamefowl.emailforward.mx
-gamefowl.karlsutt.com
 gamefowl.nonprofit.foundation
 gayal.guter-plan.at
 gayal.maxmasnick.com
@@ -798,12 +794,10 @@ tarantula.tuxedo.media
 tarsier.emitremmus.com
 tarsier.kriterie.se
 termite.queerburners.org
-tern.daffy.org
 tern.xebel.co
 tick.builtnoble.dev
 tick.sculch.app
 tick.weg.plus
-tiger.aofinance.com.au
 tiger.melissajclark.ca
 tigershark.hasanahmad.ca
 tigershark.integratecolumbus.org
@@ -893,6 +887,7 @@ assets-v2.boisedev.com
 assets-v2.invaluable.com
 assets-v2.northsidesun.com
 avemariaas.vmrcommunications.com
+brdstsrv.d365.events
 bsa1.grandcoulee.com
 carlsonmedia.streetinteractive.com
 community.jerseyshoreonline.com
@@ -996,6 +991,8 @@ icon.eu.cjmnd.com
 icon.eu.cpmndl.com
 icon.eu.eemnd.com
 icon.eu.jramnd.com
+icon.eu.jwamnd.com
+icon.eu.jwwmnd.com
 icon.eu.kyomnd.com
 icon.eu.mndsrv.com
 icon.eu.mvdomnd.com
@@ -1043,6 +1040,7 @@ sudoku24.rumbleapp.gg
 sudoku25.rumbleapp.gg
 sudoku30.rumbleapp.gg
 sudoku34.rumbleapp.gg
+sudoku35.rumbleapp.gg
 thirty-good.lugg.com
 ua.daito.io
 video.adsninja.ca

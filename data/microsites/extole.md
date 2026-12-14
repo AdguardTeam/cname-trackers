@@ -216,6 +216,7 @@
     * comfortzoneskin.extole.io
     * competitivecyclist.extole.io
     * conceiveabilities.extole.io
+    * constantcontact-sandbox-dev.extole.io
     * constantcontact.extole.io
     * contiki.extole.io
     * copper-crane.extole.io
@@ -276,7 +277,6 @@
     * firstleaf.extole.io
     * forddrive-sandbox.extole.io
     * forddrive.extole.io
-    * forgetrust.em.extole.io
     * freshworks.extole.io
     * frontgate.extole.io
     * gainbridge.extole.io
@@ -599,7 +599,6 @@
     * vintedgo.extole.io
     * virginmedia.extole.io
     * virginvoyages.extole.io
-    * vitaminpacks.extole.io
     * vonagebusiness.extole.io
     * waggonershomeservices.extole.io
     * wagwalking.em.extole.io
@@ -789,6 +788,7 @@
 | refer.competitivecyclist.com | competitivecyclist.extole.io |
 | refer.compexusa.com | compexusa.extole.com |
 | share.conceiveabilities.com | conceiveabilities.extole.io |
+| share.l1.constantcontact.com | constantcontact-sandbox-dev.extole.io |
 | share.constantcontact.com | constantcontact.extole.io |
 | refer.contiki.com | contiki.extole.io |
 | refer.copperandcrane.com | copper-crane.extole.io |
@@ -889,7 +889,6 @@
 | share.firstleaf.com | firstleaf.extole.io |
 | dev.refer.forddrive.com | forddrive-sandbox.extole.io |
 | refer.forddrive.com | forddrive.extole.io |
-| em767.forgetrust.com | forgetrust.em.extole.io |
 | refer.foodkick.com | freshdirect.extole.com |
 | refer.freshly.com | freshly.extole.com |
 | externalreferral.freshworks.com | freshworks.extole.io |
@@ -1455,7 +1454,6 @@
 | share.virginmedia.com | virginmedia.extole.io |
 | share.virginvoyages.com | virginvoyages.extole.io |
 | referral.vistaprint.com | vistaprint-ssl.extole.com |
-| refer.vitaminpacks.com | vitaminpacks.extole.io |
 | refer.volcom.com | volcom.extole.com |
 | refer.vonage.com | vonage.extole.com |
 | share.vonage.com | vonagebusiness.extole.io |

@@ -173,6 +173,7 @@
     * lena-binkowski.goatcounter.com
     * linerly.goatcounter.com
     * localhosed.goatcounter.com
+    * lofonnetwork.goatcounter.com
     * lookitsmetimotheus.goatcounter.com
     * low-quality-transcripts.goatcounter.com
     * lspeed.goatcounter.com
@@ -296,6 +297,7 @@
     * trool.goatcounter.com
     * tungjung.goatcounter.com
     * twoistoomany.goatcounter.com
+    * twop0intfive.goatcounter.com
     * ubr.goatcounter.com
     * ultimategopher.goatcounter.com
     * umcconnell.goatcounter.com
@@ -488,6 +490,7 @@
 | count.kealper.com | kealper.goatcounter.com |
 | stats.kev.bar | kevbar.goatcounter.com |
 | report.khionesnowboards.ch | khionesnowboards.goatcounter.com |
+| stats.spflow.com | koltyakov.goatcounter.com |
 | www.stats.spflow.com | koltyakov.goatcounter.com |
 | stats.konfou.xyz | konfou.goatcounter.com |
 | stats.ksmets.be | ksmets.goatcounter.com |
@@ -509,6 +512,7 @@
 | stats.lena-binkowski.de | lena-binkowski.goatcounter.com |
 | stats.linerly.xyz | linerly.goatcounter.com |
 | stats.svc.lol | localhosed.goatcounter.com |
+| stats.lofonnetwork.com | lofonnetwork.goatcounter.com |
 | stats.look.itsmetimotheus.fi | lookitsmetimotheus.goatcounter.com |
 | stats.issues.cooking | low-quality-transcripts.goatcounter.com |
 | stats.lspeed.org | lspeed.goatcounter.com |
@@ -533,6 +537,7 @@
 | goatcounter.repozitor.com | mine.goatcounter.com |
 | stats.cloudflex.team | mine.goatcounter.com |
 | stats.cosminworks.com | mine.goatcounter.com |
+| stats.insolentconstruct.net | mine.goatcounter.com |
 | stats.pvme.omg.lol | mine.goatcounter.com |
 | stats.raycordlegends.com | mine.goatcounter.com |
 | stats.seds.nl | mine.goatcounter.com |
@@ -642,6 +647,7 @@
 | moo.geopogs.party | trool.goatcounter.com |
 | stats.tungjung.nz | tungjung.goatcounter.com |
 | goat.twoistoomany.com | twoistoomany.goatcounter.com |
+| stats.twop0intfive.xyz | twop0intfive.goatcounter.com |
 | argus.umarbutler.com | ubr.goatcounter.com |
 | stats.hedy.dev | ultimategopher.goatcounter.com |
 | stats.umcconnell.net | umcconnell.goatcounter.com |

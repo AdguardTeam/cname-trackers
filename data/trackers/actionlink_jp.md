@@ -145,7 +145,6 @@
 | al.yamashiro.biz | mm.actionlink.jp |
 | al.yobomedical.clinic | mm.actionlink.jp |
 | al.yokumoku.co.jp | mm.actionlink.jp |
-| al.yokumoku.jp | mm.actionlink.jp |
 | al.yslabo.net | mm.actionlink.jp |
 | al.zenjirou.jp | mm.actionlink.jp |
 | al.zuica.jp | mm.actionlink.jp |

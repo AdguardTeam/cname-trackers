@@ -913,7 +913,6 @@
 | 534008454.collect.igodigital.com | nova-collector-1192479543.us-east-1.elb.amazonaws.com |
 | 534014733.collect.igodigital.com | nova-collector-1192479543.us-east-1.elb.amazonaws.com |
 | 546001173.collect.igodigital.com | nova-collector-1192479543.us-east-1.elb.amazonaws.com |
-| 546002682.collect.igodigital.com | nova-collector-1192479543.us-east-1.elb.amazonaws.com |
 | 546003271.collect.igodigital.com | nova-collector-1192479543.us-east-1.elb.amazonaws.com |
 | 546008639.collect.igodigital.com | nova-collector-1192479543.us-east-1.elb.amazonaws.com |
 | 6165092.collect.igodigital.com | nova-collector-1192479543.us-east-1.elb.amazonaws.com |

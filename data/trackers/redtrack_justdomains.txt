@@ -39,6 +39,7 @@ att.trk.singleandhorny.net
 autocarinsurance.eurasc.org
 ax.dailyhelplocal.com
 barcellona.imprenditore-vero.com
+bedrop.marketing-tech.io
 best.flexibilityover40.com
 best.gentlestretching.com
 bgwncsntrack.trackaffmktg.com
@@ -75,7 +76,6 @@ clk.healthyallowancecard.com
 clk.healthyspineinstitute.org
 clk.insuranceforcars.org
 clk.rratrack.com
-clk2.allaboutvibe.com
 cordless.trusted-essentials.com
 cs.budgetwellnessguard.com
 cursos.universidadforense.com
@@ -105,6 +105,7 @@ go.ad-venture-x.com
 go.apartmentgladiator.com
 go.autosavings.us
 go.benefitassistancenetwork.com
+go.bestcouplesapp.com
 go.bestdealliving.com
 go.caraccidentcounsel.com
 go.cargadgetreviews.com
@@ -119,7 +120,6 @@ go.erasilk.com
 go.eruditelifestyle.co.uk
 go.fallenyetnotforgotten.com
 go.fullcarepayout.com
-go.futebolhoje.com.br
 go.getrewarded.app
 go.gopeakbiome.com
 go.grip6.com
@@ -255,13 +255,13 @@ ok.healthfareservices.com
 ok.healthpayouts.com
 ok.healthperks.net
 ok.healthperksusa.com
-ok.reliefamerica.org
 ok.savedrive.org
 ok.thehealthperks.com
 ok.usa-perks.org
 omniomar.com
 one.jankyaught.com
 page.financeclubdaily.com
+parkthis.parkplaceinstallations.com
 path.americanalphamale.com
 path.americanautoadvantage.com
 path.americanhealthandwellness2024.com
@@ -308,6 +308,7 @@ promo.adgtrk.com
 pupa.trk.agency
 quiz.mayamedici.com
 r.comparisonadviser.com
+r.womenswealthformula.com
 rbptt.com
 rd.americansavingsapps.com
 rd.americanwalletsavings.com
@@ -412,18 +413,16 @@ rtk.fullsalessystem.com
 rtk.metodoqu4tro.com
 rtk.palattine.com.br
 rtk.san-marco.com
-rtk.trk.2026-benefits.com
-rtk.trk.affordablecareway.com
 rtk.trk.afterlifebenefits.com
 rtk.trk.aidaccesspro.com
 rtk.trk.alertdeviceoffer.com
 rtk.trk.allwellnesstoday.com
 rtk.trk.autocoverageamerica.com
+rtk.trk.balancedwellbeingcenter.com
 rtk.trk.balancedwellbeinghub.com
 rtk.trk.balancedwellnesscenter.com
 rtk.trk.benefitcenterforseniors.com
 rtk.trk.benefitcenterhealth.com
-rtk.trk.benefithealthcenter.com
 rtk.trk.benefitsadvisortrust.com
 rtk.trk.benefitsassistanceusa.com
 rtk.trk.benefitsenrollmenttoday.com
@@ -437,8 +436,6 @@ rtk.trk.bettercoveragepath.com
 rtk.trk.brgbbe.com
 rtk.trk.brightshieldhealth.com
 rtk.trk.budgetcenterusa.com
-rtk.trk.careforallplans.com
-rtk.trk.carewellnavigator.com
 rtk.trk.carrypermittoday.com
 rtk.trk.clearchoiceplan.com
 rtk.trk.completecoveragetoday.com
@@ -446,7 +443,6 @@ rtk.trk.coveragechoicestoday.com
 rtk.trk.coverageforyourauto.com
 rtk.trk.coverageplanshub.com
 rtk.trk.dailybenefitscenter.com
-rtk.trk.discoveringhealthdaily.com
 rtk.trk.enrollmentservicesnow.com
 rtk.trk.essentialhabitsusa.com
 rtk.trk.essentialhealthamerica.com
@@ -459,7 +455,6 @@ rtk.trk.finalplanscenter.com
 rtk.trk.finalplanscoverage.com
 rtk.trk.findmybestcoverage.com
 rtk.trk.healthbalancecenter.com
-rtk.trk.healthbenefitwave.com
 rtk.trk.healthinsightusa.com
 rtk.trk.healthpathamerica.com
 rtk.trk.healthpeaceofmind.com
@@ -475,14 +470,16 @@ rtk.trk.mindbodybalancehub.com
 rtk.trk.mindbodycarehub.com
 rtk.trk.mindbodywellbeinghub.com
 rtk.trk.mindfulbalanceguide.com
+rtk.trk.myhospitalbenefits.com
 rtk.trk.naturalwellnessliving.com
 rtk.trk.naturalwellnessvision.com
 rtk.trk.newbenefitsforyou.com
+rtk.trk.optimalautoprotection.com
 rtk.trk.peaceofmindresource.com
 rtk.trk.permitexpressusa.com
-rtk.trk.primecareconnections.com
 rtk.trk.primehealthchoices.com
 rtk.trk.purewellbeingcenter.com
+rtk.trk.quickpermitservices.com
 rtk.trk.reliablecoveragetoday.com
 rtk.trk.savingscenterusa.com
 rtk.trk.savingstipsdaily.com
@@ -509,6 +506,7 @@ rtk.trk.usahealthsense.com
 rtk.trk.vehiclecoverageamerica.com
 rtk.trk.wellbeingadvisorzone.com
 rtk.trk.wellbeingbalancecenter.com
+rtk.trk.wellbeingcenteramerica.com
 rtk.trk.wellbeingcenterusa.com
 rtk.trk.wellbeinginsighthub.com
 rtk.trk.wellbeingsolutionshub.com
@@ -662,6 +660,7 @@ track.entertainmentae.com
 track.entrackweb.com
 track.ertha.io
 track.eurasc.org
+track.faccex.com
 track.faith.fashion
 track.fantasyfootballtn.com
 track.fashionistauae.com
@@ -733,6 +732,7 @@ track.legitxit.com
 track.libertysavings.org
 track.lifeswitcher.com
 track.lifewelllived.fitness
+track.livebetterguide.com
 track.livecamtracker.com
 track.livexsite.com
 track.louefroid.com
@@ -773,6 +773,7 @@ track.mtraq136uae2.com
 track.mtraq138uae2.com
 track.mtraq140sa.com
 track.mtraq141uae.com
+track.mtraq141uae2.com
 track.mtraq143uae.com
 track.mtraq145ps.com
 track.mtraq145uae.com
@@ -785,7 +786,6 @@ track.myinsurancerelief.com
 track.mylegaldefender.org
 track.myquotehealth.online
 track.naloxanon.ca
-track.ninetybucks.com
 track.nioba.shop
 track.oakiron.tech
 track.officialflexup.com
@@ -931,6 +931,7 @@ trk.evatac.com.au
 trk.get.watchfreevideo.vip
 trk.getbrightright.com
 trk.getearthwash.com
+trk.getseniorsbenefits.com
 trk.getvamoose.com
 trk.gobugmd.com
 trk.goquote.org
@@ -960,7 +961,9 @@ trk.msctrkclicks.com
 trk.musthtrack.ca
 trk.mybestdealclub.com
 trk.mydailyapples.org
+trk.myhomeownercoverage.com
 trk.myreliefaid.org
+trk.myretirementmatch.com
 trk.net-innovation.com
 trk.newhealthysolution.com
 trk.newmdrn.com
@@ -979,9 +982,11 @@ trk.realclearsavings.com
 trk.redwhiteandreviewed.com
 trk.rukatrip.com
 trk.safehealthpolicy.org
+trk.savebigtodayusa.com
 trk.selectlocalpro.com
 trk.seniorbenefitdepartment.com
 trk.seniorbenefitmatch.com
+trk.shamelessfoods.com
 trk.sleepsutera.com
 trk.strongerfuturenow.com
 trk.summercooltips.com
@@ -1018,6 +1023,7 @@ unlock.onedreamsports.de
 valeria.trk.agency
 video.lilymetodoblue.com.br
 vision.neurobiocomportementalisme.com
+visit.gentle-stretching.com
 vsl-track.com
 vsl-track.info
 wam.flirttrck.com
@@ -1052,6 +1058,8 @@ zk.atarsuccess.com.au
 a.dailybalanceguide.store
 a.healthy-publishing.com
 a.vital-health-path.com
+aa.ivodimitrov.pro
+access.shadowaffiliatesecret.com
 ads.drviniciusandrade.com.br
 adtrack.herbalia.rs
 adtrack.ovotaris.com
@@ -1080,7 +1088,9 @@ data.thehealthydecades.com
 diy.beviswoodclub.com
 dormir.dormax.pt
 et.adsdomaintracking.com
+gas.adsdomaintracking.com
 get.braevon.com
+get.linflora.shop
 go.actionblack.us
 go.ads2.pagol.bet.br
 go.atoconf.com
@@ -1090,6 +1100,7 @@ go.curekey.com
 go.egeszseg.store
 go.faltenreduzieren.com
 go.foot-boost.com
+go.gehirnratgeber.com
 go.gesundheits-anzeiger.de
 go.goncispremios.com
 go.gridhaus.shop
@@ -1098,6 +1109,7 @@ go.mapadelangel.online
 go.mapadelangel.site
 go.miro-kredit.ch
 go.mycorneacare.com
+go.necktraveler.com
 go.optimasupplyllc.com
 go.proevolutionacademy.com
 go.removely.de
@@ -1106,6 +1118,7 @@ go.shopdetoxme.com
 go.shopnutrapure.com
 go.shopvitaliq.com
 go.taskwisehub.com
+go.thebuyingbuddy.com
 go.theonlyradar.com
 go.totalreliefprogram.com
 go.trc.rewardhub.me
@@ -1186,6 +1199,7 @@ mytracking.sanaor.com
 new.healthttkitchen.online
 new.wellnessbitz.site
 news.primstore.online
+next.adsdomaintracking.com
 nod1.lirema.se
 node1.lirema.com
 node1.lirema.lt
@@ -1259,6 +1273,7 @@ rtk.toptoon.chat
 rtk.toptoon.com
 rtk.toptoon.jp
 rtk.toptoon.net
+rtk.uselinflora.shop
 rtk.uselinflora.site
 rtrack.lonestarcasino.com
 rtrk.anabolichealth.com
@@ -1285,6 +1300,7 @@ sara.buenospa.com
 secure.lab46.de
 secure.mbt30.com
 secure.mheboost.com
+sh.betterlivingdispatch.com
 sh.modernlivingbrief.com
 sh.tboxgr.store
 shop.moi-et-marie.com
@@ -1324,16 +1340,15 @@ track.almacasa.ro
 track.analiz-medica.com.ua
 track.animebee.com
 track.animeware.com
-track.atem-musik-marketing.de
 track.automatedcashsites.com
 track.avidlabs.ca
-track.axolara.com
 track.bekhtir.com
 track.bestcosplayonline.com
 track.bestseedsonline.com
 track.bitcasino.io
 track.burgogemme.shop
 track.buyingseed.com
+track.byosomusa.com
 track.canalsaudenatural.com.br
 track.candyaff.com
 track.catspros.com
@@ -1430,14 +1445,17 @@ track.savingsguideonline.com
 track.shareco.life
 track.skocompounds.com
 track.sniff.me
+track.sniperteamtraining.com
 track.solarceos.com
 track.sondercare.com
 track.sportsevents365.com
 track.staging.nolimitgaming.io
 track.statetaxextension.com
+track.stayloyal.com.au
 track.t.topwallvpn.com
 track.taxextension.org
 track.teartune.com
+track.teflfullcircle.com
 track.togetherprice.com
 track.tovvita.com
 track.toxicasino.info
@@ -1466,6 +1484,7 @@ track1.embrogift.com
 tracking.amberglow.lt
 tracking.markets4you.online
 tracking.positivesparks.com
+tracking.somarela.com
 tracking.ultralaundry.nl
 tracking.zip-estimate.com
 tracking.zumbamboo.com
@@ -1498,6 +1517,7 @@ trk.juztcard.mx
 trk.kegel-romania.ro
 trk.konner-sohnen.com
 trk.konner-sohnen.com.ua
+trk.konner-sohnen.es
 trk.konner-sohnen.pl
 trk.konner-sohnen.ro
 trk.konner-sohnen.uk
@@ -1518,6 +1538,7 @@ trk.orbalife.com
 trk.osmo-official.com
 trk.outgear-official.com
 trk.prayerly.co
+trk.precisionpro.co
 trk.ratgeber-gadgets.com
 trk.rblak.com
 trk.roxymoxy.com

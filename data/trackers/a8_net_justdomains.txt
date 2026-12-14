@@ -305,7 +305,6 @@ a8.themoonmilk.jp
 a8.thg.co.jp
 a8.thidastone.com
 a8.tokihana.net
-a8.tokyo-hills-clinic.com
 a8.tomo.life
 a8.tone.ne.jp
 a8.toraiz.jp
@@ -400,7 +399,6 @@ a8clk.autoc-one.jp
 a8clk.bang.co.jp
 a8clk.beauteq.jp
 a8clk.belle-co.jp
-a8clk.beyondborders.jp
 a8clk.bikeman.jp
 a8clk.biken-mall.com
 a8clk.biomarche.jp
@@ -463,7 +461,6 @@ a8clk.ec.halmek.co.jp
 a8clk.ec.oreno.co.jp
 a8clk.ectool.jp
 a8clk.englead.jp
-a8clk.ex-wifi.jp
 a8clk.excellence-aoyama.com
 a8clk.famm.us
 a8clk.fastsim.jp

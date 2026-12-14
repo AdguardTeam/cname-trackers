@@ -70,7 +70,7 @@
 | drt.cliomovies.com | api.clickaine.com |
 | ejjjkil2121.gimmeporn.xyz | api.clickaine.com |
 | en.rtnews.pro | api.clickaine.com |
-| excavajo71.gimmeporn.xyz | api.clickaine.com |
+| excavajo72.gimmeporn.xyz | api.clickaine.com |
 | faq.brandnewapp.pro | api.clickaine.com |
 | flw.camcaps.ac | api.clickaine.com |
 | fotos.brandnewapp.pro | api.clickaine.com |
@@ -105,7 +105,6 @@
 | s3.rtnews.pro | api.clickaine.com |
 | s4.rtnews.pro | api.clickaine.com |
 | s5.rtnews.pro | api.clickaine.com |
-| ssp.lbanez.net | api.clickaine.com |
 | station54k.brandnewapp.pro | api.clickaine.com |
 | v040419.badjojo.com | api.clickaine.com |
 | v2.brandnewapp.pro | api.clickaine.com |
@@ -133,7 +132,6 @@
 | www.telford.brandnewapp.pro | api.clickaine.com |
 | www.web5603.brandnewapp.pro | api.clickaine.com |
 | www.wp.brandnewapp.pro | api.clickaine.com |
-| www.xn--www-hn0a.rtnews.pro | api.clickaine.com |
 | xd3r.javgg.eu | api.clickaine.com |
 | z37.web.core.brandnewapp.pro | api.clickaine.com |
 | zheng.brandnewapp.pro | api.clickaine.com |

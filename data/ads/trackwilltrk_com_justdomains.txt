@@ -24,6 +24,7 @@ t.fasttrck.tech
 t.flowtrck.uno
 t.fluxmetric.website
 t.fluxtrck.site
+t.forgetrck.store
 t.gjtyhag.top
 t.gridtrck.tech
 t.javhd-trk.com

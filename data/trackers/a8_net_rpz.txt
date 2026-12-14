@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796651044678        ; Serial
+           1797252725485        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -316,7 +316,6 @@ a8.themoonmilk.jp CNAME .
 a8.thg.co.jp CNAME .
 a8.thidastone.com CNAME .
 a8.tokihana.net CNAME .
-a8.tokyo-hills-clinic.com CNAME .
 a8.tomo.life CNAME .
 a8.tone.ne.jp CNAME .
 a8.toraiz.jp CNAME .
@@ -411,7 +410,6 @@ a8clk.autoc-one.jp CNAME .
 a8clk.bang.co.jp CNAME .
 a8clk.beauteq.jp CNAME .
 a8clk.belle-co.jp CNAME .
-a8clk.beyondborders.jp CNAME .
 a8clk.bikeman.jp CNAME .
 a8clk.biken-mall.com CNAME .
 a8clk.biomarche.jp CNAME .
@@ -474,7 +472,6 @@ a8clk.ec.halmek.co.jp CNAME .
 a8clk.ec.oreno.co.jp CNAME .
 a8clk.ectool.jp CNAME .
 a8clk.englead.jp CNAME .
-a8clk.ex-wifi.jp CNAME .
 a8clk.excellence-aoyama.com CNAME .
 a8clk.famm.us CNAME .
 a8clk.fastsim.jp CNAME .

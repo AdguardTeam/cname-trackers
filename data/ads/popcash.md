@@ -57,6 +57,7 @@
 | assets-v2.invaluable.com | bs-adserver.b-cdn.net |
 | assets-v2.northsidesun.com | bs-adserver.b-cdn.net |
 | avemariaas.vmrcommunications.com | bs-adserver.b-cdn.net |
+| brdstsrv.d365.events | bs-adserver.b-cdn.net |
 | bsa1.grandcoulee.com | bs-adserver.b-cdn.net |
 | carlsonmedia.streetinteractive.com | bs-adserver.b-cdn.net |
 | community.jerseyshoreonline.com | bs-adserver.b-cdn.net |
@@ -167,7 +168,6 @@
 | anteater.ttbwsd.com | deprecated-custom-domains.b-cdn.net |
 | anteater.webitize.com | deprecated-custom-domains.b-cdn.net |
 | antelope.hoap.dev | deprecated-custom-domains.b-cdn.net |
-| antelope.johndbeatty.com | deprecated-custom-domains.b-cdn.net |
 | antelope.journeyofanurse.com | deprecated-custom-domains.b-cdn.net |
 | antelope.targetinternet.com | deprecated-custom-domains.b-cdn.net |
 | antelope.u3a.com.au | deprecated-custom-domains.b-cdn.net |
@@ -280,7 +280,6 @@
 | chicken.alpla.info | deprecated-custom-domains.b-cdn.net |
 | chicken.clerklabs.com | deprecated-custom-domains.b-cdn.net |
 | chicken.couleur.io | deprecated-custom-domains.b-cdn.net |
-| chicken.p2pmarketdata.com | deprecated-custom-domains.b-cdn.net |
 | chimpanzee.designerdailyreport.com | deprecated-custom-domains.b-cdn.net |
 | chinchilla.68keys.io | deprecated-custom-domains.b-cdn.net |
 | chipmunk.sqltoapi.com | deprecated-custom-domains.b-cdn.net |
@@ -365,7 +364,6 @@
 | emu.pin13.net | deprecated-custom-domains.b-cdn.net |
 | eu.fathomdns.com | deprecated-custom-domains.b-cdn.net |
 | eu.usefathom.com | deprecated-custom-domains.b-cdn.net |
-| falcon.designed.org | deprecated-custom-domains.b-cdn.net |
 | falcon.executeprogram.com | deprecated-custom-domains.b-cdn.net |
 | falcon.rowanmanning.com | deprecated-custom-domains.b-cdn.net |
 | fancyrat.calebporzio.com | deprecated-custom-domains.b-cdn.net |
@@ -394,7 +392,6 @@
 | fox.visionaudiovisual.com | deprecated-custom-domains.b-cdn.net |
 | frog.borgs.app | deprecated-custom-domains.b-cdn.net |
 | gamefowl.emailforward.mx | deprecated-custom-domains.b-cdn.net |
-| gamefowl.karlsutt.com | deprecated-custom-domains.b-cdn.net |
 | gamefowl.nonprofit.foundation | deprecated-custom-domains.b-cdn.net |
 | gayal.guter-plan.at | deprecated-custom-domains.b-cdn.net |
 | gayal.maxmasnick.com | deprecated-custom-domains.b-cdn.net |
@@ -804,12 +801,10 @@
 | tarsier.emitremmus.com | deprecated-custom-domains.b-cdn.net |
 | tarsier.kriterie.se | deprecated-custom-domains.b-cdn.net |
 | termite.queerburners.org | deprecated-custom-domains.b-cdn.net |
-| tern.daffy.org | deprecated-custom-domains.b-cdn.net |
 | tern.xebel.co | deprecated-custom-domains.b-cdn.net |
 | tick.builtnoble.dev | deprecated-custom-domains.b-cdn.net |
 | tick.sculch.app | deprecated-custom-domains.b-cdn.net |
 | tick.weg.plus | deprecated-custom-domains.b-cdn.net |
-| tiger.aofinance.com.au | deprecated-custom-domains.b-cdn.net |
 | tiger.melissajclark.ca | deprecated-custom-domains.b-cdn.net |
 | tigershark.hasanahmad.ca | deprecated-custom-domains.b-cdn.net |
 | tigershark.integratecolumbus.org | deprecated-custom-domains.b-cdn.net |
@@ -907,6 +902,8 @@
 | icon.eu.cpmndl.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.eemnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.jramnd.com | impressions-ico-eu.b-cdn.net |
+| icon.eu.jwamnd.com | impressions-ico-eu.b-cdn.net |
+| icon.eu.jwwmnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.kyomnd.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.mndsrv.com | impressions-ico-eu.b-cdn.net |
 | icon.eu.mvdomnd.com | impressions-ico-eu.b-cdn.net |
@@ -1070,6 +1067,7 @@
 | sudoku25.rumbleapp.gg | sudoku-ads2.b-cdn.net |
 | sudoku30.rumbleapp.gg | sudoku-ads2.b-cdn.net |
 | sudoku34.rumbleapp.gg | sudoku-ads2.b-cdn.net |
+| sudoku35.rumbleapp.gg | sudoku-ads2.b-cdn.net |
 | a.th.gl | thgl-analytics.b-cdn.net |
 | matomo.turkifsahub.com | turkifsahub-matomo.b-cdn.net |
 | cdn.responsiq.com | unibotscdn.b-cdn.net |

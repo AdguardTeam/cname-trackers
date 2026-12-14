@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796641637245        ; Serial
+           1797246540485        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -128,6 +128,7 @@ l.cuisinezauquotidien.com CNAME .
 l.dailysports.fr CNAME .
 l.deco.fr CNAME .
 l.destimed.fr CNAME .
+l.dhnet.be CNAME .
 l.diapasonmag.fr CNAME .
 l.directoalpaladar.com.mx CNAME .
 l.diverto.tv CNAME .

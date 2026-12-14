@@ -152,6 +152,7 @@
 | l.cuisinezauquotidien.com | tls.non.li |
 | l.dailysports.fr | tls.non.li |
 | l.deco.fr | tls.non.li |
+| l.dhnet.be | tls.non.li |
 | l.diapasonmag.fr | tls.non.li |
 | l.directoalpaladar.com.mx | tls.non.li |
 | l.diverto.tv | tls.non.li |

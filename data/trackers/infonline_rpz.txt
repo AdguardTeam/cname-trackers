@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796641637245        ; Serial
+           1797257396388        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -14,7 +14,7 @@ $TTL 300
 0186141170.apps.iocnt.de CNAME .
 39db8b138f.apps.iocnt.de CNAME .
 5bf0fdacd2.apps.iocnt.de CNAME .
-acksrc.chip.de CNAME .
+acsam-script.ivwonline.org CNAME .
 at_w_atexxpressdata-c3a3188a23.exxpress.at CNAME .
 boa.apps.iocnt.de CNAME .
 c4b720ded1.apps.iocnt.de CNAME .
@@ -379,6 +379,7 @@ data-36851a8aa0.apps.iocnt.de CNAME .
 data-3698886e7b.manager-magazin.de CNAME .
 data-3698886e7b.spiegel.de CNAME .
 data-36eb08aa0f.autozeitung.de CNAME .
+data-36fd9d40cb.apps.iocnt.de CNAME .
 data-3706a2ecb0.bauletter.de CNAME .
 data-3706a2ecb0.baulinks.de CNAME .
 data-379665bfa7.apps.iocnt.de CNAME .
@@ -1053,7 +1054,6 @@ data-8459ce106e.bike-x.de CNAME .
 data-8468e8ebc5.laola1.at CNAME .
 data-849004cc69.radio-regenbogen.de CNAME .
 data-849004cc69.regenbogen.de CNAME .
-data-84926a5f67.energie-und-management.de CNAME .
 data-84bc7eaa45.kabelmail.de CNAME .
 data-84bc7eaa45.vodafone.de CNAME .
 data-84bc7eaa45.vodafonemail.de CNAME .
@@ -1839,6 +1839,7 @@ data-ed1ee98a6c.portal-der-kinder.de CNAME .
 data-ed1ee98a6c.portal-der-maenner.de CNAME .
 data-ed1ee98a6c.portal-der-orthopaedie.de CNAME .
 data-ed1ee98a6c.portal-der-psyche.de CNAME .
+data-ed1ee98a6c.portal-der-schoenheit.de CNAME .
 data-ed1ee98a6c.portal-der-zahnmedizin.de CNAME .
 data-ed1ee98a6c.schoenheit-und-medizin.de CNAME .
 data-ed27128fae.apps.iocnt.de CNAME .
@@ -1974,6 +1975,7 @@ data-fa59f9f6b5.filmpalast-sulingen.de CNAME .
 data-fa59f9f6b5.ge-kinos.de CNAME .
 data-fa59f9f6b5.groebenlichtspiele.de CNAME .
 data-fa59f9f6b5.haveltorkino.de CNAME .
+data-fa59f9f6b5.insel-kinos.de CNAME .
 data-fa59f9f6b5.kino-bad-salzuflen.de CNAME .
 data-fa59f9f6b5.kino-buedingen.de CNAME .
 data-fa59f9f6b5.kino-holzminden.de CNAME .
@@ -2084,6 +2086,7 @@ pool2.ioam.de CNAME .
 pool4.ioam.de CNAME .
 pool5.ioam.de CNAME .
 report.oewa.at CNAME .
+source-66584305d5.mainpost.de CNAME .
 source-ed91a21bf0.dastelefonbuch.de CNAME .
 stage2.apps.iocnt.de CNAME .
 storefront-api-gateway-market-dev.apps.iocnt.de CNAME .
@@ -2094,4 +2097,4 @@ wp-test.infonline.de CNAME .
 www.apps.iocnt.de CNAME .
 www2.dk-online.de CNAME .
 xnasldata-63224ea7ba.apps.iocnt.de CNAME .
-source-66584305d5.mainpost.de CNAME .
+acksrc.chip.de CNAME .

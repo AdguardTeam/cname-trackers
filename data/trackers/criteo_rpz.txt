@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796655175272        ; Serial
+           1797255599381        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -533,7 +533,6 @@ bqacmp.vidaxl.no CNAME .
 bqoulb.nowo.pt CNAME .
 bqrfet.midasshoes.com.au CNAME .
 bqtxcs.bellacoastaldecor.com CNAME .
-bqvndd.ifood.com.br CNAME .
 bqvvef.supersmile.com CNAME .
 brajqk.ineedamobile.com CNAME .
 brgrwd.dansko.com CNAME .
@@ -760,6 +759,7 @@ ciimiw.ateliergs.nl CNAME .
 cikvwv.dsdamat.com CNAME .
 cilvph.smartbuyglasses.com CNAME .
 cimmzr.koleimports.com CNAME .
+cimxeb.duolac.co.kr CNAME .
 cixrak.5159289.jp CNAME .
 cizzvi.beldona.com CNAME .
 cjbdme.conquer.org CNAME .
@@ -1611,7 +1611,6 @@ eujmed.directsoccer.co.uk CNAME .
 eukvqv.mitchellstores.com CNAME .
 eumlxv.agl.com CNAME .
 euqsfp.belluna.jp CNAME .
-euvhrz.naturestore.co.kr CNAME .
 evctul.mountfords.com.au CNAME .
 evgdfd.cme-pharmacist.jp CNAME .
 evhuzs.dansommer.nl CNAME .
@@ -2783,6 +2782,7 @@ ikbqsd.lachambreparis.com CNAME .
 ikdxfh.jollyroom.se CNAME .
 ikghqz.online-marks.com CNAME .
 ikhztf.gosmile.com CNAME .
+iklwdj.modaferraro.com.tr CNAME .
 ikneio.aquantindia.com CNAME .
 ikrydi.clubeo.com CNAME .
 ikspzv.fincaraiz.com.co CNAME .
@@ -2883,6 +2883,7 @@ islgmc.easymoebel-shop.de CNAME .
 isovav.akomeya.jp CNAME .
 isudcj.theathletesfoot.co.nz CNAME .
 isyaux.dr-4ten.com CNAME .
+isyght.lensa.ro CNAME .
 itewid.topp-kreativ.de CNAME .
 itfkmn.terez.com CNAME .
 ithmdy.adekuver.com CNAME .
@@ -2919,6 +2920,7 @@ iukwqj.ecco-verde.it CNAME .
 iungnc.williamhenry.com CNAME .
 iuryhk.soccer.com CNAME .
 iusmyi.investor-verlag.de CNAME .
+iuuhir.yvesrocherusa.com CNAME .
 iuwiim.steigenberger.com CNAME .
 iuywid.massagewarehouse.com CNAME .
 iuzcml.vinicum.com CNAME .
@@ -2926,14 +2928,15 @@ ivajdy.jamhomemadeonlineshop.com CNAME .
 ivbxao.roastmarket.de CNAME .
 ivcxpw.kogan.com CNAME .
 ivdguf.elephorm.com CNAME .
-ivdsxn.atimes.co.jp CNAME .
 ivegss.autotrack.nl CNAME .
 ivencq.nike.com.hk CNAME .
 ivgpbi.endo.pl CNAME .
 ivhbsk.ullapopken.be CNAME .
 ivhbtu.gade.co.il CNAME .
 ivmevd.vespa.com CNAME .
+ivmvil.facile.it CNAME .
 ivmwbl.hear.com CNAME .
+ivoxnf.wikioutlet.co.kr CNAME .
 ivudxb.geostar.pt CNAME .
 ivwkkh.nexity.fr CNAME .
 ivxmmd.bogsfootwear.co.uk CNAME .
@@ -2944,7 +2947,6 @@ iwhzhi.packstyle.jp CNAME .
 iwikfq.fortcollinskia.com CNAME .
 iwlnpw.claudiepierlot.com CNAME .
 iwpkhm.re-store.ru CNAME .
-iwpneu.eneba.com CNAME .
 iwrttt.xlmoto.at CNAME .
 iwtawq.priscaj.com CNAME .
 iwwqqy.motorsweden.se CNAME .
@@ -2986,7 +2988,6 @@ jbttdl.beautycarechoices.com CNAME .
 jbwgha.luvp-planet.com CNAME .
 jcaqvl.twinset.com CNAME .
 jcblar.floridarentals.com CNAME .
-jcimgi.bestcuckoo.co.kr CNAME .
 jclari.idgarages.com CNAME .
 jclqeq.naszyjnikimie.pl CNAME .
 jcnedb.naracamicie.jp CNAME .
@@ -3066,6 +3067,7 @@ jfgvom.maatila.co.kr CNAME .
 jfmxly.digitalhorizon.it CNAME .
 jfnnzq.quelle.de CNAME .
 jfpltp.eyeforfashion.pl CNAME .
+jfsheb.signsdirect.com CNAME .
 jftunj.brosway.com CNAME .
 jfyecc.machineseeker.com CNAME .
 jgdjhq.shoemixx.nl CNAME .
@@ -3250,11 +3252,13 @@ jwhlsi.jsdang.com CNAME .
 jwjvyq.abasteo.mx CNAME .
 jwlvlo.icaniwill.dk CNAME .
 jwmhqs.fsk.ru CNAME .
+jwmmyq.wolterskluwer.es CNAME .
 jwmzdm.piccadilly.com.br CNAME .
 jwnloc.pharmacosmetica.ru CNAME .
 jwvazl.mansurgavriel.com CNAME .
 jwvlli.porta.de CNAME .
 jwwajs.novasol.nl CNAME .
+jwxbwt.theaffordableartcompany.com.au CNAME .
 jwzqyq.overhemdenonline.nl CNAME .
 jxbezc.hamburg-tourismus.de CNAME .
 jxdptu.jouete-online.com CNAME .
@@ -3519,7 +3523,6 @@ kqzbph.zerohedge.com CNAME .
 kqzvfa.maxitoys.fr CNAME .
 krfxvi.iconbydesign.com.au CNAME .
 krgtzg.t-nation.com CNAME .
-krhkmt.offroadstore.it CNAME .
 krknzt.theo.blue CNAME .
 krksub.maagtechnic.ch CNAME .
 krnhzv.canshop.jp CNAME .
@@ -3623,7 +3626,6 @@ ladxxr.sonovente.com CNAME .
 lajato.goodrooms.jp CNAME .
 lapkhy.aventon.com CNAME .
 lapwkd.feelgood-shop.com CNAME .
-laqdup.greenweez.com CNAME .
 larcru.herno.com CNAME .
 lasioy.lafarmaciaonline.com CNAME .
 laudle.sonatural.co.kr CNAME .
@@ -3785,7 +3787,6 @@ lohrex.livinn.lt CNAME .
 loixxt.novasol.cz CNAME .
 lonsbv.mobile24.fr CNAME .
 loobmf.hardloop.fr CNAME .
-lowgxl.yokumoku.jp CNAME .
 lozjnq.stateandliberty.com CNAME .
 lpbhnv.nbcbayarea.com CNAME .
 lpbhnv.nbcboston.com CNAME .
@@ -3995,6 +3996,7 @@ mahyxp.saottini.it CNAME .
 mail1.velpa.pl CNAME .
 mail3.velpa.pl CNAME .
 mailer.velpa.pl CNAME .
+mailout.velpa.pl CNAME .
 majdmw.gigasport.at CNAME .
 makbti.bandofboats.com CNAME .
 manage.velpa.pl CNAME .
@@ -4254,7 +4256,6 @@ mxmwqo.biosante.com.br CNAME .
 mxoqqu.uniwigs.com CNAME .
 mxpdsu.bhv.fr CNAME .
 mxsvjc.hackers.ac CNAME .
-mxxaoa.vstroyka-solo.ru CNAME .
 mxxilp.tropicalfruitbox.com CNAME .
 mxxqru.alinda.sk CNAME .
 myakiu.trendhim.ch CNAME .
@@ -4286,7 +4287,6 @@ namcah.alipearlhair.com CNAME .
 namrlk.playtexmall.co.kr CNAME .
 navfja.answear.hu CNAME .
 nbeelx.angeliebe.co.jp CNAME .
-nbfopy.jjshouse.com CNAME .
 nbhbpu.leejiral.com CNAME .
 nbkygx.madeleine.gr CNAME .
 nbohze.thenorthface.ru CNAME .
@@ -4317,7 +4317,6 @@ ndsiop.sportcourt.ru CNAME .
 ndsosf.rent2ownusa.com CNAME .
 ndylmk.elysiumhealth.com CNAME .
 neaaom.ytn.co.kr CNAME .
-neaddh.seniority.in CNAME .
 neakny.perfect-s.com CNAME .
 necnam.hendi.pl CNAME .
 necsii.ivet.pl CNAME .
@@ -4579,7 +4578,6 @@ oawzql.pursuefitness.co.uk CNAME .
 obbtix.eolo.it CNAME .
 obcktd.tool-fitness.com CNAME .
 obdqbi.brooksbrothers.co.jp CNAME .
-obfrok.partyking.no CNAME .
 obhnrw.furniturebox.se CNAME .
 obhxvb.tmktools.ru CNAME .
 obnrap.neimanmarcus.com CNAME .
@@ -4591,6 +4589,7 @@ obqvss.debameubelen.be CNAME .
 obrqts.hudforeclosed.com CNAME .
 obtfhl.bellemaison.jp CNAME .
 obtqre.contactlensking.com CNAME .
+obwyfc.juwelo.fr CNAME .
 obytag.kokiskashop.cz CNAME .
 obyuhk.mondoaffariweb.it CNAME .
 obyxuq.gazzy.com.br CNAME .
@@ -4679,6 +4678,7 @@ ojvxtz.junonline.jp CNAME .
 ojwebb.vivaaerobus.com CNAME .
 okatis.tubchairs.com CNAME .
 okhwxl.rnainc.jp CNAME .
+okkwjk.pull-in.com CNAME .
 okqqix.karitoke.jp CNAME .
 oksiqv.styletread.com.au CNAME .
 oktagv.immobilienscout24.at CNAME .
@@ -4742,7 +4742,6 @@ oqbimz.aviasales.ru CNAME .
 oqbpqf.syretski-sady.com.ua CNAME .
 oqdrng.pharmacy2go.gr CNAME .
 oqgelc.samuelhubbard.com CNAME .
-oqgrax.sissy-boy.com CNAME .
 oqidne.itaka.pl CNAME .
 oqtuzo.b2bpartner.cz CNAME .
 ordbng.extra.com.br CNAME .
@@ -4833,7 +4832,6 @@ ozxnsc.fentybeauty.com CNAME .
 ozzpnf.loberon.ch CNAME .
 pabgey.siepomaga.pl CNAME .
 paeppk.spar-mit.com CNAME .
-pafhnw.partyking.fi CNAME .
 pahkjm.subtypestore.com CNAME .
 pakdru.altrarunning.com CNAME .
 pamzqm.yitechnology.com CNAME .
@@ -5311,7 +5309,6 @@ qrfoqq.reppara.com.br CNAME .
 qrgbia.unlimitedbiking.com CNAME .
 qriqiz.lifeisgood.com CNAME .
 qrjsbn.flinndal.nl CNAME .
-qrkwme.biletall.com CNAME .
 qrmccr.vernal.co.jp CNAME .
 qrohlk.findomestic.it CNAME .
 qrpwgt.drezzy.it CNAME .
@@ -5338,6 +5335,7 @@ qtdkxs.travellink.dk CNAME .
 qtfnvf.ethika.com CNAME .
 qtkxbm.danguitar.dk CNAME .
 qtorzy.mothercare.ae CNAME .
+qtpklv.manutan.fr CNAME .
 qttfwb.shaneco.com CNAME .
 qtxxdm.levi.jp CNAME .
 qtycwy.modivo.cz CNAME .
@@ -5633,6 +5631,7 @@ rriijh.itsco.de CNAME .
 rrincc.auto-doc.it CNAME .
 rrjmps.viatorinc.com CNAME .
 rrjzyj.lepage.fr CNAME .
+rrmumu.lojaminasdepresentes.com.br CNAME .
 rrpepb.lolarey.es CNAME .
 rrxldl.bol.de CNAME .
 rrzhbr.djoser.nl CNAME .
@@ -5757,12 +5756,14 @@ sbttlj.togetter.com CNAME .
 sbxxyx.notino.cz CNAME .
 sbyneh.dailymail.co.uk CNAME .
 sbyneh.mailonlinephotos.com CNAME .
+sccbpw.dress4less.bg CNAME .
 scdcem.hedinbil.se CNAME .
 scedla.dietbon.fr CNAME .
 scevoo.alinda.hu CNAME .
 scfhwp.ski-express.com CNAME .
 scjlpq.navitime.co.jp CNAME .
 sckxod.apostrophes.kr CNAME .
+scodjx.flaschenpost.de CNAME .
 scoegp.learnandmaster.com CNAME .
 scubdy.magnet.com.au CNAME .
 scuhuh.cucannetshop.jp CNAME .
@@ -5907,6 +5908,7 @@ smqzbr.proozy.com CNAME .
 smstnb.mix2mix.co.kr CNAME .
 smsxbj.med24.dk CNAME .
 smtccv.loveholidays.com CNAME .
+smtp.velpa.pl CNAME .
 smtpauth.velpa.pl CNAME .
 smtpmail.velpa.pl CNAME .
 smtpseguro.velpa.pl CNAME .
@@ -5944,7 +5946,6 @@ sozkxn.webycar.com CNAME .
 spam.velpa.pl CNAME .
 spenvp.gate.shop CNAME .
 spigte.shopee.tw CNAME .
-spjfgd.thisisaday.com CNAME .
 spjysa.only.com CNAME .
 splsgi.coco-gourmet.com CNAME .
 spmaeu.gumtree.com.au CNAME .
@@ -6340,7 +6341,6 @@ tlundf.skullis.com CNAME .
 tlwetv.bizento.com CNAME .
 tlxble.tofivet.pl CNAME .
 tlzqmv.outl1.se CNAME .
-tmbewm.partykungen.se CNAME .
 tmbsxx.oxybul.com CNAME .
 tmhaug.francoise.co.kr CNAME .
 tmhgma.juwelo.de CNAME .
@@ -6629,7 +6629,6 @@ uilwmi.coop.nl CNAME .
 uimuln.aromatica.co.kr CNAME .
 uinpmz.iichi.com CNAME .
 uisxua.benettonmall.com CNAME .
-uiusqp.crowdcow.com CNAME .
 uivybz.frankfurter-jobanzeiger.de CNAME .
 uiwock.epantofi.ro CNAME .
 uiyoce.glamira.ae CNAME .
@@ -7112,6 +7111,7 @@ vuzkbh.jshealthvitamins.com CNAME .
 vvaaol.enuygun.com CNAME .
 vvcufx.colombo.com.br CNAME .
 vvelrp.thinkshoes.com CNAME .
+vviglm.manutan.pt CNAME .
 vvikao.brighton.com CNAME .
 vvktyh.yotsuyagakuin.com CNAME .
 vvnhhb.mebeles1.lv CNAME .
@@ -7290,7 +7290,6 @@ wjobab.planet-puzzles.com CNAME .
 wjoqdw.sanko-fukushi.com CNAME .
 wjpgaw.intercityhotel.com CNAME .
 wjrhvx.mister-auto.no CNAME .
-wjrtsc.apt2b.com CNAME .
 wjssvg.descentekorea.co.kr CNAME .
 wjtekf.vidaxl.bg CNAME .
 wjwjha.medical-labo.com CNAME .
@@ -7531,7 +7530,6 @@ xdkwsh.farmacialoreto.it CNAME .
 xdsblm.ullapopken.de CNAME .
 xdtzrx.lemonilo.com CNAME .
 xdvdrg.globalindustrial.com CNAME .
-xdxcre.dentiluv.com CNAME .
 xdyitg.globalindustrial.ca CNAME .
 xebtux.neweracap.com.au CNAME .
 xeeptq.dyatkovo.ru CNAME .
@@ -7653,7 +7651,6 @@ xmyvhu.soxo.pl CNAME .
 xnbjsc.travelwith.jp CNAME .
 xncyme.chungsosin.com CNAME .
 xnkcgu.bussgeldkatalog.de CNAME .
-xntcbt.manfield.com CNAME .
 xntncz.shopskinnygirl.com CNAME .
 xnukcp.cpcompany.com CNAME .
 xnywwo.pointfranchise.co.uk CNAME .
@@ -7698,6 +7695,7 @@ xrdcyg.ellementry.com CNAME .
 xrdebt.riuparis.fr CNAME .
 xrgkir.distance.ro CNAME .
 xrhrrk.steepandcheap.com CNAME .
+xrijtp.wineenthusiast.com CNAME .
 xrnyhc.allmanmulsang.com CNAME .
 xrnyhc.bgeilbo.com CNAME .
 xrnyhc.daezak.com CNAME .
@@ -7730,6 +7728,7 @@ xrujmo.wallpaper-it.com CNAME .
 xrvppx.nagem.com.br CNAME .
 xrxfaa.giannakazakou.gr CNAME .
 xrxybn.kotofey-shop.ru CNAME .
+xscmzs.dev-tenki.jp CNAME .
 xscmzs.tenki.jp CNAME .
 xscwpv.camping-des-alberes.com CNAME .
 xsezjw.karlsruher-jobanzeiger.de CNAME .
@@ -8139,6 +8138,7 @@ yvfgex.happyprince.co.kr CNAME .
 yvgesf.copmed.fr CNAME .
 yviswt.lamaisonduchocolat.com CNAME .
 yvjiqp.gemer.jp CNAME .
+yvjtao.dancenter.dk CNAME .
 yvnpeq.interseguro.pe CNAME .
 yvoumg.golfworks.com CNAME .
 yvsofs.tropeaka.com.au CNAME .
@@ -8400,7 +8400,6 @@ zmazkg.infinitijoyas.com CNAME .
 zmfdxt.megastudy.net CNAME .
 zmhsxr.hometogo.com CNAME .
 zmlntc.green-acres.es CNAME .
-zmmrpv.peterglenn.com CNAME .
 zmpvij.bonprix.fr CNAME .
 zmyopn.babadotop.com.br CNAME .
 zmzkyj.agrieuro.com CNAME .

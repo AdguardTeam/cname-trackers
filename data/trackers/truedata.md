@@ -13,8 +13,6 @@
 | Disguise | Tracker |
 | ---- | ---- |
 | td.deepsync.com | e.truedata.co |
-| td.eatwsk.com | e.truedata.co |
-| td.milkjamcreamery.com | e.truedata.co |
 | td.bestproducts.com | e.twinedata.com |
 | td.bicycling.com | e.twinedata.com |
 | td.caranddriver.com | e.twinedata.com |

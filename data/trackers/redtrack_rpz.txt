@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796641791302        ; Serial
+           1797247610129        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -50,6 +50,7 @@ att.trk.singleandhorny.net CNAME .
 autocarinsurance.eurasc.org CNAME .
 ax.dailyhelplocal.com CNAME .
 barcellona.imprenditore-vero.com CNAME .
+bedrop.marketing-tech.io CNAME .
 best.flexibilityover40.com CNAME .
 best.gentlestretching.com CNAME .
 bgwncsntrack.trackaffmktg.com CNAME .
@@ -86,7 +87,6 @@ clk.healthyallowancecard.com CNAME .
 clk.healthyspineinstitute.org CNAME .
 clk.insuranceforcars.org CNAME .
 clk.rratrack.com CNAME .
-clk2.allaboutvibe.com CNAME .
 cordless.trusted-essentials.com CNAME .
 cs.budgetwellnessguard.com CNAME .
 cursos.universidadforense.com CNAME .
@@ -116,6 +116,7 @@ go.ad-venture-x.com CNAME .
 go.apartmentgladiator.com CNAME .
 go.autosavings.us CNAME .
 go.benefitassistancenetwork.com CNAME .
+go.bestcouplesapp.com CNAME .
 go.bestdealliving.com CNAME .
 go.caraccidentcounsel.com CNAME .
 go.cargadgetreviews.com CNAME .
@@ -130,7 +131,6 @@ go.erasilk.com CNAME .
 go.eruditelifestyle.co.uk CNAME .
 go.fallenyetnotforgotten.com CNAME .
 go.fullcarepayout.com CNAME .
-go.futebolhoje.com.br CNAME .
 go.getrewarded.app CNAME .
 go.gopeakbiome.com CNAME .
 go.grip6.com CNAME .
@@ -266,13 +266,13 @@ ok.healthfareservices.com CNAME .
 ok.healthpayouts.com CNAME .
 ok.healthperks.net CNAME .
 ok.healthperksusa.com CNAME .
-ok.reliefamerica.org CNAME .
 ok.savedrive.org CNAME .
 ok.thehealthperks.com CNAME .
 ok.usa-perks.org CNAME .
 omniomar.com CNAME .
 one.jankyaught.com CNAME .
 page.financeclubdaily.com CNAME .
+parkthis.parkplaceinstallations.com CNAME .
 path.americanalphamale.com CNAME .
 path.americanautoadvantage.com CNAME .
 path.americanhealthandwellness2024.com CNAME .
@@ -319,6 +319,7 @@ promo.adgtrk.com CNAME .
 pupa.trk.agency CNAME .
 quiz.mayamedici.com CNAME .
 r.comparisonadviser.com CNAME .
+r.womenswealthformula.com CNAME .
 rbptt.com CNAME .
 rd.americansavingsapps.com CNAME .
 rd.americanwalletsavings.com CNAME .
@@ -423,18 +424,16 @@ rtk.fullsalessystem.com CNAME .
 rtk.metodoqu4tro.com CNAME .
 rtk.palattine.com.br CNAME .
 rtk.san-marco.com CNAME .
-rtk.trk.2026-benefits.com CNAME .
-rtk.trk.affordablecareway.com CNAME .
 rtk.trk.afterlifebenefits.com CNAME .
 rtk.trk.aidaccesspro.com CNAME .
 rtk.trk.alertdeviceoffer.com CNAME .
 rtk.trk.allwellnesstoday.com CNAME .
 rtk.trk.autocoverageamerica.com CNAME .
+rtk.trk.balancedwellbeingcenter.com CNAME .
 rtk.trk.balancedwellbeinghub.com CNAME .
 rtk.trk.balancedwellnesscenter.com CNAME .
 rtk.trk.benefitcenterforseniors.com CNAME .
 rtk.trk.benefitcenterhealth.com CNAME .
-rtk.trk.benefithealthcenter.com CNAME .
 rtk.trk.benefitsadvisortrust.com CNAME .
 rtk.trk.benefitsassistanceusa.com CNAME .
 rtk.trk.benefitsenrollmenttoday.com CNAME .
@@ -448,8 +447,6 @@ rtk.trk.bettercoveragepath.com CNAME .
 rtk.trk.brgbbe.com CNAME .
 rtk.trk.brightshieldhealth.com CNAME .
 rtk.trk.budgetcenterusa.com CNAME .
-rtk.trk.careforallplans.com CNAME .
-rtk.trk.carewellnavigator.com CNAME .
 rtk.trk.carrypermittoday.com CNAME .
 rtk.trk.clearchoiceplan.com CNAME .
 rtk.trk.completecoveragetoday.com CNAME .
@@ -457,7 +454,6 @@ rtk.trk.coveragechoicestoday.com CNAME .
 rtk.trk.coverageforyourauto.com CNAME .
 rtk.trk.coverageplanshub.com CNAME .
 rtk.trk.dailybenefitscenter.com CNAME .
-rtk.trk.discoveringhealthdaily.com CNAME .
 rtk.trk.enrollmentservicesnow.com CNAME .
 rtk.trk.essentialhabitsusa.com CNAME .
 rtk.trk.essentialhealthamerica.com CNAME .
@@ -470,7 +466,6 @@ rtk.trk.finalplanscenter.com CNAME .
 rtk.trk.finalplanscoverage.com CNAME .
 rtk.trk.findmybestcoverage.com CNAME .
 rtk.trk.healthbalancecenter.com CNAME .
-rtk.trk.healthbenefitwave.com CNAME .
 rtk.trk.healthinsightusa.com CNAME .
 rtk.trk.healthpathamerica.com CNAME .
 rtk.trk.healthpeaceofmind.com CNAME .
@@ -486,14 +481,16 @@ rtk.trk.mindbodybalancehub.com CNAME .
 rtk.trk.mindbodycarehub.com CNAME .
 rtk.trk.mindbodywellbeinghub.com CNAME .
 rtk.trk.mindfulbalanceguide.com CNAME .
+rtk.trk.myhospitalbenefits.com CNAME .
 rtk.trk.naturalwellnessliving.com CNAME .
 rtk.trk.naturalwellnessvision.com CNAME .
 rtk.trk.newbenefitsforyou.com CNAME .
+rtk.trk.optimalautoprotection.com CNAME .
 rtk.trk.peaceofmindresource.com CNAME .
 rtk.trk.permitexpressusa.com CNAME .
-rtk.trk.primecareconnections.com CNAME .
 rtk.trk.primehealthchoices.com CNAME .
 rtk.trk.purewellbeingcenter.com CNAME .
+rtk.trk.quickpermitservices.com CNAME .
 rtk.trk.reliablecoveragetoday.com CNAME .
 rtk.trk.savingscenterusa.com CNAME .
 rtk.trk.savingstipsdaily.com CNAME .
@@ -520,6 +517,7 @@ rtk.trk.usahealthsense.com CNAME .
 rtk.trk.vehiclecoverageamerica.com CNAME .
 rtk.trk.wellbeingadvisorzone.com CNAME .
 rtk.trk.wellbeingbalancecenter.com CNAME .
+rtk.trk.wellbeingcenteramerica.com CNAME .
 rtk.trk.wellbeingcenterusa.com CNAME .
 rtk.trk.wellbeinginsighthub.com CNAME .
 rtk.trk.wellbeingsolutionshub.com CNAME .
@@ -673,6 +671,7 @@ track.entertainmentae.com CNAME .
 track.entrackweb.com CNAME .
 track.ertha.io CNAME .
 track.eurasc.org CNAME .
+track.faccex.com CNAME .
 track.faith.fashion CNAME .
 track.fantasyfootballtn.com CNAME .
 track.fashionistauae.com CNAME .
@@ -744,6 +743,7 @@ track.legitxit.com CNAME .
 track.libertysavings.org CNAME .
 track.lifeswitcher.com CNAME .
 track.lifewelllived.fitness CNAME .
+track.livebetterguide.com CNAME .
 track.livecamtracker.com CNAME .
 track.livexsite.com CNAME .
 track.louefroid.com CNAME .
@@ -784,6 +784,7 @@ track.mtraq136uae2.com CNAME .
 track.mtraq138uae2.com CNAME .
 track.mtraq140sa.com CNAME .
 track.mtraq141uae.com CNAME .
+track.mtraq141uae2.com CNAME .
 track.mtraq143uae.com CNAME .
 track.mtraq145ps.com CNAME .
 track.mtraq145uae.com CNAME .
@@ -796,7 +797,6 @@ track.myinsurancerelief.com CNAME .
 track.mylegaldefender.org CNAME .
 track.myquotehealth.online CNAME .
 track.naloxanon.ca CNAME .
-track.ninetybucks.com CNAME .
 track.nioba.shop CNAME .
 track.oakiron.tech CNAME .
 track.officialflexup.com CNAME .
@@ -942,6 +942,7 @@ trk.evatac.com.au CNAME .
 trk.get.watchfreevideo.vip CNAME .
 trk.getbrightright.com CNAME .
 trk.getearthwash.com CNAME .
+trk.getseniorsbenefits.com CNAME .
 trk.getvamoose.com CNAME .
 trk.gobugmd.com CNAME .
 trk.goquote.org CNAME .
@@ -971,7 +972,9 @@ trk.msctrkclicks.com CNAME .
 trk.musthtrack.ca CNAME .
 trk.mybestdealclub.com CNAME .
 trk.mydailyapples.org CNAME .
+trk.myhomeownercoverage.com CNAME .
 trk.myreliefaid.org CNAME .
+trk.myretirementmatch.com CNAME .
 trk.net-innovation.com CNAME .
 trk.newhealthysolution.com CNAME .
 trk.newmdrn.com CNAME .
@@ -990,9 +993,11 @@ trk.realclearsavings.com CNAME .
 trk.redwhiteandreviewed.com CNAME .
 trk.rukatrip.com CNAME .
 trk.safehealthpolicy.org CNAME .
+trk.savebigtodayusa.com CNAME .
 trk.selectlocalpro.com CNAME .
 trk.seniorbenefitdepartment.com CNAME .
 trk.seniorbenefitmatch.com CNAME .
+trk.shamelessfoods.com CNAME .
 trk.sleepsutera.com CNAME .
 trk.strongerfuturenow.com CNAME .
 trk.summercooltips.com CNAME .
@@ -1029,6 +1034,7 @@ unlock.onedreamsports.de CNAME .
 valeria.trk.agency CNAME .
 video.lilymetodoblue.com.br CNAME .
 vision.neurobiocomportementalisme.com CNAME .
+visit.gentle-stretching.com CNAME .
 vsl-track.com CNAME .
 vsl-track.info CNAME .
 wam.flirttrck.com CNAME .
@@ -1063,6 +1069,8 @@ zk.atarsuccess.com.au CNAME .
 a.dailybalanceguide.store CNAME .
 a.healthy-publishing.com CNAME .
 a.vital-health-path.com CNAME .
+aa.ivodimitrov.pro CNAME .
+access.shadowaffiliatesecret.com CNAME .
 ads.drviniciusandrade.com.br CNAME .
 adtrack.herbalia.rs CNAME .
 adtrack.ovotaris.com CNAME .
@@ -1091,7 +1099,9 @@ data.thehealthydecades.com CNAME .
 diy.beviswoodclub.com CNAME .
 dormir.dormax.pt CNAME .
 et.adsdomaintracking.com CNAME .
+gas.adsdomaintracking.com CNAME .
 get.braevon.com CNAME .
+get.linflora.shop CNAME .
 go.actionblack.us CNAME .
 go.ads2.pagol.bet.br CNAME .
 go.atoconf.com CNAME .
@@ -1101,6 +1111,7 @@ go.curekey.com CNAME .
 go.egeszseg.store CNAME .
 go.faltenreduzieren.com CNAME .
 go.foot-boost.com CNAME .
+go.gehirnratgeber.com CNAME .
 go.gesundheits-anzeiger.de CNAME .
 go.goncispremios.com CNAME .
 go.gridhaus.shop CNAME .
@@ -1109,6 +1120,7 @@ go.mapadelangel.online CNAME .
 go.mapadelangel.site CNAME .
 go.miro-kredit.ch CNAME .
 go.mycorneacare.com CNAME .
+go.necktraveler.com CNAME .
 go.optimasupplyllc.com CNAME .
 go.proevolutionacademy.com CNAME .
 go.removely.de CNAME .
@@ -1117,6 +1129,7 @@ go.shopdetoxme.com CNAME .
 go.shopnutrapure.com CNAME .
 go.shopvitaliq.com CNAME .
 go.taskwisehub.com CNAME .
+go.thebuyingbuddy.com CNAME .
 go.theonlyradar.com CNAME .
 go.totalreliefprogram.com CNAME .
 go.trc.rewardhub.me CNAME .
@@ -1197,6 +1210,7 @@ mytracking.sanaor.com CNAME .
 new.healthttkitchen.online CNAME .
 new.wellnessbitz.site CNAME .
 news.primstore.online CNAME .
+next.adsdomaintracking.com CNAME .
 nod1.lirema.se CNAME .
 node1.lirema.com CNAME .
 node1.lirema.lt CNAME .
@@ -1270,6 +1284,7 @@ rtk.toptoon.chat CNAME .
 rtk.toptoon.com CNAME .
 rtk.toptoon.jp CNAME .
 rtk.toptoon.net CNAME .
+rtk.uselinflora.shop CNAME .
 rtk.uselinflora.site CNAME .
 rtrack.lonestarcasino.com CNAME .
 rtrk.anabolichealth.com CNAME .
@@ -1296,6 +1311,7 @@ sara.buenospa.com CNAME .
 secure.lab46.de CNAME .
 secure.mbt30.com CNAME .
 secure.mheboost.com CNAME .
+sh.betterlivingdispatch.com CNAME .
 sh.modernlivingbrief.com CNAME .
 sh.tboxgr.store CNAME .
 shop.moi-et-marie.com CNAME .
@@ -1335,16 +1351,15 @@ track.almacasa.ro CNAME .
 track.analiz-medica.com.ua CNAME .
 track.animebee.com CNAME .
 track.animeware.com CNAME .
-track.atem-musik-marketing.de CNAME .
 track.automatedcashsites.com CNAME .
 track.avidlabs.ca CNAME .
-track.axolara.com CNAME .
 track.bekhtir.com CNAME .
 track.bestcosplayonline.com CNAME .
 track.bestseedsonline.com CNAME .
 track.bitcasino.io CNAME .
 track.burgogemme.shop CNAME .
 track.buyingseed.com CNAME .
+track.byosomusa.com CNAME .
 track.canalsaudenatural.com.br CNAME .
 track.candyaff.com CNAME .
 track.catspros.com CNAME .
@@ -1441,14 +1456,17 @@ track.savingsguideonline.com CNAME .
 track.shareco.life CNAME .
 track.skocompounds.com CNAME .
 track.sniff.me CNAME .
+track.sniperteamtraining.com CNAME .
 track.solarceos.com CNAME .
 track.sondercare.com CNAME .
 track.sportsevents365.com CNAME .
 track.staging.nolimitgaming.io CNAME .
 track.statetaxextension.com CNAME .
+track.stayloyal.com.au CNAME .
 track.t.topwallvpn.com CNAME .
 track.taxextension.org CNAME .
 track.teartune.com CNAME .
+track.teflfullcircle.com CNAME .
 track.togetherprice.com CNAME .
 track.tovvita.com CNAME .
 track.toxicasino.info CNAME .
@@ -1477,6 +1495,7 @@ track1.embrogift.com CNAME .
 tracking.amberglow.lt CNAME .
 tracking.markets4you.online CNAME .
 tracking.positivesparks.com CNAME .
+tracking.somarela.com CNAME .
 tracking.ultralaundry.nl CNAME .
 tracking.zip-estimate.com CNAME .
 tracking.zumbamboo.com CNAME .
@@ -1509,6 +1528,7 @@ trk.juztcard.mx CNAME .
 trk.kegel-romania.ro CNAME .
 trk.konner-sohnen.com CNAME .
 trk.konner-sohnen.com.ua CNAME .
+trk.konner-sohnen.es CNAME .
 trk.konner-sohnen.pl CNAME .
 trk.konner-sohnen.ro CNAME .
 trk.konner-sohnen.uk CNAME .
@@ -1529,6 +1549,7 @@ trk.orbalife.com CNAME .
 trk.osmo-official.com CNAME .
 trk.outgear-official.com CNAME .
 trk.prayerly.co CNAME .
+trk.precisionpro.co CNAME .
 trk.ratgeber-gadgets.com CNAME .
 trk.rblak.com CNAME .
 trk.roxymoxy.com CNAME .

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796655175272        ; Serial
+           1797251141277        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -132,7 +132,6 @@ earn-and-refer.extoleu.com CNAME .
 em2287.theory.com CNAME .
 em3007.wagwalking.com CNAME .
 em5230.rewards.dailypay.com CNAME .
-em767.forgetrust.com CNAME .
 em7952.dailypay.com CNAME .
 em8031.soundcloud.com CNAME .
 externalreferral.freshworks.com CNAME .
@@ -441,7 +440,6 @@ refer.us.davines.com CNAME .
 refer.ussfcu.org CNAME .
 refer.vayasleep.com CNAME .
 refer.vibecreditunion.com CNAME .
-refer.vitaminpacks.com CNAME .
 refer.vitaminshoppe.com CNAME .
 refer.washtrust.com CNAME .
 refer.westerracu.com CNAME .
@@ -640,6 +638,7 @@ share.kin.com CNAME .
 share.kitsapsun.com CNAME .
 share.knoxnews.com CNAME .
 share.kumon.com CNAME .
+share.l1.constantcontact.com CNAME .
 share.la-mariette.com CNAME .
 share.lancastereaglegazette.com CNAME .
 share.lansingstatejournal.com CNAME .
@@ -857,6 +856,7 @@ em4504.mail.raf.xfinity.com CNAME .
 em5231.mail.propertyperks.xfinity.com CNAME .
 em5807.turbotax.refer.intuit.com CNAME .
 em7147.love.suncoastcreditunion.com CNAME .
+em767.forgetrust.com CNAME .
 em8071.share.uniti.com CNAME .
 em8561.go2bank.com CNAME .
 em8642.notifications.acorns.com CNAME .

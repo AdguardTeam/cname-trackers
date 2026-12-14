@@ -57,6 +57,7 @@
 ||aaaa.mycamtv.com^
 ||aaaa.omg.adult^
 ||aaaa.spankbanglive.com^
+||aaaa.strip.chat^
 ||aaaa.stripchat.beeg.com^
 ||aaaa.stripchat.ooo^
 ||aaaa.strp.chat^
@@ -572,6 +573,7 @@
 ||ar.eronite.chat^
 ||ar.fikfapcams.com^
 ||ar.hot-india.com^
+||ar.hotchinacams.com^
 ||ar.hotliveporn.com^
 ||ar.hotzcam.com^
 ||ar.instantfapcams.com^
@@ -678,6 +680,7 @@
 ||assets.drtuberlive.com^
 ||assets.fikfapcams.com^
 ||assets.hot-india.com^
+||assets.hotzcam.com^
 ||assets.instantfapcams.com^
 ||assets.myavlive.com^
 ||assets.mycamtv.com^
@@ -689,12 +692,14 @@
 ||assets.sexygirlspics.live^
 ||assets.spankbanglive.com^
 ||assets.strip.chat^
+||assets.stripcamshows.com^
 ||assets.stripchat.beeg.com^
 ||assets.stripchat.dk^
 ||assets.stripchat.io^
 ||assets.stripchat.ooo^
 ||assets.stripchat.plus^
 ||assets.stripchat2.com^
+||assets.stripchatsex.com^
 ||assets.tiktits.com^
 ||assets.tklivechat.com^
 ||assets.xham.live^
@@ -924,9 +929,11 @@
 ||bg.drtuberlive.com^
 ||bg.fikfapcams.com^
 ||bg.hot-india.com^
+||bg.hotchinacams.com^
 ||bg.hotliveporn.com^
 ||bg.myavlive.com^
 ||bg.mycamtv.com^
+||bg.omg.adult^
 ||bg.sc7.com^
 ||bg.sc8.com^
 ||bg.sexchatters.com^
@@ -997,6 +1004,7 @@
 ||bn.drtuberlive.com^
 ||bn.fikfapcams.com^
 ||bn.hot-india.com^
+||bn.hotchinacams.com^
 ||bn.hotliveporn.com^
 ||bn.hotzcam.com^
 ||bn.hotzcam.combn.hotzcam.com^
@@ -1084,6 +1092,7 @@
 ||br.drtuberlive.com^
 ||br.fikfapcams.com^
 ||br.hot-india.com^
+||br.hotchinacams.com^
 ||br.hotliveporn.com^
 ||br.hotzcam.com^
 ||br.instantfapcams.com^
@@ -2418,6 +2427,7 @@
 ||cs.drtuberlive.com^
 ||cs.fikfapcams.com^
 ||cs.hot-india.com^
+||cs.hotchinacams.com^
 ||cs.hotliveporn.com^
 ||cs.hotzcam.com^
 ||cs.hotzcam.comcs.hotzcam.com^
@@ -2446,6 +2456,7 @@
 ||cs.stripchat2.com^
 ||cs.strp.chat^
 ||cs.tiktits.com^
+||cs.tklivechat.com^
 ||cs.tranny.show^
 ||cs.xham.live^
 ||cs.xhlive.net^
@@ -2515,7 +2526,9 @@
 ||da.aznudelive.com^
 ||da.boyfriend.show^
 ||da.cambaddies.com^
+||da.celebjihad.live^
 ||da.fikfapcams.com^
+||da.hotchinacams.com^
 ||da.hotliveporn.com^
 ||da.hotzcam.com^
 ||da.myavlive.com^
@@ -2532,6 +2545,7 @@
 ||da.stripchat.dk^
 ||da.stripchat.io^
 ||da.tiktits.com^
+||da.tranny.show^
 ||da.xham.live^
 ||da.xhlive.net^
 ||da.xhlive.org^
@@ -2654,6 +2668,7 @@
 ||de.aznudelive.com^
 ||de.boyfriend.show^
 ||de.cambaddies.com^
+||de.cams-showtime.live^
 ||de.camsplanetlive.com^
 ||de.camsvibes.com^
 ||de.celebjihad.live^
@@ -2666,8 +2681,10 @@
 ||de.hotliveporn.com^
 ||de.hotzcam.com^
 ||de.instantfapcams.com^
+||de.jerkandsquirtcam.com^
 ||de.liveandsexy.cam^
 ||de.livecamlovetr.com^
+||de.livesextape.com^
 ||de.myavlive.com^
 ||de.mycamtv.com^
 ||de.nsfwlivechat.com^
@@ -2688,6 +2705,8 @@
 ||de.spankbanglive.com^
 ||de.strip-chat.club^
 ||de.strip.chat^
+||de.stripcamshows.com^
+||de.stripchat.be^
 ||de.stripchat.beeg.com^
 ||de.stripchat.direct^
 ||de.stripchat.dk^
@@ -2696,8 +2715,11 @@
 ||de.stripchat.ooo^
 ||de.stripchat.porn^
 ||de.stripchat.run^
+||de.stripchat.vision^
 ||de.stripchat2.com^
+||de.stripchatrooms.com^
 ||de.stripchats.global^
+||de.stripchatsex.com^
 ||de.stripxlive.com^
 ||de.strp.chat^
 ||de.tiktits.com^
@@ -2710,6 +2732,8 @@
 ||de.xhlive.org^
 ||de.xmates.com^
 ||de66-view.myavlive.com^
+||deadcheck-wc-24521ed5dc0c.stripchat.run^
+||deadcheck-wc-2c176892334c.hotzcam.com^
 ||deadcheck-wc-c9e323f770bf.hotzcam.com^
 ||deals.aznudelive.com^
 ||deals.boyfriend.show^
@@ -3353,10 +3377,12 @@
 ||el.drtuberlive.com^
 ||el.fikfapcams.com^
 ||el.hot-india.com^
+||el.hotchinacams.com^
 ||el.hotliveporn.com^
 ||el.hotzcam.com^
 ||el.instantfapcams.com^
 ||el.kinkscams.com^
+||el.live7mm.tv^
 ||el.myavlive.com^
 ||el.mycamtv.com^
 ||el.nsfwlivechat.com^
@@ -3435,6 +3461,7 @@
 ||elino01.myavlive.com^
 ||elneon.stripchat.beeg.com^
 ||elpegasus.stripchat.beeg.com^
+||email.hot-india.com^
 ||email.setup.go.xham.live^
 ||email.wing.go.xham.live^
 ||email19.myavlive.com^
@@ -3567,6 +3594,7 @@
 ||es.drtuberlive.com^
 ||es.fikfapcams.com^
 ||es.hot-india.com^
+||es.hotchinacams.com^
 ||es.hotliveporn.com^
 ||es.hotzcam.com^
 ||es.instantfapcams.com^
@@ -3873,6 +3901,7 @@
 ||fi.celebjihad.live^
 ||fi.fikfapcams.com^
 ||fi.hot-india.com^
+||fi.hotchinacams.com^
 ||fi.hotliveporn.com^
 ||fi.hotzcam.com^
 ||fi.instantfapcams.com^
@@ -4076,6 +4105,7 @@
 ||fr.spankbanglive.com^
 ||fr.strip-chat.club^
 ||fr.strip.chat^
+||fr.stripcamshows.com^
 ||fr.stripchat.be^
 ||fr.stripchat.beeg.com^
 ||fr.stripchat.direct^
@@ -4087,8 +4117,10 @@
 ||fr.stripchat.run^
 ||fr.stripchat.vision^
 ||fr.stripchat2.com^
+||fr.stripchatrooms.com^
 ||fr.stripchats.global^
 ||fr.stripchats.globalfr.stripchats.global^
+||fr.stripchatsex.com^
 ||fr.strp.chat^
 ||fr.tiktits.com^
 ||fr.tklivechat.com^
@@ -4379,6 +4411,7 @@
 ||go.bbbb.spankbanglive.com^
 ||go.bbbb.stripchat.beeg.com^
 ||go.bbbb.stripchat.ooo^
+||go.bbbb.strp.chat^
 ||go.bn.sexchatters.com^
 ||go.bn.xham.live^
 ||go.boyfriend.show^
@@ -4398,6 +4431,7 @@
 ||go.fi.xhlive.org^
 ||go.fikfapcams.com^
 ||go.hot-india.com^
+||go.hotchinacams.com^
 ||go.hotliveporn.com^
 ||go.hotzcam.com^
 ||go.id.cambaddies.com^
@@ -4436,6 +4470,7 @@
 ||go.spankbanglive.com^
 ||go.strip-chat.club^
 ||go.strip.chat^
+||go.stripcamshows.com^
 ||go.stripchat.be^
 ||go.stripchat.beeg.com^
 ||go.stripchat.direct^
@@ -4633,12 +4668,14 @@
 ||he.drtuberlive.com^
 ||he.fikfapcams.com^
 ||he.hot-india.com^
+||he.hotchinacams.com^
 ||he.hotliveporn.com^
 ||he.hotzcam.com^
 ||he.myavlive.com^
 ||he.mycamtv.com^
 ||he.nsfwlivechat.com^
 ||he.omg.adult^
+||he.porndudecams.com^
 ||he.sc7.com^
 ||he.sc8.com^
 ||he.sexchatters.com^
@@ -4773,6 +4810,7 @@
 ||hr.edm.go.xham.live^
 ||hr.fikfapcams.com^
 ||hr.hot-india.com^
+||hr.hotchinacams.com^
 ||hr.hotliveporn.com^
 ||hr.hotzcam.com^
 ||hr.live7mm.tv^
@@ -4830,6 +4868,7 @@
 ||hu.enterpriseregistration.stripchat.beeg.com^
 ||hu.fikfapcams.com^
 ||hu.hot-india.com^
+||hu.hotchinacams.com^
 ||hu.hotliveporn.com^
 ||hu.hotzcam.com^
 ||hu.instantfapcams.com^
@@ -4926,6 +4965,7 @@
 ||id.drtuberlive.com^
 ||id.fikfapcams.com^
 ||id.hot-india.com^
+||id.hotchinacams.com^
 ||id.hotliveporn.com^
 ||id.hotzcam.com^
 ||id.instantfapcams.com^
@@ -5009,6 +5049,8 @@
 ||imap.tiktits.com^
 ||imap.xmates.com^
 ||imap0dno.stripchat.beeg.com^
+||imap4.hot-india.com^
+||img-sa.stripchatsex.com^
 ||img.aznudelive.com^
 ||img.boyfriend.show^
 ||img.cambaddies.com^
@@ -5230,6 +5272,7 @@
 ||it.drtuberlive.com^
 ||it.fikfapcams.com^
 ||it.hot-india.com^
+||it.hotchinacams.com^
 ||it.hotliveporn.com^
 ||it.hotzcam.com^
 ||it.instantfapcams.com^
@@ -5272,6 +5315,7 @@
 ||it.xhlive.org^
 ||it.xmates.com^
 ||it3-ascent.myavlive.com^
+||ita.hotchinacams.com^
 ||ita.myavlive.com^
 ||ita.strip-chat.club^
 ||ita.stripchat.dk^
@@ -5299,6 +5343,7 @@
 ||ja.drtuberlive.com^
 ||ja.fikfapcams.com^
 ||ja.hot-india.com^
+||ja.hotchinacams.com^
 ||ja.hotliveporn.com^
 ||ja.hotzcam.com^
 ||ja.instantfapcams.com^
@@ -5599,6 +5644,7 @@
 ||ko.drtuberlive.com^
 ||ko.fikfapcams.com^
 ||ko.hot-india.com^
+||ko.hotchinacams.com^
 ||ko.hotliveporn.com^
 ||ko.hotzcam.com^
 ||ko.instantfapcams.com^
@@ -6440,6 +6486,7 @@
 ||ms.drtuberlive.com^
 ||ms.fikfapcams.com^
 ||ms.hot-india.com^
+||ms.hotchinacams.com^
 ||ms.hotliveporn.com^
 ||ms.hotzcam.com^
 ||ms.myavlive.com^
@@ -6679,6 +6726,7 @@
 ||nl.drtuberlive.com^
 ||nl.fikfapcams.com^
 ||nl.hot-india.com^
+||nl.hotchinacams.com^
 ||nl.hotliveporn.com^
 ||nl.hotzcam.com^
 ||nl.instantfapcams.com^
@@ -6755,6 +6803,7 @@
 ||no.drtuberlive.com^
 ||no.fikfapcams.com^
 ||no.hot-india.com^
+||no.hotchinacams.com^
 ||no.hotliveporn.com^
 ||no.hotzcam.com^
 ||no.instantfapcams.com^
@@ -6772,6 +6821,7 @@
 ||no.sexygirlspics.live^
 ||no.shemale.show^
 ||no.spankbanglive.com^
+||no.strip.chat^
 ||no.stripchat.be^
 ||no.stripchat.beeg.com^
 ||no.stripchat.dk^
@@ -7571,6 +7621,7 @@
 ||poc-set.xmates.com^
 ||poczta.hot-india.com^
 ||pocztajp.stripchat.beeg.com^
+||pol.hotchinacams.com^
 ||pol.myavlive.com^
 ||pol.stripchat.dk^
 ||pol.stripchat.io^
@@ -8026,6 +8077,7 @@
 ||pt.drtuberlive.com^
 ||pt.fikfapcams.com^
 ||pt.hot-india.com^
+||pt.hotchinacams.com^
 ||pt.hotliveporn.com^
 ||pt.hotzcam.com^
 ||pt.instantfapcams.com^
@@ -8460,6 +8512,7 @@
 ||ro.eronite.chat^
 ||ro.fikfapcams.com^
 ||ro.hot-india.com^
+||ro.hotchinacams.com^
 ||ro.hotliveporn.com^
 ||ro.hotzcam.com^
 ||ro.instantfapcams.com^
@@ -8540,6 +8593,7 @@
 ||ru.eronite.chat^
 ||ru.fikfapcams.com^
 ||ru.hot-india.com^
+||ru.hotchinacams.com^
 ||ru.hotliveporn.com^
 ||ru.hotzcam.com^
 ||ru.hotzcam.comru.hotzcam.com^
@@ -9040,6 +9094,7 @@
 ||sk.drtuberlive.com^
 ||sk.fikfapcams.com^
 ||sk.hot-india.com^
+||sk.hotchinacams.com^
 ||sk.hotliveporn.com^
 ||sk.hotzcam.com^
 ||sk.myavlive.com^
@@ -9698,6 +9753,7 @@
 ||sv.eronite.chat^
 ||sv.fikfapcams.com^
 ||sv.hot-india.com^
+||sv.hotchinacams.com^
 ||sv.hotliveporn.com^
 ||sv.hotzcam.com^
 ||sv.hotzcam.comsv.hotzcam.com^
@@ -9779,6 +9835,7 @@
 ||sync.xhlive.cam^
 ||sysadmin.drtuberlive.com^
 ||system37.chiccams.com^
+||t.spankbanglive.com^
 ||t.xhlive.org^
 ||ta.myavlive.com^
 ||tamilsex-stories4u.myavlive.com^
@@ -9987,6 +10044,7 @@
 ||th.drtuberlive.com^
 ||th.fikfapcams.com^
 ||th.hot-india.com^
+||th.hotchinacams.com^
 ||th.hotliveporn.com^
 ||th.hotzcam.com^
 ||th.instantfapcams.com^
@@ -10010,6 +10068,7 @@
 ||th.stripchat.ooo^
 ||th.stripchat2.com^
 ||th.strp.chat^
+||th.t.spankbanglive.com^
 ||th.tiktits.com^
 ||th.tklivechat.com^
 ||th.tranny.show^
@@ -10136,6 +10195,7 @@
 ||tr.fikfapcams.com^
 ||tr.hornygirls.chat^
 ||tr.hot-india.com^
+||tr.hotchinacams.com^
 ||tr.hotliveporn.com^
 ||tr.hotzcam.com^
 ||tr.instantfapcams.com^
@@ -10333,6 +10393,7 @@
 ||ua.drtuberlive.com^
 ||ua.fikfapcams.com^
 ||ua.hot-india.com^
+||ua.hotchinacams.com^
 ||ua.hotliveporn.com^
 ||ua.hotzcam.com^
 ||ua.hotzcam.comua.hotzcam.com^
@@ -10715,6 +10776,7 @@
 ||vi.drtuberlive.com^
 ||vi.fikfapcams.com^
 ||vi.hot-india.com^
+||vi.hotchinacams.com^
 ||vi.hotliveporn.com^
 ||vi.hotzcam.com^
 ||vi.live.herecams.com^
@@ -11526,11 +11588,13 @@
 ||www.stripchat.run^
 ||www.stripchat2.com^
 ||www.stripchats.global^
+||www.stripchatsex.com^
 ||www.stripxlive.com^
 ||www.strp.chat^
 ||www.sv.colsex.comsv.colsex.com^
 ||www.sv.hotzcam.com^
 ||www.tiktits.com^
+||www.tklivechat.com^
 ||www.tr.hotliveporn.com^
 ||www.tr.live7mm.tv^
 ||www.tr.sc8.com^
@@ -11896,13 +11960,16 @@
 ||zh.stripchat.run^
 ||zh.stripchat.vision^
 ||zh.stripchat2.com^
+||zh.stripchatrooms.com^
 ||zh.stripchats.global^
+||zh.stripchatsex.com^
 ||zh.strp.chat^
 ||zh.tiktits.com^
 ||zh.tklivechat.com^
 ||zh.tranny.show^
 ||zh.vrhub.live^
 ||zh.xham.live^
+||zh.xhamsterlive.info^
 ||zh.xhlive.cam^
 ||zh.xhlive.net^
 ||zh.xhlive.org^
@@ -11953,6 +12020,7 @@
 ||zt.hotchinacams.com^
 ||zt.hotliveporn.com^
 ||zt.hotzcam.com^
+||zt.jerkandsquirtcam.com^
 ||zt.live7mm.tv^
 ||zt.liveandsexy.cam^
 ||zt.myavlive.com^
@@ -11971,7 +12039,10 @@
 ||zt.shemale.show^
 ||zt.spankbanglive.com^
 ||zt.strip.chat^
+||zt.stripcamshows.com^
+||zt.stripchat.be^
 ||zt.stripchat.beeg.com^
+||zt.stripchat.direct^
 ||zt.stripchat.dk^
 ||zt.stripchat.io^
 ||zt.stripchat.lgbt^
@@ -11979,7 +12050,9 @@
 ||zt.stripchat.porn^
 ||zt.stripchat.run^
 ||zt.stripchat2.com^
+||zt.stripchatrooms.com^
 ||zt.stripchats.globalzt.stripchats.global^
+||zt.stripchatsex.com^
 ||zt.strp.chat^
 ||zt.tiktits.com^
 ||zt.tklivechat.com^

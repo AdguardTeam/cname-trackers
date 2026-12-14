@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796646887625        ; Serial
+           1797257396388        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -718,7 +718,6 @@ z5xjpv2gdo3atep-c.adktrack11.xyz CNAME .
 534008454.collect.igodigital.com CNAME .
 534014733.collect.igodigital.com CNAME .
 546001173.collect.igodigital.com CNAME .
-546002682.collect.igodigital.com CNAME .
 546003271.collect.igodigital.com CNAME .
 546008639.collect.igodigital.com CNAME .
 6165092.collect.igodigital.com CNAME .

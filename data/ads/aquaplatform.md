@@ -135,6 +135,7 @@
     * sonicplug-console.aquaplatform.com
     * sonicplug-delivery.aquaplatform.com
     * sonicplug-static.aquaplatform.com
+    * tdn-delivery.aquaplatform.com
     * tfn-console.aquaplatform.com
     * tfn-delivery.aquaplatform.com
     * tfn-static.aquaplatform.com
@@ -161,6 +162,7 @@
 | console.informingnews.com | adaptigo-console.aquaplatform.com |
 | console.thedailyhorn.com | adaptigo-console.aquaplatform.com |
 | by.addrecipes.com | adaptigo-delivery.aquaplatform.com |
+| by.informingnews.com | adaptigo-delivery.aquaplatform.com |
 | www.by.headlinesmart.com | adaptigo-delivery.aquaplatform.com |
 | www.by.informingnews.com | adaptigo-delivery.aquaplatform.com |
 | cdn.conservativestar.com | adaptigo-static.aquaplatform.com |
@@ -381,7 +383,6 @@
 | images.hlipublishing.com | platformiq-cdn.aquaplatform.com |
 | images.mannenmedia.nl | platformiq-cdn.aquaplatform.com |
 | images.proxena-adserver.com | platformiq-cdn.aquaplatform.com |
-| images.xtraa.org | platformiq-cdn.aquaplatform.com |
 | informatm-static.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | jacilla-static.reviveservers.com | platformiq-cdn.aquaplatform.com |
 | nyfa-images.reviveservers.com | platformiq-cdn.aquaplatform.com |
@@ -422,7 +423,6 @@
 | servedby.hollandhortimedia.nl | platformiq-del.aquaplatform.com |
 | servedby.proxena-adserver.com | platformiq-del.aquaplatform.com |
 | servedby.reviveservers.com | platformiq-del.aquaplatform.com |
-| servedby.xtraa.org | platformiq-del.aquaplatform.com |
 | veenmedia-ads.reviveservers.com | platformiq-del.aquaplatform.com |
 | webtool-delivery.reviveservers.com | platformiq-del.aquaplatform.com |
 | xtraa-secure.reviveservers.com | platformiq-del.aquaplatform.com |
@@ -462,7 +462,6 @@
 | static.quirks.com | reservoir.aquaplatform.com |
 | static.walaplusadserver.com | reservoir.aquaplatform.com |
 | www.cdn.metrike.com | reservoir.aquaplatform.com |
-| adconsole.sniffies.com | revivehosted-console.aquaplatform.com |
 | api.revive-adserver.net | revivehosted-console.aquaplatform.com |
 | console-thinkresult.revive-adserver.net | revivehosted-console.aquaplatform.com |
 | console.cricketworld.com | revivehosted-console.aquaplatform.com |
@@ -502,6 +501,7 @@
 | www.adserver.sonicplug.com | sonicplug-delivery.aquaplatform.com |
 | static.sonicplug.com | sonicplug-static.aquaplatform.com |
 | www.static.sonicplug.com | sonicplug-static.aquaplatform.com |
+| as.thoroughbreddailynews.com | tdn-delivery.aquaplatform.com |
 | console.trackandfieldnews.com | tfn-console.aquaplatform.com |
 | servedby.trackandfieldnews.com | tfn-delivery.aquaplatform.com |
 | www.servedby.trackandfieldnews.com | tfn-delivery.aquaplatform.com |

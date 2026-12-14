@@ -7,9 +7,7 @@
     * akvo.piwik.pro
     * amrest.piwik.pro
     * amsterdam.piwik.pro
-    * ari.piwik.pro
     * aumago.piwik.pro
-    * betus.piwik.pro
     * ch-equans.piwik.pro
     * czgroep.piwik.pro
     * ec-prod-infra.piwik.pro
@@ -26,7 +24,6 @@
     * manz.piwik.pro
     * masterworks.piwik.pro
     * multipharma.piwik.pro
-    * nouvellesoffres.piwik.pro
     * ns-epublisher.piwik.pro
     * old.piwik.pro
     * opanalytics.piwik.pro
@@ -46,7 +43,7 @@
     * svc-test.piwik.pro
     * tigital.piwik.pro
     * triodos.piwik.pro
-    * tweedekamer.piwik.pro
+    * twyzle-prod.piwik.pro
     * uninstalled.piwik.pro
     * uwhealth.piwik.pro
     * uwv.piwik.pro
@@ -62,10 +59,8 @@
 | analytics.akvo.org | akvo.piwik.pro |
 | piwikpro.amrest.eu | amrest.piwik.pro |
 | dap.amsterdam.nl | amsterdam.piwik.pro |
-| stats.arinet.com | ari.piwik.pro |
 | tag.aumago.com | aumago.piwik.pro |
 | tagadmin.aumago.com | aumago.piwik.pro |
-| piwik.slotsparadise.com | betus.piwik.pro |
 | metrics.equans.ch | ch-equans.piwik.pro |
 | inzicht.cz.nl | czgroep.piwik.pro |
 | www.webanalytics.europa.eu | ec-prod-infra.piwik.pro |
@@ -79,13 +74,11 @@
 | webanalytics.helen.fi | helen.piwik.pro |
 | statistics.ind.nl | ind.piwik.pro |
 | p.klett.de | klett.piwik.pro |
-| analytics.kuka.com | kuka.piwik.pro |
 | p-k.kuka.com | kuka.piwik.pro |
 | stats.manz.at | manz.piwik.pro |
 | epiphany.masterworks.digital | masterworks.piwik.pro |
 | gmn.gloo.com | masterworks.piwik.pro |
 | mphdd.multipharma.be | multipharma.piwik.pro |
-| dgm.imaway.fr | nouvellesoffres.piwik.pro |
 | statistieken.ns-epublisher.com | ns-epublisher.piwik.pro |
 | old.piwikpro.fr | old.piwik.pro |
 | old.piwikpro.se | old.piwik.pro |
@@ -111,7 +104,6 @@
 | piwik.eib.org | pp-public-p-euw.piwik.pro |
 | piwik.eif.org | pp-public-p-euw.piwik.pro |
 | piwik.eif.org | pp-public-p-euw.piwik.pro |
-| piwik.slotsparadise.com | pp-public-p-euw.piwik.pro |
 | piwik.slotsparadise.com | pp-public-p-euw.piwik.pro |
 | piwik.vegasaces.com | pp-public-p-euw.piwik.pro |
 | piwikpro.amrest.eu | pp-public-p-euw.piwik.pro |
@@ -183,17 +175,25 @@
 | d.hypovbg.at | tigital.piwik.pro |
 | p-pan.triodos.com | triodos.piwik.pro |
 | t-pan.triodos.com | triodos.piwik.pro |
-| pwk.tweedekamer.nl | tweedekamer.piwik.pro |
+| piwik.twyzle.com | twyzle-prod.piwik.pro |
+| alice.piwiksandbox.com | uninstalled.piwik.pro |
 | analytics.akvo.org | uninstalled.piwik.pro |
 | analytics.ferrero.com | uninstalled.piwik.pro |
+| atc.piwiksandbox.com | uninstalled.piwik.pro |
+| expo.piwiksandbox.com | uninstalled.piwik.pro |
 | fse.piwikpro.pl | uninstalled.piwik.pro |
+| halo.piwiksandbox.com | uninstalled.piwik.pro |
+| mo.piwiksandbox.com | uninstalled.piwik.pro |
 | piwik.twyzle.com | uninstalled.piwik.pro |
+| sigma.piwiksandbox.com | uninstalled.piwik.pro |
 | stat.kela.fi | uninstalled.piwik.pro |
-| stats.arinet.com | uninstalled.piwik.pro |
 | stats.arinet.com | uninstalled.piwik.pro |
 | stats.netdriven.com | uninstalled.piwik.pro |
 | stats.tcstire.com | uninstalled.piwik.pro |
+| sudosuraj.piwiksandbox.com | uninstalled.piwik.pro |
 | test.piwiksandbox.com | uninstalled.piwik.pro |
+| test1.piwiksandbox.com | uninstalled.piwik.pro |
+| tester.piwiksandbox.com | uninstalled.piwik.pro |
 | a.uwhealth.org | uwhealth.piwik.pro |
 | tag2.uwv.nl | uwv.piwik.pro |
 | analytics.ravelz.com | wavelz.piwik.pro |

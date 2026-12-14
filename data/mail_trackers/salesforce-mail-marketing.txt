@@ -391,6 +391,7 @@
 ||10464.ftp-qa1.marketingcloudqaops.com^
 ||10464.sfap-qa1.marketingcloudqaops.com^
 ||10464.sock-qa1.marketingcloudqaops.com^
+||10468.connector-qa1.marketingcloudqaapis.com^
 ||10468.editor-qa1.marketingcloudqaapis.com^
 ||10468.ftp-qa1.marketingcloudqaops.com^
 ||10468.sfap-qa1.marketingcloudqaops.com^
@@ -486,6 +487,7 @@
 ||10575.ftp-qa1.marketingcloudqaops.com^
 ||10575.sfap-qa1.marketingcloudqaops.com^
 ||10575.sock-qa1.marketingcloudqaops.com^
+||10577.connector-qa1.marketingcloudqaapis.com^
 ||10577.editor-qa1.marketingcloudqaapis.com^
 ||10577.ftp-qa1.marketingcloudqaops.com^
 ||10577.sfap-qa1.marketingcloudqaops.com^
@@ -1261,6 +1263,7 @@
 ||11556.editor-qa1.marketingcloudqaapis.com^
 ||11556.ftp-qa1.marketingcloudqaops.com^
 ||11556.reply-qa1.sfmc-marketingqa.com^
+||11556.sfap-qa1.marketingcloudqaops.com^
 ||11556.sock-qa1.marketingcloudqaops.com^
 ||11556.view-qa1.sfmc-marketingqa.com^
 ||11569.connector-qa1.marketingcloudqaapis.com^
@@ -1544,6 +1547,7 @@
 ||11880.connector-qa1.marketingcloudqaapis.com^
 ||11880.editor-qa1.marketingcloudqaapis.com^
 ||11880.sfap-qa1.marketingcloudqaops.com^
+||11880.sock-qa1.marketingcloudqaops.com^
 ||11884.connector-qa1.marketingcloudqaapis.com^
 ||11884.editor-qa1.marketingcloudqaapis.com^
 ||11884.ftp-qa1.marketingcloudqaops.com^
@@ -1638,6 +1642,7 @@
 ||11dkim1._domainkey.email.lively.com^
 ||11dkim1._domainkey.email1.onduo.com^
 ||11dkim1._domainkey.info.ambetterhealth.com^
+||11dkim1._domainkey.legacy.capitalgrowthmodel.com^
 ||11dkim1._domainkey.mc.ihg.com^
 ||11dkim1._domainkey.mccb.chase.com^
 ||11dkim1._domainkey.mch.chase.com^
@@ -2396,6 +2401,7 @@
 ||12dkim1._domainkey.mc.hyundaiusa.com^
 ||12dkim1._domainkey.notificacoes.br.starbucksathome.com^
 ||12dkim1._domainkey.notificacoes.nestlebabyandme.com.br^
+||12dkim1._domainkey.rewards.starbucks.pe^
 ||12dkim1._domainkey.stream.nfhsnetwork.com^
 ||12dkim1._domainkey.zettle.paypal.com^
 ||1300.connector-qa1.marketingcloudqaapis.com^
@@ -3222,6 +3228,7 @@
 ||13851.editor-qa1.marketingcloudqaapis.com^
 ||13851.ftp-qa1.marketingcloudqaops.com^
 ||13851.sfap-qa1.marketingcloudqaops.com^
+||13851.sock-qa1.marketingcloudqaops.com^
 ||13851.view-qa1.sfmc-marketingqa.com^
 ||13861.connector-qa1.marketingcloudqaapis.com^
 ||13861.editor-qa1.marketingcloudqaapis.com^
@@ -3617,6 +3624,7 @@
 ||14351.editor-qa1.marketingcloudqaapis.com^
 ||14351.ftp-qa1.marketingcloudqaops.com^
 ||14351.reply-qa1.sfmc-marketingqa.com^
+||14351.sfap-qa1.marketingcloudqaops.com^
 ||14351.sock-qa1.marketingcloudqaops.com^
 ||14351.view-qa1.sfmc-marketingqa.com^
 ||14352.connector-qa1.marketingcloudqaapis.com^
@@ -4554,6 +4562,7 @@
 ||15365.sfap-qa1.marketingcloudqaops.com^
 ||15365.sock-qa1.marketingcloudqaops.com^
 ||15365.view-qa1.sfmc-marketingqa.com^
+||15368.connector-qa1.marketingcloudqaapis.com^
 ||15368.editor-qa1.marketingcloudqaapis.com^
 ||15368.ftp-qa1.marketingcloudqaops.com^
 ||15368.reply-qa1.sfmc-marketingqa.com^
@@ -4667,6 +4676,7 @@
 ||1549.sfap-qa1.marketingcloudqaops.com^
 ||1549.sock-qa1.marketingcloudqaops.com^
 ||1549.view-qa1.sfmc-marketingqa.com^
+||15500.connector-qa1.marketingcloudqaapis.com^
 ||15500.ftp-qa1.marketingcloudqaops.com^
 ||15500.reply-qa1.sfmc-marketingqa.com^
 ||15500.sfap-qa1.marketingcloudqaops.com^
@@ -6407,6 +6417,7 @@
 ||17663.sfap-qa1.marketingcloudqaops.com^
 ||17663.sock-qa1.marketingcloudqaops.com^
 ||17669.connector-qa1.marketingcloudqaapis.com^
+||17669.editor-qa1.marketingcloudqaapis.com^
 ||17669.ftp-qa1.marketingcloudqaops.com^
 ||17669.sfap-qa1.marketingcloudqaops.com^
 ||17669.sock-qa1.marketingcloudqaops.com^
@@ -7224,6 +7235,7 @@
 ||18835.sock-qa1.marketingcloudqaops.com^
 ||18835.view-qa1.sfmc-marketingqa.com^
 ||18862.connector-qa1.marketingcloudqaapis.com^
+||18862.editor-qa1.marketingcloudqaapis.com^
 ||18862.ftp-qa1.marketingcloudqaops.com^
 ||18862.sfap-qa1.marketingcloudqaops.com^
 ||18862.sock-qa1.marketingcloudqaops.com^
@@ -7314,6 +7326,7 @@
 ||19017.editor-qa1.marketingcloudqaapis.com^
 ||19017.ftp-qa1.marketingcloudqaops.com^
 ||19017.reply-qa1.sfmc-marketingqa.com^
+||19017.sfap-qa1.marketingcloudqaops.com^
 ||19017.sock-qa1.marketingcloudqaops.com^
 ||19017.view-qa1.sfmc-marketingqa.com^
 ||19026.connector-qa1.marketingcloudqaapis.com^
@@ -7840,6 +7853,7 @@
 ||19821.sock-qa1.marketingcloudqaops.com^
 ||19826.connector-qa1.marketingcloudqaapis.com^
 ||19826.editor-qa1.marketingcloudqaapis.com^
+||19826.ftp-qa1.marketingcloudqaops.com^
 ||19826.sfap-qa1.marketingcloudqaops.com^
 ||19826.sock-qa1.marketingcloudqaops.com^
 ||19829.connector-qa1.marketingcloudqaapis.com^
@@ -8701,6 +8715,7 @@
 ||20804.editor-qa1.marketingcloudqaapis.com^
 ||20804.ftp-qa1.marketingcloudqaops.com^
 ||20804.sfap-qa1.marketingcloudqaops.com^
+||20804.sock-qa1.marketingcloudqaops.com^
 ||20805.connector-qa1.marketingcloudqaapis.com^
 ||20805.editor-qa1.marketingcloudqaapis.com^
 ||20805.ftp-qa1.marketingcloudqaops.com^
@@ -8730,6 +8745,7 @@
 ||20869.connector-qa1.marketingcloudqaapis.com^
 ||20869.editor-qa1.marketingcloudqaapis.com^
 ||20869.ftp-qa1.marketingcloudqaops.com^
+||20869.reply-qa1.sfmc-marketingqa.com^
 ||20869.sfap-qa1.marketingcloudqaops.com^
 ||20869.sock-qa1.marketingcloudqaops.com^
 ||20871.connector-qa1.marketingcloudqaapis.com^
@@ -9786,6 +9802,7 @@
 ||22213.view-qa1.sfmc-marketingqa.com^
 ||22234.connector-qa1.marketingcloudqaapis.com^
 ||22234.editor-qa1.marketingcloudqaapis.com^
+||22234.ftp-qa1.marketingcloudqaops.com^
 ||22234.reply-qa1.sfmc-marketingqa.com^
 ||22234.sfap-qa1.marketingcloudqaops.com^
 ||22234.sock-qa1.marketingcloudqaops.com^
@@ -10121,6 +10138,7 @@
 ||22559.view-qa1.sfmc-marketingqa.com^
 ||22561.connector-qa1.marketingcloudqaapis.com^
 ||22561.editor-qa1.marketingcloudqaapis.com^
+||22561.ftp-qa1.marketingcloudqaops.com^
 ||22561.reply-qa1.sfmc-marketingqa.com^
 ||22561.sfap-qa1.marketingcloudqaops.com^
 ||22561.sock-qa1.marketingcloudqaops.com^
@@ -10877,6 +10895,7 @@
 ||23551.ftp-qa1.marketingcloudqaops.com^
 ||23551.reply-qa1.sfmc-marketingqa.com^
 ||23551.sfap-qa1.marketingcloudqaops.com^
+||23551.sock-qa1.marketingcloudqaops.com^
 ||23554.connector-qa1.marketingcloudqaapis.com^
 ||23554.editor-qa1.marketingcloudqaapis.com^
 ||23554.ftp-qa1.marketingcloudqaops.com^
@@ -11057,6 +11076,7 @@
 ||23740.sock-qa1.marketingcloudqaops.com^
 ||23744.connector-qa1.marketingcloudqaapis.com^
 ||23744.editor-qa1.marketingcloudqaapis.com^
+||23744.sock-qa1.marketingcloudqaops.com^
 ||23744.view-qa1.sfmc-marketingqa.com^
 ||2375.connector-qa1.marketingcloudqaapis.com^
 ||2375.editor-qa1.marketingcloudqaapis.com^
@@ -11736,6 +11756,7 @@
 ||24532.sfap-qa1.marketingcloudqaops.com^
 ||24532.sock-qa1.marketingcloudqaops.com^
 ||24532.view-qa1.sfmc-marketingqa.com^
+||24544.connector-qa1.marketingcloudqaapis.com^
 ||24544.ftp-qa1.marketingcloudqaops.com^
 ||24544.reply-qa1.sfmc-marketingqa.com^
 ||24544.sfap-qa1.marketingcloudqaops.com^
@@ -12842,6 +12863,7 @@
 ||25860.editor-qa1.marketingcloudqaapis.com^
 ||25860.ftp-qa1.marketingcloudqaops.com^
 ||25860.sfap-qa1.marketingcloudqaops.com^
+||25860.sock-qa1.marketingcloudqaops.com^
 ||25873.connector-qa1.marketingcloudqaapis.com^
 ||25873.editor-qa1.marketingcloudqaapis.com^
 ||25873.ftp-qa1.marketingcloudqaops.com^
@@ -13203,6 +13225,7 @@
 ||26369.ftp-qa1.marketingcloudqaops.com^
 ||26369.sfap-qa1.marketingcloudqaops.com^
 ||26369.sock-qa1.marketingcloudqaops.com^
+||26408.editor-qa1.marketingcloudqaapis.com^
 ||26408.ftp-qa1.marketingcloudqaops.com^
 ||26408.sfap-qa1.marketingcloudqaops.com^
 ||26408.sock-qa1.marketingcloudqaops.com^
@@ -13391,6 +13414,7 @@
 ||26694.sock-qa1.marketingcloudqaops.com^
 ||26695.connector-qa1.marketingcloudqaapis.com^
 ||26695.editor-qa1.marketingcloudqaapis.com^
+||26695.ftp-qa1.marketingcloudqaops.com^
 ||26695.sfap-qa1.marketingcloudqaops.com^
 ||267.connector-qa1.marketingcloudqaapis.com^
 ||267.editor-qa1.marketingcloudqaapis.com^
@@ -13406,6 +13430,7 @@
 ||26700.sfap-qa1.marketingcloudqaops.com^
 ||26700.sock-qa1.marketingcloudqaops.com^
 ||26700.view-qa1.sfmc-marketingqa.com^
+||2671.connector-qa1.marketingcloudqaapis.com^
 ||2671.editor-qa1.marketingcloudqaapis.com^
 ||2671.ftp-qa1.marketingcloudqaops.com^
 ||2671.reply-qa1.sfmc-marketingqa.com^
@@ -16209,7 +16234,9 @@
 ||3062.sock-qa1.marketingcloudqaops.com^
 ||30622.connector-qa1.marketingcloudqaapis.com^
 ||30622.editor-qa1.marketingcloudqaapis.com^
+||30622.ftp-qa1.marketingcloudqaops.com^
 ||30622.reply-qa1.sfmc-marketingqa.com^
+||30622.sfap-qa1.marketingcloudqaops.com^
 ||30622.sock-qa1.marketingcloudqaops.com^
 ||30622.view-qa1.sfmc-marketingqa.com^
 ||30623.connector-qa1.marketingcloudqaapis.com^
@@ -16743,6 +16770,7 @@
 ||31333.ftp-qa1.marketingcloudqaops.com^
 ||31333.sfap-qa1.marketingcloudqaops.com^
 ||31333.sock-qa1.marketingcloudqaops.com^
+||31343.connector-qa1.marketingcloudqaapis.com^
 ||31343.editor-qa1.marketingcloudqaapis.com^
 ||31343.ftp-qa1.marketingcloudqaops.com^
 ||31343.reply-qa1.sfmc-marketingqa.com^
@@ -16935,6 +16963,7 @@
 ||31577.editor-qa1.marketingcloudqaapis.com^
 ||31577.ftp-qa1.marketingcloudqaops.com^
 ||31577.sfap-qa1.marketingcloudqaops.com^
+||31577.sock-qa1.marketingcloudqaops.com^
 ||31593.connector-qa1.marketingcloudqaapis.com^
 ||31593.editor-qa1.marketingcloudqaapis.com^
 ||31593.ftp-qa1.marketingcloudqaops.com^
@@ -17511,6 +17540,7 @@
 ||32317.editor-qa1.marketingcloudqaapis.com^
 ||32317.ftp-qa1.marketingcloudqaops.com^
 ||32317.sfap-qa1.marketingcloudqaops.com^
+||32317.sock-qa1.marketingcloudqaops.com^
 ||32317.view-qa1.sfmc-marketingqa.com^
 ||32326.connector-qa1.marketingcloudqaapis.com^
 ||32326.editor-qa1.marketingcloudqaapis.com^
@@ -17673,6 +17703,7 @@
 ||32554.ftp-qa1.marketingcloudqaops.com^
 ||32554.sfap-qa1.marketingcloudqaops.com^
 ||32554.sock-qa1.marketingcloudqaops.com^
+||32564.editor-qa1.marketingcloudqaapis.com^
 ||32564.ftp-qa1.marketingcloudqaops.com^
 ||32564.reply-qa1.sfmc-marketingqa.com^
 ||32564.sfap-qa1.marketingcloudqaops.com^
@@ -18484,6 +18515,7 @@
 ||429.view-qa1.sfmc-marketingqa.com^
 ||4294.connector-qa1.marketingcloudqaapis.com^
 ||4294.editor-qa1.marketingcloudqaapis.com^
+||4294.ftp-qa1.marketingcloudqaops.com^
 ||4294.reply-qa1.sfmc-marketingqa.com^
 ||4294.sfap-qa1.marketingcloudqaops.com^
 ||4294.sock-qa1.marketingcloudqaops.com^
@@ -19426,6 +19458,7 @@
 ||545.sfap-qa1.marketingcloudqaops.com^
 ||545.sock-qa1.marketingcloudqaops.com^
 ||545.view-qa1.sfmc-marketingqa.com^
+||5450.connector-qa1.marketingcloudqaapis.com^
 ||5450.editor-qa1.marketingcloudqaapis.com^
 ||5450.ftp-qa1.marketingcloudqaops.com^
 ||5450.reply-qa1.sfmc-marketingqa.com^
@@ -20427,6 +20460,7 @@
 ||6759.sock-qa1.marketingcloudqaops.com^
 ||6762.connector-qa1.marketingcloudqaapis.com^
 ||6762.editor-qa1.marketingcloudqaapis.com^
+||6762.ftp-qa1.marketingcloudqaops.com^
 ||6762.reply-qa1.sfmc-marketingqa.com^
 ||6762.sfap-qa1.marketingcloudqaops.com^
 ||6762.sock-qa1.marketingcloudqaops.com^
@@ -21867,6 +21901,7 @@
 ||8671.editor-qa1.marketingcloudqaapis.com^
 ||8671.ftp-qa1.marketingcloudqaops.com^
 ||8671.reply-qa1.sfmc-marketingqa.com^
+||8671.sfap-qa1.marketingcloudqaops.com^
 ||8671.view-qa1.sfmc-marketingqa.com^
 ||8688.connector-qa1.marketingcloudqaapis.com^
 ||8688.editor-qa1.marketingcloudqaapis.com^
@@ -22235,6 +22270,7 @@
 ||92.ftp-qa1.marketingcloudqaops.com^
 ||92.sfap-qa1.marketingcloudqaops.com^
 ||92.sock-qa1.marketingcloudqaops.com^
+||92.view-qa1.sfmc-marketingqa.com^
 ||9203.connector-qa1.marketingcloudqaapis.com^
 ||9203.editor-qa1.marketingcloudqaapis.com^
 ||9203.ftp-qa1.marketingcloudqaops.com^
@@ -22890,7 +22926,6 @@
 ||bhygbgizrmoel9gd.cloud.s11.sfmc-osl.com^
 ||bhygbgizrmoel9gd.view.s11.sfmc-osl.com^
 ||bolsaglobalid3.click.s11.sfmc-osl.com^
-||bounce.e.ndsp.com.au.inbound.402.vwfla6.mx.salesforce.com^
 ||bounce.msf.org.au.inbound.402.vwfla6.mx.salesforce.com^
 ||bounce.revealbi.io^
 ||bounce.usa.email.chattem.com^
@@ -22944,7 +22979,6 @@
 ||click.013.tmmsg.com^
 ||click.1-800-tocover.com^
 ||click.1893news.vfb.de^
-||click.20220505-1.qa1s1.sfmc-tlsprovisioningqa.com^
 ||click.20250401-1.qa1s4.sfmc-tlsprovisioningqa.com^
 ||click.20250408-2.qa1s4.sfmc-tlsprovisioningqa.com^
 ||click.20250514.qa1s3.sfmc-tlsprovisioningqa.com^
@@ -22967,11 +23001,11 @@
 ||click.2occupationalenglishtest.org^
 ||click.3arena.net^
 ||click.a.amaysim.com.au^
+||click.a32.amsidlr.com^
 ||click.abeamconsulting-test-email.com^
 ||click.absarbb.absa.africa^
 ||click.academic.cambridge.org^
 ||click.acpnycommunications.com^
-||click.acronis.email^
 ||click.act.conservativedirect.com^
 ||click.action.shsforgov.com^
 ||click.activate.urosario.edu.co^
@@ -22981,6 +23015,7 @@
 ||click.admissions.scitexas.edu^
 ||click.adv.att-mail.com^
 ||click.aecc.tmm.ticketmaster.co.uk^
+||click.aeraenergymail.com^
 ||click.african-travel-inc.com^
 ||click.aftco-email.net^
 ||click.agua.bebbia.com^
@@ -23018,9 +23053,12 @@
 ||click.atiptemails.com^
 ||click.atomic-soul.info^
 ||click.attwoodmarine-marketing.com^
+||click.au.dendy.com.au^
 ||click.audi.es^
 ||click.audidemexico.com^
+||click.autodeskpartner.com^
 ||click.autofinance-email.com^
+||click.aweagrassroots.org^
 ||click.awhr-email.com^
 ||click.ayush-herbs.com^
 ||click.azafinance.com^
@@ -23037,6 +23075,7 @@
 ||click.benefits.walgreens.com^
 ||click.bh-pages-ja.fujifilm.com^
 ||click.bigo-tires.com^
+||click.billing.level3.com^
 ||click.bju-press.com^
 ||click.bkdpt.com^
 ||click.bkhacken.tmmsg.com^
@@ -23052,11 +23091,13 @@
 ||click.bmo-email.com^
 ||click.bmwassistmail.com^
 ||click.bncollegemail.com^
+||click.bnegevents.com^
 ||click.bodyandsoul.email^
 ||click.boletimuol.com.br^
 ||click.bookdepoemail.com^
 ||click.bounteous-email.com^
 ||click.bpgwi-email.com^
+||click.brasstownvalley-email.com^
 ||click.breakingmarketalert.com^
 ||click.brightnest.angieslist.com^
 ||click.brightoncentre.tmm.ticketmaster.co.uk^
@@ -23064,6 +23105,7 @@
 ||click.brmobile.app^
 ||click.broadcastemail.asco.org^
 ||click.brokeremail.vero.com.au^
+||click.bscalabama.com^
 ||click.bstrong-store.com^
 ||click.buch.piper.de^
 ||click.buildertrend-email.com^
@@ -23098,11 +23140,13 @@
 ||click.cameo-email.com^
 ||click.campaign.compliancewebinars.com^
 ||click.campaign.idp.com^
+||click.campaign.lysaght.com^
 ||click.campaign.mentorhealthlearning.com^
 ||click.campaign.s2mtrainings.com^
 ||click.campaign.simplivlearning.co^
 ||click.campaign.sonepar-us.com^
 ||click.campaign.trainhealthonline.com^
+||click.campaigns.pernodricard.nl^
 ||click.campaigns.wltic.com^
 ||click.campanhas.telesenaemail.com.br^
 ||click.candy.itmtatest.org^
@@ -23126,7 +23170,6 @@
 ||click.cee.foodpanda.com^
 ||click.centricfiber.com^
 ||click.cestmoi-email.com^
-||click.cfd1.commsec.com.au^
 ||click.chairishnewsletter.com^
 ||click.champion-america-email.com^
 ||click.charleskeith.jp^
@@ -23147,7 +23190,6 @@
 ||click.civilservicecollege-email.com^
 ||click.classicvacationsemail.com^
 ||click.clausen-marketing.com^
-||click.click.hermanmiller.com^
 ||click.click.imediaconnection.com^
 ||click.clientes.clinicaeverest.cl^
 ||click.clientes.liberbank.es^
@@ -23162,10 +23204,12 @@
 ||click.cm-test.sfmctest.com^
 ||click.cm3-test.sfmctest.com^
 ||click.cnectgpo-email.com^
+||click.com.compare-credit.fr^
 ||click.com.graduateinstitute.ch^
 ||click.comedyfestival.tmmsg.com^
 ||click.comfort-gallery.kameyakagu.jp^
 ||click.comm.americanfunds.com^
+||click.comm.megt.com.au^
 ||click.comm.metropolisindia.net^
 ||click.comm.priceline.com.au^
 ||click.commercialbank.bankofamerica.com^
@@ -23211,7 +23255,6 @@
 ||click.company.angieslist.com^
 ||click.compassus.info^
 ||click.comunica.mdprecatorios.com.br^
-||click.comunicacaolibertyseguros.com.br^
 ||click.comunicacion.wibe.com^
 ||click.comunicaciones-suraim.com^
 ||click.comunicaciones.auna.org^
@@ -23262,6 +23305,7 @@
 ||click.conviveoffers.com^
 ||click.convoymarketing-email.com^
 ||click.coosaludeps.com^
+||click.coralhospitality-email.com^
 ||click.cornmarketgroup.ie^
 ||click.correo.newmanchile.cl^
 ||click.correspondence.carlyle.com^
@@ -23300,6 +23344,7 @@
 ||click.cubcadet-email.com^
 ||click.cupramexico.com^
 ||click.customer.clinicianschoice.com^
+||click.customercare.eastlink.ca^
 ||click.customeremails.westernunion.com^
 ||click.customernotification.qualcomm.com^
 ||click.customerservice.tmm.ticketmaster.co.uk^
@@ -23312,6 +23357,7 @@
 ||click.dein.alles.auto^
 ||click.deliver.lasership.com^
 ||click.dermhs.abbvie.com^
+||click.destinationbloomingtonmn.org^
 ||click.deutscheam.db.com^
 ||click.diabetes.roche.com^
 ||click.diamondbanc.biz^
@@ -23328,6 +23374,7 @@
 ||click.directa.buenosaires.gob.ar^
 ||click.directpathhealth-email.com^
 ||click.discover.nyit.edu^
+||click.disney-email.com^
 ||click.disneydebit.com^
 ||click.dispatchwebgroup.com^
 ||click.dividendmilesstorefront-email.com^
@@ -23379,9 +23426,9 @@
 ||click.e.altacycling.com^
 ||click.e.amf.com^
 ||click.e.asrc.org.au^
-||click.e.avg.com^
 ||click.e.ayco.com^
 ||click.e.bananarepublic.com.au^
+||click.e.baumewatches.com^
 ||click.e.bbcmail.co.uk^
 ||click.e.bellflight.com^
 ||click.e.berlei.com.au^
@@ -23395,7 +23442,6 @@
 ||click.e.cecentertainment.com^
 ||click.e.cgsignlab.com^
 ||click.e.chicosofftherack.com^
-||click.e.clifbar.com^
 ||click.e.cloroxpool.com^
 ||click.e.coh.org^
 ||click.e.colehaan.com^
@@ -23410,6 +23456,7 @@
 ||click.e.crazydomains.com^
 ||click.e.cruilla.cat^
 ||click.e.daveramsey.com^
+||click.e.daytondailynews.com^
 ||click.e.ddc-emails.com^
 ||click.e.dettol.pk^
 ||click.e.draftkings.com^
@@ -23419,6 +23466,7 @@
 ||click.e.durex.hu^
 ||click.e.elfcosmetics.com^
 ||click.e.email.enfamil.es^
+||click.e.emblemcannabis.com^
 ||click.e.erm.com^
 ||click.e.f-secure.com^
 ||click.e.f1store.formula1.com^
@@ -23475,18 +23523,18 @@
 ||click.e.mastercard.com.br^
 ||click.e.mediamatters.org^
 ||click.e.motorcyclenews.com^
-||click.e.msmode.com^
 ||click.e.muface.es^
+||click.e.mvmt.com^
 ||click.e.mwave.com.au^
 ||click.e.mychoice.com^
 ||click.e.nba.com^
 ||click.e.newsletter.nurofen.co.uk^
 ||click.e.nextiva.com^
 ||click.e.neyber.co.uk^
+||click.e.northsound1.com^
 ||click.e.novavax.com^
 ||click.e.nrs-inc.com^
 ||click.e.odpbusiness.com^
-||click.e.onepeloton.com^
 ||click.e.online.uri.edu^
 ||click.e.orangebank.es^
 ||click.e.pearle.nl^
@@ -23494,10 +23542,12 @@
 ||click.e.pepper.money^
 ||click.e.personalcreations.com^
 ||click.e.photoanswers.co.uk^
+||click.e.planittesting.com^
 ||click.e.planlend.com.au^
 ||click.e.plowhearth.com^
 ||click.e.pocketgeekhome.com^
 ||click.e.preemptivelove.org^
+||click.e.prepara.com.br^
 ||click.e.producernews.metlife.com^
 ||click.e.pxg.com^
 ||click.e.q13fox.com^
@@ -23511,6 +23561,7 @@
 ||click.e.rippersupport.com^
 ||click.e.risd.edu^
 ||click.e.rivian.com^
+||click.e.rivierapartners.com^
 ||click.e.sacramentokings.com^
 ||click.e.saje.com^
 ||click.e.seagen.com^
@@ -23522,6 +23573,7 @@
 ||click.e.snsgrills.com^
 ||click.e.spark.co.nz^
 ||click.e.starbucks.com.mx^
+||click.e.sunglasshut.co.nz^
 ||click.e.surveymonkey.com^
 ||click.e.suvinil.com.br^
 ||click.e.tartecosmetics.com^
@@ -23540,6 +23592,7 @@
 ||click.e.udlogrones.com^
 ||click.e.underarmour.co.uk^
 ||click.e.underarmour.com.sg^
+||click.e.underarmour.de^
 ||click.e.uptown-news.com^
 ||click.e.us.partycity.com^
 ||click.e.uslawshield.com^
@@ -23574,6 +23627,7 @@
 ||click.edu.mindhubweb.com^
 ||click.efamilydollar.com^
 ||click.eg.expediagroup.com^
+||click.egencia-email.com^
 ||click.elcompanies.com^
 ||click.em-chasingcars.com.au^
 ||click.em-commercial.keurig.com^
@@ -23586,6 +23640,7 @@
 ||click.em.attractionworld.com^
 ||click.em.battle.net^
 ||click.em.bigassfans.com^
+||click.em.birdwatchingdaily.com^
 ||click.em.blackburndesign.com^
 ||click.em.blizzard.com^
 ||click.em.bmwgroup.ca^
@@ -23610,7 +23665,6 @@
 ||click.em.sansar.com^
 ||click.em.secondlife.com^
 ||click.em.singleplatform.com^
-||click.em.snagajob.com^
 ||click.em.teamhorner.co^
 ||click.em.terminix.com^
 ||click.em.tespa.org^
@@ -23623,6 +23677,7 @@
 ||click.email-aaahv.com^
 ||click.email-aarpdentalplan.com^
 ||click.email-adelsonlasik.com^
+||click.email-anbholding.com^
 ||click.email-aptv.org^
 ||click.email-arionkoder.com^
 ||click.email-australian-digital.com^
@@ -23682,6 +23737,7 @@
 ||click.email-mbmex.com^
 ||click.email-meadowfoam.com^
 ||click.email-mercedesbenzmx.com^
+||click.email-merckgroup.com^
 ||click.email-michigancentral.com^
 ||click.email-mindgames.com^
 ||click.email-nhsa.org^
@@ -23730,6 +23786,7 @@
 ||click.email-updates.aetv.com^
 ||click.email-updates.history.com^
 ||click.email-urovant.com^
+||click.email-us.quadient.com^
 ||click.email-uway.org^
 ||click.email-uwcentralcarolinas.org^
 ||click.email-vitecimagingsolutions.com^
@@ -23740,6 +23797,7 @@
 ||click.email.1a.lv^
 ||click.email.505games.com^
 ||click.email.6pm.com^
+||click.email.7-eleven.com^
 ||click.email.aaabanking.mi.aaa.com^
 ||click.email.abbonamento.pampers.it^
 ||click.email.abbviecare.ca^
@@ -23759,6 +23817,7 @@
 ||click.email.alerus.com^
 ||click.email.alibre.com^
 ||click.email.allerganrussia.com^
+||click.email.aloyoga.com^
 ||click.email.american-equity.com^
 ||click.email.americastestkitchen.com^
 ||click.email.amfamconnect.com^
@@ -23768,6 +23827,7 @@
 ||click.email.annformo.com^
 ||click.email.anthem.com^
 ||click.email.apexfoot.com^
+||click.email.apm.com.au^
 ||click.email.applied-motion.com^
 ||click.email.applytoeducation.com^
 ||click.email.ariaexchange.com^
@@ -23798,7 +23858,6 @@
 ||click.email.bikkembergs.com^
 ||click.email.bitz.com.br^
 ||click.email.bizjournals.com^
-||click.email.blackanddecker.com^
 ||click.email.bountyhunterrarewine.com^
 ||click.email.bridgestonegolf.com^
 ||click.email.britisheventing.com^
@@ -23814,7 +23873,6 @@
 ||click.email.caesars.co.uk^
 ||click.email.callcommand.com^
 ||click.email.cameronchell.com^
-||click.email.canadadrives.ca^
 ||click.email.capalphadc.com^
 ||click.email.capstone-companies.com^
 ||click.email.carclarity.com.au^
@@ -23891,6 +23949,7 @@
 ||click.email.eastcentral.aaa.com^
 ||click.email.easttn.aaa.com^
 ||click.email.ecosa.com^
+||click.email.ed2go.com^
 ||click.email.edenred.co.uk^
 ||click.email.eintracht.de^
 ||click.email.ekwb.com^
@@ -23907,7 +23966,6 @@
 ||click.email.europavillage.com^
 ||click.email.events.canadarunningseries.com^
 ||click.email.eventsqed.com^
-||click.email.eveonline.com^
 ||click.email.everydayrewards.com.au^
 ||click.email.exoduscapitalcre.com^
 ||click.email.expressnews.com^
@@ -23954,6 +24012,7 @@
 ||click.email.grandsaltsjobaden.se^
 ||click.email.grandvision.it^
 ||click.email.greendot.com^
+||click.email.greenlandmx.com^
 ||click.email.gregabbott.com^
 ||click.email.greyhound.com^
 ||click.email.grupoperfecta.com.py^
@@ -23968,6 +24027,7 @@
 ||click.email.healthnet.com^
 ||click.email.hennionandwalsh.com^
 ||click.email.hentleyfarm.com.au^
+||click.email.herveleger.com^
 ||click.email.hindawi.com^
 ||click.email.hispanicstar.org^
 ||click.email.hollandandbarrett.com^
@@ -23982,7 +24042,6 @@
 ||click.email.houstonchronicle.com^
 ||click.email.hsfcu.com^
 ||click.email.ibuypower.com^
-||click.email.iconfitness.com^
 ||click.email.ifyc.org^
 ||click.email.iheart.com^
 ||click.email.ilfattosocialclub.it^
@@ -24015,7 +24074,6 @@
 ||click.email.laurelroad.com^
 ||click.email.lawson.jp^
 ||click.email.ldschurch.org^
-||click.email.leetchi.com^
 ||click.email.leiturinha.com.br^
 ||click.email.leprosy.org^
 ||click.email.lidl.be^
@@ -24035,7 +24093,6 @@
 ||click.email.liveparallel.com^
 ||click.email.loblaws.ca^
 ||click.email.logitech.com^
-||click.email.luminessair.com^
 ||click.email.lunii.com^
 ||click.email.magairports.net^
 ||click.email.mainstartrust.com^
@@ -24067,7 +24124,6 @@
 ||click.email.milletsports.co.uk^
 ||click.email.mktagilidade.pt^
 ||click.email.moldsoft.com.br^
-||click.email.mormon.org^
 ||click.email.mountaindesigns.com^
 ||click.email.movemove.com^
 ||click.email.mrinetwork.com^
@@ -24086,6 +24142,7 @@
 ||click.email.myriad.com^
 ||click.email.mystream.com^
 ||click.email.nationalofficefurniture.com^
+||click.email.neopost.com^
 ||click.email.neupro.com^
 ||click.email.nevadarighttolife.com^
 ||click.email.newburycomics.com^
@@ -24126,6 +24183,9 @@
 ||click.email.patientslikeme.com^
 ||click.email.patpat.com^
 ||click.email.paymentsolutions.intuit.com^
+||click.email.pegs.com^
+||click.email.pemco.com^
+||click.email.pensionbee.com^
 ||click.email.pequity.com^
 ||click.email.pernod-ricard-peru.com^
 ||click.email.personalcapital.com^
@@ -24145,15 +24205,17 @@
 ||click.email.proplanvetdirect.com^
 ||click.email.prosourcewholesale.com^
 ||click.email.protectwell.uhg.com^
-||click.email.psychiatry.org^
 ||click.email.publicismedia.com^
 ||click.email.purduealumni.org^
+||click.email.purduehcp.com^
 ||click.email.pyramidhc.com^
 ||click.email.quickcredit.com^
 ||click.email.quiveutdufromage.com^
 ||click.email.radins.com^
 ||click.email.rapsodia.com.ar^
+||click.email.rcrdlbl.com^
 ||click.email.realestateview.com.au^
+||click.email.realfooty.com.au^
 ||click.email.reason.org^
 ||click.email.redpointtravelprotection.com^
 ||click.email.reedexpo.com^
@@ -24165,6 +24227,8 @@
 ||click.email.researchsquarecompany.com^
 ||click.email.reverevc.com^
 ||click.email.review-schools.com^
+||click.email.riemarcaden.de^
+||click.email.rio.cloud^
 ||click.email.rivercapital.com^
 ||click.email.riviera-maison.com^
 ||click.email.rocketmortgagefieldhouse.com^
@@ -24186,6 +24250,7 @@
 ||click.email.seton.ca^
 ||click.email.seton.com^
 ||click.email.sfchronicle.com^
+||click.email.shiftmx.com^
 ||click.email.shopfansunited.com^
 ||click.email.shopfirstlinebenefits.com^
 ||click.email.silverjeans.com^
@@ -24198,6 +24263,7 @@
 ||click.email.southdakota.aaa.com^
 ||click.email.southpa.aaa.com^
 ||click.email.spe.sony.com^
+||click.email.spotlight.com.my^
 ||click.email.stadshartamstelveen.nl^
 ||click.email.stanleytools.com.au^
 ||click.email.stephaniebiceforcongress.com^
@@ -24209,13 +24275,13 @@
 ||click.email.supre.com.au^
 ||click.email.survivalinternational.org^
 ||click.email.suunto.com^
+||click.email.tab.co.nz^
 ||click.email.taggermedia.com^
 ||click.email.tandon.nyu.edu^
 ||click.email.teachersoftomorrow.org^
 ||click.email.techdata.co.uk^
 ||click.email.techdata.no^
 ||click.email.technology.fairfax.com.au^
-||click.email.tego.fr^
 ||click.email.telepass.com^
 ||click.email.terlato.com^
 ||click.email.tesla.com^
@@ -24226,12 +24292,14 @@
 ||click.email.thepoint.com^
 ||click.email.thesun.co.uk^
 ||click.email.thesundaytimes.co.uk^
+||click.email.thesydneymagazine.com.au^
 ||click.email.thetimes.co.uk^
 ||click.email.thunderfunding.com^
 ||click.email.ticketera.com^
 ||click.email.ticketmaster.ae^
 ||click.email.ticketmaster.at^
 ||click.email.ticketmaster.be^
+||click.email.ticketmaster.co.th^
 ||click.email.ticketmaster.co.uk^
 ||click.email.ticketmaster.com.au^
 ||click.email.ticketmaster.com.br^
@@ -24257,7 +24325,6 @@
 ||click.email.unifi.com.my^
 ||click.email.upcycleandcompany.com^
 ||click.email.usa.avon.com^
-||click.email.usabluebook.com^
 ||click.email.usengagement.com^
 ||click.email.ussoccer.com^
 ||click.email.utthc.com^
@@ -24315,7 +24382,6 @@
 ||click.emailgo-upc.com^
 ||click.emailhimss.org^
 ||click.emailinfo.mail.hpe.com^
-||click.emailing-connectamericas.com^
 ||click.emaillouisianadermatology.com^
 ||click.emailmarketing.casafreitas.com.br^
 ||click.emailmobiloans.com^
@@ -24332,7 +24398,6 @@
 ||click.emails.bakerhughes.com^
 ||click.emails.boots.com^
 ||click.emails.brooksbrothers.com^
-||click.emails.budgettravel.com^
 ||click.emails.burberry.com^
 ||click.emails.business.com^
 ||click.emails.businessinteriors.com.au^
@@ -24349,7 +24414,6 @@
 ||click.emails.heartsoulscrubs.com^
 ||click.emails.infinityscrubs.com^
 ||click.emails.karmaloop.com^
-||click.emails.lenoxtools.com^
 ||click.emails.lifeisgood.com^
 ||click.emails.mancity.com^
 ||click.emails.marshallheadphones.com^
@@ -24361,6 +24425,7 @@
 ||click.emails.pershing.com^
 ||click.emails.pharmacy.asda.com^
 ||click.emails.playtex.fr^
+||click.emails.plndr.com^
 ||click.emails.plumbenefits.com^
 ||click.emails.priceline.com^
 ||click.emails.purch.com^
@@ -24414,10 +24479,12 @@
 ||click.engage.absa.africa^
 ||click.engage.microsoftband.com^
 ||click.engage.minecraft.net^
+||click.engage.surface.com^
 ||click.engage.virginia.edu^
 ||click.engage.windows.com^
 ||click.engage.xbox.com^
 ||click.enotice-comcast.com^
+||click.enotices-convergentusa.com^
 ||click.enoticesystem.com^
 ||click.enphants-edm.com^
 ||click.envio2.ciahering.com.br^
@@ -24427,13 +24494,15 @@
 ||click.eodb.integrityagent.com^
 ||click.epost.mestergronn.no^
 ||click.eprizemail.com^
+||click.epssanitas.com^
 ||click.erewards.marks.com^
-||click.escada.news^
 ||click.esfa.coursedirectory.org.uk^
 ||click.espoounited.net^
 ||click.esporte.ativo.com^
+||click.et.cheaptickets.com^
 ||click.et.dickies.com^
 ||click.et.npr.org^
+||click.et.tessco.com^
 ||click.et.usaa.com^
 ||click.etihadstadium.tmmsg.com^
 ||click.etmailservices.com^
@@ -24446,11 +24515,11 @@
 ||click.events.afr.com^
 ||click.events.axs.com^
 ||click.evobanco-email.com^
-||click.ex.doctorondemand.com^
 ||click.exact.gaf.com^
 ||click.exact.gilt.com^
 ||click.exacttarget.fr^
 ||click.exacttarget.squaretrade.com^
+||click.exmail.lentillesmoinscheres.com^
 ||click.experience.geely.co.il^
 ||click.experience.goldengatefields.com^
 ||click.experience.gulfstreampark.com^
@@ -24461,7 +24530,7 @@
 ||click.expertvisit.bt.com^
 ||click.explore.c21.com^
 ||click.f-semparar.com.br^
-||click.fairmail.fairus.org^
+||click.f38.fdautodealer.com^
 ||click.familia.ptvtelecom.com^
 ||click.familygroup.cl^
 ||click.familysearch.ldschurch.org^
@@ -24522,6 +24591,7 @@
 ||click.giorgioarmanibeauty-usa.com^
 ||click.givainc-email.com^
 ||click.giving.thon.org^
+||click.glass.google-email.com^
 ||click.gleneagleinec.com^
 ||click.globalbuyer.alibaba.com^
 ||click.globalinternalcomms.pmi.com^
@@ -24540,6 +24610,7 @@
 ||click.go.themodernhouse.com^
 ||click.go.wealthpress.com^
 ||click.go2.alterrapower.com^
+||click.go2.pjpower.com^
 ||click.goikolove.com^
 ||click.golflinkmail.golflink.com.au^
 ||click.golo-email.com^
@@ -24550,7 +24621,6 @@
 ||click.grenadier.ineos.com^
 ||click.gripps-mkt.com^
 ||click.grupo.youplanet.com^
-||click.grupoliberty.libertyseguros.es^
 ||click.grupotraxion.com^
 ||click.gskfirstandfast.com^
 ||click.gsm-automotive.com^
@@ -24595,6 +24665,7 @@
 ||click.heroeswelcome2018.com^
 ||click.hfecorp.net^
 ||click.hhgreggemail.com^
+||click.hi.ownr.eu^
 ||click.hifk.tmmsg.com^
 ||click.highpoint-solutions.net^
 ||click.hitedigitalcommunications.com^
@@ -24611,7 +24682,6 @@
 ||click.hubspotemail.com^
 ||click.hwahomewarranty-email.com^
 ||click.i.aramex.com^
-||click.i.hepsiburada.com^
 ||click.i.myofer.co.il^
 ||click.i.selinafinance.co.uk^
 ||click.i.southwesternrailway.com^
@@ -24623,7 +24693,6 @@
 ||click.imatra.tmmsg.com^
 ||click.imemories-email.com^
 ||click.imoveis.lopes.com.br^
-||click.impact.avantisinvestors.com^
 ||click.improvementscatalog-email.com^
 ||click.in.tridentindia.com^
 ||click.inbox.bissell.ca^
@@ -24645,6 +24714,7 @@
 ||click.info.beautyupdate.email^
 ||click.info.birchwood.ca^
 ||click.info.bkportugal.pt^
+||click.info.burgerking.es^
 ||click.info.burgerkingencasa.es^
 ||click.info.callmewine.com^
 ||click.info.cashback.net^
@@ -24696,17 +24766,18 @@
 ||click.info.lululemon.com^
 ||click.info.lyconet.com^
 ||click.info.mcc.com.sg^
-||click.info.mcdonalds.com.ph^
 ||click.info.microsoftemail.com^
 ||click.info.misssushi.eu^
 ||click.info.myworld.com^
 ||click.info.naviance.com^
+||click.info.nextep.com^
 ||click.info.nnespana.es^
 ||click.info.norlys.dk^
 ||click.info.olightstore.com^
 ||click.info.olx.co.id^
 ||click.info.olx.com.pk^
 ||click.info.olx.in^
+||click.info.olx.pl^
 ||click.info.pixelbylabcorp.com^
 ||click.info.s-pankki.fi^
 ||click.info.satellic.be^
@@ -24722,6 +24793,7 @@
 ||click.info.ticketmaster.com.mx^
 ||click.info.ticketmaster.de^
 ||click.info.truniagen.com^
+||click.info.ultrapremiumdirect.com^
 ||click.info.vallescar.es^
 ||click.info.valleyfirstcu.org^
 ||click.info.volkswagen-comerciales.es^
@@ -24738,9 +24810,12 @@
 ||click.infos.signals.fr^
 ||click.infourbvan.com^
 ||click.inmovement-email.com^
+||click.innatpatricksquare-email.com^
 ||click.inquiry.mt-pharma-america.com^
 ||click.insideindianabusiness.news^
+||click.insights.baldwinriskpartners.com^
 ||click.insights.business.vic.gov.au^
+||click.insights.cargillfreshmeat.com^
 ||click.insights.spotwebinars.com^
 ||click.insurance.bmsgroup.com^
 ||click.insure-247.com^
@@ -24811,9 +24886,12 @@
 ||click.lxpc.expedia.com^
 ||click.lyfires.com^
 ||click.lyftmail.com^
+||click.m-gvokeglucagon.com^
 ||click.m-mtrustcompany.com^
 ||click.m.aimschool.edu^
+||click.m.akamongames.com^
 ||click.m.bk.nl^
+||click.m.emancipet.org^
 ||click.m.emeraldexpoinfo.com^
 ||click.m.genesis.ca^
 ||click.m.hands.net^
@@ -24825,7 +24903,6 @@
 ||click.m.solarturbines.com^
 ||click.m.tidewatertechtrades.edu^
 ||click.m.wereldhave.com^
-||click.m30.mileonedlr.com^
 ||click.m5shop.email^
 ||click.ma.alba.co.jp^
 ||click.ma.fightingroad.co.jp^
@@ -24885,6 +24962,7 @@
 ||click.mail.advanblack.com^
 ||click.mail.aig.com^
 ||click.mail.aliaserviziambientali.it^
+||click.mail.alltricks.com^
 ||click.mail.almustafatrust.org^
 ||click.mail.amazoncareers.jobs^
 ||click.mail.angelcity.com^
@@ -24899,8 +24977,8 @@
 ||click.mail.betterview.ch^
 ||click.mail.bfwpub.com^
 ||click.mail.bigsllc.com^
+||click.mail.blu.com^
 ||click.mail.blue.ch^
-||click.mail.brands4friends.de^
 ||click.mail.britishgasevolve.co.uk^
 ||click.mail.bt.se^
 ||click.mail.bullish.com^
@@ -24911,8 +24989,9 @@
 ||click.mail.chaseb2b.com^
 ||click.mail.chefcookit.com^
 ||click.mail.citi.co.th^
+||click.mail.citizenslo.com^
 ||click.mail.clubbayerspain.bayer.com^
-||click.mail.commsec.com.au^
+||click.mail.coinc.es^
 ||click.mail.creditreform-nuernberg.de^
 ||click.mail.cryptobriefing.com^
 ||click.mail.curve.com^
@@ -24960,7 +25039,6 @@
 ||click.mail.myeva.com^
 ||click.mail.myhousedeals.com^
 ||click.mail.myoptions.org^
-||click.mail.nautica.com^
 ||click.mail.nicematin.fr^
 ||click.mail.nissen.fi^
 ||click.mail.nocuffs.com^
@@ -24968,7 +25046,6 @@
 ||click.mail.numinus.com^
 ||click.mail.nurturebynaps.com^
 ||click.mail.oddset.de^
-||click.mail.offprem.tech^
 ||click.mail.oi.com.br^
 ||click.mail.one-insurance.com^
 ||click.mail.onedrive.com^
@@ -24996,12 +25073,11 @@
 ||click.mail.secure-tix.com^
 ||click.mail.service.optus.com.au^
 ||click.mail.shacombank.com.hk^
-||click.mail.shopdisney.asia^
 ||click.mail.skyperfectv.co.jp^
-||click.mail.sling.com^
 ||click.mail.smarttrader.com^
 ||click.mail.smrholding.com^
 ||click.mail.solveiq.com^
+||click.mail.starvistalive.com^
 ||click.mail.stiho.nl^
 ||click.mail.stjoeshealth.org^
 ||click.mail.surebird.nl^
@@ -25023,7 +25099,6 @@
 ||click.mail.woolworths.co.za^
 ||click.mail.yandy.com^
 ||click.mail.zoover.com^
-||click.mail03.rail-nation.com^
 ||click.mail03.travian.com^
 ||click.mail2.agsfinancialgroup.com.au^
 ||click.mail2.fotolivro.com.br^
@@ -25036,6 +25111,7 @@
 ||click.mailer.bethesda.net^
 ||click.mailer.coventry.com^
 ||click.mailer.denondj.com^
+||click.mailer.fideliscare.org^
 ||click.mailer.hoteltonight.com^
 ||click.mailer.inmusicbrands.com^
 ||click.mailer.ionaudio.com^
@@ -25082,7 +25158,6 @@
 ||click.marketing-cassinelli.com^
 ||click.marketing-cbioffroadfab.com^
 ||click.marketing-chevalier-conservation.com^
-||click.marketing-etcloud.com.mx^
 ||click.marketing-gemplumbing.com^
 ||click.marketing-gms-store.com^
 ||click.marketing-goodyearlubricants.com^
@@ -25115,6 +25190,7 @@
 ||click.marketing.fibr.com^
 ||click.marketing.findex.com.au^
 ||click.marketing.fiskerinc.com^
+||click.marketing.foodandwinevic.com.au^
 ||click.marketing.freistil-rolfbenz.com^
 ||click.marketing.gorilla.clinic^
 ||click.marketing.govbergwatches.com^
@@ -25125,6 +25201,7 @@
 ||click.marketing.hiltermann.nl^
 ||click.marketing.honmagolf.com^
 ||click.marketing.hyundai-ce.com^
+||click.marketing.issta.co.il^
 ||click.marketing.kfc.co.in^
 ||click.marketing.kimberamerica.com^
 ||click.marketing.kws.fr^
@@ -25221,6 +25298,7 @@
 ||click.message.sclhealth.org^
 ||click.message.uvm.edu^
 ||click.messages.fwaction.org^
+||click.messages.postmates.com^
 ||click.messages.scanaenergy.com^
 ||click.messaging.allwellmedicare.com^
 ||click.messaging.logicool.co.jp^
@@ -25237,6 +25315,7 @@
 ||click.min.ark.no^
 ||click.minha.portocred.com.br^
 ||click.minhale.lebiscuit.com.br^
+||click.miniclipmail.com^
 ||click.ministryprograms.worldvision.org^
 ||click.miseleccionmx.mx^
 ||click.mistermenuiserie-email.com^
@@ -25278,6 +25357,7 @@
 ||click.mon-club.totalenergies.fr^
 ||click.moneynamericas.com^
 ||click.montefiorecmo.com^
+||click.morning7.theskimm.com^
 ||click.mortgage.arvest.com^
 ||click.motorpoint-email.co.uk^
 ||click.motosport-email.com^
@@ -25295,6 +25375,7 @@
 ||click.muschealth-email.org^
 ||click.mvp-x.com^
 ||click.mwaa-airports.com^
+||click.my.darq.de^
 ||click.my.heyhalfway.com^
 ||click.my.natixis.com^
 ||click.mycomputercareer-email.com^
@@ -25333,6 +25414,7 @@
 ||click.news.bowl.com^
 ||click.news.bringmeister.de^
 ||click.news.camperdays.com^
+||click.news.carmensteffens.com.br^
 ||click.news.carrefour.ro^
 ||click.news.casino.dk^
 ||click.news.clubdiac.com^
@@ -25378,7 +25460,6 @@
 ||click.news.student-factory.com^
 ||click.news.superbid.com.co^
 ||click.news.superbid.com.pe^
-||click.news.swift.com.br^
 ||click.news.szigetfestival.com^
 ||click.news.thalia.at^
 ||click.news.thalia.de^
@@ -25387,7 +25468,6 @@
 ||click.news.vamos.shop^
 ||click.newschillibeans.com.br^
 ||click.newscrmdigital.com.br^
-||click.newsletter-bstaendig.at^
 ||click.newsletter.adidas.co.za^
 ||click.newsletter.agorastore.fr^
 ||click.newsletter.erborian.ae^
@@ -25396,7 +25476,6 @@
 ||click.newsletter.medscape.fr^
 ||click.newsletter.on-running.com^
 ||click.newsletter.rakuten.com^
-||click.newsletter.smarteyes.com^
 ||click.newsletter.spell.co^
 ||click.newsletter.worldvision.org^
 ||click.newsletteroasishoteles.com^
@@ -25478,6 +25557,7 @@
 ||click.pages.touticosmetics.com.br^
 ||click.pages.trimble.com^
 ||click.panerabreadnews.com^
+||click.parrishmedical.com^
 ||click.partner.doordash.com^
 ||click.partner.nianticlabs.com^
 ||click.partnerapp1.myworld.com^
@@ -25581,13 +25661,14 @@
 ||click.reliantneemail.com^
 ||click.remail.macquarie.com^
 ||click.renoaces-mail.com^
+||click.renownhealth.org^
 ||click.rentacenter-marketing.com^
 ||click.reply-iccamericas.com^
 ||click.reply.agoda-rewards.com^
+||click.reply.dexmedia.com^
 ||click.reply.eastwestresorts.com^
 ||click.reply.email-alamo.com^
 ||click.reply.fridays.com^
-||click.reply.ien.com^
 ||click.reply.marketingsherpa.com^
 ||click.reply.mktmarathonkids.org^
 ||click.reply.royalcaribbeanint.com^
@@ -25636,7 +25717,6 @@
 ||click.s50.sfmctest.com^
 ||click.s51.sfmctest.com^
 ||click.s51.subscribertestdomain.com^
-||click.s7.inboundtestdomain.com^
 ||click.s8test.candymcnall.com^
 ||click.sa.bazaarvoice.com^
 ||click.saepioemail.com^
@@ -25730,7 +25810,6 @@
 ||click.sfmc.onlinepharmd.sjfc.edu^
 ||click.sfmcdradvice.asia^
 ||click.sfmcemail.digitalturbine.com^
-||click.sfmceu.propellerhealth.com^
 ||click.sfwateroutreach.org^
 ||click.sheffield.livenation.co.uk^
 ||click.ship.vercel.com^
@@ -25742,6 +25821,7 @@
 ||click.site.securethemails.com^
 ||click.sk.mercedes-benz.eu^
 ||click.skilldevelopers-training.com^
+||click.sleep.isleephst.com^
 ||click.sleepcountrycanada.com^
 ||click.slotonews.com^
 ||click.slotscapital-news.com^
@@ -25752,7 +25832,6 @@
 ||click.smartfitco.com.co^
 ||click.smartusa-email.com^
 ||click.smc.gilt.jp^
-||click.smc.number26.de^
 ||click.smc2.spectrumhealth.org^
 ||click.smcemail.zynga.com^
 ||click.smiles.menchies.com^
@@ -25760,6 +25839,7 @@
 ||click.snd.animalear.com^
 ||click.softtekdemo.com^
 ||click.softwaresubscription2.bestbuy.com^
+||click.solutions.nationalgridus.com^
 ||click.solutions.nitaac.nih.gov^
 ||click.solutions.siriusfederal.com^
 ||click.songza-email.com^
@@ -25777,7 +25857,6 @@
 ||click.ssi-training.com^
 ||click.starlike-email.com.tw^
 ||click.statelife.oneamericaemailservices.com^
-||click.steambus.motordlr.com^
 ||click.stg-transactions.canadapost-postescanada.ca^
 ||click.stockholmsmassan-email.se^
 ||click.stockmarketsresearch.com^
@@ -25802,6 +25881,7 @@
 ||click.suntrust-email.com^
 ||click.suomenkomediateatteri.info^
 ||click.supportmmf.org.nz^
+||click.supremesoutheast.com^
 ||click.swifterfans-marketing.com^
 ||click.swissotelcommunications.com^
 ||click.symphonic-email.com^
@@ -25848,6 +25928,7 @@
 ||click.theinvestingboxes.com^
 ||click.thessebelfast.net^
 ||click.threeins.com^
+||click.thriftbooks-email.com^
 ||click.ticketexchange-email.com^
 ||click.ticketmaster.tmmsg.com^
 ||click.ticketmasterbiletix.com^
@@ -25857,6 +25938,7 @@
 ||click.tmclient.tmm.ticketmaster.co.uk^
 ||click.tmcuh.com^
 ||click.tmresale.ticketmaster.com.au^
+||click.tmy.extmail.marbles.com^
 ||click.tns.com.co^
 ||click.totalcsr.training^
 ||click.tqdfmail.topqualitydogfood.com^
@@ -25872,6 +25954,7 @@
 ||click.transnorte.com.br^
 ||click.travel.mysnow.com.au^
 ||click.travelglo-email.com^
+||click.treatwell-beauty.com^
 ||click.trendingusanews.net^
 ||click.trinityhealthcommunications.org^
 ||click.triple9digital-email.com^
@@ -25933,6 +26016,7 @@
 ||click.updates.seek-now.com^
 ||click.updates.tntdrama.com^
 ||click.updates.tuckercarlson.com^
+||click.upl-naconnect.com^
 ||click.uq.uniqlo.com.my^
 ||click.uq.uniqlo.com.sg^
 ||click.urgn-mailer02.com^
@@ -25956,6 +26040,7 @@
 ||click.utmb.world^
 ||click.uusiiloinenteatteri.info^
 ||click.uwwc-email.org^
+||click.uwwesternct-email.com^
 ||click.v25.eautodlr.com^
 ||click.value.mt.com^
 ||click.vanalen-email.com^
@@ -26000,6 +26085,7 @@
 ||click.wfae.info^
 ||click.wholesale-mrcooper.com^
 ||click.willofarm.com^
+||click.wine.thewalkingdeadwine.com^
 ||click.winnersinvestings.com^
 ||click.wirtschaftspolitik.coop.ch^
 ||click.wm.chmedia.ch^
@@ -26023,6 +26109,7 @@
 ||click.yachtvibes.sale^
 ||click.yakimaherald-email.com^
 ||click.yammer-email.com^
+||click.yesnetwork-info.com^
 ||click.yezzprotect-email.com^
 ||click.ymcacf-email.org^
 ||click.ymcalouisville-email.org^
@@ -26088,6 +26175,7 @@
 ||cloud.andpizza-email.com^
 ||cloud.apderm-email.com^
 ||cloud.aps.att-mail.com^
+||cloud.aquawater-emails.com^
 ||cloud.arsenal.com.mx^
 ||cloud.artikaforliving.ca^
 ||cloud.ascensiadiabetes.com^
@@ -26132,6 +26220,7 @@
 ||cloud.byoc.supertest2.sfmc-tlsprovisioningqa.com^
 ||cloud.caanet.org^
 ||cloud.caixaseguradora.com.br^
+||cloud.calcasmail.com^
 ||cloud.callofdutyleague.com^
 ||cloud.calltonna.com^
 ||cloud.cameo-email.com^
@@ -26185,6 +26274,7 @@
 ||cloud.confort-sauter.com^
 ||cloud.connect-tollgroup.com^
 ||cloud.connect.cfna.com^
+||cloud.connect.mashbir.co.il^
 ||cloud.conns-email.com^
 ||cloud.consumermarketing.time.com^
 ||cloud.contact-bromptonbikehire.com^
@@ -26338,7 +26428,6 @@
 ||cloud.ecole-rubika-edu.com^
 ||cloud.ecom.reprocolor.fr^
 ||cloud.edenred.co.uk^
-||cloud.edm.dhlparcel.nl^
 ||cloud.edm.nothing.tech^
 ||cloud.education.dispatchhealth.com^
 ||cloud.eg.expediagroup.com^
@@ -26357,6 +26446,7 @@
 ||cloud.em.invictastores.com^
 ||cloud.em.lifetouch.com^
 ||cloud.em.nestle.com^
+||cloud.em.overwatchleague.com^
 ||cloud.em.personalizationmall.com^
 ||cloud.em.tespa.org^
 ||cloud.em.wecu.com^
@@ -26438,6 +26528,7 @@
 ||cloud.email.actionnowinitiative.org^
 ||cloud.email.aftrs.edu.au^
 ||cloud.email.airwick.co.uk^
+||cloud.email.akademikerpension-raadgivning.dk^
 ||cloud.email.akam.com^
 ||cloud.email.akrikks.com^
 ||cloud.email.aldersonloop.com^
@@ -26486,6 +26577,7 @@
 ||cloud.email.dubaifuture.ae^
 ||cloud.email.ducasse-paris.com^
 ||cloud.email.duesseldorf-arcaden.de^
+||cloud.email.element3health.club^
 ||cloud.email.elevatingamerica.org^
 ||cloud.email.elivatefitness.com^
 ||cloud.email.elmejornido.com^
@@ -26504,6 +26596,7 @@
 ||cloud.email.gitlab.cn^
 ||cloud.email.glories.es.westfield.com^
 ||cloud.email.goutalparis.com^
+||cloud.email.grandsaltsjobaden.se^
 ||cloud.email.greyhound.com^
 ||cloud.email.groupefsg.com^
 ||cloud.email.guaranteedrateinsurance.com^
@@ -26526,6 +26619,7 @@
 ||cloud.email.kellerpostman.com^
 ||cloud.email.king.com^
 ||cloud.email.lamaquinista.es.westfield.com^
+||cloud.email.latimes.com^
 ||cloud.email.latoisondor.com^
 ||cloud.email.laurelroad.com^
 ||cloud.email.leangui.com^
@@ -26544,6 +26638,7 @@
 ||cloud.email.michellesteelca.com^
 ||cloud.email.millikenmedical.com^
 ||cloud.email.mlg.com^
+||cloud.email.mokotow.pl.westfield.com^
 ||cloud.email.moma.it^
 ||cloud.email.movemove.com^
 ||cloud.email.multiaires.com.ar^
@@ -26636,7 +26731,6 @@
 ||cloud.emails.adidasheadphones.com^
 ||cloud.emails.alsco.com^
 ||cloud.emails.anywears.com^
-||cloud.emails.careisma.com^
 ||cloud.emails.careismatic.com^
 ||cloud.emails.comparethemarket.com^
 ||cloud.emails.craftsman.com^
@@ -26776,7 +26870,6 @@
 ||cloud.i2max.co.kr^
 ||cloud.iberia.lundbeck.info^
 ||cloud.iel-ce.org.br^
-||cloud.ilhomestores.com^
 ||cloud.ilveshockey.info^
 ||cloud.imemories-email.com^
 ||cloud.imoveis.lopes.com.br^
@@ -26810,7 +26903,6 @@
 ||cloud.info.labseries.co.uk^
 ||cloud.info.lightship.dev^
 ||cloud.info.maccosmetics.co.uk^
-||cloud.info.mcdonalds.com.ph^
 ||cloud.info.medela.fr^
 ||cloud.info.myassurehealth.com^
 ||cloud.info.nnespana.es^
@@ -26945,6 +27037,7 @@
 ||cloud.mail.creditreform-kiel.de^
 ||cloud.mail.creditreform-nuernberg.de^
 ||cloud.mail.creditreform-regensburg.de^
+||cloud.mail.cryptobriefing.com^
 ||cloud.mail.curve.com^
 ||cloud.mail.datamedweb.com.br^
 ||cloud.mail.daysmart.com^
@@ -26956,6 +27049,7 @@
 ||cloud.mail.gerbergear.com^
 ||cloud.mail.goldsgym.jp^
 ||cloud.mail.gomedigap.com^
+||cloud.mail.heavensdoor.com^
 ||cloud.mail.homemadesimple.com^
 ||cloud.mail.is24.at^
 ||cloud.mail.kreston.com^
@@ -26973,12 +27067,13 @@
 ||cloud.mail.pioneermilitarycredit.com^
 ||cloud.mail.privatemedia.com.au^
 ||cloud.mail.roofstock.com^
+||cloud.mail.seatunique.com^
 ||cloud.mail.service.optus.com.au^
-||cloud.mail.shopdisney.asia^
 ||cloud.mail.smunch.co^
 ||cloud.mail.stjoeshealth.org^
 ||cloud.mail.takedafinland.com^
 ||cloud.mail.themeateater.com^
+||cloud.mail.topfarmacia.it^
 ||cloud.mail.toysrus.com^
 ||cloud.mail.vermant.be^
 ||cloud.mail.voltatec.com^
@@ -27019,10 +27114,10 @@
 ||cloud.mailvicpark.com^
 ||cloud.manras-tech.com^
 ||cloud.marineatlantic.ca^
+||cloud.markedsforing.mcdonalds.no^
 ||cloud.marketing-cassinelli.com^
 ||cloud.marketing-chevalier-conservation.com^
 ||cloud.marketing-chevalier-edition.com^
-||cloud.marketing-etcloud.com.mx^
 ||cloud.marketing-gemplumbing.com^
 ||cloud.marketing-gms-store.com^
 ||cloud.marketing-goodyearlubricants.com^
@@ -27049,6 +27144,7 @@
 ||cloud.marketing.mcdonalds.se^
 ||cloud.marketing.mctlawyers.com^
 ||cloud.marketing.meridianbet.rs^
+||cloud.marketing.modernbank.com^
 ||cloud.marketing.myorbit.id^
 ||cloud.marketing.palacasino.com^
 ||cloud.marketing.renuar.co.il^
@@ -27142,6 +27238,7 @@
 ||cloud.mvp-x.com^
 ||cloud.mwaa-airports.com^
 ||cloud.my.3plearning.com^
+||cloud.my.heyhalfway.com^
 ||cloud.my.ianmartin.com^
 ||cloud.my.leica-camera.com^
 ||cloud.mybrickhouse.com^
@@ -27152,6 +27249,7 @@
 ||cloud.mystreamenergy-email.com^
 ||cloud.mywelldyne.com^
 ||cloud.myyellow.com^
+||cloud.na.usbsi.com^
 ||cloud.naspa.org^
 ||cloud.navistarcapital.com^
 ||cloud.news-aidexa.com^
@@ -27275,6 +27373,7 @@
 ||cloud.reply.regaine.co.uk^
 ||cloud.reservaconchalmkt.com^
 ||cloud.responsiblesourcing.walmart.com^
+||cloud.rocventures-email.com^
 ||cloud.roostersmail.com.au^
 ||cloud.rosenthalkaplin-email.com^
 ||cloud.royalpanda.com^
@@ -27359,8 +27458,6 @@
 ||cloud.sfmc-tlsprovisioningqa.com^
 ||cloud.sfmc.haventreebank.com^
 ||cloud.sfmcdradvice.asia^
-||cloud.sfmceu.propellerhealth.com^
-||cloud.sfmcjp.propellerhealth.com^
 ||cloud.sharing-innovations-mail.com^
 ||cloud.ship.vercel.com^
 ||cloud.shopping.japan-airport.jp^
@@ -27434,7 +27531,6 @@
 ||cloud.tracker.securethemails.com^
 ||cloud.transactions.westernunion.com^
 ||cloud.transformese.salonline.com.br^
-||cloud.transnorte.com.br^
 ||cloud.travel.mysnow.com.au^
 ||cloud.treat.stellacenter.com^
 ||cloud.trendingusanews.net^
@@ -27613,6 +27709,7 @@
 ||email.detroitnews.com^
 ||email.dnj.com^
 ||email.donatos.com^
+||email.doublevpartners.com^
 ||email.eesus.jnj.com^
 ||email.email-aaa.com^
 ||email.fgifinance.com^
@@ -27623,6 +27720,7 @@
 ||email.news-press.com^
 ||email.opencourse.com^
 ||email.realtymogul.com^
+||email.store.purina.com^
 ||email.tenthousandvillages.com^
 ||email.trousseaunews.com.br^
 ||enews.bnpmedia.com^
@@ -28223,8 +28321,7 @@
 ||ils.click.s11.sfmc-osl.com^
 ||image.cloud.s11.sfmc-osl.com^
 ||image.s2.qa2.sfmctest.com^
-||image.s3.qa1.subscribertestdomain.com^
-||image.s4.qa3.subscribertestdomain.com^
+||images.emails.united.com^
 ||imapd.view.s11.sfmc-osl.com^
 ||indonesia.click.s11.sfmc-osl.com^
 ||info.allinclusivemarketing.com^
@@ -28314,6 +28411,7 @@
 ||mca4698e.reply-qa1.sfmc-marketingqa.com^
 ||mca4698e.view-qa1.sfmc-marketingqa.com^
 ||mca4699b.reply-qa1.sfmc-marketingqa.com^
+||mca4699b.sock-qa1.marketingcloudqaops.com^
 ||mca4699b.view-qa1.sfmc-marketingqa.com^
 ||mca4699e.connector-qa1.marketingcloudqaapis.com^
 ||mca4699e.editor-qa1.marketingcloudqaapis.com^
@@ -28566,7 +28664,6 @@
 ||pages.cdp.bankofamerica.com^
 ||pages.cee.foodpanda.com^
 ||pages.centersquare-email.com^
-||pages.cfd1.commsec.com.au^
 ||pages.champion-america-email.com^
 ||pages.changan.gt^
 ||pages.channel.com^
@@ -28756,7 +28853,7 @@
 ||pages.dev.oculusvr.com^
 ||pages.devemails.skechers.com^
 ||pages.devry.edu^
-||pages.dialogue.santanderconsumer.no^
+||pages.diageoaccolades.com^
 ||pages.dickies.jp^
 ||pages.digio.com.br^
 ||pages.digital.ag2rlamondiale.fr^
@@ -28785,6 +28882,7 @@
 ||pages.e-langhamhotels.com^
 ||pages.e-mail.mercermarshbenefits.com^
 ||pages.e-mailing.deco.proteste.pt^
+||pages.e-marketing.premierfarnell.com^
 ||pages.e-marriott.com^
 ||pages.e-nastygal.com^
 ||pages.e-natsem.com^
@@ -29075,6 +29173,7 @@
 ||pages.em.snacks.com^
 ||pages.em.tespa.org^
 ||pages.em.toyou.co.uk^
+||pages.em.vehiclecareplan.com^
 ||pages.em.virtualcare.cvs.com^
 ||pages.em.vrt.be^
 ||pages.em.vw.com^
@@ -29178,6 +29277,7 @@
 ||pages.email-mercedesbenz-vans.ca^
 ||pages.email-mercedesbenz.ca^
 ||pages.email-mercedesbenzmx.com^
+||pages.email-merckgroup.com^
 ||pages.email-michiganfirst.com^
 ||pages.email-mizuho-emea.com^
 ||pages.email-msgcu.org^
@@ -29301,6 +29401,7 @@
 ||pages.email.chipotle.com^
 ||pages.email.chopard.com^
 ||pages.email.citibank.com.hk^
+||pages.email.citibank.com.ph^
 ||pages.email.citibank.com.sg^
 ||pages.email.colorado.aaa.com^
 ||pages.email.commercialrealestate.com.au^
@@ -29367,6 +29468,7 @@
 ||pages.email.hotels.com^
 ||pages.email.icelandair.is^
 ||pages.email.inspire.com^
+||pages.email.insurance.bmo.com^
 ||pages.email.interepargne.natixis.com^
 ||pages.email.internationalsos.com^
 ||pages.email.ipb.citibank.com.sg^
@@ -29661,6 +29763,7 @@
 ||pages.engage.cee.novartis.com^
 ||pages.engage.novartis.com^
 ||pages.engage.surface.com^
+||pages.engage.uwyo.edu^
 ||pages.engage.virginia.edu^
 ||pages.engage.windows.com^
 ||pages.engage.xbox.com^
@@ -29923,6 +30026,7 @@
 ||pages.info.ticketmaster.com.br^
 ||pages.info.ticketmaster.com.mx^
 ||pages.info.ticketmaster.de^
+||pages.info.totalenergies.es^
 ||pages.info.tuenti.ec^
 ||pages.info.ucb.com^
 ||pages.info.ucbonward.com^
@@ -29943,6 +30047,7 @@
 ||pages.insider.paramountpictures.com^
 ||pages.insight.dws.com^
 ||pages.insigniaemail.com^
+||pages.insurance.accuquote.com^
 ||pages.insurance.kakaku.com^
 ||pages.insurance.thehartford.com^
 ||pages.intego.com^
@@ -29952,6 +30057,7 @@
 ||pages.international.celebritycruises.com^
 ||pages.interstateallbattery-email.com^
 ||pages.interstateallbatterysales-email.com^
+||pages.intouch.stateauto.com^
 ||pages.intu.tmmsg.com^
 ||pages.intuit-email.ca^
 ||pages.iqiyitw.com^
@@ -30044,6 +30150,7 @@
 ||pages.maga-supporters.com^
 ||pages.magazine.jtb.co.jp^
 ||pages.magicbreaks.co.uk^
+||pages.mail-aiiflorida.com^
 ||pages.mail-alignedmodernhealth.com^
 ||pages.mail-aqualiteus.com^
 ||pages.mail-ballastresearch.com^
@@ -30128,6 +30235,7 @@
 ||pages.mail.insights.ulsterbank.co.uk^
 ||pages.mail.isetanmitsukoshi.co.jp^
 ||pages.mail.itcosmetics.ca^
+||pages.mail.kaplan.edu^
 ||pages.mail.kerastase.ca^
 ||pages.mail.kick.com^
 ||pages.mail.kiehls.cl^
@@ -30154,6 +30262,7 @@
 ||pages.mail.nbc.com^
 ||pages.mail.nyxcosmetics.ca^
 ||pages.mail.onedrive.com^
+||pages.mail.onlinedegrees.unr.edu^
 ||pages.mail.oscars.org^
 ||pages.mail.parcel.dhl.be^
 ||pages.mail.parcel.dhl.nl^
@@ -30167,7 +30276,6 @@
 ||pages.mail.scion.com^
 ||pages.mail.service.optus.com.au^
 ||pages.mail.service.thehartford.com^
-||pages.mail.shopdisney.asia^
 ||pages.mail.shopee.com^
 ||pages.mail.shuuemura.ca^
 ||pages.mail.skinbetter.ca^
@@ -30283,6 +30391,7 @@
 ||pages.mc.agenciaseguros.elcorteingles.es^
 ||pages.mc.apartments.com^
 ||pages.mc.carolinacat.com^
+||pages.mc.costar.com^
 ||pages.mc.elcorteingles.es^
 ||pages.mc.facebookmail.com^
 ||pages.mc.hitachi-gls.co.jp^
@@ -30377,6 +30486,7 @@
 ||pages.motivafuels.com^
 ||pages.mrktng-solutions.com^
 ||pages.ms.massmutual.com^
+||pages.msd.com^
 ||pages.msg.ford.com^
 ||pages.msg.fox.com^
 ||pages.msg.salesforce.com^
@@ -30686,6 +30796,7 @@
 ||pages.rackroom-email.com^
 ||pages.rag-bone-email.com^
 ||pages.ram-email.com^
+||pages.ratesetter-info.com^
 ||pages.raymourflanigan-email.com^
 ||pages.recruiting.stepstone.de^
 ||pages.redmountainweightloss-email.com^
@@ -30884,6 +30995,7 @@
 ||pages.ship.vercel.com^
 ||pages.sho.com^
 ||pages.shopatshowcase-mail.com^
+||pages.shopee.co^
 ||pages.shoponline.flyingblue.com^
 ||pages.si.nutrition.abbott.com^
 ||pages.sicoob.com.br^
@@ -31114,6 +31226,7 @@
 ||pages.upl-naconnect.com^
 ||pages.uq.uniqlo.com.my^
 ||pages.us-cdn-comm-metro.bmo.com^
+||pages.us-news.aberlour.com^
 ||pages.us-news.beefeatergin.com^
 ||pages.us-news.jamesonwhiskey.com^
 ||pages.us-news.kahlua.com^
@@ -31247,6 +31360,7 @@
 ||ptid3.click.s11.sfmc-osl.com^
 ||pub-bankcommunication.capitalone.com^
 ||pub.a.e.monash.edu^
+||pub.acronis.email^
 ||pub.african-travel-inc.com^
 ||pub.airasthelpdesk.org^
 ||pub.allerganaestheticsnordics.com^
@@ -31606,6 +31720,7 @@
 ||tl-6y3k4hcgpwjw1xw4jnrkpfkq0.click-sap.sfmc-marketing.com^
 ||tl-77y1mhd0qv9zx3jtj1-dt5g10.click-sap.sfmc-marketing.com^
 ||tl-7rnhjx-gxl4b49xnxkp7lt9z8.cp-sap.sfmc-content.com^
+||tl-8jhyppy63-dkg5gdw3srmlqv4.click-sap.sfmc-marketing.com^
 ||tl-9g420kjyqf7jwnjfn1l3r0558.click-sap.sfmc-marketing.com^
 ||tl-9m051s6gl4l759gmm42pt-6t4.click-sap.sfmc-marketing.com^
 ||tl-9ttm1j6zllx3rkk5fvz1z6qk8.view-sap.sfmc-marketing.com^
@@ -31628,7 +31743,6 @@
 ||tl-rcy0fqc3kbypjb60g2s2btp-4.click-sap.sfmc-marketing.com^
 ||tl-sgrhgshb4kr-ch-fzcsykf8gm.click-sap.sfmc-marketing.com^
 ||tl-t-4j0420xn41qr4437pckqt54.cp-sap.sfmc-content.com^
-||tl-whk8mv5d3kkbd2cg-c01blt74.click-sap.sfmc-marketing.com^
 ||tl-x3n68x6tkvc93l4nmp9ppzzv8.click-sap.sfmc-marketing.com^
 ||tl-yy0yfbdjt1h7cp-738n73mdn4.view-sap.sfmc-marketing.com^
 ||tl-zmhbm9qdtp-rh3j4yw2jtjyg1.cp-sap.sfmc-content.com^
@@ -31661,6 +31775,7 @@
 ||tl0x5ltzqkj9d8jy8zlyshptmzp4.view-sap.sfmc-marketing.com^
 ||tl0ycp96jk0qsjc7241qksdhjbr1.click-sap.sfmc-marketing.com^
 ||tl10y91m4s3bkjwtbr99lns025t1.click-sap.sfmc-marketing.com^
+||tl130j5ktgn-b9-c83jys52vtmr8.cp-sap.sfmc-content.com^
 ||tl13f6z-ylv9-lksjyl9zvlxccqq.cp-sap.sfmc-content.com^
 ||tl15sg1h7571q--yyvwc6zpkjvh4.cp-sap.sfmc-contentqa.com^
 ||tl1769ptgzqcz-smyx4wd0df-3f8.view-sap.sfmc-marketing.com^
@@ -31681,6 +31796,7 @@
 ||tl1nkd-s2ljp3xtn7w0rh8wpx7l4.cp-sap.sfmc-content.com^
 ||tl1p-n204gxtrbcsvttxp71qyyx0.click-sap.sfmc-marketing.com^
 ||tl1s7m8nrlbkdb1tvg62686wqt40.click-sap.sfmc-marketing.com^
+||tl1x0jx3vbk18plw4k6lxbzq5bhm.cp-sap.sfmc-content.com^
 ||tl1y1ffg7vq5g4r8mtc4g9p6ytv0.click-sap.sfmc-marketing.com^
 ||tl1ympnr99r3dt1wl1kfjl4gkmn0.click-sap.sfmc-marketing.com^
 ||tl20lvk2yvxh6ndv2vh57g6913y4.view-sap.sfmc-marketing.com^
@@ -31791,6 +31907,7 @@
 ||tl65k42-63fb5tqjfpw8bn4nysb4.cp-sap.sfmc-content.com^
 ||tl666tz9zx2w7mb-9-b9fb44syf0.click-sap.sfmc-marketing.com^
 ||tl679r4m8mqwn28b1jst1qyfzq44.view-sap.sfmc-marketing.com^
+||tl67bc0pf7zqf4f74m1k3st2jdd4.cp-sap.sfmc-content.com^
 ||tl67qgs5668s-7c-g3k7g2ly3qz1.cp-sap.sfmc-content.com^
 ||tl67t46fg2xl407bjsxg0c2fjbzy.view-sap.sfmc-marketing.com^
 ||tl68zvr6x-jpn4c91d11689t0y90.view-sap.sfmc-marketing.com^
@@ -31807,6 +31924,7 @@
 ||tl6r3p-pklz-p671zk7ncjf1msk8.view-sap.sfmc-marketing.com^
 ||tl6sgb3nxht7387cpx3qpg85cgk8.cp-sap.sfmc-content.com^
 ||tl6t8vjqh7c5b4gsms23v345kyt0.view-sap.sfmc-marketing.com^
+||tl6tkmstj6f6n3hvn9djygv2z2w4.click-sap.sfmc-marketing.com^
 ||tl6tt8wmdr6vkz--70rkb4jsd-c1.click-sap.sfmc-marketing.com^
 ||tl6xyttvr8sfmszfzj4m0q86qtf4.cp-sap.sfmc-content.com^
 ||tl706kgl2d7xw3709lnrc76dyxyq.cp-sap.sfmc-content.com^
@@ -31816,7 +31934,6 @@
 ||tl75xt59f91mtmzjsnnphtxplmxq.click-sap.sfmc-marketing.com^
 ||tl76cvk9c0t778-3lt2kbzl13x4m.click-sap.sfmc-marketing.com^
 ||tl77qr9rpwf9st--1gy537h3vtq4.cp-sap.sfmc-content.com^
-||tl7cxbmztjy6sxpvr42chzh0fbmy.click-sap.sfmc-marketing.com^
 ||tl7kbwnnxpbx7ydg3q8v1mf8dcvq.cp-sap.sfmc-content.com^
 ||tl7kft48tpblt5nh3x2yj44bg9g1.click-sap.sfmc-marketing.com^
 ||tl7l8pm0pl5zb8pnjwxmh5dzg7q4.cp-sap.sfmc-content.com^
@@ -31844,10 +31961,12 @@
 ||tl87vv46xlqshlkxzjcq97fyfd11.cp-sap.sfmc-content.com^
 ||tl89c2t121ss-829s8vksk55xl9q.cp-sap.sfmc-content.com^
 ||tl89wz222q1f7yq46d7wngkvrtjy.cp-sap.sfmc-content.com^
+||tl8b9sbh4pkjvmwh4xp8vnnhy-f4.cp-sap.sfmc-content.com^
 ||tl8fdrq4qm418-hdjy2lnbyf53-0.cp-sap.sfmc-content.com^
 ||tl8k2jk4qnxkbhc3347lfg711xhq.cp-sap.sfmc-content.com^
 ||tl8kmyyftz10xj9433l93hr9k-cq.click-sap.sfmc-marketing.com^
 ||tl8lqgr61kz0ccz-yjbb1qtrrpn0.view-sap.sfmc-marketing.com^
+||tl8m6xvgjt9yrr2gl6xlswplqqj8.click-sap.sfmc-marketing.com^
 ||tl8rd559hd3n711rxdpb-qq0xsq4.cp-sap.sfmc-content.com^
 ||tl8s279f2z6h5wl-h0jm6fxr2s71.cp-sap.sfmc-content.com^
 ||tl8s8kgr1wyczglqfpy4yrw-9tpm.view-sap.sfmc-marketing.com^
@@ -31907,6 +32026,7 @@
 ||tlbtgxkw96wj8f1yyp1wjv0-69b1.cp-sap.sfmc-content.com^
 ||tlbv93m73076f2jtv42q8jhf-438.view-sap.sfmc-marketing.com^
 ||tlc0ksq7ynfc6xwydw2hqyvrlg54.cp-sap.sfmc-content.com^
+||tlc0vk1c9v-qd6xqn9r8dpgr3sfy.click-sap.sfmc-marketing.com^
 ||tlc1zzgq97shvgn9bw3-lr2mr-r0.cp-sap.sfmc-content.com^
 ||tlc2bpy13dkz547rp1t1bkcvpsk1.view-sap.sfmc-marketing.com^
 ||tlc9cwf38fz6ysxk14k-3dbkkx11.cp-sap.sfmc-content.com^
@@ -31953,10 +32073,12 @@
 ||tldq4bq35m7wqlxz0znryb8ylx5q.cp-sap.sfmc-content.com^
 ||tldrs1lj62-bt2pzxg4td2ql83v4.cp-sap.sfmc-content.com^
 ||tldtgvv9-cbmyvzrp6w49600zg30.click-sap.sfmc-marketing.com^
+||tldtt8kj41klrk430x3r0s8mvpjq.click-sap.sfmc-marketing.com^
 ||tldwt5tybsc5flljwz08rknwtz84.cp-sap.sfmc-content.com^
 ||tldx4gh97tl4sfqfxy8nbfg-f8vm.click-sap.sfmc-marketing.com^
 ||tldz-tn222v2fymlpls7ylzr1zrq.cp-sap.sfmc-content.com^
 ||tldz05d2sn0tfy099-wj9rxgk2d0.click-sap.sfmc-marketing.com^
+||tldzlwntvw6w0l65l6m9dhxy-stm.click-sap.sfmc-marketing.com^
 ||tlf05mkzcrfh8fsd7ns0j0h6-yl4.cp-sap.sfmc-content.com^
 ||tlf13h42b6lx2lcsp8szm5hhy-x4.click-sap.sfmc-marketing.com^
 ||tlf2cz-xw519hrmjl43zq1lst450.click-sap.sfmc-marketing.com^
@@ -32004,6 +32126,7 @@
 ||tlgwjrkk7wd86804rpbq015nld94.click-sap.sfmc-marketing.com^
 ||tlgx1wd47bf1sv5hlqmpyyvxg8d4.view-sap.sfmc-marketing.com^
 ||tlgycz8wd2s2g35xz74mffrz3fny.cp-sap.sfmc-content.com^
+||tlh-dn4gwrcc-3slnzt51xyds7-4.click-sap.sfmc-marketing.com^
 ||tlh-kg0r7f5y-0z7y7x6p9h8g6-4.cp-sap.sfmc-content.com^
 ||tlh0rk78ldqxgm9pn9rkvql4c384.click-sap.sfmc-marketing.com^
 ||tlh3-m2jktzmscxq2g35t-brnhr1.cp-sap.sfmc-content.com^
@@ -32021,12 +32144,14 @@
 ||tlhl0pw1twtgw56-xmfw-wgg5701.click-sap.sfmc-marketing.com^
 ||tlhl94l6bdg10023557-mlv08v-4.cp-sap.sfmc-contentqa.com^
 ||tlhlvx-227-kdfwyxwc91cw32hc0.cp-sap.sfmc-content.com^
+||tlhp6jx7zvvvpp30289l7fsn0354.click-sap.sfmc-marketing.com^
 ||tlhqz77dxvqf1ggz0k-wcmwks9wm.view-sap.sfmc-marketing.com^
 ||tlhrcfxq6qylrbhkwm-g88z5rwfm.cp-sap.sfmc-content.com^
 ||tlhrhpg-kwc8wzf0vhds-h4px6jm.cp-sap.sfmc-content.com^
 ||tlhs7t3knknky2z2njhsx7q9xs-4.cp-sap.sfmc-content.com^
 ||tlhsbh94dz904-676-6vcd33q478.click-sap.sfmc-marketing.com^
 ||tlhsqnjsd06yn620th2xd2gjqbv0.click-sap.sfmc-marketing.com^
+||tlht7tqpx102q5h87kl-84m8ny4q.cp-sap.sfmc-content.com^
 ||tlhx2yk9nl3d0mf7d81q2th9hdkm.view-sap.sfmc-marketing.com^
 ||tlhydk4-c09ffvd29fstx1hytg84.click-sap.sfmc-marketing.com^
 ||tlhzqkt6kdg2ljb2wnp7g6wndxb1.cp-sap.sfmc-content.com^
@@ -32056,6 +32181,7 @@
 ||tljp-jv5zfcfj9mvfmhw5l2g6638.cp-sap.sfmc-content.com^
 ||tljqg5z9zvg2xdm2s7gp-qrcd6rm.cp-sap.sfmc-content.com^
 ||tljskwr-8csm4r7hzx6fdjq3m974.click-sap.sfmc-marketing.com^
+||tljtx5cxg3t2zrvkdzs-pkfdshpy.cp-sap.sfmc-content.com^
 ||tljvx1tb4h8g8vpphl9zrf3mb224.view-sap.sfmc-marketing.com^
 ||tljvzjtz0ygr0rhsv2bftmdh-091.cp-sap.sfmc-content.com^
 ||tljw1q6bs6dt45jjnpp5882zkygy.view-sap.sfmc-marketing.com^
@@ -32079,6 +32205,7 @@
 ||tlk8pqky7vlcxj7zgk0cwblczjz4.cp-sap.sfmc-content.com^
 ||tlk8v-bcffndxrbdpqct-bl1c8qy.cp-sap.sfmc-content.com^
 ||tlk8xzlf05c82qnq22tnxl268kj1.cp-sap.sfmc-content.com^
+||tlk9z1czg2jxb02s7526kbg1-pvm.click-sap.sfmc-marketing.com^
 ||tlkbbmxljclzgn2m4m4xrq90b1ym.cp-sap.sfmc-content.com^
 ||tlkbtx13gj2wl5vpkl2wrmjvfk84.click-sap.sfmc-marketing.com^
 ||tlkcvt9qlzljnbjkx8dpsl5r7vc4.click-sap.sfmc-marketing.com^
@@ -32101,6 +32228,7 @@
 ||tlky9td9r8cqkl9k5x8tz7cd1t5q.cp-sap.sfmc-content.com^
 ||tlkyhm-tj69jwwf3f23bsdlch6cy.cp-sap.sfmc-content.com^
 ||tlkynf7459vm3ptpchx4z4b517n1.cp-sap.sfmc-content.com^
+||tll-s9bfvkhf1yptjfrlm04j7758.cp-sap.sfmc-content.com^
 ||tll0szhf269r4stslm-104zr41q4.cp-sap.sfmc-content.com^
 ||tll0ywsnvj-yx8bf1nxf0w0nstk8.view-sap.sfmc-marketing.com^
 ||tll30fmthlnrghqtsvfqqpn3r3km.cp-sap.sfmc-content.com^
@@ -32125,6 +32253,7 @@
 ||tllpvxy1b8p9qlfyzvr1ykdr5-80.cp-sap.sfmc-content.com^
 ||tllqgrs58d1vrx2blmsnd4ghcvm4.cp-sap.sfmc-content.com^
 ||tllqmjgn5kgcw6-phwlm9vlk0828.click-sap.sfmc-marketing.com^
+||tllqy9qqt2y46h0b81fpzmqt86n4.cp-sap.sfmc-content.com^
 ||tllrn07ftvjn58tdpj7k4z640z3m.cp-sap.sfmc-content.com^
 ||tllryd57-wtmc93wchgr663svjf0.cp-sap.sfmc-content.com^
 ||tllv7v-7jkj3bds180k3jtn31t7y.click-sap.sfmc-marketing.com^
@@ -32133,6 +32262,7 @@
 ||tlm0zp3-rr23hn-jcdclrv0wg8m8.view-sap.sfmc-marketing.com^
 ||tlm14rf3m6xgk6j0fw2m0l2l3xd8.cp-sap.sfmc-content.com^
 ||tlm16fz460d6k51cwj3j3nvglmbq.cp-sap.sfmc-content.com^
+||tlm21lqngpvkv0lm7r6lz-0d3vmq.click-sap.sfmc-marketing.com^
 ||tlm3vqsld764hcbhc16bdf4y4541.cp-sap.sfmc-content.com^
 ||tlm40h3l9nnhgdmpxn9-x-jc8v64.click-sap.sfmc-marketing.com^
 ||tlm42-91gvhy3ldn54t7q5wf94j1.cp-sap.sfmc-content.com^
@@ -32170,6 +32300,7 @@
 ||tlnf5y7b2-08dl0r1sfvp6nq6r0m.cp-sap.sfmc-content.com^
 ||tlnfspvfs9bt02z7n8442b85x1yq.view-sap.sfmc-marketing.com^
 ||tlng71z9wqmflmzqlms8pd0pdwg1.view-sap.sfmc-marketing.com^
+||tlng8gwfzkrk6mxw6j18d1dybq50.cp-sap.sfmc-content.com^
 ||tlngdbs6dmpkj8gwl-kmlnh6bn-4.click-sap.sfmc-marketing.com^
 ||tlnh14j096d7lcbp5qztf6qrbl84.cp-sap.sfmc-content.com^
 ||tlnhl-xspp4wkwwcb-gvwy-j5rw0.click-sap.sfmc-marketing.com^
@@ -32191,6 +32322,7 @@
 ||tlnsv2pggsh47td6cp9bwz80fnw4.cp-sap.sfmc-content.com^
 ||tlnvfq-v9pbsbkwbv6l0945snfp4.cp-sap.sfmc-content.com^
 ||tlnw4njvmlyclj3wgv1trjq03p31.click-sap.sfmc-marketing.com^
+||tlnwjdwrqdk98djmhs-437vwzb7q.click-sap.sfmc-marketing.com^
 ||tlnwsk33zy9cfl6ss3dsn03djw30.view-sap.sfmc-marketing.com^
 ||tlnwzq30m3cy46w7cb2fhgqgy2r1.cp-sap.sfmc-content.com^
 ||tlnx5m-5ryhc3drpdr3j73kxdpn4.view-sap.sfmc-marketing.com^
@@ -32207,6 +32339,7 @@
 ||tlp4tfrv7y8lcrss8ynkj1n9wbb0.cp-sap.sfmc-contentqa.com^
 ||tlp8mcq71bbj8ctspwtzs69zv6jy.cp-sap.sfmc-content.com^
 ||tlp8tf1gd6xxw4l2mfy89-v946yy.cp-sap.sfmc-content.com^
+||tlpbqlzh8-2k6-wv7fg4ytfq6qx4.cp-sap.sfmc-content.com^
 ||tlpf7trn3s287wf6kgjwkw8r986q.view-sap.sfmc-marketing.com^
 ||tlpgb3lwf3h6-s9997g7klzthxs1.view-sap.sfmc-marketing.com^
 ||tlpgl32x96dgwdst-06rjky494m1.click-sap.sfmc-marketing.com^
@@ -32223,13 +32356,13 @@
 ||tlptm-c7999y1c7glh6vcngdxxdy.cp-sap.sfmc-content.com^
 ||tlptxl637jqy24m31lqmq7bbnyv4.cp-sap.sfmc-content.com^
 ||tlpvbqrj8q32cxtqh89fr6mn733y.cp-sap.sfmc-content.com^
-||tlpvsc2v4hpnw9y9vpfmrw40gd5y.click-sap.sfmc-marketing.com^
 ||tlpwdly0bq3t25djwtrpl-zwms-8.click-sap.sfmc-marketing.com^
 ||tlpxz-21r4kjcjn59lbfvp0v4tyq.click-sap.sfmc-marketing.com^
 ||tlpy0mmcm-bcpbhybs54wwppd248.cp-sap.sfmc-content.com^
 ||tlq-dwlyqzrpwchs0x13v93rk4zy.cp-sap.sfmc-content.com^
 ||tlq00dm3y-14hr-18zv1xrl7wtzq.cp-sap.sfmc-contentqa.com^
 ||tlq0d5jn0xn63h0zjqyywj1lwwl4.cp-sap.sfmc-content.com^
+||tlq0qslfrwgnjwl565-4bw4g29p1.cp-sap.sfmc-content.com^
 ||tlq299qw6td4wmhm20nbc7dqnj60.view-sap.sfmc-marketing.com^
 ||tlq2vty6b05k8006rpg2mx7jbj8q.cp-sap.sfmc-content.com^
 ||tlq3jqp8klp749txl1bvrybz8254.view-sap.sfmc-marketing.com^
@@ -32244,6 +32377,7 @@
 ||tlqd6lby2stqfn57wf7nks61lknq.click-sap.sfmc-marketing.com^
 ||tlqdnd5wc217br11z307qvghm7h4.view-sap.sfmc-marketing.com^
 ||tlqf1s15rjs203wbslqtsmm-z3w0.cp-sap.sfmc-content.com^
+||tlqf7cg-tbvk2b8scsndlx34-m2q.click-sap.sfmc-marketingqa.com^
 ||tlqfj96t940j18szc572rmm9gfxy.view-sap.sfmc-marketing.com^
 ||tlqh0tdk8ddr67cnnys9kpwvmdr4.cp-sap.sfmc-content.com^
 ||tlqhjchw-qjnp2yl3hjgpn-c07-4.cp-sap.sfmc-content.com^
@@ -32339,6 +32473,7 @@
 ||tlthcg9z-9fsl6zcn91q7-mv4wr4.click-sap.sfmc-marketing.com^
 ||tltjlfcfk9tt2cvhc-s4tx6p-9d4.cp-sap.sfmc-content.com^
 ||tltl72mb4bvhqsn55dmf5xvymtmy.cp-sap.sfmc-contentqa.com^
+||tltm0znxx8wskv1zkcm8z51dz2rm.cp-sap.sfmc-content.com^
 ||tltmm4x-415988344v2dpxw52bf0.cp-sap.sfmc-content.com^
 ||tltn0nn4bb8-v8dl3gmtfh3h3j38.click-sap.sfmc-marketing.com^
 ||tltnk63gbqc4207kz6zk5tmvnjk4.click-sap.sfmc-marketing.com^
@@ -32359,6 +32494,7 @@
 ||tlv5tl7vt4-y4s8rcqshlnzctkf4.cp-sap.sfmc-content.com^
 ||tlv79d4kyzb-dqw06cl6swy-cxfm.click-sap.sfmc-marketing.com^
 ||tlv97fp9600ml620sqjb-7qk6p44.click-sap.sfmc-marketing.com^
+||tlv9jfck8wd6lfd33y7vqmg5rhsq.view-sap.sfmc-marketing.com^
 ||tlvbjsndx1-5mdyyh6qdnrh-8f3q.cp-sap.sfmc-content.com^
 ||tlvdbfjq1chr1vlrg6j5r3zmb1r4.cp-sap.sfmc-content.com^
 ||tlvdvtwc-mh2hrscg9j9t0hc9rx8.view-sap.sfmc-marketing.com^
@@ -32415,6 +32551,7 @@
 ||tlx8cy8zby5bfjzckq1cq24yxlq0.view-sap.sfmc-marketing.com^
 ||tlx8dh055pfw3h0n-ms1vwqs4s-y.cp-sap.sfmc-content.com^
 ||tlx8sx3m-9fjvv6g7pz5j75vy2ry.click-sap.sfmc-marketing.com^
+||tlx95sfrsh045qdn4hlc241bvzg0.cp-sap.sfmc-content.com^
 ||tlxbfp6hvjmrmmdx5r1nlpl613d4.cp-sap.sfmc-content.com^
 ||tlxbvp0rmwpwqqtlhbj-x4hsq2t8.click-sap.sfmc-marketing.com^
 ||tlxc-dkt69ggfg6w4xc5tgp1prz4.click-sap.sfmc-marketing.com^
@@ -32430,7 +32567,7 @@
 ||tlxsj25p2ks13gtds9smgtd3w5h0.click-sap.sfmc-marketing.com^
 ||tlxsybqpslpqczsl717y3d2jwhm4.click-sap.sfmc-marketingqa.com^
 ||tlxt5pmrmvb21bdl71lh9-ls55my.cp-sap.sfmc-content.com^
-||tly--5w4lyxc-vbq61pfwx-xns3q.click-sap.sfmc-marketing.com^
+||tlxwkvbyhrwqlzr06qlvydmlkll1.view-sap.sfmc-marketing.com^
 ||tly-9dnyrlxhzhf4fjfwn4kmft81.cp-sap.sfmc-content.com^
 ||tly0sqgnyrc-mzvh9zmjkvfhqksm.view-sap.sfmc-marketing.com^
 ||tly2d9btk5yyljhd072ckmwtply4.view-sap.sfmc-marketing.com^
@@ -32563,6 +32700,7 @@
 ||view.alaskausa-email.org^
 ||view.alert.creditcard.acg.aaa.com^
 ||view.alerts.honda.com^
+||view.alerts.pimco.com^
 ||view.alhambradunfermline.tmm.ticketmaster.co.uk^
 ||view.alohaunitedway.gives^
 ||view.alomoves-email.com^
@@ -32709,7 +32847,6 @@
 ||view.celebritycruisesintl.com^
 ||view.certisender.com^
 ||view.cestmoi-email.com^
-||view.cfd1.commsec.com.au^
 ||view.cfead.bankofamerica.com^
 ||view.champion-america-email.com^
 ||view.championenergyservices-messaging.com^
@@ -32762,6 +32899,7 @@
 ||view.communication.geocaching.com^
 ||view.communication.gointer.com^
 ||view.communication.majesticsteel.com^
+||view.communication.ruelala.com^
 ||view.communication.tego.fr^
 ||view.communications.carlyle.com^
 ||view.communications.cas.org^
@@ -32879,6 +33017,7 @@
 ||view.deutscheam.db.com^
 ||view.deutscheawm.db.com^
 ||view.deutschebankwm.db.com^
+||view.developpement.laforet.com^
 ||view.dexcom-email.com^
 ||view.diabetes.roche.com^
 ||view.diageoaccolades.com^
@@ -32942,6 +33081,7 @@
 ||view.e-ruved.com^
 ||view.e-sunglasshut.com^
 ||view.e-swisslink.com^
+||view.e-take5oilchange.com^
 ||view.e-uwba.org^
 ||view.e-uwgkc.org^
 ||view.e.abbvie.com^
@@ -32950,6 +33090,7 @@
 ||view.e.ahaus.com^
 ||view.e.aldoshoes.com^
 ||view.e.amf.com^
+||view.e.asiaescapeholidays.com.au^
 ||view.e.asu.edu^
 ||view.e.avg.com^
 ||view.e.ayco.com^
@@ -32967,6 +33108,7 @@
 ||view.e.cloroxpool.com^
 ||view.e.coh.org^
 ||view.e.community.twitch.tv^
+||view.e.costar.com^
 ||view.e.countryroad.com.au^
 ||view.e.cruilla.cat^
 ||view.e.daveramsey.com^
@@ -33007,6 +33149,7 @@
 ||view.e.kaspick.com^
 ||view.e.kcsport.nl^
 ||view.e.kfc.co.uk^
+||view.e.kogansuper.com.au^
 ||view.e.kokomusic.com^
 ||view.e.kraftfoods.com^
 ||view.e.kubofit.com^
@@ -33104,10 +33247,10 @@
 ||view.ecommunications-genworth.com^
 ||view.edm.carsguide.com.au^
 ||view.edm.colonialfirststate.com.au^
-||view.edm.dhlparcel.nl^
 ||view.edm.envirobank.com.au^
 ||view.edm.nothing.tech^
 ||view.edm.theage.com.au^
+||view.edm.travelmanagers.com.au^
 ||view.edm.virginmoney.com.au^
 ||view.edu.companhiadasletras.com.br^
 ||view.education.dispatchhealth.com^
@@ -33219,6 +33362,7 @@
 ||view.email-mbmex.com^
 ||view.email-meadowfoam.com^
 ||view.email-mercedesbenzmx.com^
+||view.email-merckgroup.com^
 ||view.email-mindgames.com^
 ||view.email-nhsa.org^
 ||view.email-nmpbs.org^
@@ -33399,6 +33543,7 @@
 ||view.email.gigroup.inf.br^
 ||view.email.gitlab.cn^
 ||view.email.glories.com^
+||view.email.gorewear.com^
 ||view.email.grandvision.it^
 ||view.email.greenlandmx.com^
 ||view.email.gregabbott.com^
@@ -33429,6 +33574,7 @@
 ||view.email.inspire.com^
 ||view.email.internationalsos.com^
 ||view.email.ipsen.info^
+||view.email.irwintools.co.uk^
 ||view.email.istorepreowned.co.za^
 ||view.email.joefresh.com^
 ||view.email.joracredit.com^
@@ -33438,6 +33584,7 @@
 ||view.email.kasanova.com^
 ||view.email.kfc.fr^
 ||view.email.konnect.com^
+||view.email.ksenukai.lv^
 ||view.email.lamudi.com^
 ||view.email.lasvegas.com^
 ||view.email.latimes.com^
@@ -33473,6 +33620,7 @@
 ||view.email.marvinreplacement.com^
 ||view.email.maxaroma.com^
 ||view.email.maxi-cosi.com^
+||view.email.maxulin.com^
 ||view.email.mazda.com.au^
 ||view.email.mebefamily.com^
 ||view.email.merchantcenter.intuit.com^
@@ -33489,6 +33637,7 @@
 ||view.email.moparextended.com^
 ||view.email.movemove.com^
 ||view.email.msd-salud-animal.cl^
+||view.email.mslifelines.com^
 ||view.email.mtw.aaa.com^
 ||view.email.mullinforamerica.com^
 ||view.email.multiaires.com.ar^
@@ -33540,6 +33689,7 @@
 ||view.email.opentable.com^
 ||view.email.opentable.com.au^
 ||view.email.opentable.de^
+||view.email.oranjecasino.nl^
 ||view.email.orthofx.com^
 ||view.email.outback.com^
 ||view.email.outdoorusa.com^
@@ -33558,6 +33708,7 @@
 ||view.email.petinsurance.com^
 ||view.email.pfchangs.com^
 ||view.email.phideltatheta.org^
+||view.email.pipersandler.com^
 ||view.email.pistons.com^
 ||view.email.piwi.com.br^
 ||view.email.planurevents.com^
@@ -33570,6 +33721,7 @@
 ||view.email.proplanvetdirect.com^
 ||view.email.purduealumni.org^
 ||view.email.pv.aaa.com^
+||view.email.quadient.com^
 ||view.email.quiveutdufromage.com^
 ||view.email.raise.com^
 ||view.email.rccl.com^
@@ -33605,6 +33757,7 @@
 ||view.email.seacoast.org^
 ||view.email.sequencebio.com^
 ||view.email.seton.com^
+||view.email.sharpie.com^
 ||view.email.silverjeans.com^
 ||view.email.simpletuition.com^
 ||view.email.skipbarber.com^
@@ -33612,7 +33765,6 @@
 ||view.email.smartfoodservice.com^
 ||view.email.smartline.com.au^
 ||view.email.smh.com.au^
-||view.email.snow.com^
 ||view.email.socialthinking.com^
 ||view.email.solarbuzz.com^
 ||view.email.soriana.com^
@@ -33620,6 +33772,7 @@
 ||view.email.southpa.aaa.com^
 ||view.email.spacewhite.com^
 ||view.email.spe.sony.com^
+||view.email.speedo.com^
 ||view.email.splau.com^
 ||view.email.sportscraft.com.au^
 ||view.email.spplus.com^
@@ -33642,6 +33795,7 @@
 ||view.email.technology.fairfax.com.au^
 ||view.email.tego.fr^
 ||view.email.tesla.com^
+||view.email.theage.com.au^
 ||view.email.thencd.com^
 ||view.email.thesun.co.uk^
 ||view.email.ticketera.com^
@@ -33652,8 +33806,10 @@
 ||view.email.ticketmaster.es^
 ||view.email.ticketmaster.ie^
 ||view.email.ticketmaster.nl^
+||view.email.ticketweb.com^
 ||view.email.timhortons.com^
 ||view.email.titleboxing.com^
+||view.email.toinsure.me^
 ||view.email.tpreducation.com^
 ||view.email.trimega.org^
 ||view.email.trustedpals.com^
@@ -33695,6 +33851,7 @@
 ||view.email.woolrich.com^
 ||view.email.workit.health^
 ||view.email.wroclavia.pl^
+||view.email.wturetailenergy.com^
 ||view.email.wwf.it^
 ||view.email.xaar.com^
 ||view.email.xrite.com^
@@ -33750,7 +33907,6 @@
 ||view.emails.brooksbrothers.com^
 ||view.emails.burberry.com^
 ||view.emails.business.com^
-||view.emails.careisma.com^
 ||view.emails.comparethemarket.com^
 ||view.emails.connect4learning.com^
 ||view.emails.craftsman.com^
@@ -33887,6 +34043,7 @@
 ||view.festivalhall.co^
 ||view.fexco-email.com^
 ||view.fg-mkt.com.tw^
+||view.fiat-email.com^
 ||view.fib.tmmsg.com^
 ||view.financeiro.zapimoveis.com.br^
 ||view.finhockey.info^
@@ -33999,6 +34156,7 @@
 ||view.hello.chateaudepommard.com^
 ||view.hello.compass.net.nz^
 ||view.hello.izilbeauty.com^
+||view.hello.shopplaya.com^
 ||view.hello.tastebuds.com.au^
 ||view.hello.teachable.com^
 ||view.hello.tonyschocolonely.com^
@@ -34103,7 +34261,6 @@
 ||view.info.logistadis.com^
 ||view.info.lululemon.com^
 ||view.info.lyconet.com^
-||view.info.mcdonalds.com.ph^
 ||view.info.medela.fr^
 ||view.info.mexicogp.mx^
 ||view.info.microsoftemail.com^
@@ -34187,6 +34344,7 @@
 ||view.le1.foxrentacar.com^
 ||view.lead.connectjc.com.br^
 ||view.learn.barry.edu^
+||view.learn360news.com^
 ||view.leasing.bankofamerica.com^
 ||view.legacyscs-mail.com^
 ||view.legendboats-email.com^
@@ -34215,6 +34373,7 @@
 ||view.m-gbtpatient.com^
 ||view.m-gvokeglucagon.com^
 ||view.m.aimschool.edu^
+||view.m.bk.nl^
 ||view.m.chacott.co.jp^
 ||view.m.cyclegear.com^
 ||view.m.emeraldexpoinfo.com^
@@ -34320,10 +34479,10 @@
 ||view.mail.cocacola.eu^
 ||view.mail.coinc.es^
 ||view.mail.coldstonecreamery.com^
-||view.mail.commsec.com.au^
 ||view.mail.constructor.university^
 ||view.mail.creditreform-muenchen.de^
 ||view.mail.creditreform-nuernberg.de^
+||view.mail.creditreform.de^
 ||view.mail.cryptobriefing.com^
 ||view.mail.cseval.com^
 ||view.mail.curve.com^
@@ -34385,11 +34544,11 @@
 ||view.mail.rj.org^
 ||view.mail.rr.com.au^
 ||view.mail.sbtpg.com^
+||view.mail.scancar.be^
 ||view.mail.scion.com^
 ||view.mail.seeso.com^
 ||view.mail.servermonkey.com^
 ||view.mail.service.optus.com.au^
-||view.mail.shopdisney.asia^
 ||view.mail.smunch.co^
 ||view.mail.star1.be^
 ||view.mail.stylistbeauty-centroamerica.com^
@@ -34403,6 +34562,7 @@
 ||view.mail.vakanties.nl^
 ||view.mail.vctrainings.com^
 ||view.mail.vichy.cl^
+||view.mail.vitowa.co.jp^
 ||view.mail.voltatec.com^
 ||view.mail.wehkamp.nl^
 ||view.mail.woolworths.co.za^
@@ -34427,6 +34587,7 @@
 ||view.mailer.fideliscare.org^
 ||view.mailer.headrushfx.com^
 ||view.mailer.hoteltonight.com^
+||view.mailer.ionaudio.com^
 ||view.mailer.lemonaidhealth.com^
 ||view.mailer.marantzpro.com^
 ||view.mailer.mojo.nl^
@@ -34473,7 +34634,6 @@
 ||view.marketing-chevalier-conservation.com^
 ||view.marketing-chevalier-edition.com^
 ||view.marketing-cloud.homeworksenergy.com^
-||view.marketing-etcloud.com.mx^
 ||view.marketing-gemplumbing.com^
 ||view.marketing-gms-store.com^
 ||view.marketing-goodyearlubricants.com^
@@ -34899,6 +35059,7 @@
 ||view.protective-email.com^
 ||view.prouvm.abbvie.com^
 ||view.prucentermail.com^
+||view.pulsenetwork.com^
 ||view.purepointemail.com^
 ||view.pwcdubai.com^
 ||view.q.fossil.com^
@@ -35094,6 +35255,7 @@
 ||view.sfmc.onlinenursing.sjfc.edu^
 ||view.sfmc.onlinepharmd.sjfc.edu^
 ||view.sfmc.onlinepublichealth.tufts.edu^
+||view.sfmc.speech.emerson.edu^
 ||view.sfmcdradvice.asia^
 ||view.sfmcemail.digitalturbine.com^
 ||view.sfmcmail.indochino.com^
@@ -35228,6 +35390,7 @@
 ||view.tns.com.co^
 ||view.totalcsr.training^
 ||view.totaloil.com.ph^
+||view.tr.smarttrek.com^
 ||view.tracker.securethemails.com^
 ||view.tracking2.geeksquad.com^
 ||view.trading.bp.email^
@@ -35288,6 +35451,7 @@
 ||view.updates.dutchdesignfoundation.com^
 ||view.updates.ellentube-mail.com^
 ||view.updates.funko.com^
+||view.updates.mightyhive.com^
 ||view.updates.nist.gov^
 ||view.updates.tntdrama.com^
 ||view.updates.tuckercarlson.com^
@@ -35553,12 +35717,11 @@
 ||click.r202312a2.s8.sfmc-tlsprovisioning.com^
 ||click.r20250819-1.s8.sfmc-tlsprovisioning.com^
 ||click.sfmc-tlsprovisioning.com^
-||email.doublevpartners.com^
+||click.20220505-1.qa1s1.sfmc-tlsprovisioningqa.com^
 ||image.s1.qa1.inboundtestdomain.com^
-||tlqf7cg-tbvk2b8scsndlx34-m2q.click-sap.sfmc-marketingqa.com^
 ||click.a.realinsurance.com.au^
-||click.a32.amsidlr.com^
 ||click.a33.asburydlr.com^
+||click.acronis.email^
 ||click.adv.kent.edu^
 ||click.afs-usa.org^
 ||click.airfrance.klm-corporatetravel-email.com^
@@ -35567,7 +35730,6 @@
 ||click.arrowheadgolfnaples-email.com^
 ||click.autobus.motordlr.com^
 ||click.automobility.motordlr.com^
-||click.brasstownvalley-email.com^
 ||click.buggy.motordlr.com^
 ||click.bulldogsmail.com.au^
 ||click.business-email.gmu.edu^
@@ -35598,12 +35760,12 @@
 ||click.communications.sunnova.com^
 ||click.communications.trustpower.co.nz^
 ||click.comunica.unifor.br^
+||click.comunicacaolibertyseguros.com.br^
 ||click.comunicaciones.liberty.cl^
 ||click.contact.abodo.com^
 ||click.contact.qredits.nl^
 ||click.contacts.pagesjaunes.fr^
 ||click.content.dorel-juvenile.com^
-||click.coralhospitality-email.com^
 ||click.correoselempleo.com^
 ||click.correoseltiempo.com^
 ||click.crankshaft.motordlr.com^
@@ -35620,7 +35782,6 @@
 ||click.digital.govia.com.au^
 ||click.digital.nmg.de^
 ||click.discover.questel.com^
-||click.disney-email.com^
 ||click.e-mail.crayola.com^
 ||click.e-mail.swanson-vitamins.com^
 ||click.e-nastygal.com^
@@ -35630,22 +35791,25 @@
 ||click.e.asu.edu^
 ||click.e.audi.nl^
 ||click.e.austin360.com^
+||click.e.avg.com^
 ||click.e.bauer-media.com.au^
 ||click.e.bgca.org^
 ||click.e.boeingservices.com^
 ||click.e.brighton.com^
 ||click.e.carnet.vw.com^
 ||click.e.cervejariacolorado.com.br^
+||click.e.clifbar.com^
 ||click.e.daytonacollege.edu^
 ||click.e.eatstreet.com^
 ||click.e.footballfamily.com.au^
 ||click.e.freddysusa.com^
 ||click.e.gamingmails.com^
-||click.e.groupsuper.com.au^
 ||click.e.libertytravel.com^
 ||click.e.metricon.com.au^
+||click.e.msmode.com^
 ||click.e.mygmfprotection.com^
 ||click.e.nationwidefinancial.com^
+||click.e.onepeloton.com^
 ||click.e.oranjefonds.nl^
 ||click.e.pcid.ca^
 ||click.e.pelotoncycle.com^
@@ -35677,7 +35841,6 @@
 ||click.em.sassoon-salon.com^
 ||click.email-a.stern.nyu.edu^
 ||click.email-americanscholarships.com^
-||click.email-anbholding.com^
 ||click.email-conservativeactionreport.com^
 ||click.email-ford.com.mx^
 ||click.email-fordpass.com^
@@ -35690,7 +35853,6 @@
 ||click.email-wwt.com^
 ||click.email.actrol.com.au^
 ||click.email.adler.edu^
-||click.email.aloyoga.com^
 ||click.email.architecturalceramics.com^
 ||click.email.babyjogger.com^
 ||click.email.bayt.com^
@@ -35698,11 +35860,13 @@
 ||click.email.bebeconfort.com^
 ||click.email.beckshybrids.com^
 ||click.email.betfair.com.au^
+||click.email.blackanddecker.com^
 ||click.email.book-sixt.com.au^
 ||click.email.byui.edu^
 ||click.email.calphalon.com^
 ||click.email.calvinklein.com^
 ||click.email.campbellskitchen.com^
+||click.email.canadadrives.ca^
 ||click.email.cappex.com^
 ||click.email.casting.cirquedusoleil.com^
 ||click.email.ccm.com^
@@ -35722,6 +35886,7 @@
 ||click.email.eintracht-frankfurt.de^
 ||click.email.eminza.com^
 ||click.email.esker.net^
+||click.email.eveonline.com^
 ||click.email.exetel.com.au^
 ||click.email.expomarkers.com^
 ||click.email.externaled.hms.harvard.edu^
@@ -35736,22 +35901,24 @@
 ||click.email.hartmann.info^
 ||click.email.hirezstudios.net^
 ||click.email.hoegaarden.com^
+||click.email.iconfitness.com^
 ||click.email.id90travel.com^
 ||click.email.imaginarium.info^
 ||click.email.integralads.com^
 ||click.email.invistaspiti.com.br^
 ||click.email.irwintools.ca^
 ||click.email.kameramann.de^
-||click.email.keno.com.au^
 ||click.email.kitandace.com^
 ||click.email.lamudi.com^
+||click.email.leetchi.com^
 ||click.email.leffe.com^
-||click.email.levande.com.au^
 ||click.email.littlevillage.johnsonsbaby.com^
 ||click.email.lomadee.com^
+||click.email.luminessair.com^
 ||click.email.mathseeds.com^
 ||click.email.merial.com^
 ||click.email.mlg.com^
+||click.email.mormon.org^
 ||click.email.my.creditcards.com^
 ||click.email.myccmortgage.com^
 ||click.email.nau.edu^
@@ -35765,6 +35932,7 @@
 ||click.email.pcplus.ca^
 ||click.email.porch.com^
 ||click.email.pricesmart.com^
+||click.email.psychiatry.org^
 ||click.email.pvhba.com^
 ||click.email.qobuz.com^
 ||click.email.quickattach.com^
@@ -35779,12 +35947,13 @@
 ||click.email.stanleytools.ca^
 ||click.email.stanleytools.com^
 ||click.email.sylvanlearning.com^
-||click.email.tab.co.nz^
+||click.email.tego.fr^
 ||click.email.tige.com^
 ||click.email.timeincuk.co.uk^
 ||click.email.toms.com^
 ||click.email.truhearing.com^
 ||click.email.twusuper.com.au^
+||click.email.usabluebook.com^
 ||click.email.uwcil.org^
 ||click.email.visitbloomington.com^
 ||click.email.warface.com^
@@ -35796,8 +35965,11 @@
 ||click.email2-gowireless.com^
 ||click.email2.microsoft.com^
 ||click.emailgpp.bauer.uh.edu^
+||click.emailing-connectamericas.com^
 ||click.emailladbrokes.com^
 ||click.emails.broadwaygaming.com^
+||click.emails.budgettravel.com^
+||click.emails.lenoxtools.com^
 ||click.emails.novartisotc.com^
 ||click.emails.volotea.com^
 ||click.emkt.disalconsorcio.com.br^
@@ -35809,22 +35981,22 @@
 ||click.engage.frontiersin.net^
 ||click.engage.microfocus.com^
 ||click.engage.pharma.novartis.ca^
-||click.engage.surface.com^
 ||click.envios.cityexpress.com^
 ||click.es.abbvie.com^
-||click.et.cheaptickets.com^
+||click.escada.news^
 ||click.et.lids.com^
 ||click.et.mail.hockeytv.com^
 ||click.et.orbitz.com^
 ||click.et.thelimited.com^
 ||click.et.vw.com^
+||click.ex.doctorondemand.com^
 ||click.exact.ladbrokes.com.au^
 ||click.f36.fdautodealer.com^
 ||click.f37.fdautodealer.com^
-||click.f38.fdautodealer.com^
 ||click.f39.fdautodealer.com^
 ||click.f40.fdautodealer.com^
 ||click.fahrfreude.bmw-dielsdorf.ch^
+||click.fairmail.fairus.org^
 ||click.famehouse-em.com^
 ||click.fcb-mail.com^
 ||click.fff-email.com^
@@ -35839,6 +36011,7 @@
 ||click.go.inogen.com^
 ||click.go2ust.stthomas.edu^
 ||click.grocery.winsightmedia.com^
+||click.grupoliberty.libertyseguros.es^
 ||click.h33.hendrickdlr.com^
 ||click.hartfordhc.org^
 ||click.hcpspaceinfo.com^
@@ -35849,6 +36022,7 @@
 ||click.homestarfc-connect.com^
 ||click.hotel.orbitz.com^
 ||click.huckaufnews.de^
+||click.i.hepsiburada.com^
 ||click.ie.abbvie.com^
 ||click.imoveis.zapimoveis.com.br^
 ||click.induction.motordlr.com^
@@ -35867,7 +36041,6 @@
 ||click.info.trasmediterranea.es^
 ||click.info.tresor-bijoux.fr^
 ||click.infos.sncf.com^
-||click.innatpatricksquare-email.com^
 ||click.inspire.integrativenutrition.com^
 ||click.institute.caringeveryday.asia^
 ||click.jp.novartis.com^
@@ -35876,9 +36049,11 @@
 ||click.littleocmulgeelodge-email.com^
 ||click.lottery.ohio.gov^
 ||click.m.mos.jp^
+||click.m30.mileonedlr.com^
 ||click.mabproperty.com^
 ||click.mag.bluenote.co.jp^
 ||click.magneto.motordlr.com^
+||click.mail.brands4friends.de^
 ||click.mail.cedyna.co.jp^
 ||click.mail.dermoskinbeauty.com.mx^
 ||click.mail.evino.com.br^
@@ -35895,13 +36070,16 @@
 ||click.mail.modelo.com.mx^
 ||click.mail.msdanz.com^
 ||click.mail.msnbc.com^
+||click.mail.nautica.com^
 ||click.mail.nbcnews.com^
+||click.mail.offprem.tech^
 ||click.mail.patient-message.com^
 ||click.mail.pflege.de^
 ||click.mail.playstation.com.cn^
 ||click.mail.prodigyfinance.com^
 ||click.mail.resona-gr.co.jp^
 ||click.mail.sho.com^
+||click.mail.sling.com^
 ||click.mail.stylistbeauty-centroamerica.com^
 ||click.mail.sunglasswarehouse.com^
 ||click.mail.tommy.com^
@@ -35911,8 +36089,8 @@
 ||click.mail.wyzant.com^
 ||click.mail03.goalunited.org^
 ||click.mail03.kingdoms.travian.com^
+||click.mail03.rail-nation.com^
 ||click.mail03.traviangames.com^
-||click.mailer.fideliscare.org^
 ||click.mailer.kent.edu^
 ||click.mailer.lebara.com^
 ||click.mailing.leenbakker.nl^
@@ -35941,10 +36119,7 @@
 ||click.merck.com^
 ||click.message.vanityfairlingerie.com^
 ||click.messages.plymouth.edu^
-||click.messages.postmates.com^
-||click.miniclipmail.com^
 ||click.mktg.cwfncl.com^
-||click.morning7.theskimm.com^
 ||click.motorcab.motordlr.com^
 ||click.motorwagen.motordlr.com^
 ||click.msfmail.ouicar.com^
@@ -35979,11 +36154,13 @@
 ||click.news.moneyhouse.ch^
 ||click.news.netpincer.hu^
 ||click.news.pimkie.com^
+||click.news.swift.com.br^
 ||click.newsfromted.com^
 ||click.newsletter.icesports.com^
 ||click.newsletter.kanui.com.br^
 ||click.newsletter.nyra.com^
 ||click.newsletter.reebok.co.za^
+||click.newsletter.smarteyes.com^
 ||click.nl.abbvie.com^
 ||click.nl.coop-vitality.ch^
 ||click.nl.lumimart.ch^
@@ -36007,8 +36184,10 @@
 ||click.redrover-alerts.org^
 ||click.regions.sncf.com^
 ||click.reply.calpol.co.uk^
+||click.reply.ien.com^
 ||click.reply.regaine.co.uk^
 ||click.rotary.motordlr.com^
+||click.s7.inboundtestdomain.com^
 ||click.s7.sfmc-demo.com^
 ||click.salesforce.thaiunion.com^
 ||click.santaluciapromociones.es^
@@ -36044,10 +36223,12 @@
 ||click.smc.cordvida.com.br^
 ||click.smc.humanwoman.net^
 ||click.smc.margarethowell.jp^
+||click.smc.number26.de^
 ||click.smc.otpn.jp^
 ||click.smc.saneibd.com^
 ||click.smc.us-onlinestore.com^
 ||click.sp.mdj.jp^
+||click.steambus.motordlr.com^
 ||click.store.fiskars.com^
 ||click.support.bualuang.co.th^
 ||click.t.connect.transportnsw.info^
@@ -36055,7 +36236,6 @@
 ||click.teamzakelijk.essent.nl^
 ||click.teliab2b.no^
 ||click.test-accu-chek-email.com^
-||click.thriftbooks-email.com^
 ||click.tim.sf.celulardireto.com.br^
 ||click.tmmessenger.ticketmaster.com^
 ||click.travel.cruiseabout.com.au^
@@ -36080,7 +36260,6 @@
 ||click.xdexnews.com.br^
 ||click.xpasset-news.com.br^
 ||click.xpsegurosnews.com.br^
-||click.yesnetwork-info.com^
 ||click.zwilling-news.com^
 ||click2.etaktest.com^
 ||click2525.etaktest.com^
@@ -36093,17 +36272,15 @@
 ||tl5hyg4zgfjvcgl3hmf23t4zm5f8.click-sap.sfmc-marketing.com^
 ||tl6jf5jw59qnsxlvh86qk-0kzbkq.click-sap.sfmc-marketing.com^
 ||tl790ndlm8w2kfbwy6kxdxqs8l00.click-sap.sfmc-marketing.com^
+||tl7cxbmztjy6sxpvr42chzh0fbmy.click-sap.sfmc-marketing.com^
 ||tl7jx72jmd5q55trm1ksdq77hs41.click-sap.sfmc-marketing.com^
-||tl8m6xvgjt9yrr2gl6xlswplqqj8.click-sap.sfmc-marketing.com^
 ||tl967l29wn4h92sbtwmx1f4w53v0.click-sap.sfmc-marketing.com^
 ||tlb6-l5yn6r4l98w05484-0lb3f0.click-sap.sfmc-marketing.com^
 ||tlbn5090-2gmw0lct0bq717vfg14.click-sap.sfmc-marketing.com^
 ||tlbrynp7l4g66hwzsr1sbsb-lj74.click-sap.sfmc-marketing.com^
-||tldtt8kj41klrk430x3r0s8mvpjq.click-sap.sfmc-marketing.com^
 ||tlf2cytzsmgykvttt1zb2dnlz9b4.click-sap.sfmc-marketing.com^
 ||tlf76jk17gz68vr6jhh8p7j79qwq.click-sap.sfmc-marketing.com^
 ||tlgvz8r5p9l-yzsd95qpm922lm71.click-sap.sfmc-marketing.com^
-||tlh-dn4gwrcc-3slnzt51xyds7-4.click-sap.sfmc-marketing.com^
 ||tlhb6bbxxbvrqj9f52g78qd-ns91.click-sap.sfmc-marketing.com^
 ||tlhx-r7s82jj8w-cdwj0z1w-pnmy.click-sap.sfmc-marketing.com^
 ||tlm03w78z9r2y9t-h39wm2d9sh8q.click-sap.sfmc-marketing.com^
@@ -36111,6 +36288,7 @@
 ||tlpcb0n9vb7dtj0xdpmxzwzdmvsm.click-sap.sfmc-marketing.com^
 ||tlpfb4vzcm96vh5j2q0lpmk-c-vq.click-sap.sfmc-marketing.com^
 ||tlpj211lbds17x16xh58l52qc9-4.click-sap.sfmc-marketing.com^
+||tlpvsc2v4hpnw9y9vpfmrw40gd5y.click-sap.sfmc-marketing.com^
 ||tlq05c08gcdnkj-q7gmsxk6m3xm1.click-sap.sfmc-marketing.com^
 ||tlq797wznl8r3vl0p85s4rxvz6z0.click-sap.sfmc-marketing.com^
 ||tls78j1vb6ppvq2hcy-nqf14jz00.click-sap.sfmc-marketing.com^
@@ -36152,9 +36330,10 @@
 ||cloud.ieb.es^
 ||cloud.university.haifa.ac.il^
 ||go.el-al.info^
+||image.s3.qa1.subscribertestdomain.com^
 ||image.s4.qa1.customertestdomain.com^
 ||image.s4.qa1.subscribertestdomain.com^
-||images.emails.united.com^
+||image.s4.qa3.subscribertestdomain.com^
 ||mktcloud.imagin.com^
 ||pages.canatc.ca^
 ||tmm.straps1-qa.sfmctest.com^

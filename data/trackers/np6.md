@@ -201,7 +201,6 @@
 | tr.brand.labelleadresse.com | tracking.bp01.net |
 | tr.btob-afaceri.ro | tracking.bp01.net |
 | tr.btob-cwf.com | tracking.bp01.net |
-| tr.btob-deals.co.uk | tracking.bp01.net |
 | tr.btob-pro.be | tracking.bp01.net |
 | tr.btob-pro.pt | tracking.bp01.net |
 | tr.btob.mhdfrance.fr | tracking.bp01.net |
@@ -262,6 +261,7 @@
 | tr.clients.compagnie-hyperactive.com | tracking.bp01.net |
 | tr.clients.europrogres.fr | tracking.bp01.net |
 | tr.clients.gemy.fr | tracking.bp01.net |
+| tr.clients.pndata.fr | tracking.bp01.net |
 | tr.cnaf.espmp-nifr.net | tracking.bp01.net |
 | tr.cobranca.younited-credit.com | tracking.bp01.net |
 | tr.cogedim.espmp-agfr.net | tracking.bp01.net |
@@ -275,7 +275,6 @@
 | tr.com.neoliane.fr | tracking.bp01.net |
 | tr.com.santiane.fr | tracking.bp01.net |
 | tr.com.sfr.fr | tracking.bp01.net |
-| tr.combca.fr | tracking.bp01.net |
 | tr.cominterne.moethennessy.com | tracking.bp01.net |
 | tr.commande.location.boulanger.com | tracking.bp01.net |
 | tr.commande.lokeo.fr | tracking.bp01.net |
@@ -702,6 +701,7 @@
 | tr.mail.vo3000.com | tracking.bp01.net |
 | tr.mail1.macif.fr | tracking.bp01.net |
 | tr.mail306.com | tracking.bp01.net |
+| tr.mailing.associationici.fr | tracking.bp01.net |
 | tr.mailing.heliades.fr | tracking.bp01.net |
 | tr.mailing.lvmhappening.com | tracking.bp01.net |
 | tr.mailmp.macif.net | tracking.bp01.net |
@@ -754,6 +754,7 @@
 | tr.monagenligne.fr | tracking.bp01.net |
 | tr.mondevis-b2b.com | tracking.bp01.net |
 | tr.mondevis-pro.com | tracking.bp01.net |
+| tr.monoffre.renowizz.be | tracking.bp01.net |
 | tr.moving.espmp-agfr.net | tracking.bp01.net |
 | tr.moving.fr | tracking.bp01.net |
 | tr.mp.aconclue-business.com | tracking.bp01.net |
@@ -918,6 +919,7 @@
 | tr.news.sport2000.fr | tracking.bp01.net |
 | tr.news.sunelia.com | tracking.bp01.net |
 | tr.news.supercasino.fr | tracking.bp01.net |
+| tr.news.teetravel.com | tracking.bp01.net |
 | tr.news.tf1licences.com | tracking.bp01.net |
 | tr.news.thelist-emirates.fr | tracking.bp01.net |
 | tr.news.themedtechforum.eu | tracking.bp01.net |

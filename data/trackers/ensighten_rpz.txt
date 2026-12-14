@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796641791302        ; Serial
+           1797252725485        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -144,6 +144,7 @@ cmp.microlino.be CNAME .
 cmp.mijnwinterbanden.be CNAME .
 cmp.mijnzenmobiliteit.be CNAME .
 cmp.mijnzomerbanden.be CNAME .
+cmp.mobilitysolutionsbydieteren.be CNAME .
 cmp.myaudi.be CNAME .
 cmp.myvolkswagen.be CNAME .
 cmp.myway.be CNAME .
@@ -340,7 +341,6 @@ privacy.umiloans.com.au CNAME .
 privacy.uwm.com CNAME .
 privacy.wilsonelser.com CNAME .
 privacy.zoll.com CNAME .
-privacyconsentmgmt.storable.com CNAME .
 privacymps.merchantprocessorsolutions.com CNAME .
 prv.heineken.com CNAME .
 pulse.delta.com CNAME .

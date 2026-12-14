@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796655175272        ; Serial
+           1797246540485        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -223,6 +223,7 @@ cdna.cofidis.es CNAME .
 cdna.cofidis.fr CNAME .
 cdna.cofidisforyou.fr CNAME .
 cdna.cofidisonline.cofidis.es CNAME .
+cdna.creditmutuel.fr CNAME .
 cdna.ecommerce.cofidis.it CNAME .
 cdna.jpay.com CNAME .
 cdna.kpers.org CNAME .
@@ -509,6 +510,7 @@ content.rubyfortunecasino.ca CNAME .
 content.rytbank.my CNAME .
 content.sb.lt CNAME .
 content.sequrapi.com CNAME .
+content.service.s.cdle.famli.coawsprod.com CNAME .
 content.sfbli.com CNAME .
 content.sheerid.com CNAME .
 content.shop.post.ch CNAME .
@@ -811,7 +813,6 @@ img3.paylesscar.com CNAME .
 img4.cargurus.com CNAME .
 img4.nbpa.com CNAME .
 img4.portal.citidirect.com CNAME .
-img4.uscellular.com CNAME .
 img9.target.com CNAME .
 imgcdn.genworth.com CNAME .
 imgl2.hardrockcasino.com CNAME .
@@ -886,6 +887,7 @@ lndata.labor.maryland.gov CNAME .
 lndata.labor.md.gov CNAME .
 lnday.sinclair.edu CNAME .
 lni.finom.co CNAME .
+lnrs.collegeave.com CNAME .
 lnths.twc.texas.gov CNAME .
 lnthxsvc.tsp.gov CNAME .
 log.betdaq.com CNAME .
@@ -1514,6 +1516,7 @@ valcontent.securustech.net CNAME .
 validacion.rayo.com.co CNAME .
 validacionlx.agaval.com CNAME .
 validafp.grupocasasbahia.com.br CNAME .
+validate.nowu.nowpensions.com CNAME .
 verification.ndtco.com CNAME .
 verify.ib.ge CNAME .
 verify.metlife.com CNAME .
@@ -1566,6 +1569,7 @@ www.content.mabanquepro.bnpparibas CNAME .
 www.content.prev-espace-client.hellobank.fr CNAME .
 www.content.prev.connexion-mabanque.bnpparibas CNAME .
 www.content.prev.connexion.hellobank.fr CNAME .
+www.content.prev.connexion.mabanque.bnpparibas CNAME .
 www.df.thumbtack.com CNAME .
 www.tag.findmassmoney.gov CNAME .
 xerap.dhs.dc.gov CNAME .

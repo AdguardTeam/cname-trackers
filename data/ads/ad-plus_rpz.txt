@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796641791302        ; Serial
+           1797252725485        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -31,7 +31,6 @@ dashboard.viewtraff.com CNAME .
 dashboard.xqubemedia.com CNAME .
 player.collectiveaudience.co CNAME .
 player.resonance.pk CNAME .
-player.urdupoint.com CNAME .
 serving.adopsify.com CNAME .
 serving.alcancemg.com CNAME .
 serving.ausdoc.com.au CNAME .

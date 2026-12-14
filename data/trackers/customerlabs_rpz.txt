@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796651044678        ; Serial
+           1797257396388        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -58,3 +58,4 @@ wioaavu.enkay.com CNAME .
 wvykoqi.kobocandles.com CNAME .
 xjoipse.vivarawpets.com CNAME .
 xqvsjtz.danielleguiziony.com CNAME .
+zmjewru.nakedharvestsupplements.com CNAME .

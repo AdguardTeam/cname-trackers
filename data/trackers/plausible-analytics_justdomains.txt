@@ -50,7 +50,6 @@ badwolf.open-election-compass.com
 besucher.nona.de
 bob.gitclear.com
 btstats.benakt.com
-cdn.arcstudiopro.com
 channelwatcher.panda.tech
 cheese.guac.live
 churro.noteapps.info
@@ -357,7 +356,6 @@ stats.emmas.site
 stats.engel-apotheke.de
 stats.engeldirekt.de
 stats.erik.joling.me
-stats.erikinthekitchen.com
 stats.erikkemp.eu
 stats.evenchilada.com
 stats.executebig.org
@@ -393,7 +391,6 @@ stats.glyphs.fyi
 stats.gounified.com
 stats.gras-system.org
 stats.gravitaswins.com
-stats.groupconsent.eu
 stats.gslc.utah.edu
 stats.guersanguillaume.com
 stats.guidingwallet.app
@@ -500,7 +497,6 @@ stats.nonprofit.foundation
 stats.ntietz.com
 stats.nullsecure.com
 stats.nytecomics.com
-stats.obiit.co
 stats.obokat.se
 stats.odysseeseine.org
 stats.officefoosball.com
@@ -586,7 +582,6 @@ stats.sirdata.com
 stats.ski.com
 stats.sparkloop.app
 stats.spreadtheworld.net
-stats.sprune.com
 stats.sqlteam.com
 stats.stack11.io
 stats.stackingthebricks.com
@@ -656,7 +651,6 @@ taylor.gladspring.com
 tics.techdirt.com
 tipstats.onepagelove.com
 tock.weg.plus
-track.slickinbox.com
 triton.companyegg.com
 usage.growthbook.io
 varys.asongofzandc.xyz

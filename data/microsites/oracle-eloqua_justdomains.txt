@@ -24,6 +24,7 @@ appelq.event.riseexpo.com
 apps.cx.motivcx.com
 aud.ayvens.com
 automationhipaapod01-app-trk.eloquademos.com
+automationhipaapod02-app-trk.eloquademos.com
 automationhipaapod04-app-trk.eloquademos.com
 automationhipaapod07-mic-trk.eloquademos.com
 bcftrk.novuna.co.uk
@@ -57,6 +58,7 @@ dibtk.medtronic.com
 digital.adt-worldwide.com
 digital.adt.com.ar
 digital.adt.com.uy
+e.nanawall.com
 e1c.curtisswrightds.com
 ehtel.endress.com
 eloqua-tracking.unity.com
@@ -81,6 +83,7 @@ elq-ic01.knect365.com
 elq-ic01.oneofakindshow.com
 elq-ic01.realestateforums.com
 elq-ic01.theartistproject.com
+elq-ic01.thepmconference.com
 elq.accountants.intuit.com
 elq.accuity.com
 elq.banyansecurity.io
@@ -136,6 +139,7 @@ email-amer.stage-us.jll.com
 email-ap.jll.com.br
 email-apac.stage-in.jll.com
 email-cm.jll.com.br
+email-cn.stage-ap.jll.cn
 email-emea.stage-uk.jll.com
 eq-tracking.d-marketing.jp.ricoh.com
 eq-tracking.d-marketing.ricoh.co.jp
@@ -260,7 +264,6 @@ t.antalis.no
 t.antalis.pl
 t.antalis.pt
 t.antalis.ro
-t.antalis.ru
 t.antalis.se
 t.antalis.sk
 t.antalisabitek.com
@@ -388,7 +391,6 @@ t.huskers.com
 t.impact.duke.edu
 t.info.gonzaga.edu
 t.info.ticketswest.com
-t.investissement-locatif-rentable.fr
 t.iowaeventscenter.com
 t.iowawild.com
 t.isubengals.com
@@ -1208,7 +1210,6 @@ trk.hppumps.com
 trk.hydrovaneproducts.com
 trk.iberiamexico.com
 trk.icantbelieveitsnotbutter.com
-trk.idwsc.com
 trk.il.hm.com
 trk.info.nb.com
 trk.info.verifi.com
@@ -1667,6 +1668,7 @@ alternativetechnology.arrow.com
 am.siemensplmevents.com
 ama.tsysmerchantsolutions.com
 aosmith.advancedtech.com
+apac.siemensplmevents.com
 apm.relationshipone.com
 app.53seconds.53.com
 app.aaas-science.org
@@ -1766,6 +1768,7 @@ app.info.washingtonwizards.com
 app.inform.equifax.com
 app.information.cognos.com
 app.innovate.molex.com
+app.innovation.directedge.com
 app.insider.cavs.net
 app.insight.cision.com
 app.insight.dnb.com
@@ -1781,12 +1784,13 @@ app.machspeed.bluecoat.com
 app.mail.mfg.macquarie.com
 app.mail.skillsoft.com
 app.mailings.erepublic.com
-app.mailserver.parker.com
+app.marketing.hcibulletin.com
 app.marketing.pro.sony.eu
 app.marketing.wolterskluwerfs.com
 app.markkinointi.aller.fi
 app.merchant.bankofamerica.com
 app.mk.westernunion.com
+app.mktg.novell.com
 app.network.ecitele.com
 app.nissan.my-nissan-usa.com
 app.now.bomgar.com
@@ -2158,6 +2162,7 @@ origin.www.support.healthcare.philips.com
 origin.www.webinar.healthcare.philips.com
 pages.erepublic.com
 pages.expowest.com
+pages.iprodeveloper.com
 pages.nbjsummit.com
 pages.pentonmktgsvcs.com
 partner.compellent.com
@@ -2556,6 +2561,7 @@ cenbrandlab.acspubs.org
 cenjobs.acspubs.org
 cenmedia.acspubs.org
 connect.acspubs.org
+contactdev4.aon.com
 devtracking.risk.lexisnexis.com
 eformsonboarding.globalbanking.wolterskluwer.com
 eloqua.acspubs.org
@@ -2714,6 +2720,7 @@ apac.juniper.net
 communications.wpcarey.com
 content.juniper.net
 corporate.wpcarey.com
+demo-leadinsights.informa.com
 dhlsupplychain.dhl.com
 e.datapaq.com
 emea.juniper.net
@@ -2955,6 +2962,7 @@ images.alliances.infor.com
 images.annuities.sfgmembers.com
 images.app.imaginecommunications.com
 images.arcb.com
+images.ask.legalsolutions.thomsonreuters.info
 images.at.datawatch.com
 images.bbs.barclaycard.co.uk
 images.bio.ozyme.fr
@@ -3253,7 +3261,6 @@ images.link.pentonlsm.com
 images.link.pentonmanufacturing.com
 images.link.pentonnews.com
 images.liqimg.com
-images.livecreative.creativecircle.com
 images.logisticsnews.dbschenker.com
 images.lubricants.petro-canada.com
 images.luv.winsupplyinc.com
@@ -3448,7 +3455,7 @@ yourporscheimg.nabooda-auto.com
 zzzoraclecloudsupportp01e10-img-enh-cdn.eloquademos.com
 zzzoraclecloudsupportp04e10-img-enh-cdn.eloquademos.com
 zzzoraclecloudsupportp07e10-img-enh-cdn.eloquademos.com
-images.ask.legalsolutions.thomsonreuters.info
+automationhipaapod03-img-enh-cdn.eloquademos.com
 actnow.elimini.com
 admin.totalpolitics.com
 app.jusnet.pt
@@ -3832,6 +3839,7 @@ comunicazioni.bancamediolanum.it
 contact.coface.com
 contents.pwc.com
 downloads.coface.com
+event.atosmedical.com
 go.aktuelt.lofavor.no
 go.hager.com
 go.hager.ie
@@ -3848,6 +3856,7 @@ network.lancom-systems.com
 news.laryngectomy.info
 offer.coface.com
 optionen.hager.de
+ovum.intelligence.informa.com
 page.go.imdaad.ae
 pages.chemistanddruggist.co.uk
 pages.intelligence.informa.com
@@ -3856,6 +3865,7 @@ pages.lloydslist.com
 pages.lloydslistintelligence.com
 pages.maritimeintelligence.informa.com
 pages.omdia.informa.com
+pages.ovum.informa.com
 pages.pharmaintelligence.informa.com
 pages.primalpictures.com
 pages.wardsintelligence.informa.com
@@ -3902,10 +3912,10 @@ tracking.xmor.info
 trackmarketing.staubli.cn
 trackmarketing.staubli.com
 training.hager.co.uk
+training.hager.com
 ahhmkt.anhua.com.cn
 ai.mist.com
 ai.thermo.com
-ai.thermofisher.com
 allergy.thermo.com
 allergy.thermofisher.com
 attend.ubmamgevents.com
@@ -4189,9 +4199,11 @@ media.redbull.racing
 online-mt-com-455208869.p06.elqsandbox.com
 partners.redbull.racing
 preunis.usj.es
+registration.horus.biz
 reply.infineon.com
 sbx.daimlertruck.com
 servicenotifications.lseg.com
+servizi.polostrategiconazionale.it
 signup.response.broadpin.com
 success.undiaenlausj.com
 temsys.temsys.fr
@@ -4405,6 +4417,7 @@ newsletter.dolce-gusto.ch
 now.informamail03.com
 now.informamail05.com
 online.spsglobal.com
+pages.routesonline.com
 pgs.aviationweek.com
 pgs.centreforaviation.com
 secure.info.zetes.com
@@ -4445,6 +4458,7 @@ engage.jlclive.com
 engage.poolspapatio.com
 engage.theroofingexpo.com
 engage.wasteexpo.com
+engage.worldofconcrete.com
 es.oddo-bhf.com
 event.seatradecruiseevents.com
 event.seatradecruiseglobal.com
@@ -4464,6 +4478,7 @@ link.mbna.co.uk
 lkr-trk.reply.com
 lkr.reply.eu
 marketing.seatrade-maritime.com
+news.seatrade-cruise.com
 news.seatrade-maritime.com
 pages06.informamarkets.com
 pm.eu.viatrisconnect.com
@@ -4675,6 +4690,7 @@ welcome.item24.mx
 welcome.item24.nl
 welcome.item24.pl
 welcome.item24.pt
+welcome.item24.ro
 welcome.item24.se
 welcome.item24.us
 www.aonunited.com
@@ -4752,6 +4768,7 @@ engage.therightseed.com
 eqs.accountants.intuit.com
 eqs.intuit.com
 forms.web.roberthalf.com
+go.terrepower.com
 iiceq.intuit.com
 info.global-demand02.nec.com
 info.matra.co.cr
@@ -5001,6 +5018,7 @@ etc.lxhausys.com
 events.cigna.com
 gbl.radware.com
 go.global.greenhill.com
+go.web-cast.ro
 hr.cigna.com
 info.americas.mizuhogroup.com
 info.explore.wsp.com
@@ -5197,6 +5215,7 @@ microsite.ibi.com
 pages.infofreddiemac.com
 pages.sailgp.com
 preferences.deloitte.ca
+realestate.discoverylandco.com
 society.discoverylandco.com
 tracking.bonelli.com
 tracking.durathermwindow.com
@@ -5786,7 +5805,6 @@ go.engineeringmkts.com
 go.hitachienergy.com
 go.sgs.com
 go.ubmamevents.com
-go.vitalitybrasil.com
 health.info.slhs.org
 httr.redskins.com
 hvac.solutions.jci.com
@@ -5867,6 +5885,7 @@ engage.ricoh.co.za
 engage.ricoh.dk
 engage.ricoh.es
 engage.ricoh.fi
+engage.ricoh.fr
 engage.ricoh.hu
 engage.ricoh.it
 engage.ricoh.lu
@@ -5919,6 +5938,7 @@ show.kbb.co.uk
 show.tissueworld.com
 shows.anticipate-event.com
 shows.anticipate-london.com
+shponline.ubm-events.com
 sleep.ubm-events.com
 subscribe.dnv.com
 tracking.marketing.frequentis.com
@@ -5955,6 +5975,7 @@ delete.atea.fi
 digitalmarketing.thalesgroup.com
 discover.clarivate.com
 discover.streamly.video
+discover.theartistproject.com
 enrol.cud.ac.ae
 events.glory-global.com
 exhibit.decorex.com
@@ -6074,6 +6095,7 @@ email-am.stage-jp.jll.com
 email-am.stage.ca.jll.com
 event.aieverythingabudhabi.com
 event.aieverythingegypt.com
+event.aieverythingturkiye.com
 event.gitex-india.com
 event.gitexbelgrade.com
 event.gitexeurope.com
@@ -6118,7 +6140,6 @@ s.latam.cemex.com
 sandbox-connectlp.keysight.com
 sandbox-elq.keysight.com
 sandbox-elq.keysight.com.cn
-survey.qualfon.com
 tracking.business.comcast.com
 tracking.care.luminishealth.org
 tracking.dev2.pepsicopartners.com
@@ -6182,7 +6203,6 @@ trk.tu-auto.com
 trk09.informa.com
 w4.air-worldwide.com
 www-105.aig.com
-www-107.aig.com
 cm.informaengage.com
 communications.apilayer.com
 communications.dg.idera.com
@@ -6248,6 +6268,7 @@ preferences.marketone.com
 profile.marketone.com
 response.marketone.com
 response.verbatimag.com
+sandboxeformsonboarding.globalbanking.wolterskluwer.com
 seagate-test.marketone.com
 secure.laurelsprings.com
 securetracking.eaton.com
@@ -6377,6 +6398,12 @@ engage.unisa.edu.au
 my.unisq.edu.au
 www1.kawasaki-motors.com
 esales.ycc.sa
+event.springworks.co.kr
+go.edmontonoilers.com
+go.oilkings.ca
+go.rogersplace.com
+oeg.icedistrict.com
+oeg.loiltyrewards.com
 events.mylan.com.au
 info.viatrisconnect.co.nz
 info.viatrisconnect.com.au
@@ -6394,11 +6421,6 @@ go.canadalifecentre.ca
 go.moosehockey.com
 go.brightspace.com
 p03.sc.origins.en25.com
-go.edmontonoilers.com
-go.oilkings.ca
-go.rogersplace.com
-oeg.icedistrict.com
-oeg.loiltyrewards.com
 go.exactonline.de
 go.exactonline.fr
 go.exactonline.nl

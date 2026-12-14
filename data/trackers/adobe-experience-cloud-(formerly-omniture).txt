@@ -578,6 +578,7 @@
 ||metrics.bose.co.jp^
 ||metrics.bostonscientific.com^
 ||metrics.brisbane.qld.gov.au^
+||metrics.broadway.com^
 ||metrics.brocade.com^
 ||metrics.bt.se^
 ||metrics.buildasign.com^
@@ -933,6 +934,7 @@
 ||metrics.mykawartha.com^
 ||metrics.mypartnersincare.com^
 ||metrics.myride.com^
+||metrics.mysanantonio.com^
 ||metrics.nalleylexussmyrna.com^
 ||metrics.napster.com^
 ||metrics.nationalbusinessfurniture.com^
@@ -1572,10 +1574,14 @@
 ||sc.lacapitale.com^
 ||sc.mtv.co.il^
 ||sc.mtv.dk^
+||sc.mtv.pt^
 ||sc.mtv.tv^
+||sc.mtvbase.com^
+||sc.mtvi.com^
 ||sc.mtvne.com^
 ||sc.mtvnservices.com^
 ||sc.mtvu.com^
+||sc.musictelevision.fi^
 ||sc.neopets.com^
 ||sc.nick.com^
 ||sc.nickjr.co.uk^
@@ -1586,11 +1592,13 @@
 ||sc.restplatzboerse.de^
 ||sc.rhapsody.com^
 ||sc.southparkstudios.no^
+||sc.teennick.com^
 ||sc.thedailyshow.com^
 ||sc.theslap.com^
 ||sc.tuifly.com^
 ||sc.unitymedia.de^
 ||sc.vayama.com^
+||sc.vcesupport.com^
 ||sc.vliegwinkel.nl^
 ||sc.vmn.io^
 ||sc2.constantcontact.com^
@@ -1728,6 +1736,7 @@
 ||smetrics.amway.pt^
 ||smetrics.amway.se^
 ||smetrics.amway.sg^
+||smetrics.amwaykorea.co.kr^
 ||smetrics.anhi.org^
 ||smetrics.anic.com.sg^
 ||smetrics.animalnetwork.com^
@@ -1880,6 +1889,7 @@
 ||smetrics.fancl.co.jp^
 ||smetrics.fancyfeast.com^
 ||smetrics.feedthe485.com^
+||smetrics.fertilitylifelines.com^
 ||smetrics.filmmagic.com^
 ||smetrics.finishline.com^
 ||smetrics.flexshares.com^
@@ -1949,6 +1959,7 @@
 ||smetrics.johnhancock.com^
 ||smetrics.kbb.com^
 ||smetrics.kegerator.com^
+||smetrics.kendall.edu^
 ||smetrics.kfeducation.com^
 ||smetrics.kindercare.com^
 ||smetrics.kipling-usa.com^
@@ -2062,6 +2073,7 @@
 ||smetrics.puritan.com^
 ||smetrics.qa-jnjgatewayifu.eadv.na.jnj.com^
 ||smetrics.quiksilver.com^
+||smetrics.ramada.co.uk^
 ||smetrics.ramada.com^
 ||smetrics.rapidadvance.com^
 ||smetrics.rbcgam.com^
@@ -2218,6 +2230,7 @@
 ||smetrics.wwd.com^
 ||smetrics.www.apus.edu^
 ||smetrics.wyndham.com^
+||smetrics.wyndhamhotelgroup.com^
 ||smetrics.wyndhampartyweekends.com^
 ||smetrics.wyndhamrewards.com^
 ||smetrics.wyndhamtrips.com^
@@ -2281,6 +2294,8 @@
 ||som.philly.com^
 ||som.reethirah.oneandonlyresorts.com^
 ||som.resortime.com^
+||som.sfgate.com^
+||som.thepalm.oneandonlyresorts.com^
 ||som.therapyjobs.com^
 ||som.vacationrentals.com^
 ||som.vrbo.com^
@@ -2400,6 +2415,7 @@
 ||sstats.deluxe.com^
 ||sstats.economist.com^
 ||sstats.emersonecologics.com^
+||sstats.epocrates.com^
 ||sstats.fhb.com^
 ||sstats.gamefly.com^
 ||sstats.gibson.com^
@@ -2511,7 +2527,6 @@
 ||stats.aplaceformom.com^
 ||stats.aquasana.co.uk^
 ||stats.aquateenmovie.com^
-||stats.ascendmedia.com^
 ||stats.bentleymotors.com^
 ||stats.bjs.com^
 ||stats.bookingbuddy.com^
@@ -2580,6 +2595,8 @@
 ||stats.liander.nl^
 ||stats.libero.com^
 ||stats.libero.fi^
+||stats.libero.no^
+||stats.libero.se^
 ||stats.libero.ua^
 ||stats.liberobaby.it^
 ||stats.liberoclub.gr^
@@ -2590,6 +2607,7 @@
 ||stats.lightsbytena.nl^
 ||stats.liveforeverasyouarenowwithalanresnick.com^
 ||stats.locummedical.com^
+||stats.loitersquad.net^
 ||stats.lucydaughterofthedevil.com^
 ||stats.lumension.com^
 ||stats.maersk.com^
@@ -2608,6 +2626,7 @@
 ||stats.nortonhealthcare.com^
 ||stats.ntsfsdsuv.com^
 ||stats.nutritiondata.com^
+||stats.o2videoteka.cz^
 ||stats.odysseygolf.com^
 ||stats.omahasteaks.com^
 ||stats.onelambda.com^
@@ -2623,6 +2642,7 @@
 ||stats.posten.se^
 ||stats.prevent.se^
 ||stats.provident.cz^
+||stats.provident.hu^
 ||stats.robotchicken.tv^
 ||stats.robotunicornattack.com^
 ||stats.robotunicornattack2.com^
@@ -3103,15 +3123,26 @@
 ||01.tt.omtrdc.net^
 ||08dishpurchasingcorporation.hb-api.tt.omtrdc.net^
 ||0q5tll4ydaiw.capitaloneservices.tt.omtrdc.net^
+||0saft.blog.tt.omtrdc.net^
+||10-mock.hb-fa-stage.tt.omtrdc.net^
 ||10.110.127.10foxnews.hb.tt.omtrdc.net^
 ||10.110.127.11pluralsight.hb.tt.omtrdc.net^
 ||10.114.6.24cbsdigitalmedia.hb.tt.omtrdc.net^
+||10.126.128.178adobecorp.hb.tt.omtrdc.net^
+||10.156.2.22foxnews.hb.tt.omtrdc.net^
 ||10.32.17.179abcnews.hb-api.tt.omtrdc.net^
+||10.32.17.181abcnews.hb-api.tt.omtrdc.net^
+||10.32.17.182adobecorp.hb-api.tt.omtrdc.net^
+||10.32.17.182adobecorp.hb.tt.omtrdc.net^
 ||10.32.17.182cbsinteractive.hb.tt.omtrdc.net^
+||10.32.17.182fandango.hb.tt.omtrdc.net^
 ||10.32.17.182fortis.hb.tt.omtrdc.net^
+||10.32.17.182nationalgeographic.hb-api.tt.omtrdc.net^
 ||10.32.17.182nbcume.hb.tt.omtrdc.net^
 ||10.32.17.241adobecorp.hb-api.tt.omtrdc.net^
 ||10.32.17.241adobecorp.hb.tt.omtrdc.net^
+||10.32.17.241foxnews.hb.tt.omtrdc.net^
+||10.32.17.241newimagitasinc.hb.tt.omtrdc.net^
 ||10.32.17.241warnerbrosentertainmentinc.hb.tt.omtrdc.net^
 ||10.32.17.242aem.hb.tt.omtrdc.net^
 ||10.32.17.242cbsnews.hb-api.tt.omtrdc.net^
@@ -3278,12 +3309,14 @@
 ||4teractive.hb.tt.omtrdc.net^
 ||50below.tt.hb-fa-dev.tt.omtrdc.net^
 ||556a80ee-5995-4873-a5ca-8f37b8d57e4a.bskyb.hb.tt.omtrdc.net^
+||5fa2jh9btt.tt.omtrdc.net^
 ||6-aa-mock.hb-fa-stage.tt.omtrdc.net^
 ||6.24bizjournals.hb.tt.omtrdc.net^
 ||6.24comcastentertainmentgroup.hb.tt.omtrdc.net^
 ||63-145-27-12.hb.tt.omtrdc.net^
 ||63-146-153-68.dia.static.tt.omtrdc.net^
 ||67newscorpau.hb.tt.omtrdc.net^
+||6b4.vdmwntw1of9t8xgd.edge41.testandtarget.omniture.com^
 ||6ioqj3sxgvtn4.vdmwntw1of9t8xgd.edge41.testandtarget.omniture.com^
 ||7dics.hb.tt.omtrdc.net^
 ||7eleven.marketing.7eleven.com.au^
@@ -3351,6 +3384,7 @@
 ||abcam.tt.omtrdc.net^
 ||abcnews.hb-api.tt.omtrdc.net^
 ||abcnews.tt.omtrdc.net^
+||abconsulting.zisr3w3i2csfa76m.edge41.testandtarget.omniture.com^
 ||abercrombie.tt.hb-fa-dev.tt.omtrdc.net^
 ||abercrombie.tt.omtrdc.net^
 ||abmeldung.information.o2.de^
@@ -3365,6 +3399,7 @@
 ||acadpartnershipsllc.tt.omtrdc.net^
 ||acc-bskyb.hb-api.tt.omtrdc.net^
 ||accaglobal.tt.omtrdc.net^
+||acccontainer.edge48.testandtarget.omniture.com^
 ||accenturefiabzegna.tt.omtrdc.net^
 ||accenturejo.mboxedge37-02.tt.omtrdc.net^
 ||accenturenewmedia.hb.tt.omtrdc.net^
@@ -3533,6 +3568,7 @@
 ||aem.golfgalaxy.com^
 ||aem.publiclands.com^
 ||aeonbankltd.tt.omtrdc.net^
+||aep-data.travelexinsurance.com^
 ||aep-data.travelguard.com^
 ||aep.analytics.bpi.com.ph^
 ||aep.att.com^
@@ -3569,6 +3605,7 @@
 ||aleloinst.tt.omtrdc.net^
 ||alexadev.tt.omtrdc.net^
 ||alitalia.tt.omtrdc.net^
+||allergandirect.rolt7it2lhml5rxa.edge41.testandtarget.omniture.com^
 ||alliancebernstein.tt.omtrdc.net^
 ||alliancehealth.tt.omtrdc.net^
 ||alliandernv.tt.omtrdc.net^
@@ -3821,6 +3858,7 @@
 ||apolloint.tt.omtrdc.net^
 ||apollomunich.tt.omtrdc.net^
 ||appiancorp.tt.omtrdc.net^
+||apple.tt.omtrdc.net^
 ||appleapp.alephksa.com^
 ||appleapp.appstaging.dev^
 ||appleapp.c-smart.jp^
@@ -3866,9 +3904,11 @@
 ||appleapp.rstore.it^
 ||appleapp.thepoint.ng^
 ||appleapp.tradelinestores.com^
+||appleid.tt.omtrdc.net^
 ||application.tt.omtrdc.net^
 ||apps2.elkjop.tt.omtrdc.net^
 ||aramarkservices.tt.omtrdc.net^
+||aramarksports.tt.omtrdc.net^
 ||arcelikas.tt.omtrdc.net^
 ||argenx.tt.omtrdc.net^
 ||ariba.tt.omtrdc.net^
@@ -4224,6 +4264,7 @@
 ||bencom.mcgladrey.tt.omtrdc.net^
 ||benefitfocus.nasdaqbzb.tt.omtrdc.net^
 ||beneproof-united.tt.omtrdc.net^
+||benessecorp.tt.omtrdc.net^
 ||bengtsonringed.tt.omtrdc.net^
 ||bennetts.tt.omtrdc.net^
 ||beretta.tt.omtrdc.net^
@@ -4602,6 +4643,7 @@
 ||broadcast.mboxedge35-02.tt.omtrdc.net^
 ||bronx.g6.tt.omtrdc.net^
 ||brookdaleseniorlivin.tt.omtrdc.net^
+||brookingsinstitution.tt.omtrdc.net^
 ||brooksbrothers.tt.omtrdc.net^
 ||brotherinternational.tt.omtrdc.net^
 ||brown6.idmapper.api.api.tt.omtrdc.net^
@@ -4748,6 +4790,7 @@
 ||business2-review.business.tt.omtrdc.net^
 ||businesshelp.aveva.tt.omtrdc.net^
 ||businessinsurancehub.hb.tt.omtrdc.net^
+||businessmkt.danskebank.dk^
 ||businesstimes.talbotsinc.tt.omtrdc.net^
 ||butterflymarketing.tt.omtrdc.net^
 ||buy-frontb.tt.omtrdc.net^
@@ -4868,6 +4911,7 @@
 ||cachelnxtest.tt.omtrdc.net^
 ||cacti-staging.dtc.tt.omtrdc.net^
 ||cadence.tt.omtrdc.net^
+||caf.tt.omtrdc.net^
 ||cafe02-acc.tt.omtrdc.net^
 ||cah-qa-01.accountbac2.tt-stage-ci1.omtrdc.net^
 ||caihuiquan.tt.omtrdc.net^
@@ -5848,6 +5892,7 @@
 ||configaccountexternal-qa-apiproduction.tt.omtrdc.net^
 ||configuration-metrics.hb.tt.omtrdc.net^
 ||configuration-resolver.myfamilycominc.tt.omtrdc.net^
+||configuratore.tt.omtrdc.net^
 ||configuratorservice.invescogroup.tt.omtrdc.net^
 ||configure-targets.tt.omtrdc.net^
 ||confirmation.veritastechnologiesl.tt.omtrdc.net^
@@ -5984,6 +6029,7 @@
 ||cprd0212.tt.omtrdc.net^
 ||cptmid19.tt.omtrdc.net^
 ||cra21.e.tt.omtrdc.net^
+||crabtesting.tt.omtrdc.net^
 ||craommunications.tt.omtrdc.net^
 ||crawford.mboxedge35-alb.tt.omtrdc.net^
 ||crawl12.us-east-1.prod.infr.search.tt.omtrdc.net^
@@ -6144,6 +6190,7 @@
 ||data-ssl.stepstone.nl^
 ||data-ssl.stepstone.pl^
 ||data-ssl.totaljobs.com^
+||data-staging-web-oceania-uat.tt-qe5.omtrdc.net^
 ||data-warehouse-connector.train-sg.volkswagenag.tt.omtrdc.net^
 ||data.1337.test.ajo.adobe.com^
 ||data.7canibales.com^
@@ -6217,6 +6264,11 @@
 ||data.aia.test.ajo.adobe.com^
 ||data.ajo-1.msecassini.com^
 ||data.ajo-291uxx798.mktoopt.com^
+||data.ajo-596inx704.mktoopt.com^
+||data.ajo-731cua342.mktoopt.com^
+||data.ajo-771wlz204.mktoopt.com^
+||data.ajo-940raa352.mktoopt.com^
+||data.ajo-b2c-sb-mkt.mergeworld.com^
 ||data.ajo-campaigns-e2e-ind2-ultimate.test.ajo.adobe.com^
 ||data.ajo-campaigns-e2e-ind2.test.cjmadobe.com^
 ||data.ajo-demosystem4.adobedemosystem.com^
@@ -6237,9 +6289,11 @@
 ||data.ajo.teamawesome.io^
 ||data.ajo.unsw.edu.au^
 ||data.ajo12us.adls.adobevlab.com^
+||data.ajo17emea.adls.adobevlab.com^
 ||data.ajo1gdc.adobevlab.com^
 ||data.ajo1us.adobevlab.com^
 ||data.ajo25us.adls.adobevlab.com^
+||data.ajo26us.adls.adobevlab.com^
 ||data.ajo28us.adls.adobevlab.com^
 ||data.ajo2apac.adls.adobevlab.com^
 ||data.ajo2emea.adls.adobevlab.com^
@@ -6355,6 +6409,8 @@
 ||data.businessmail.verizon.com^
 ||data.businessmail2.verizon.com^
 ||data.businessmind.adobesandbox.com^
+||data.businessmktmail.danskebank.dk^
+||data.businessservicemail.danskebank.dk^
 ||data.butlletins-3catinfo.3cat.cat^
 ||data.butlletins-supercampus.3cat.cat^
 ||data.ca.nfl.com^
@@ -6464,7 +6520,6 @@
 ||data.connect.riolasvegas.com^
 ||data.consultoria.xpi.com.br^
 ||data.consumer.lilly.com^
-||data.conta.santander.com.br^
 ||data.contact.church-footwear.com^
 ||data.contact.firststop.fr^
 ||data.contact.marchesi1824.com^
@@ -6958,6 +7013,7 @@
 ||data.fans.alexalbon.com^
 ||data.fans.francolapinto.com^
 ||data.fans.lukebrowningracing.co.uk^
+||data.fans.majorleagueshowjumping.com^
 ||data.fans.realmadrid.com^
 ||data.fans.ussailgpteam.com^
 ||data.fans.williamsf1.com^
@@ -7198,6 +7254,7 @@
 ||data.mail.ing.es^
 ||data.mail.jbwere.com.au^
 ||data.mail.kango.levwell.jp^
+||data.mail.levwell.jp^
 ||data.mail.ltsm.truist.com^
 ||data.mail.luggo.com.br^
 ||data.mail.magazine.northeast.aaa.com^
@@ -7280,6 +7337,7 @@
 ||data.marketing.superloop.com^
 ||data.marketing.truevalue.com^
 ||data.marketing.tysonbrand.com^
+||data.marketing.tysonfoods.com^
 ||data.marketing.vetcollection.co.uk^
 ||data.marketing.vianovabeneficios.com.br^
 ||data.marketing.willbrisbane.com^
@@ -7318,6 +7376,7 @@
 ||data.messaging.bpack.website^
 ||data.messaging.paypal.com^
 ||data.migration-test5.int.cjmadobe.com^
+||data.migration-test7.int.cjmadobe.com^
 ||data.mindtree-apac-mkt.adobesandbox.com^
 ||data.ministeroturismo.dev.cjmadobe.com^
 ||data.miperiodicodigital.com^
@@ -7451,6 +7510,7 @@
 ||data.notification1.wiley.com^
 ||data.notifications.admiral.com^
 ||data.notifications.campaign.adobe.com^
+||data.notifications.cardfactory.co.uk^
 ||data.notifications.mycard.com.au^
 ||data.notifications.mylighting.signify.com^
 ||data.notifications.partycity.com^
@@ -7519,6 +7579,7 @@
 ||data.pentest7.cjmadobe.com^
 ||data.perf.test.cjmadobe.com^
 ||data.petbarn.test.ajo.adobe.com^
+||data.pharmacy.lillydirect.com^
 ||data.phg.palladiumhotelgroup.com^
 ||data.photography.disneycruiseline.com^
 ||data.pisos.com^
@@ -7734,6 +7795,7 @@
 ||data.t.epost.dnb.no^
 ||data.t.epost.sbanken.no^
 ||data.t.greencrossvets.com.au^
+||data.t.mysmarttraveller.com^
 ||data.t.visionmondiale.ca^
 ||data.t.worldvision.ca^
 ||data.tabcorp.test.ajo.adobe.com^
@@ -7785,6 +7847,7 @@
 ||data.titan32-ns.mse-raven.com^
 ||data.titan39-ns.cjmmse.com^
 ||data.titan45-ns.cjmmse.com^
+||data.titan6-ns.mse-raven.com^
 ||data.titancert.test.ajo.adobe.com^
 ||data.titancert1.test.ajo.adobe.com^
 ||data.tm.intuit.com^
@@ -7800,11 +7863,13 @@
 ||data.transaction.giftcards.com^
 ||data.transaction.hesta.com.au^
 ||data.transactional.exetel.com.au^
+||data.transactional.stage-williamsf1.com^
 ||data.transactional.superloop.com^
 ||data.transactional.williamsf1.com^
 ||data.transactionsdemo.hoodoo.digital^
 ||data.transemailaeppartner1.adobesandbox.com^
 ||data.travelmarketing.saga.co.uk^
+||data.trenitalia.gruppofs.it^
 ||data.trial.ibm.com^
 ||data.trn.qb.intuit.com^
 ||data.trx.costco.ca^
@@ -7900,6 +7965,7 @@
 ||data.yugioh-recommend.konami.net^
 ||data.zettleby.paypal.com^
 ||data1.virginplus.ca^
+||databrand.edge41.testandtarget.omniture.com^
 ||databricks.tt.omtrdc.net^
 ||datacollect-dev.cisco.com^
 ||datacollect.cisco.com^
@@ -7909,8 +7975,10 @@
 ||datasuppliermergews.edge48.testandtarget.omniture.com^
 ||dautramlocviet.tt.omtrdc.net^
 ||daveandbusters.tt.omtrdc.net^
+||davidhebel.tt.omtrdc.net^
 ||dayintegrationintern.tt.omtrdc.net^
 ||daysmartsoftware.tt.omtrdc.net^
+||daystar-stage.mi.tt.omtrdc.net^
 ||dazadi-goodsless.shop.tt.omtrdc.net^
 ||db230.tt.omtrdc.net^
 ||dbs.tt.omtrdc.net^
@@ -7965,35 +8033,49 @@
 ||dd.tt.omtrdc.net^
 ||dda.ns.tt.omtrdc.net^
 ||dea.registercom.tt.omtrdc.net^
+||deadcheck-wc-00790f756235.adc.tt.omtrdc.net^
 ||deadcheck-wc-0529d534d2eb.jira01.dash.tt.omtrdc.net^
 ||deadcheck-wc-0647e1fb3bb6.citiaebhplgb.tt.omtrdc.net^
 ||deadcheck-wc-0b26435151c5.elastic.tt.omtrdc.net^
 ||deadcheck-wc-175d77e48a88.boeingemployeescredi.tt.omtrdc.net^
-||deadcheck-wc-1ef144c5c730.analytics-hs-test.admin-silver-cicd.tt-qe5.omtrdc.net^
 ||deadcheck-wc-338d3e4b4e14.aaidtelstracorporationlt.tt.omtrdc.net^
 ||deadcheck-wc-36160ea37487.ratesmatch.tt.omtrdc.net^
 ||deadcheck-wc-3cf50bd50754.internalfreedom.tt.omtrdc.net^
 ||deadcheck-wc-4afb302a764a.nbaprop.tt.omtrdc.net^
+||deadcheck-wc-55308ecbfeaf.administracion2.accountbackup-v2.tt-stage-ci1.omtrdc.net^
 ||deadcheck-wc-58b424bc4046.co.uk.ssl.sc.tt.omtrdc.net^
 ||deadcheck-wc-6250c0a4e4eb.hb-api.tt.omtrdc.net^
 ||deadcheck-wc-64454a2072f3.trade-ee.tt.omtrdc.net^
 ||deadcheck-wc-65049e4207ca.ms.tt.omtrdc.net^
 ||deadcheck-wc-698e37bdc97f.www.klantacties.tt.omtrdc.net^
+||deadcheck-wc-76df7a2e54b9.hagerty.tt.omtrdc.net^
+||deadcheck-wc-7f8981506a2d.plusnet.tt.omtrdc.net^
 ||deadcheck-wc-873a6025007b.baicheng.tt.omtrdc.net^
+||deadcheck-wc-8959565affd7.hub.tt.omtrdc.net^
+||deadcheck-wc-8a4947ff3e14.administracion-3.accountbac2.tt-stage-ci1.omtrdc.net^
 ||deadcheck-wc-95af1cfbf541.dv.tt.omtrdc.net^
+||deadcheck-wc-9dd5942c0ea3.skipton.tt.omtrdc.net^
+||deadcheck-wc-9fc33c79860c.vps-14640-7751.cloud.tt.omtrdc.net^
+||deadcheck-wc-a3add2a4e173.pbls.tt.omtrdc.net^
+||deadcheck-wc-a7529a39f658.listen.tt.omtrdc.net^
 ||deadcheck-wc-a871f563f2f9.ptzinsurance.tt.omtrdc.net^
 ||deadcheck-wc-aa80f775f9ab.epm.tt.omtrdc.net^
 ||deadcheck-wc-aed03ba8b72e.3suisses.tt.omtrdc.net^
 ||deadcheck-wc-b1d5ca3502a5.manage.tt.omtrdc.net^
 ||deadcheck-wc-b2e5f64a2fde.ciodev.tt.omtrdc.net^
+||deadcheck-wc-bc25d177bf20.sa-api.brasilns24.athena.tt.omtrdc.net^
+||deadcheck-wc-c0701b8530a6.dot.blog.tt.omtrdc.net^
+||deadcheck-wc-c1335d9478c5.lebara.tt.omtrdc.net^
 ||deadcheck-wc-c4b944a02329.costco.tt.omtrdc.net^
 ||deadcheck-wc-c6593a9dc33b.volvo.tt.omtrdc.net^
 ||deadcheck-wc-c665bda7a19b.tools.tt.omtrdc.net^
 ||deadcheck-wc-c71f1b850efa.env.tt.omtrdc.net^
 ||deadcheck-wc-ce32583519cb.nintendoofamerica.tt.omtrdc.net^
+||deadcheck-wc-ceb44720aa73.i1.tt.omtrdc.net^
 ||deadcheck-wc-e7c6e658343e.mg.tt.omtrdc.net^
 ||deadcheck-wc-ee3aced665cc.accountbac2.tt-stage-ci1.omtrdc.net^
 ||deadcheck-wc-f0dc2cfe6f03.erc.tt.omtrdc.net^
+||deadcheck-wc-f4d070f7477b.emc.tt.omtrdc.net^
 ||deals14.adx.tt.omtrdc.net^
 ||deals31.tt.omtrdc.net^
 ||dealwire.tt.omtrdc.net^
@@ -8036,6 +8118,7 @@
 ||deolali13.tt.omtrdc.net^
 ||depend.grpr.tt.omtrdc.net^
 ||deploy.galene.tt.omtrdc.net^
+||deployments.verizonenterprisesol.tt.omtrdc.net^
 ||deploytravel-on-a-shoe-string.citizensbank.tt.omtrdc.net^
 ||depo.mtrustcompany.tt.omtrdc.net^
 ||deportes.goodyear.tt.omtrdc.net^
@@ -8059,6 +8142,7 @@
 ||dev-api.logistics.tt.omtrdc.net^
 ||dev-authorrorysmith.aboutyou.tt.omtrdc.net^
 ||dev-az.do.tt.omtrdc.net^
+||dev-careers-1.0tfsd2rwwu3xjstb.edge41.testandtarget.omniture.com^
 ||dev-landing-page-preset.racq.dev.cjmadobe.com^
 ||dev-lp-subdomain.carnival-uk-dev.test.ajo.adobe.com^
 ||dev-webservice.tt.omtrdc.net^
@@ -8141,6 +8225,7 @@
 ||devlanding.devmktg.subway.com^
 ||devsms.capgemini.adobesandbox.com^
 ||dhc.tt.omtrdc.net^
+||diablo2.absa.tt.omtrdc.net^
 ||diagnosis-asia-northeast2-notify.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net^
 ||dialin-guest.in.tt.omtrdc.net^
 ||diapalekomkom.tt.omtrdc.net^
@@ -8208,9 +8293,12 @@
 ||dmz.runningafterdreams.citizensbank.tt.omtrdc.net^
 ||dmzab.tt.omtrdc.net^
 ||dnbbankasa.tt.omtrdc.net^
+||dnp.tt.omtrdc.net^
 ||dnpjp.tt.omtrdc.net^
 ||dnsbl.test.abercrombie.tt.omtrdc.net^
 ||dnsbl.test.adobe.tt.omtrdc.net^
+||dnsbl.test.americanairlines.tt.omtrdc.net^
+||dnsbl.test.anntaylorinc.tt.omtrdc.net^
 ||dnsbl.test.bestbuycanada.tt.omtrdc.net^
 ||dnsbl.test.bootsuk.tt.omtrdc.net^
 ||dnsbl.test.canadiantire.tt.omtrdc.net^
@@ -8218,10 +8306,14 @@
 ||dnsbl.test.fmrcorp.tt.omtrdc.net^
 ||dnsbl.test.gsmosaic.tt.omtrdc.net^
 ||dnsbl.test.homedepot.tt.omtrdc.net^
+||dnsbl.test.hyattcorporation.tt.omtrdc.net^
 ||dnsbl.test.jpbodenandco.tt.omtrdc.net^
 ||dnsbl.test.ldschurch.tt.omtrdc.net^
 ||dnsbl.test.mtb.tt.omtrdc.net^
+||dnsbl.test.pncnationalbank.tt.omtrdc.net^
 ||dnsbl.test.postofficeltd.tt.omtrdc.net^
+||dnsbl.test.potterybarn.tt.omtrdc.net^
+||dnsbl.test.recreationalequipmen.tt.omtrdc.net^
 ||dnsbl.test.tractorsupply.tt.omtrdc.net^
 ||dnsbl.test.troweprice.tt.omtrdc.net^
 ||dnsbl.test.usbank.tt.omtrdc.net^
@@ -8252,6 +8344,7 @@
 ||doitbest.tt.omtrdc.net^
 ||dollargeneral.tt.omtrdc.net^
 ||dollarthriftyautomot.tt.omtrdc.net^
+||domain.newwave.tt.omtrdc.net^
 ||domainadmin-as82.citizensbank.tt.omtrdc.net^
 ||domains-mboxedge30.tt.omtrdc.net^
 ||domains6.blog.tt.omtrdc.net^
@@ -8268,6 +8361,7 @@
 ||drbatras.tt.omtrdc.net^
 ||dreyers.tt.omtrdc.net^
 ||drops4e2.tt.omtrdc.net^
+||drum-147-198-151-60.tt.omtrdc.net^
 ||drum-147-198-94-125.tt.omtrdc.net^
 ||drupalmetrics.ppg.apple.com^
 ||dsg.tt.omtrdc.net^
@@ -8412,6 +8506,7 @@
 ||ekctechinc.tt.omtrdc.net^
 ||ekornes.tt.omtrdc.net^
 ||elal.tt.omtrdc.net^
+||elalane.edge48.testandtarget.omniture.com^
 ||eldersrural.tt.omtrdc.net^
 ||elkjop.tt.omtrdc.net^
 ||elsevierlimited.tt.omtrdc.net^
@@ -8485,9 +8580,9 @@
 ||ergode.tt.omtrdc.net^
 ||erstegroupitinternat.tt.omtrdc.net^
 ||es.tt.omtrdc.net^
-||es8b6ema1n0ac.admin-silver-cicd.tt-qe5.omtrdc.net^
 ||eset.tt.omtrdc.net^
 ||espndotcom.tt.omtrdc.net^
+||espritnewmedia.hb.tt.omtrdc.net^
 ||essiloronline.allnipponairwayscolt.tt.omtrdc.net^
 ||etelasticbeanstalk.rolt7it2lhml5rxa.edge41.testandtarget.omniture.com^
 ||ethiassa.tt.omtrdc.net^
@@ -8500,6 +8595,7 @@
 ||europewest.tt.omtrdc.net^
 ||eurowingsaviationgmb.tt.omtrdc.net^
 ||euw1d.edge44.testandtarget.omniture.com^
+||eventhorizonimg3.edge47.testandtarget.omniture.com^
 ||ewz.tt.omtrdc.net^
 ||experianltd.tt.omtrdc.net^
 ||experience.deceuninck.be^
@@ -8508,6 +8604,7 @@
 ||expresspros.tt.omtrdc.net^
 ||ext.tt.omtrdc.net^
 ||eydemolp.eydemo.adobesandbox.com^
+||f5networks.tt.omtrdc.net^
 ||faef.tt.omtrdc.net^
 ||fairfaxnz.tt.omtrdc.net^
 ||fairstone.tt.omtrdc.net^
@@ -8517,6 +8614,7 @@
 ||fbm.tt.omtrdc.net^
 ||fcaemea.tt.omtrdc.net^
 ||fedex.tt.omtrdc.net^
+||feedback.airindia.com^
 ||felissimocorporation.tt.omtrdc.net^
 ||ferrari.tt.omtrdc.net^
 ||ferroviedellostatosp.tt.omtrdc.net^
@@ -8529,6 +8627,7 @@
 ||firstcitizens.tt.omtrdc.net^
 ||firstdatacorporation.tt.omtrdc.net^
 ||firstnationalbankofo.tt.omtrdc.net^
+||firstscribe.tt.omtrdc.net^
 ||firststop.tt.omtrdc.net^
 ||fiservsolution.tt.omtrdc.net^
 ||flashnotes.flashnotes.ng.tt.omtrdc.net^
@@ -8538,15 +8637,18 @@
 ||fmrcorp.tt.omtrdc.net^
 ||folksam.tt.omtrdc.net^
 ||follettschool.tt.omtrdc.net^
+||fontem.20.edge46.testandtarget.omniture.com^
 ||footlockeratmosjp.tt.omtrdc.net^
 ||ford.tt.omtrdc.net^
 ||fordapa.tt.omtrdc.net^
 ||fordeu.tt.omtrdc.net^
+||fordql1.tt.omtrdc.net^
 ||forem.tt.omtrdc.net^
 ||forevernew.tt.omtrdc.net^
 ||form-submission-workspace.ajo-stage.srv.smart.com^
 ||form-submission.marketing.smart.com^
 ||form.e.silverfernfarms.com^
+||foro.0tfsd2rwwu3xjstb.edge41.testandtarget.omniture.com^
 ||fortinet.tt.omtrdc.net^
 ||fossilgroup.tt.omtrdc.net^
 ||foxnews.tt.omtrdc.net^
@@ -8577,9 +8679,11 @@
 ||frasersproperty.tt.omtrdc.net^
 ||free.tt.omtrdc.net^
 ||freseniuskabi.tt.omtrdc.net^
+||freseniusmedicalcare.tt.omtrdc.net^
 ||freudamerica.tt.omtrdc.net^
 ||frontiercomm.tt.omtrdc.net^
 ||fss.tt.omtrdc.net^
+||ftcaroline.hsbcbankglobal.tt.omtrdc.net^
 ||fullnode.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net^
 ||fundaciongruposocial.tt.omtrdc.net^
 ||fusionmarketing.tt.omtrdc.net^
@@ -8589,6 +8693,7 @@
 ||galp.tt.omtrdc.net^
 ||gaprz74ma.ddns.tt.omtrdc.net^
 ||garantibank.tt.omtrdc.net^
+||gearytech-ewr.tt.omtrdc.net^
 ||gedigital.tt.omtrdc.net^
 ||gehealthcare.tt.omtrdc.net^
 ||geico.tt.omtrdc.net^
@@ -8603,6 +8708,7 @@
 ||gepowerandwater.tt.omtrdc.net^
 ||get.tt.omtrdc.net^
 ||gi471admin.tt.omtrdc.net^
+||giffgaff.rolt7it2lhml5rxa.edge41.testandtarget.omniture.com^
 ||gigamon.tt.omtrdc.net^
 ||girlscoutsoftheusa.tt.omtrdc.net^
 ||github.tt.omtrdc.net^
@@ -8610,6 +8716,7 @@
 ||global.tt.omtrdc.net^
 ||globetelecom.tt.omtrdc.net^
 ||gmfinancial.tt.omtrdc.net^
+||gmmft.edge44.testandtarget.omniture.com^
 ||go.buick.com^
 ||go.cadillac.com^
 ||go.dg.test.ajo.adobe.com^
@@ -8617,6 +8724,7 @@
 ||go.gmc.com^
 ||go.onstar.com^
 ||goddardsystems.tt.omtrdc.net^
+||gogoair.tt.omtrdc.net^
 ||goodlifefitnesscentr.tt.omtrdc.net^
 ||goodyear.tt.omtrdc.net^
 ||goodyeardunloptiress.tt.omtrdc.net^
@@ -8684,9 +8792,11 @@
 ||holsam.technicalhandsonlabs.dev.cjmadobe.com^
 ||homedepot.tt.omtrdc.net^
 ||homedepotcanada.tt.omtrdc.net^
+||hondaaustraliaptyltd.tt.omtrdc.net^
 ||hondaautomobilethail.tt.omtrdc.net^
 ||honeywellintaeros.tt.omtrdc.net^
 ||honeywellinternation.tt.omtrdc.net^
+||honeywellsolsticeadv.tt.omtrdc.net^
 ||hongleongassurance.tt.omtrdc.net^
 ||host-183-017.tt.omtrdc.net^
 ||host-213-104.tt.omtrdc.net^
@@ -8793,7 +8903,6 @@
 ||invitrogen.tt.omtrdc.net^
 ||invocareaustraliapty.tt.omtrdc.net^
 ||ip-172-16-162-24.accountchef-api-backup-s3-cache-production.tt.omtrdc.net^
-||ip-172-16-168-165.tt-qe-ci1.omtrdc.net^
 ||ipv6.mboxedge35-alb.tt.omtrdc.net^
 ||iqmetrics.11freunde.de^
 ||iqmetrics.ariva.de^
@@ -8880,6 +8989,7 @@
 ||kpmg.tt.omtrdc.net^
 ||kpnbv.tt.omtrdc.net^
 ||ktolleh.tt.omtrdc.net^
+||kunden.tt.omtrdc.net^
 ||l.ajo.levtech.jp^
 ||l.dev2-page.worldvision.ca^
 ||l.dm.casio.com^
@@ -8918,11 +9028,14 @@
 ||launch.insightsc3m.com^
 ||lazard.tt.omtrdc.net^
 ||lch.tt.omtrdc.net^
+||ld.lilly.com^
 ||ldschurch.tt.omtrdc.net^
 ||lebara.tt.omtrdc.net^
 ||ledcorinc.tt.omtrdc.net^
+||legal-ext.tt.omtrdc.net^
 ||legalandgeneral.tt.omtrdc.net^
 ||lendingtreellc.tt.omtrdc.net^
+||lendio.tt.omtrdc.net^
 ||lenovo.tt.omtrdc.net^
 ||leviton.tt.omtrdc.net^
 ||lgadamericas.tt.omtrdc.net^
@@ -8935,6 +9048,7 @@
 ||lifeplus-aps.rewards1.tt.omtrdc.net^
 ||lifetimefitness.tt.omtrdc.net^
 ||lifetimeproducts.tt.omtrdc.net^
+||lifewaychristianreso.tt.omtrdc.net^
 ||lilly.tt.omtrdc.net^
 ||limte29aufgkwbho.sparta.members.tt.omtrdc.net^
 ||lincoln.tt.omtrdc.net^
@@ -8944,6 +9058,7 @@
 ||lion-test.ing.de^
 ||lion.ing.de^
 ||liuchang-xz.tt.omtrdc.net^
+||live2-apoteket.0tfsd2rwwu3xjstb.edge41.testandtarget.omniture.com^
 ||lmisharedservicesltd.tt.omtrdc.net^
 ||lms-acc.rolt7it2lhml5rxa.edge41.testandtarget.omniture.com^
 ||lnd.cvsemail.imsdc.co.uk^
@@ -8952,6 +9067,7 @@
 ||loadbalancer-incommholdings.tt.omtrdc.net^
 ||loadbalancer.wmrreno.citizensbank.tt.omtrdc.net^
 ||loblawsinc.tt.omtrdc.net^
+||localsearch.tt.omtrdc.net^
 ||loewshotels.page.tt.omtrdc.net^
 ||loewshotels.tt.omtrdc.net^
 ||log-busoni.tt.omtrdc.net^
@@ -8979,6 +9095,7 @@
 ||logosetgosound.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net^
 ||logsink.tt.omtrdc.net^
 ||logstack.malaysiaairlines.tt.omtrdc.net^
+||loja.cacti.azullinhasaereas.tt.omtrdc.net^
 ||longyanqipaileguanfangxiazai.hyattcorporation.tt.omtrdc.net^
 ||lonmail011.tt.omtrdc.net^
 ||lonmail2.hkmail.tt.omtrdc.net^
@@ -8996,6 +9113,7 @@
 ||lot.tt.omtrdc.net^
 ||lottecoltd.tt.omtrdc.net^
 ||lotterental.tt.omtrdc.net^
+||lotteshopping.tt.omtrdc.net^
 ||lowes.tt.omtrdc.net^
 ||loyaltypacificptyltd.tt.omtrdc.net^
 ||lp-dev.pal-dev.test.ajo.adobe.com^
@@ -9007,6 +9125,7 @@
 ||lp.b2bmail.adobe.com^
 ||lp.boradetop.com.br^
 ||lp.club.costacoffee.pl^
+||lp.cm.pldthome.com^
 ||lp.communications.manulife.ca^
 ||lp.customer-success-apac.adobe.com^
 ||lp.cxo.adobedemo.com^
@@ -9168,6 +9287,7 @@
 ||mail-qual.arrowfest.tt.omtrdc.net^
 ||makeawish.tt.omtrdc.net^
 ||makemytrip.tt.omtrdc.net^
+||malayalamanorama.tt.omtrdc.net^
 ||malaysiaairlines.tt.omtrdc.net^
 ||mammothmountainskiar.tt.omtrdc.net^
 ||manage.discover.humana.com^
@@ -9182,6 +9302,7 @@
 ||marketing.mail.valkyries.com^
 ||marketing.mail.warriors.com^
 ||marketing.news.riyadhair.com^
+||marketing.unsubscription.email.belgiantrain.be^
 ||marriottinternationa.tt.omtrdc.net^
 ||marriottownershipres.tt.omtrdc.net^
 ||marvel.tt.omtrdc.net^
@@ -9216,6 +9337,7 @@
 ||mboxedge39.tt.omtrdc.net^
 ||mboxpc.adobe.tt.omtrdc.net^
 ||mboxverizontelecom37-02.tt.omtrdc.net^
+||mc9r6ljdrz3ymg.edge45.testandtarget.omniture.com^
 ||mcafee12.tt.omtrdc.net^
 ||mcapp-ch2-s.g.cable.tt.omtrdc.net^
 ||mcc.qiagen.tt.omtrdc.net^
@@ -9661,6 +9783,7 @@
 ||molex.tt.omtrdc.net^
 ||monelimited.tt.omtrdc.net^
 ||monsanto.tt.omtrdc.net^
+||monsterworldwide.tt.omtrdc.net^
 ||moog.analytics-dev-sherrypan.tt-stage1.omtrdc.net^
 ||moomooherd.tt.omtrdc.net^
 ||moriguchikadoma.tt.omtrdc.net^
@@ -9693,6 +9816,7 @@
 ||moviecard.medtronicinc.tt.omtrdc.net^
 ||mp3.equinoxfitnessclubs.tt.omtrdc.net^
 ||mphasislimited.tt.omtrdc.net^
+||mpptarget.tt.omtrdc.net^
 ||mre.staples.tt.omtrdc.net^
 ||mrfreeze102.tt.omtrdc.net^
 ||mriceorigin.traderinteractive.tt.omtrdc.net^
@@ -9857,6 +9981,7 @@
 ||navitastarget.tt.omtrdc.net^
 ||navyfederalcu.tt.omtrdc.net^
 ||nbaprop.tt.omtrdc.net^
+||nbcunivesalhollywood.tt.omtrdc.net^
 ||nbicompany.tt.omtrdc.net^
 ||nbly.tt.omtrdc.net^
 ||ncld.tt.omtrdc.net^
@@ -9875,6 +10000,7 @@
 ||nehealthinsurance.tt.omtrdc.net^
 ||neimanmarcus.tt.omtrdc.net^
 ||neoviafinancial.tt.omtrdc.net^
+||net.tt.omtrdc.net^
 ||netdreamers.tt.omtrdc.net^
 ||netherlands.bladder.tt.omtrdc.net^
 ||netiqkdbcluster.comraw.tt.omtrdc.net^
@@ -9889,6 +10015,7 @@
 ||network-ip.rainy.citizensbank.tt.omtrdc.net^
 ||network-ipusaisd-aims.citizensbank.tt.omtrdc.net^
 ||networking.2fbankofamerica.tt.omtrdc.net^
+||neubergerberman.tt.omtrdc.net^
 ||newco.tt.omtrdc.net^
 ||newlook.tt.omtrdc.net^
 ||newsletter-info-consumercellular.info.consumercellular.com^
@@ -10054,7 +10181,6 @@
 ||omtr.uob.com.my^
 ||omtr.uob.com.sg^
 ||omtr.uob.com.vn^
-||omtr.uobaim.com.sg^
 ||omtr.uobam.com.sg^
 ||omtr.uobgroup.com^
 ||omtr.uobthailand.com^
@@ -10100,6 +10226,7 @@
 ||optout.experience-platform.disneytech.com^
 ||optout.pb.nordea.fi^
 ||optout.pb.nordea.no^
+||optout.tt.omtrdc.net^
 ||orabankbj.versacespa.tt.omtrdc.net^
 ||oracle-mboxedge38-alb02.tt.omtrdc.net^
 ||oracle-mirin.citizensbank.tt.omtrdc.net^
@@ -10237,6 +10364,7 @@
 ||pat.arcaid.tt.omtrdc.net^
 ||pattysuarez.tt.omtrdc.net^
 ||paul-mellon-centre-ac-uk.tt.omtrdc.net^
+||paybackloyaltypartne.tt.omtrdc.net^
 ||paycomonline.tt.omtrdc.net^
 ||paywall.tt.omtrdc.net^
 ||pbrainrehaarerx.tt.omtrdc.net^
@@ -10271,6 +10399,7 @@
 ||peoplesunitedbank.tt.omtrdc.net^
 ||pepboys.tt.omtrdc.net^
 ||peppermoneyltd.tt.omtrdc.net^
+||pepperstone.tt.omtrdc.net^
 ||perchsimulator.axsgroup.tt.omtrdc.net^
 ||perf-and-sysadmin.tt.omtrdc.net^
 ||perf.apcorecrediti-credit.cc-pod2.infra.tt.omtrdc.net^
@@ -10471,7 +10600,6 @@
 ||pvhnorthamerica.tt.omtrdc.net^
 ||pwc.tt.omtrdc.net^
 ||pwcitalyemeaptrsd.tt.omtrdc.net^
-||qa-mymateco.admin-silver-cicd.tt-qe5.omtrdc.net^
 ||qa.smshello.consumercellular.com^
 ||qantasairways.tt.omtrdc.net^
 ||qasms.mcafee.com^
@@ -10546,6 +10674,7 @@
 ||recruitsuumo.tt.omtrdc.net^
 ||redenvelope.mboxedge37-02.tt.omtrdc.net^
 ||redhat.tt.omtrdc.net^
+||redirector.mboxedge37-old.tt.omtrdc.net^
 ||redtag.tt.omtrdc.net^
 ||reedbusinessinternat.tt.omtrdc.net^
 ||reedexhibitions.tt.omtrdc.net^
@@ -10612,13 +10741,16 @@
 ||s.bramptonguardian.com^
 ||s.caledonenterprise.com^
 ||s.cambridgetimes.ca^
+||s.columbiathreadneedle.at^
 ||s.columbiathreadneedle.ch^
 ||s.columbiathreadneedle.co.uk^
 ||s.columbiathreadneedle.com^
 ||s.columbiathreadneedle.com.au^
+||s.columbiathreadneedle.de^
 ||s.columbiathreadneedle.es^
 ||s.columbiathreadneedle.hk^
 ||s.columbiathreadneedle.ie^
+||s.columbiathreadneedle.nl^
 ||s.columbiathreadneedle.pt^
 ||s.durhamregion.com^
 ||s.email-mobiledx.cjm.adobe.com^
@@ -10649,6 +10781,7 @@
 ||s.save.ca^
 ||s.service.firestonecompleteautocare.com^
 ||s.service.tiresplus.com^
+||s.service.wheelworks.net^
 ||s.simcoe.com^
 ||s.stcatharinesstandard.ca^
 ||s.tccc-comms.com^
@@ -10778,6 +10911,7 @@
 ||safewayinc.tt.omtrdc.net^
 ||safgtechnologies.tt.omtrdc.net^
 ||sagagrouplimitedsaga.tt.omtrdc.net^
+||sainsburys.tt.omtrdc.net^
 ||saintgobainbuildingd.tt.omtrdc.net^
 ||salesforcecom.tt.omtrdc.net^
 ||salliemae.tt.omtrdc.net^
@@ -10802,6 +10936,7 @@
 ||samsungcis.tt.omtrdc.net^
 ||samsungeucdm.tt.omtrdc.net^
 ||samsungfrance.tt.omtrdc.net^
+||samsunggermany.tt.omtrdc.net^
 ||samsungitaly.tt.omtrdc.net^
 ||samsungkorea.tt.omtrdc.net^
 ||samsunglatam.tt.omtrdc.net^
@@ -11039,6 +11174,7 @@
 ||siemens.tt.omtrdc.net^
 ||sigfig.tt.omtrdc.net^
 ||sigmasports.tt.omtrdc.net^
+||signaliduna.tt.omtrdc.net^
 ||signup.crm.lizearle.com^
 ||signup.elal.tt.omtrdc.net^
 ||siliconlabs.tt.omtrdc.net^
@@ -11208,10 +11344,12 @@
 ||smetrics.alfalaval.lat^
 ||smetrics.alfalaval.lt^
 ||smetrics.alfalaval.lv^
+||smetrics.alfalaval.mx^
 ||smetrics.alfalaval.my^
 ||smetrics.alfalaval.nl^
 ||smetrics.alfalaval.no^
 ||smetrics.alfalaval.pl^
+||smetrics.alfalaval.se^
 ||smetrics.alfalaval.sg^
 ||smetrics.alfalaval.sk^
 ||smetrics.alfalaval.tw^
@@ -11383,6 +11521,7 @@
 ||smetrics.bhhsblakerealtors.com^
 ||smetrics.bhhsbre.com^
 ||smetrics.bhhsbrickandmortar.com^
+||smetrics.bhhscalirealty.com^
 ||smetrics.bhhscalrealty.com^
 ||smetrics.bhhscangianoestates.com^
 ||smetrics.bhhscarolinapremierproperties.com^
@@ -11631,6 +11770,7 @@
 ||smetrics.chicos.com^
 ||smetrics.childrenshospital.org^
 ||smetrics.chip1stop.com^
+||smetrics.chugai-pharm.jp^
 ||smetrics.cibinqo.com^
 ||smetrics.cibinqo.pfizerpro.com^
 ||smetrics.cigna.com^
@@ -11650,6 +11790,7 @@
 ||smetrics.cliffordchance.com^
 ||smetrics.climate.com^
 ||smetrics.climatefieldview.be^
+||smetrics.climatefieldview.ca^
 ||smetrics.climatefieldview.com.br^
 ||smetrics.climatefieldview.com.ua^
 ||smetrics.climatefieldview.de^
@@ -12042,6 +12183,7 @@
 ||smetrics.homegoods.com^
 ||smetrics.horizonblue.com^
 ||smetrics.horizonnjhealth.com^
+||smetrics.horse-care.nl^
 ||smetrics.horsexperts.be^
 ||smetrics.hossintropia.com^
 ||smetrics.hossintropia.mx^
@@ -12089,6 +12231,7 @@
 ||smetrics.intactarr2pro.com.py^
 ||smetrics.intactarr2pro.uy^
 ||smetrics.io-en-bref.ch^
+||smetrics.io-portal.be^
 ||smetrics.ioteachwithme.com^
 ||smetrics.ipb.citibank.co.uk^
 ||smetrics.iq.cropscience.bayer.com^
@@ -12099,6 +12242,7 @@
 ||smetrics.jacuzzibathremodel.com^
 ||smetrics.jarboes.com^
 ||smetrics.jardiance.com^
+||smetrics.jardiance.de^
 ||smetrics.jardiance.in^
 ||smetrics.jardineschindler.com^
 ||smetrics.jbwere.com.au^
@@ -12370,6 +12514,7 @@
 ||smetrics.minsteronline.co.uk^
 ||smetrics.minunlaakehoitoni.fi^
 ||smetrics.minunsyopani.fi^
+||smetrics.miocardiopatiahipertrofica.com^
 ||smetrics.miracle-ear.com^
 ||smetrics.mitrelinen.co.uk^
 ||smetrics.mobile.bbva.it^
@@ -12502,6 +12647,7 @@
 ||smetrics.nuanceaudio.com^
 ||smetrics.nuedexta.com^
 ||smetrics.nuedextahcp.com^
+||smetrics.nurtec-hcp.com^
 ||smetrics.nurtec.com^
 ||smetrics.nurturhealth.com^
 ||smetrics.nutraxin.de^
@@ -12715,6 +12861,7 @@
 ||smetrics.pwcavocats.com^
 ||smetrics.pwccn.com^
 ||smetrics.pwcconsulting.co.kr^
+||smetrics.pwccs.co.kr^
 ||smetrics.pwchk.com^
 ||smetrics.pwclegal.at^
 ||smetrics.pwclegal.be^
@@ -12754,9 +12901,11 @@
 ||smetrics.rate.com^
 ||smetrics.rbctrust.com^
 ||smetrics.rbmofatlanta.com^
+||smetrics.rea-hybrids.com^
 ||smetrics.rebalancinghemophilia.com^
 ||smetrics.reblozyl-dosing-webapp.pl^
 ||smetrics.reblozyl.com^
+||smetrics.reblozylondemand.com^
 ||smetrics.recombitek.com.br^
 ||smetrics.recruit.co.jp^
 ||smetrics.redcapnow.com^
@@ -12819,6 +12968,7 @@
 ||smetrics.sc.com^
 ||smetrics.scarboroughtoyota.ca^
 ||smetrics.schaefer-shop.com^
+||smetrics.schaefer-shop.lu^
 ||smetrics.schindler-berufsbildung.ch^
 ||smetrics.schindler-cz.cz^
 ||smetrics.schindler-marine.com^
@@ -13546,6 +13696,7 @@
 ||ssc.isleofmtv.com^
 ||ssc.kavkazr.com^
 ||ssc.kca.nickelodeon.lt^
+||ssc.kca.nickelodeon.ro^
 ||ssc.kca.nickelodeon.se^
 ||ssc.kca.nickelodeon.ua^
 ||ssc.kca.nickelodeonafrica.com^
@@ -13619,6 +13770,7 @@
 ||ssc.sibreal.org^
 ||ssc.slobodnaevropa.mk^
 ||ssc.slobodnaevropa.org^
+||ssc.smithsonianchannel.co.uk^
 ||ssc.smithsonianchannel.com^
 ||ssc.smithsonianchannellatam.com^
 ||ssc.supertv.it^
@@ -13723,6 +13875,7 @@
 ||st.bahnhof.de^
 ||st.der-kleine-ice.de^
 ||st.discover-bavaria.com^
+||st.entdecke-deutschland-bahn.de^
 ||st.fahrkartenshop2-bahn.de^
 ||st.iceportal.de^
 ||st.nylannuities.com^
@@ -13780,8 +13933,6 @@
 ||statse.deka-private-wealth.de^
 ||statse.ihr-partner-deka.de^
 ||statse.s-investmanager.de^
-||stbg.liberty.co.za^
-||stbg.standardbank.com^
 ||ste.siemens-healthineers.cloud^
 ||ste.siemens-healthineers.com^
 ||steelcase.tt.omtrdc.net^
@@ -13845,6 +13996,7 @@
 ||sunstarsuissesa.tt.omtrdc.net^
 ||support03.tt.omtrdc.net^
 ||survey.transaction.giftcards.com^
+||surveymonkeycom.tt.omtrdc.net^
 ||sw88.24kitchen.bg^
 ||sw88.24kitchen.com.hr^
 ||sw88.24kitchen.com.tr^
@@ -13951,6 +14103,7 @@
 ||tdbankfinancialgroup.tt.omtrdc.net^
 ||techmahindra.tt.omtrdc.net^
 ||techmarketingdemos.tt.omtrdc.net^
+||teknorapex.tt.omtrdc.net^
 ||telecolumbusag.tt.omtrdc.net^
 ||telecomitalia.tt.omtrdc.net^
 ||telecomsqure.tt.omtrdc.net^
@@ -14003,6 +14156,7 @@
 ||test-lp.m2.disneydestinations.com^
 ||test-move-skms.tt-stage-ci1.omtrdc.net^
 ||test-va7-prod.int.cjmadobe.com^
+||test.att.adobejourneys.com^
 ||test.audible.tt.omtrdc.net^
 ||test.e2eche2.test.ajo.adobe.com^
 ||test.homedepot.tt.omtrdc.net^
@@ -14020,6 +14174,7 @@
 ||testing.aepgdcdevenablement2-2.cjmadobe.com^
 ||testing.e2e-personalisationche2.e2e.cjmadobe.com^
 ||testing123.inbound.e2e.cjmadobe.com^
+||testing123.s.pnc.com^
 ||testlp.test.superloop.com^
 ||testprojects.junipernetworks.tt.omtrdc.net^
 ||testz.ps.test.ajo.adobe.com^
@@ -14190,6 +14345,7 @@
 ||tracking.myorlen.pl^
 ||tracking.rogersbank.com^
 ||tracking.shorturl.indigoaviation.tt.omtrdc.net^
+||tracking.vitay.pl^
 ||trackingaa.hitachi-powergrids.com^
 ||trackingaa.hitachienergy.com^
 ||tracmboxedge17.tt.omtrdc.net^
@@ -14333,6 +14489,7 @@
 ||u.makro.es^
 ||u.makro.pl^
 ||u.makro.pt^
+||u.metro-cc.hr^
 ||u.metro.fr^
 ||u.metro.hu^
 ||u0005331m0100jp.mintit.umuc.tt.omtrdc.net^
@@ -14415,6 +14572,7 @@
 ||uhwwrsqfkbbmbsj9.accountfcanr.tt.omtrdc.net^
 ||ui-connect-search-panel.tt.omtrdc.net^
 ||uidapi.ihs.tt.omtrdc.net^
+||uima1.apps.tt.omtrdc.net^
 ||uinc05.flag.tt.omtrdc.net^
 ||uiny1.oalj.tt.omtrdc.net^
 ||uitn02.oig.tt.omtrdc.net^
@@ -14666,6 +14824,7 @@
 ||virginatlantic.tt.omtrdc.net^
 ||virginaustralia.tt.hb-fa-dev.tt.omtrdc.net^
 ||virginaustralia.tt.omtrdc.net^
+||virginautsralia.tt.omtrdc.net^
 ||virginmedia.tt.omtrdc.net^
 ||virginmobilecanada.tt.omtrdc.net^
 ||virginmobileusa.tt.omtrdc.net^
@@ -14713,6 +14872,7 @@
 ||vodafoneturkey.tt.omtrdc.net^
 ||vodafoneuk.tt.omtrdc.net^
 ||voipnx.sunrise.tt.omtrdc.net^
+||volar.tt.omtrdc.net^
 ||volatility.proximusnv.tt.omtrdc.net^
 ||volkswagenag.tt.omtrdc.net^
 ||volkswagengroupofame.tt.omtrdc.net^
@@ -14723,6 +14883,7 @@
 ||volvo.tt.omtrdc.net^
 ||vonagemarketingllc.tt.omtrdc.net^
 ||vongsay.tt.omtrdc.net^
+||voodoodigital.users.belgiantrain.tt.omtrdc.net^
 ||voorkeuren.update.movir.nl^
 ||vp9.centurylink.tt.omtrdc.net^
 ||vpn-1ps6e7sort397gy9.edge46.testandtarget.omniture.com^
@@ -14749,6 +14910,7 @@
 ||vww04.tt.omtrdc.net^
 ||vxkip-ppprd013.tt.omtrdc.net^
 ||w040t215305-eu1-n9t6i9b.accountfcanr.tt.omtrdc.net^
+||w0duluthtrading.tt.omtrdc.net^
 ||w1.egeo2.tt.omtrdc.net^
 ||w140192.ppp.tt.omtrdc.net^
 ||w167094.ppp.tt.omtrdc.net^
@@ -14923,6 +15085,7 @@
 ||wisedialogbankspa.tt.omtrdc.net^
 ||wisekb-web.elal.tt.omtrdc.net^
 ||wistia44.start.tt.omtrdc.net^
+||wizardryfc1.blog.tt.omtrdc.net^
 ||wizinkbank.tt.omtrdc.net^
 ||wlkv5mlqtr1a5x4r.edge41.testandtarget.omniture.com^
 ||wmpd483c.tt.omtrdc.net^
@@ -14986,6 +15149,7 @@
 ||www.goodyear.tt.omtrdc.net^
 ||www.hdfcfund.tt.omtrdc.net^
 ||www.intranet.brown.ehealthinsurance.tt.omtrdc.net^
+||www.jiayumagyarorszag-hu.tt.omtrdc.net^
 ||www.jobs-api.tt.omtrdc.net^
 ||www.lascondes.tt.omtrdc.net^
 ||www.louizkheng.tt.omtrdc.net^
@@ -14993,6 +15157,7 @@
 ||www.msn3hk.tt.omtrdc.net^
 ||www.new-vinci-m5.new.tt.omtrdc.net^
 ||www.newlanguagecenter.tt.omtrdc.net^
+||www.palaeoflora.tt.omtrdc.net^
 ||www.parasuco.tt.omtrdc.net^
 ||www.pradaspa.tt.omtrdc.net^
 ||www.productsafetyfirst.tt.omtrdc.net^
@@ -15040,6 +15205,7 @@
 ||yunakagawa.tt.omtrdc.net^
 ||z82726211.tt.omtrdc.net^
 ||zebratechnologies.tt.omtrdc.net^
+||zefiles.administrador.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net^
 ||zegna.tt.omtrdc.net^
 ||zh.doitbest.tt.omtrdc.net^
 ||zimmerbiomet.tt.omtrdc.net^
@@ -15151,6 +15317,7 @@
 ||adb.superrtl.de^
 ||adb.toggo.de^
 ||adb.toggoeltern.de^
+||adbelytics.munichre.com^
 ||adbmetrics.abc.es^
 ||adbmetrics.blogasturias.com^
 ||adbmetrics.canarias7.es^
@@ -15377,7 +15544,6 @@
 ||analytics.ratioform.de^
 ||analytics.ratioform.it^
 ||analytics.safety-health-expo.co.uk^
-||analytics.sanofipasteurpregnancyregistry.com^
 ||analytics.securebanklogin.com^
 ||analytics.simplyhealth.co.uk^
 ||analytics.sixt.ch^
@@ -15618,6 +15784,7 @@
 ||dii2.zooplus.pt^
 ||dii2.zooplus.ro^
 ||dii2.zooplus.se^
+||discount.deloitteemeanorthps.adobesandbox.com^
 ||dplp1.ibmnorthamerica.adobesandbox.com^
 ||dtmssl.bobcat.com^
 ||ecn-analytics-nssl.emc.com^
@@ -15768,7 +15935,6 @@
 ||mdws.wpcu.ca^
 ||measure.jstor.org^
 ||measurement.infiniti.ca^
-||measurement.nissan.ca^
 ||med.linzess.com^
 ||med.vraylar.com^
 ||meds.linzess.com^
@@ -15851,6 +16017,7 @@
 ||metric.schwabplan.com^
 ||metric.sciencemag.org^
 ||metric.sgproof.com^
+||metric.silverdollarcity.com^
 ||metric.sysco.com^
 ||metric.thecapitalburger.com^
 ||metric.timewarnercable.com^
@@ -16030,7 +16197,7 @@
 ||metrics.bakerbrothersplumbing.com^
 ||metrics.bananarepublic.eu^
 ||metrics.bankatfirst.com^
-||metrics.bankcoop.ch^
+||metrics.bankinter.com^
 ||metrics.bankofmelbourne.com.au^
 ||metrics.banksa.com.au^
 ||metrics.bankwest.com.au^
@@ -16200,6 +16367,7 @@
 ||metrics.concierto.cl^
 ||metrics.converse.com^
 ||metrics.coordinatedcarehealth.com^
+||metrics.corazon.cl^
 ||metrics.cornandsoybeandigest.com^
 ||metrics.corner.ch^
 ||metrics.cornerbanca.ch^
@@ -16277,7 +16445,6 @@
 ||metrics.dockers.com^
 ||metrics.dominos.com^
 ||metrics.donaldson.com^
-||metrics.driveshare.com^
 ||metrics.droidsc.natwest.com^
 ||metrics.droidsc.rbs.co.uk^
 ||metrics.drugpricinglaw.com^
@@ -16925,7 +17092,6 @@
 ||metrics.rituxanforra.com^
 ||metrics.rituxanhycela.com^
 ||metrics.rlicorp.com^
-||metrics.robeco.com^
 ||metrics.robeco.nl^
 ||metrics.roche-applied-science.com^
 ||metrics.roche-infohub.co.za^
@@ -17204,6 +17370,7 @@
 ||metrics.ubi.com^
 ||metrics.ubrocare.de^
 ||metrics.umiloans.com.au^
+||metrics.unipol.it^
 ||metrics.unipolsai.it^
 ||metrics.upload-test.carnival.com^
 ||metrics.ups.com^
@@ -17422,6 +17589,7 @@
 ||oimg.universalstudioshollywood.com^
 ||om-ssl.consorsbank.de^
 ||om.barrons.com^
+||om.bttoronto.ca^
 ||om.cbsi.com^
 ||om.churchofjesuschrist.org^
 ||om.craftsman.com^
@@ -18112,6 +18280,7 @@
 ||sanmet.originenergy.com.au^
 ||sawap.equifax.com^
 ||sc.bellator.com^
+||sc.blurb.es^
 ||sc.blurb.fr^
 ||sc.cc.com^
 ||sc.cmt.com^
@@ -18146,6 +18315,7 @@
 ||sc.nick.co.uk^
 ||sc.nick.com.au^
 ||sc.nick.tv^
+||sc.nickatnite.com^
 ||sc.nickelodeon.fr^
 ||sc.nickelodeon.ru^
 ||sc.nickelodeon.se^
@@ -18157,6 +18327,7 @@
 ||sc.rbs.com^
 ||sc.sanitas.com^
 ||sc.sonystyle.com.cn^
+||sc.southpark.de^
 ||sc.supertv.it^
 ||sc.tvland.com^
 ||sc.ulsterbank.co.uk^
@@ -18195,7 +18366,6 @@
 ||sdome.underarmour.co.jp^
 ||sec-analytics.panasonic.co.uk^
 ||sec-analytics.panasonic.de^
-||secmetrics.bankcoop.ch^
 ||secmetrics.bkb.ch^
 ||secmetrics.friendscout24.be^
 ||secmetrics.friendscout24.es^
@@ -18227,6 +18397,7 @@
 ||secure.info.m.seek.com.au^
 ||secure.info.seek.com^
 ||secure.realwomenofphiladelphia.ca^
+||secure.realwomenofphiladelphia.com^
 ||secure.stat.canal-plus.net^
 ||secure.whattoexpect.co.uk^
 ||secure.whattoexpect.com^
@@ -18667,6 +18838,7 @@
 ||smetrics.bulktransporter.com^
 ||smetrics.bupa.com.au^
 ||smetrics.businessextra.com^
+||smetrics.businessinsurance.com^
 ||smetrics.businessinteriors.co.nz^
 ||smetrics.businessinteriors.com.au^
 ||smetrics.buyagift.co.uk^
@@ -18911,11 +19083,11 @@
 ||smetrics.esrx.com^
 ||smetrics.essomastercard.no^
 ||smetrics.estascontratado.com^
+||smetrics.estore-tco.jp^
 ||smetrics.etcanada.com^
 ||smetrics.etihad.com^
 ||smetrics.etihadairways.com^
 ||smetrics.etihadhub.com^
-||smetrics.etihadsecurelogistics.com^
 ||smetrics.eu.playstation.com^
 ||smetrics.eurobet.it^
 ||smetrics.eurocard.com^
@@ -19133,6 +19305,7 @@
 ||smetrics.immoregion.fr^
 ||smetrics.impress-web.com^
 ||smetrics.independentcitymarket.ca^
+||smetrics.indianaprairiefarmer.com^
 ||smetrics.industryweek.com^
 ||smetrics.infinitiusa.com^
 ||smetrics.infomedics.it^
@@ -19228,6 +19401,7 @@
 ||smetrics.kone-marine.com^
 ||smetrics.kone.ae^
 ||smetrics.kone.at^
+||smetrics.kone.ba^
 ||smetrics.kone.be^
 ||smetrics.kone.bg^
 ||smetrics.kone.bh^
@@ -19598,6 +19772,7 @@
 ||smetrics.privilege.com^
 ||smetrics.pro.roche.fi^
 ||smetrics.promod.co.uk^
+||smetrics.promod.de^
 ||smetrics.promod.es^
 ||smetrics.promod.eu^
 ||smetrics.promod.fr^
@@ -19685,7 +19860,6 @@
 ||smetrics.rituxanforra.com^
 ||smetrics.rituxanhycela.com^
 ||smetrics.rlicorp.com^
-||smetrics.robeco.com^
 ||smetrics.robeco.nl^
 ||smetrics.roche-applied-science.com^
 ||smetrics.roche-infohub.co.za^
@@ -20880,7 +21054,6 @@
 ||sstats.vacationclub.com^
 ||sstats.vanityfair.com^
 ||sstats.vattenfall.nl^
-||sstats.vattenfall.se^
 ||sstats.vizergy.com^
 ||sstats.vogue.com^
 ||sstats.voyages-sncf.com^
@@ -21037,6 +21210,7 @@
 ||stats.mora.jp^
 ||stats.mt.com^
 ||stats.myafco.com^
+||stats.n-tvgo.de^
 ||stats.nana-maghreb.com^
 ||stats.nana-me.com^
 ||stats.nuvenia.it^
@@ -21094,7 +21268,6 @@
 ||stats.truistsecurities.com^
 ||stats.vacationclub.com^
 ||stats.vattenfall.nl^
-||stats.vattenfall.se^
 ||stats.voyages-sncf.com^
 ||stats.wallisfashion.com^
 ||stats.williamoneil.com^
@@ -21363,6 +21536,7 @@
 ||tms.53.com^
 ||toolboxadobe.inter-ikea.com^
 ||tr-ssl.twcc.com^
+||tr.rr.com^
 ||tr.twcc.com^
 ||tr1.kaspersky.ca^
 ||tr1.kaspersky.com.tr^
@@ -22183,7 +22357,6 @@
 ||dashboard-v3.tt-qe-ci1.omtrdc.net^
 ||data-presto-metabase-primary-a.adminintpoc.accountart-of-falco.tt-qe-ci1.omtrdc.net^
 ||data-service-production.tt-qe2.omtrdc.net^
-||data-staging-web-oceania-uat.tt-qe5.omtrdc.net^
 ||dataacc-accantiviruspre.tt-qe2.omtrdc.net^
 ||dataalpha-en-users.tt-qe2.omtrdc.net^
 ||datt-sms.tt-qe2.omtrdc.net^
@@ -22208,6 +22381,7 @@
 ||de4ddebc66d44d42698ebd1c31751642.tt-qe2.omtrdc.net^
 ||de8f13fb83afe64ec2d9aa5d948ab0bc.analytics-hs-test.admin-silver-cicd.tt-qe5.omtrdc.net^
 ||deac.tt-qe2.omtrdc.net^
+||deadcheck-wc-1ef144c5c730.analytics-hs-test.admin-silver-cicd.tt-qe5.omtrdc.net^
 ||deaddrop-2.accountausflphdisp01-vip.tt-qe2.omtrdc.net^
 ||deals-api.tt-qe5.omtrdc.net^
 ||debug-internal-adfs2.tt-qe-ci1.omtrdc.net^
@@ -22632,6 +22806,7 @@
 ||errordelmarcollege.tt-qe-ci1.omtrdc.net^
 ||errordrwilliamkondo.tt-qe5.omtrdc.net^
 ||errserv.tt-qe-ci1.omtrdc.net^
+||es8b6ema1n0ac.admin-silver-cicd.tt-qe5.omtrdc.net^
 ||eset-nod32-antivirus-cloudfront.tt-qe-ci1.omtrdc.net^
 ||espeon.accountart-of-falco.tt-qe-ci1.omtrdc.net^
 ||espn.tt-qe5.omtrdc.net^
@@ -23627,6 +23802,7 @@
 ||ip-172-16-167-4.tt-qe5.omtrdc.net^
 ||ip-172-16-167-55.accountart-of-falco.tt-qe-ci1.omtrdc.net^
 ||ip-172-16-168-142.accountart-of-falco.tt-qe-ci1.omtrdc.net^
+||ip-172-16-168-165.tt-qe-ci1.omtrdc.net^
 ||ip-172-16-168-43.tt-qe-ci1.omtrdc.net^
 ||ip-172-16-169-201.accountart-of-falco.tt-qe-ci1.omtrdc.net^
 ||ip-172-16-169-205.tt-qe-ci1.omtrdc.net^
@@ -24258,6 +24434,7 @@
 ||qa-beta.accountart-of-falco.tt-qe-ci1.omtrdc.net^
 ||qa-cancel-created-boleto.accountausflphdisp01-vip.tt-qe2.omtrdc.net^
 ||qa-cloud-us-west-1.app-mboxedge1.tt-qe2.omtrdc.net^
+||qa-mymateco.admin-silver-cicd.tt-qe5.omtrdc.net^
 ||qa-noc2.tt-qe-ci1.omtrdc.net^
 ||qabundle164maverick.tt-qe2.omtrdc.net^
 ||qac02-reco.accountart-of-falco.tt-qe-ci1.omtrdc.net^
@@ -25213,8 +25390,6 @@
 ||metrics-target.siriusxm.com^
 ||metrics.adobeprimetime.com^
 ||metrics.cartoonnetworkla.com^
-||metrics.mysanantonio.com^
-||som.sfgate.com^
 ||omni.bcg.com^
 ||oopt.auto5.be^
 ||oopt.norauto.es^
@@ -25267,7 +25442,6 @@
 ||starget.ticketsatwork.com^
 ||starget.workingadvantage.com^
 ||starget.bitdefender.com^
-||starget.collegeboard.org^
 ||starget.huntington.com^
 ||starget.ladbrokes.be^
 ||starget.latrobe.edu.au^
@@ -25497,7 +25671,6 @@
 ||target.eaton.com^
 ||target.edb.gov.sg^
 ||target.element14.cn^
-||target.eon.de^
 ||target.ey.com^
 ||target.fandango.com^
 ||target.firestone-pondeasy.com^

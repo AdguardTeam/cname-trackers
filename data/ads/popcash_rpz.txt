@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796641637245        ; Serial
+           1797247610129        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -172,7 +172,6 @@ anteater.stella-projects.de CNAME .
 anteater.ttbwsd.com CNAME .
 anteater.webitize.com CNAME .
 antelope.hoap.dev CNAME .
-antelope.johndbeatty.com CNAME .
 antelope.journeyofanurse.com CNAME .
 antelope.targetinternet.com CNAME .
 antelope.u3a.com.au CNAME .
@@ -285,7 +284,6 @@ chickadee.serverlessfirst.com CNAME .
 chicken.alpla.info CNAME .
 chicken.clerklabs.com CNAME .
 chicken.couleur.io CNAME .
-chicken.p2pmarketdata.com CNAME .
 chimpanzee.designerdailyreport.com CNAME .
 chinchilla.68keys.io CNAME .
 chipmunk.sqltoapi.com CNAME .
@@ -370,7 +368,6 @@ emu.cortexfutura.com CNAME .
 emu.pin13.net CNAME .
 eu.fathomdns.com CNAME .
 eu.usefathom.com CNAME .
-falcon.designed.org CNAME .
 falcon.executeprogram.com CNAME .
 falcon.rowanmanning.com CNAME .
 fancyrat.calebporzio.com CNAME .
@@ -399,7 +396,6 @@ fowl.teamyap.app CNAME .
 fox.visionaudiovisual.com CNAME .
 frog.borgs.app CNAME .
 gamefowl.emailforward.mx CNAME .
-gamefowl.karlsutt.com CNAME .
 gamefowl.nonprofit.foundation CNAME .
 gayal.guter-plan.at CNAME .
 gayal.maxmasnick.com CNAME .
@@ -809,12 +805,10 @@ tarantula.tuxedo.media CNAME .
 tarsier.emitremmus.com CNAME .
 tarsier.kriterie.se CNAME .
 termite.queerburners.org CNAME .
-tern.daffy.org CNAME .
 tern.xebel.co CNAME .
 tick.builtnoble.dev CNAME .
 tick.sculch.app CNAME .
 tick.weg.plus CNAME .
-tiger.aofinance.com.au CNAME .
 tiger.melissajclark.ca CNAME .
 tigershark.hasanahmad.ca CNAME .
 tigershark.integratecolumbus.org CNAME .
@@ -904,6 +898,7 @@ assets-v2.boisedev.com CNAME .
 assets-v2.invaluable.com CNAME .
 assets-v2.northsidesun.com CNAME .
 avemariaas.vmrcommunications.com CNAME .
+brdstsrv.d365.events CNAME .
 bsa1.grandcoulee.com CNAME .
 carlsonmedia.streetinteractive.com CNAME .
 community.jerseyshoreonline.com CNAME .
@@ -1007,6 +1002,8 @@ icon.eu.cjmnd.com CNAME .
 icon.eu.cpmndl.com CNAME .
 icon.eu.eemnd.com CNAME .
 icon.eu.jramnd.com CNAME .
+icon.eu.jwamnd.com CNAME .
+icon.eu.jwwmnd.com CNAME .
 icon.eu.kyomnd.com CNAME .
 icon.eu.mndsrv.com CNAME .
 icon.eu.mvdomnd.com CNAME .
@@ -1054,6 +1051,7 @@ sudoku24.rumbleapp.gg CNAME .
 sudoku25.rumbleapp.gg CNAME .
 sudoku30.rumbleapp.gg CNAME .
 sudoku34.rumbleapp.gg CNAME .
+sudoku35.rumbleapp.gg CNAME .
 thirty-good.lugg.com CNAME .
 ua.daito.io CNAME .
 video.adsninja.ca CNAME .

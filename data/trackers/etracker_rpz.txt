@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796651044678        ; Serial
+           1797246540485        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -39,6 +39,7 @@ click.easycosmetic.be CNAME .
 click.easycosmetic.ch CNAME .
 click.easycosmetic.de CNAME .
 click.easycosmetic.nl CNAME .
+cloud.help-ev.de CNAME .
 community.onofficeom.com CNAME .
 connect.exportarts.io CNAME .
 connect.glowtox.de CNAME .
@@ -73,7 +74,6 @@ e.gabor.com CNAME .
 e.heimat.style CNAME .
 e.mediherz-shop.de CNAME .
 e.medikamente-per-klick.de CNAME .
-e.pflegecampus.de CNAME .
 e.preisapo.de CNAME .
 e.vector.com CNAME .
 eck.brettspieleck.de CNAME .
@@ -86,6 +86,7 @@ estats.globus.de CNAME .
 et.akademie-handel.de CNAME .
 et.alphalas.com CNAME .
 et.asx.eu CNAME .
+et.backwinkel.de CNAME .
 et.bleibwacker.com CNAME .
 et.corpuls.hospital CNAME .
 et.corpuls.world CNAME .
@@ -273,6 +274,7 @@ node.azur-online.de CNAME .
 node.juve-patent.com CNAME .
 node.juve-steuermarkt.de CNAME .
 node.juve.de CNAME .
+numbers.andqfive.com CNAME .
 plugin.gartivo-living.de CNAME .
 pse.gabor.com CNAME .
 ric.arrive-im-herzogpark.de CNAME .
@@ -492,7 +494,6 @@ webcontr.institut-fuer-achtsamkeit.de CNAME .
 webcontr.jalousiescout.at CNAME .
 webcontr.jalousiescout.de CNAME .
 webcontr.kabelschuhe-shop.de CNAME .
-webcontr.karbenopenair.de CNAME .
 webcontr.kindergartenbedarf-haidig.de CNAME .
 webcontr.kontor4.de CNAME .
 webcontr.kues-selm.de CNAME .
@@ -500,6 +501,7 @@ webcontr.l.de CNAME .
 webcontr.labelup.io CNAME .
 webcontr.leisure.one CNAME .
 webcontr.lhbl.de CNAME .
+webcontr.lifevital.net CNAME .
 webcontr.lindy.com CNAME .
 webcontr.lindy.de CNAME .
 webcontr.lmz-bw.de CNAME .
@@ -540,6 +542,7 @@ webcontr.stadtwerke-ahrensburg.de CNAME .
 webcontr.strandvogtei.de CNAME .
 webcontr.synvia.de CNAME .
 webcontr.taxando.de CNAME .
+webcontr.techtwice.de CNAME .
 webcontr.thechefsstories.de CNAME .
 webcontr.tuul.zone CNAME .
 webcontr.tuulzone.ch CNAME .

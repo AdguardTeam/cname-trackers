@@ -212,6 +212,7 @@ cdna.cofidis.es
 cdna.cofidis.fr
 cdna.cofidisforyou.fr
 cdna.cofidisonline.cofidis.es
+cdna.creditmutuel.fr
 cdna.ecommerce.cofidis.it
 cdna.jpay.com
 cdna.kpers.org
@@ -498,6 +499,7 @@ content.rubyfortunecasino.ca
 content.rytbank.my
 content.sb.lt
 content.sequrapi.com
+content.service.s.cdle.famli.coawsprod.com
 content.sfbli.com
 content.sheerid.com
 content.shop.post.ch
@@ -800,7 +802,6 @@ img3.paylesscar.com
 img4.cargurus.com
 img4.nbpa.com
 img4.portal.citidirect.com
-img4.uscellular.com
 img9.target.com
 imgcdn.genworth.com
 imgl2.hardrockcasino.com
@@ -875,6 +876,7 @@ lndata.labor.maryland.gov
 lndata.labor.md.gov
 lnday.sinclair.edu
 lni.finom.co
+lnrs.collegeave.com
 lnths.twc.texas.gov
 lnthxsvc.tsp.gov
 log.betdaq.com
@@ -1503,6 +1505,7 @@ valcontent.securustech.net
 validacion.rayo.com.co
 validacionlx.agaval.com
 validafp.grupocasasbahia.com.br
+validate.nowu.nowpensions.com
 verification.ndtco.com
 verify.ib.ge
 verify.metlife.com
@@ -1555,6 +1558,7 @@ www.content.mabanquepro.bnpparibas
 www.content.prev-espace-client.hellobank.fr
 www.content.prev.connexion-mabanque.bnpparibas
 www.content.prev.connexion.hellobank.fr
+www.content.prev.connexion.mabanque.bnpparibas
 www.df.thumbtack.com
 www.tag.findmassmoney.gov
 xerap.dhs.dc.gov

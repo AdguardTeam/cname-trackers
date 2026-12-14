@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796651044678        ; Serial
+           1797246540485        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -589,6 +589,7 @@ metrics.bose.ca CNAME .
 metrics.bose.co.jp CNAME .
 metrics.bostonscientific.com CNAME .
 metrics.brisbane.qld.gov.au CNAME .
+metrics.broadway.com CNAME .
 metrics.brocade.com CNAME .
 metrics.bt.se CNAME .
 metrics.buildasign.com CNAME .
@@ -944,6 +945,7 @@ metrics.myid.com CNAME .
 metrics.mykawartha.com CNAME .
 metrics.mypartnersincare.com CNAME .
 metrics.myride.com CNAME .
+metrics.mysanantonio.com CNAME .
 metrics.nalleylexussmyrna.com CNAME .
 metrics.napster.com CNAME .
 metrics.nationalbusinessfurniture.com CNAME .
@@ -1583,10 +1585,14 @@ sc.independent.co.uk CNAME .
 sc.lacapitale.com CNAME .
 sc.mtv.co.il CNAME .
 sc.mtv.dk CNAME .
+sc.mtv.pt CNAME .
 sc.mtv.tv CNAME .
+sc.mtvbase.com CNAME .
+sc.mtvi.com CNAME .
 sc.mtvne.com CNAME .
 sc.mtvnservices.com CNAME .
 sc.mtvu.com CNAME .
+sc.musictelevision.fi CNAME .
 sc.neopets.com CNAME .
 sc.nick.com CNAME .
 sc.nickjr.co.uk CNAME .
@@ -1597,11 +1603,13 @@ sc.paramountchannel.es CNAME .
 sc.restplatzboerse.de CNAME .
 sc.rhapsody.com CNAME .
 sc.southparkstudios.no CNAME .
+sc.teennick.com CNAME .
 sc.thedailyshow.com CNAME .
 sc.theslap.com CNAME .
 sc.tuifly.com CNAME .
 sc.unitymedia.de CNAME .
 sc.vayama.com CNAME .
+sc.vcesupport.com CNAME .
 sc.vliegwinkel.nl CNAME .
 sc.vmn.io CNAME .
 sc2.constantcontact.com CNAME .
@@ -1739,6 +1747,7 @@ smetrics.amway.my CNAME .
 smetrics.amway.pt CNAME .
 smetrics.amway.se CNAME .
 smetrics.amway.sg CNAME .
+smetrics.amwaykorea.co.kr CNAME .
 smetrics.anhi.org CNAME .
 smetrics.anic.com.sg CNAME .
 smetrics.animalnetwork.com CNAME .
@@ -1891,6 +1900,7 @@ smetrics.familiaynutricion.com.co CNAME .
 smetrics.fancl.co.jp CNAME .
 smetrics.fancyfeast.com CNAME .
 smetrics.feedthe485.com CNAME .
+smetrics.fertilitylifelines.com CNAME .
 smetrics.filmmagic.com CNAME .
 smetrics.finishline.com CNAME .
 smetrics.flexshares.com CNAME .
@@ -1960,6 +1970,7 @@ smetrics.jetsave.com CNAME .
 smetrics.johnhancock.com CNAME .
 smetrics.kbb.com CNAME .
 smetrics.kegerator.com CNAME .
+smetrics.kendall.edu CNAME .
 smetrics.kfeducation.com CNAME .
 smetrics.kindercare.com CNAME .
 smetrics.kipling-usa.com CNAME .
@@ -2073,6 +2084,7 @@ smetrics.purinavets.com CNAME .
 smetrics.puritan.com CNAME .
 smetrics.qa-jnjgatewayifu.eadv.na.jnj.com CNAME .
 smetrics.quiksilver.com CNAME .
+smetrics.ramada.co.uk CNAME .
 smetrics.ramada.com CNAME .
 smetrics.rapidadvance.com CNAME .
 smetrics.rbcgam.com CNAME .
@@ -2229,6 +2241,7 @@ smetrics.worldvision.org CNAME .
 smetrics.wwd.com CNAME .
 smetrics.www.apus.edu CNAME .
 smetrics.wyndham.com CNAME .
+smetrics.wyndhamhotelgroup.com CNAME .
 smetrics.wyndhampartyweekends.com CNAME .
 smetrics.wyndhamrewards.com CNAME .
 smetrics.wyndhamtrips.com CNAME .
@@ -2292,6 +2305,8 @@ som.oneandonlyresorts.com CNAME .
 som.philly.com CNAME .
 som.reethirah.oneandonlyresorts.com CNAME .
 som.resortime.com CNAME .
+som.sfgate.com CNAME .
+som.thepalm.oneandonlyresorts.com CNAME .
 som.therapyjobs.com CNAME .
 som.vacationrentals.com CNAME .
 som.vrbo.com CNAME .
@@ -2411,6 +2426,7 @@ sstats.cookmedical.com CNAME .
 sstats.deluxe.com CNAME .
 sstats.economist.com CNAME .
 sstats.emersonecologics.com CNAME .
+sstats.epocrates.com CNAME .
 sstats.fhb.com CNAME .
 sstats.gamefly.com CNAME .
 sstats.gibson.com CNAME .
@@ -2522,7 +2538,6 @@ stats.apachecorp.com CNAME .
 stats.aplaceformom.com CNAME .
 stats.aquasana.co.uk CNAME .
 stats.aquateenmovie.com CNAME .
-stats.ascendmedia.com CNAME .
 stats.bentleymotors.com CNAME .
 stats.bjs.com CNAME .
 stats.bookingbuddy.com CNAME .
@@ -2591,6 +2606,8 @@ stats.laredoute.no CNAME .
 stats.liander.nl CNAME .
 stats.libero.com CNAME .
 stats.libero.fi CNAME .
+stats.libero.no CNAME .
+stats.libero.se CNAME .
 stats.libero.ua CNAME .
 stats.liberobaby.it CNAME .
 stats.liberoclub.gr CNAME .
@@ -2601,6 +2618,7 @@ stats.lightsbytena.fr CNAME .
 stats.lightsbytena.nl CNAME .
 stats.liveforeverasyouarenowwithalanresnick.com CNAME .
 stats.locummedical.com CNAME .
+stats.loitersquad.net CNAME .
 stats.lucydaughterofthedevil.com CNAME .
 stats.lumension.com CNAME .
 stats.maersk.com CNAME .
@@ -2619,6 +2637,7 @@ stats.northernsafety.com CNAME .
 stats.nortonhealthcare.com CNAME .
 stats.ntsfsdsuv.com CNAME .
 stats.nutritiondata.com CNAME .
+stats.o2videoteka.cz CNAME .
 stats.odysseygolf.com CNAME .
 stats.omahasteaks.com CNAME .
 stats.onelambda.com CNAME .
@@ -2634,6 +2653,7 @@ stats.pgp.com CNAME .
 stats.posten.se CNAME .
 stats.prevent.se CNAME .
 stats.provident.cz CNAME .
+stats.provident.hu CNAME .
 stats.robotchicken.tv CNAME .
 stats.robotunicornattack.com CNAME .
 stats.robotunicornattack2.com CNAME .
@@ -3114,15 +3134,26 @@ zmetrics.msn.com CNAME .
 01.tt.omtrdc.net CNAME .
 08dishpurchasingcorporation.hb-api.tt.omtrdc.net CNAME .
 0q5tll4ydaiw.capitaloneservices.tt.omtrdc.net CNAME .
+0saft.blog.tt.omtrdc.net CNAME .
+10-mock.hb-fa-stage.tt.omtrdc.net CNAME .
 10.110.127.10foxnews.hb.tt.omtrdc.net CNAME .
 10.110.127.11pluralsight.hb.tt.omtrdc.net CNAME .
 10.114.6.24cbsdigitalmedia.hb.tt.omtrdc.net CNAME .
+10.126.128.178adobecorp.hb.tt.omtrdc.net CNAME .
+10.156.2.22foxnews.hb.tt.omtrdc.net CNAME .
 10.32.17.179abcnews.hb-api.tt.omtrdc.net CNAME .
+10.32.17.181abcnews.hb-api.tt.omtrdc.net CNAME .
+10.32.17.182adobecorp.hb-api.tt.omtrdc.net CNAME .
+10.32.17.182adobecorp.hb.tt.omtrdc.net CNAME .
 10.32.17.182cbsinteractive.hb.tt.omtrdc.net CNAME .
+10.32.17.182fandango.hb.tt.omtrdc.net CNAME .
 10.32.17.182fortis.hb.tt.omtrdc.net CNAME .
+10.32.17.182nationalgeographic.hb-api.tt.omtrdc.net CNAME .
 10.32.17.182nbcume.hb.tt.omtrdc.net CNAME .
 10.32.17.241adobecorp.hb-api.tt.omtrdc.net CNAME .
 10.32.17.241adobecorp.hb.tt.omtrdc.net CNAME .
+10.32.17.241foxnews.hb.tt.omtrdc.net CNAME .
+10.32.17.241newimagitasinc.hb.tt.omtrdc.net CNAME .
 10.32.17.241warnerbrosentertainmentinc.hb.tt.omtrdc.net CNAME .
 10.32.17.242aem.hb.tt.omtrdc.net CNAME .
 10.32.17.242cbsnews.hb-api.tt.omtrdc.net CNAME .
@@ -3289,12 +3320,14 @@ zmetrics.msn.com CNAME .
 4teractive.hb.tt.omtrdc.net CNAME .
 50below.tt.hb-fa-dev.tt.omtrdc.net CNAME .
 556a80ee-5995-4873-a5ca-8f37b8d57e4a.bskyb.hb.tt.omtrdc.net CNAME .
+5fa2jh9btt.tt.omtrdc.net CNAME .
 6-aa-mock.hb-fa-stage.tt.omtrdc.net CNAME .
 6.24bizjournals.hb.tt.omtrdc.net CNAME .
 6.24comcastentertainmentgroup.hb.tt.omtrdc.net CNAME .
 63-145-27-12.hb.tt.omtrdc.net CNAME .
 63-146-153-68.dia.static.tt.omtrdc.net CNAME .
 67newscorpau.hb.tt.omtrdc.net CNAME .
+6b4.vdmwntw1of9t8xgd.edge41.testandtarget.omniture.com CNAME .
 6ioqj3sxgvtn4.vdmwntw1of9t8xgd.edge41.testandtarget.omniture.com CNAME .
 7dics.hb.tt.omtrdc.net CNAME .
 7eleven.marketing.7eleven.com.au CNAME .
@@ -3362,6 +3395,7 @@ abbviecommercial.tt.omtrdc.net CNAME .
 abcam.tt.omtrdc.net CNAME .
 abcnews.hb-api.tt.omtrdc.net CNAME .
 abcnews.tt.omtrdc.net CNAME .
+abconsulting.zisr3w3i2csfa76m.edge41.testandtarget.omniture.com CNAME .
 abercrombie.tt.hb-fa-dev.tt.omtrdc.net CNAME .
 abercrombie.tt.omtrdc.net CNAME .
 abmeldung.information.o2.de CNAME .
@@ -3376,6 +3410,7 @@ academysportsandoutd.tt.omtrdc.net CNAME .
 acadpartnershipsllc.tt.omtrdc.net CNAME .
 acc-bskyb.hb-api.tt.omtrdc.net CNAME .
 accaglobal.tt.omtrdc.net CNAME .
+acccontainer.edge48.testandtarget.omniture.com CNAME .
 accenturefiabzegna.tt.omtrdc.net CNAME .
 accenturejo.mboxedge37-02.tt.omtrdc.net CNAME .
 accenturenewmedia.hb.tt.omtrdc.net CNAME .
@@ -3544,6 +3579,7 @@ aem.goinggoinggone.com CNAME .
 aem.golfgalaxy.com CNAME .
 aem.publiclands.com CNAME .
 aeonbankltd.tt.omtrdc.net CNAME .
+aep-data.travelexinsurance.com CNAME .
 aep-data.travelguard.com CNAME .
 aep.analytics.bpi.com.ph CNAME .
 aep.att.com CNAME .
@@ -3580,6 +3616,7 @@ aldisued_disabled.tt.omtrdc.net CNAME .
 aleloinst.tt.omtrdc.net CNAME .
 alexadev.tt.omtrdc.net CNAME .
 alitalia.tt.omtrdc.net CNAME .
+allergandirect.rolt7it2lhml5rxa.edge41.testandtarget.omniture.com CNAME .
 alliancebernstein.tt.omtrdc.net CNAME .
 alliancehealth.tt.omtrdc.net CNAME .
 alliandernv.tt.omtrdc.net CNAME .
@@ -3832,6 +3869,7 @@ apiserver.tt.omtrdc.net CNAME .
 apolloint.tt.omtrdc.net CNAME .
 apollomunich.tt.omtrdc.net CNAME .
 appiancorp.tt.omtrdc.net CNAME .
+apple.tt.omtrdc.net CNAME .
 appleapp.alephksa.com CNAME .
 appleapp.appstaging.dev CNAME .
 appleapp.c-smart.jp CNAME .
@@ -3877,9 +3915,11 @@ appleapp.rossellimac.es CNAME .
 appleapp.rstore.it CNAME .
 appleapp.thepoint.ng CNAME .
 appleapp.tradelinestores.com CNAME .
+appleid.tt.omtrdc.net CNAME .
 application.tt.omtrdc.net CNAME .
 apps2.elkjop.tt.omtrdc.net CNAME .
 aramarkservices.tt.omtrdc.net CNAME .
+aramarksports.tt.omtrdc.net CNAME .
 arcelikas.tt.omtrdc.net CNAME .
 argenx.tt.omtrdc.net CNAME .
 ariba.tt.omtrdc.net CNAME .
@@ -4235,6 +4275,7 @@ bench.mtb.tt.omtrdc.net CNAME .
 bencom.mcgladrey.tt.omtrdc.net CNAME .
 benefitfocus.nasdaqbzb.tt.omtrdc.net CNAME .
 beneproof-united.tt.omtrdc.net CNAME .
+benessecorp.tt.omtrdc.net CNAME .
 bengtsonringed.tt.omtrdc.net CNAME .
 bennetts.tt.omtrdc.net CNAME .
 beretta.tt.omtrdc.net CNAME .
@@ -4613,6 +4654,7 @@ broadcast.mboxedge2-alb.tt-stage-ci1.omtrdc.net CNAME .
 broadcast.mboxedge35-02.tt.omtrdc.net CNAME .
 bronx.g6.tt.omtrdc.net CNAME .
 brookdaleseniorlivin.tt.omtrdc.net CNAME .
+brookingsinstitution.tt.omtrdc.net CNAME .
 brooksbrothers.tt.omtrdc.net CNAME .
 brotherinternational.tt.omtrdc.net CNAME .
 brown6.idmapper.api.api.tt.omtrdc.net CNAME .
@@ -4759,6 +4801,7 @@ business.g-eve-apis.umuc.tt.omtrdc.net CNAME .
 business2-review.business.tt.omtrdc.net CNAME .
 businesshelp.aveva.tt.omtrdc.net CNAME .
 businessinsurancehub.hb.tt.omtrdc.net CNAME .
+businessmkt.danskebank.dk CNAME .
 businesstimes.talbotsinc.tt.omtrdc.net CNAME .
 butterflymarketing.tt.omtrdc.net CNAME .
 buy-frontb.tt.omtrdc.net CNAME .
@@ -4879,6 +4922,7 @@ cacheinternal.tt.omtrdc.net CNAME .
 cachelnxtest.tt.omtrdc.net CNAME .
 cacti-staging.dtc.tt.omtrdc.net CNAME .
 cadence.tt.omtrdc.net CNAME .
+caf.tt.omtrdc.net CNAME .
 cafe02-acc.tt.omtrdc.net CNAME .
 cah-qa-01.accountbac2.tt-stage-ci1.omtrdc.net CNAME .
 caihuiquan.tt.omtrdc.net CNAME .
@@ -5859,6 +5903,7 @@ config02-stg.accountbac2.tt-stage-ci1.omtrdc.net CNAME .
 configaccountexternal-qa-apiproduction.tt.omtrdc.net CNAME .
 configuration-metrics.hb.tt.omtrdc.net CNAME .
 configuration-resolver.myfamilycominc.tt.omtrdc.net CNAME .
+configuratore.tt.omtrdc.net CNAME .
 configuratorservice.invescogroup.tt.omtrdc.net CNAME .
 configure-targets.tt.omtrdc.net CNAME .
 confirmation.veritastechnologiesl.tt.omtrdc.net CNAME .
@@ -5995,6 +6040,7 @@ cpq2-edu.guitarcenter.tt.omtrdc.net CNAME .
 cprd0212.tt.omtrdc.net CNAME .
 cptmid19.tt.omtrdc.net CNAME .
 cra21.e.tt.omtrdc.net CNAME .
+crabtesting.tt.omtrdc.net CNAME .
 craommunications.tt.omtrdc.net CNAME .
 crawford.mboxedge35-alb.tt.omtrdc.net CNAME .
 crawl12.us-east-1.prod.infr.search.tt.omtrdc.net CNAME .
@@ -6155,6 +6201,7 @@ data-ssl.stepstone.fr CNAME .
 data-ssl.stepstone.nl CNAME .
 data-ssl.stepstone.pl CNAME .
 data-ssl.totaljobs.com CNAME .
+data-staging-web-oceania-uat.tt-qe5.omtrdc.net CNAME .
 data-warehouse-connector.train-sg.volkswagenag.tt.omtrdc.net CNAME .
 data.1337.test.ajo.adobe.com CNAME .
 data.7canibales.com CNAME .
@@ -6228,6 +6275,11 @@ data.aftersales.smart.com CNAME .
 data.aia.test.ajo.adobe.com CNAME .
 data.ajo-1.msecassini.com CNAME .
 data.ajo-291uxx798.mktoopt.com CNAME .
+data.ajo-596inx704.mktoopt.com CNAME .
+data.ajo-731cua342.mktoopt.com CNAME .
+data.ajo-771wlz204.mktoopt.com CNAME .
+data.ajo-940raa352.mktoopt.com CNAME .
+data.ajo-b2c-sb-mkt.mergeworld.com CNAME .
 data.ajo-campaigns-e2e-ind2-ultimate.test.ajo.adobe.com CNAME .
 data.ajo-campaigns-e2e-ind2.test.cjmadobe.com CNAME .
 data.ajo-demosystem4.adobedemosystem.com CNAME .
@@ -6248,9 +6300,11 @@ data.ajo.qualifiedigital.com CNAME .
 data.ajo.teamawesome.io CNAME .
 data.ajo.unsw.edu.au CNAME .
 data.ajo12us.adls.adobevlab.com CNAME .
+data.ajo17emea.adls.adobevlab.com CNAME .
 data.ajo1gdc.adobevlab.com CNAME .
 data.ajo1us.adobevlab.com CNAME .
 data.ajo25us.adls.adobevlab.com CNAME .
+data.ajo26us.adls.adobevlab.com CNAME .
 data.ajo28us.adls.adobevlab.com CNAME .
 data.ajo2apac.adls.adobevlab.com CNAME .
 data.ajo2emea.adls.adobevlab.com CNAME .
@@ -6366,6 +6420,8 @@ data.businessmail.smb.ftr.verizon.com CNAME .
 data.businessmail.verizon.com CNAME .
 data.businessmail2.verizon.com CNAME .
 data.businessmind.adobesandbox.com CNAME .
+data.businessmktmail.danskebank.dk CNAME .
+data.businessservicemail.danskebank.dk CNAME .
 data.butlletins-3catinfo.3cat.cat CNAME .
 data.butlletins-supercampus.3cat.cat CNAME .
 data.ca.nfl.com CNAME .
@@ -6475,7 +6531,6 @@ data.connect.kp.org CNAME .
 data.connect.riolasvegas.com CNAME .
 data.consultoria.xpi.com.br CNAME .
 data.consumer.lilly.com CNAME .
-data.conta.santander.com.br CNAME .
 data.contact.church-footwear.com CNAME .
 data.contact.firststop.fr CNAME .
 data.contact.marchesi1824.com CNAME .
@@ -6969,6 +7024,7 @@ data.falcoprodaussub1prime.test.ajo.adobe.com CNAME .
 data.fans.alexalbon.com CNAME .
 data.fans.francolapinto.com CNAME .
 data.fans.lukebrowningracing.co.uk CNAME .
+data.fans.majorleagueshowjumping.com CNAME .
 data.fans.realmadrid.com CNAME .
 data.fans.ussailgpteam.com CNAME .
 data.fans.williamsf1.com CNAME .
@@ -7209,6 +7265,7 @@ data.mail.hoiku.levwell.jp CNAME .
 data.mail.ing.es CNAME .
 data.mail.jbwere.com.au CNAME .
 data.mail.kango.levwell.jp CNAME .
+data.mail.levwell.jp CNAME .
 data.mail.ltsm.truist.com CNAME .
 data.mail.luggo.com.br CNAME .
 data.mail.magazine.northeast.aaa.com CNAME .
@@ -7291,6 +7348,7 @@ data.marketing.super99.com CNAME .
 data.marketing.superloop.com CNAME .
 data.marketing.truevalue.com CNAME .
 data.marketing.tysonbrand.com CNAME .
+data.marketing.tysonfoods.com CNAME .
 data.marketing.vetcollection.co.uk CNAME .
 data.marketing.vianovabeneficios.com.br CNAME .
 data.marketing.willbrisbane.com CNAME .
@@ -7329,6 +7387,7 @@ data.messages.rewards.gm.com CNAME .
 data.messaging.bpack.website CNAME .
 data.messaging.paypal.com CNAME .
 data.migration-test5.int.cjmadobe.com CNAME .
+data.migration-test7.int.cjmadobe.com CNAME .
 data.mindtree-apac-mkt.adobesandbox.com CNAME .
 data.ministeroturismo.dev.cjmadobe.com CNAME .
 data.miperiodicodigital.com CNAME .
@@ -7462,6 +7521,7 @@ data.notification.sling.com CNAME .
 data.notification1.wiley.com CNAME .
 data.notifications.admiral.com CNAME .
 data.notifications.campaign.adobe.com CNAME .
+data.notifications.cardfactory.co.uk CNAME .
 data.notifications.mycard.com.au CNAME .
 data.notifications.mylighting.signify.com CNAME .
 data.notifications.partycity.com CNAME .
@@ -7530,6 +7590,7 @@ data.pb.nordea.se CNAME .
 data.pentest7.cjmadobe.com CNAME .
 data.perf.test.cjmadobe.com CNAME .
 data.petbarn.test.ajo.adobe.com CNAME .
+data.pharmacy.lillydirect.com CNAME .
 data.phg.palladiumhotelgroup.com CNAME .
 data.photography.disneycruiseline.com CNAME .
 data.pisos.com CNAME .
@@ -7745,6 +7806,7 @@ data.t.dealer.creditacceptance.com CNAME .
 data.t.epost.dnb.no CNAME .
 data.t.epost.sbanken.no CNAME .
 data.t.greencrossvets.com.au CNAME .
+data.t.mysmarttraveller.com CNAME .
 data.t.visionmondiale.ca CNAME .
 data.t.worldvision.ca CNAME .
 data.tabcorp.test.ajo.adobe.com CNAME .
@@ -7796,6 +7858,7 @@ data.titan30-ns.mse-raven.com CNAME .
 data.titan32-ns.mse-raven.com CNAME .
 data.titan39-ns.cjmmse.com CNAME .
 data.titan45-ns.cjmmse.com CNAME .
+data.titan6-ns.mse-raven.com CNAME .
 data.titancert.test.ajo.adobe.com CNAME .
 data.titancert1.test.ajo.adobe.com CNAME .
 data.tm.intuit.com CNAME .
@@ -7811,11 +7874,13 @@ data.transaction.americafirst.com CNAME .
 data.transaction.giftcards.com CNAME .
 data.transaction.hesta.com.au CNAME .
 data.transactional.exetel.com.au CNAME .
+data.transactional.stage-williamsf1.com CNAME .
 data.transactional.superloop.com CNAME .
 data.transactional.williamsf1.com CNAME .
 data.transactionsdemo.hoodoo.digital CNAME .
 data.transemailaeppartner1.adobesandbox.com CNAME .
 data.travelmarketing.saga.co.uk CNAME .
+data.trenitalia.gruppofs.it CNAME .
 data.trial.ibm.com CNAME .
 data.trn.qb.intuit.com CNAME .
 data.trx.costco.ca CNAME .
@@ -7911,6 +7976,7 @@ data.your.hesta.com.au CNAME .
 data.yugioh-recommend.konami.net CNAME .
 data.zettleby.paypal.com CNAME .
 data1.virginplus.ca CNAME .
+databrand.edge41.testandtarget.omniture.com CNAME .
 databricks.tt.omtrdc.net CNAME .
 datacollect-dev.cisco.com CNAME .
 datacollect.cisco.com CNAME .
@@ -7920,8 +7986,10 @@ datadev-snd.data.tt.omtrdc.net CNAME .
 datasuppliermergews.edge48.testandtarget.omniture.com CNAME .
 dautramlocviet.tt.omtrdc.net CNAME .
 daveandbusters.tt.omtrdc.net CNAME .
+davidhebel.tt.omtrdc.net CNAME .
 dayintegrationintern.tt.omtrdc.net CNAME .
 daysmartsoftware.tt.omtrdc.net CNAME .
+daystar-stage.mi.tt.omtrdc.net CNAME .
 dazadi-goodsless.shop.tt.omtrdc.net CNAME .
 db230.tt.omtrdc.net CNAME .
 dbs.tt.omtrdc.net CNAME .
@@ -7976,35 +8044,49 @@ dd-token-2.dev.do.tt.omtrdc.net CNAME .
 dd.tt.omtrdc.net CNAME .
 dda.ns.tt.omtrdc.net CNAME .
 dea.registercom.tt.omtrdc.net CNAME .
+deadcheck-wc-00790f756235.adc.tt.omtrdc.net CNAME .
 deadcheck-wc-0529d534d2eb.jira01.dash.tt.omtrdc.net CNAME .
 deadcheck-wc-0647e1fb3bb6.citiaebhplgb.tt.omtrdc.net CNAME .
 deadcheck-wc-0b26435151c5.elastic.tt.omtrdc.net CNAME .
 deadcheck-wc-175d77e48a88.boeingemployeescredi.tt.omtrdc.net CNAME .
-deadcheck-wc-1ef144c5c730.analytics-hs-test.admin-silver-cicd.tt-qe5.omtrdc.net CNAME .
 deadcheck-wc-338d3e4b4e14.aaidtelstracorporationlt.tt.omtrdc.net CNAME .
 deadcheck-wc-36160ea37487.ratesmatch.tt.omtrdc.net CNAME .
 deadcheck-wc-3cf50bd50754.internalfreedom.tt.omtrdc.net CNAME .
 deadcheck-wc-4afb302a764a.nbaprop.tt.omtrdc.net CNAME .
+deadcheck-wc-55308ecbfeaf.administracion2.accountbackup-v2.tt-stage-ci1.omtrdc.net CNAME .
 deadcheck-wc-58b424bc4046.co.uk.ssl.sc.tt.omtrdc.net CNAME .
 deadcheck-wc-6250c0a4e4eb.hb-api.tt.omtrdc.net CNAME .
 deadcheck-wc-64454a2072f3.trade-ee.tt.omtrdc.net CNAME .
 deadcheck-wc-65049e4207ca.ms.tt.omtrdc.net CNAME .
 deadcheck-wc-698e37bdc97f.www.klantacties.tt.omtrdc.net CNAME .
+deadcheck-wc-76df7a2e54b9.hagerty.tt.omtrdc.net CNAME .
+deadcheck-wc-7f8981506a2d.plusnet.tt.omtrdc.net CNAME .
 deadcheck-wc-873a6025007b.baicheng.tt.omtrdc.net CNAME .
+deadcheck-wc-8959565affd7.hub.tt.omtrdc.net CNAME .
+deadcheck-wc-8a4947ff3e14.administracion-3.accountbac2.tt-stage-ci1.omtrdc.net CNAME .
 deadcheck-wc-95af1cfbf541.dv.tt.omtrdc.net CNAME .
+deadcheck-wc-9dd5942c0ea3.skipton.tt.omtrdc.net CNAME .
+deadcheck-wc-9fc33c79860c.vps-14640-7751.cloud.tt.omtrdc.net CNAME .
+deadcheck-wc-a3add2a4e173.pbls.tt.omtrdc.net CNAME .
+deadcheck-wc-a7529a39f658.listen.tt.omtrdc.net CNAME .
 deadcheck-wc-a871f563f2f9.ptzinsurance.tt.omtrdc.net CNAME .
 deadcheck-wc-aa80f775f9ab.epm.tt.omtrdc.net CNAME .
 deadcheck-wc-aed03ba8b72e.3suisses.tt.omtrdc.net CNAME .
 deadcheck-wc-b1d5ca3502a5.manage.tt.omtrdc.net CNAME .
 deadcheck-wc-b2e5f64a2fde.ciodev.tt.omtrdc.net CNAME .
+deadcheck-wc-bc25d177bf20.sa-api.brasilns24.athena.tt.omtrdc.net CNAME .
+deadcheck-wc-c0701b8530a6.dot.blog.tt.omtrdc.net CNAME .
+deadcheck-wc-c1335d9478c5.lebara.tt.omtrdc.net CNAME .
 deadcheck-wc-c4b944a02329.costco.tt.omtrdc.net CNAME .
 deadcheck-wc-c6593a9dc33b.volvo.tt.omtrdc.net CNAME .
 deadcheck-wc-c665bda7a19b.tools.tt.omtrdc.net CNAME .
 deadcheck-wc-c71f1b850efa.env.tt.omtrdc.net CNAME .
 deadcheck-wc-ce32583519cb.nintendoofamerica.tt.omtrdc.net CNAME .
+deadcheck-wc-ceb44720aa73.i1.tt.omtrdc.net CNAME .
 deadcheck-wc-e7c6e658343e.mg.tt.omtrdc.net CNAME .
 deadcheck-wc-ee3aced665cc.accountbac2.tt-stage-ci1.omtrdc.net CNAME .
 deadcheck-wc-f0dc2cfe6f03.erc.tt.omtrdc.net CNAME .
+deadcheck-wc-f4d070f7477b.emc.tt.omtrdc.net CNAME .
 deals14.adx.tt.omtrdc.net CNAME .
 deals31.tt.omtrdc.net CNAME .
 dealwire.tt.omtrdc.net CNAME .
@@ -8047,6 +8129,7 @@ denvergov.australianewzealandb.tt.omtrdc.net CNAME .
 deolali13.tt.omtrdc.net CNAME .
 depend.grpr.tt.omtrdc.net CNAME .
 deploy.galene.tt.omtrdc.net CNAME .
+deployments.verizonenterprisesol.tt.omtrdc.net CNAME .
 deploytravel-on-a-shoe-string.citizensbank.tt.omtrdc.net CNAME .
 depo.mtrustcompany.tt.omtrdc.net CNAME .
 deportes.goodyear.tt.omtrdc.net CNAME .
@@ -8070,6 +8153,7 @@ dev-admin.accountbackup-v2.tt-stage-ci1.omtrdc.net CNAME .
 dev-api.logistics.tt.omtrdc.net CNAME .
 dev-authorrorysmith.aboutyou.tt.omtrdc.net CNAME .
 dev-az.do.tt.omtrdc.net CNAME .
+dev-careers-1.0tfsd2rwwu3xjstb.edge41.testandtarget.omniture.com CNAME .
 dev-landing-page-preset.racq.dev.cjmadobe.com CNAME .
 dev-lp-subdomain.carnival-uk-dev.test.ajo.adobe.com CNAME .
 dev-webservice.tt.omtrdc.net CNAME .
@@ -8152,6 +8236,7 @@ devidev.citiapac.tt.omtrdc.net CNAME .
 devlanding.devmktg.subway.com CNAME .
 devsms.capgemini.adobesandbox.com CNAME .
 dhc.tt.omtrdc.net CNAME .
+diablo2.absa.tt.omtrdc.net CNAME .
 diagnosis-asia-northeast2-notify.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net CNAME .
 dialin-guest.in.tt.omtrdc.net CNAME .
 diapalekomkom.tt.omtrdc.net CNAME .
@@ -8219,9 +8304,12 @@ dmz-ap.cliffordchance.tt.omtrdc.net CNAME .
 dmz.runningafterdreams.citizensbank.tt.omtrdc.net CNAME .
 dmzab.tt.omtrdc.net CNAME .
 dnbbankasa.tt.omtrdc.net CNAME .
+dnp.tt.omtrdc.net CNAME .
 dnpjp.tt.omtrdc.net CNAME .
 dnsbl.test.abercrombie.tt.omtrdc.net CNAME .
 dnsbl.test.adobe.tt.omtrdc.net CNAME .
+dnsbl.test.americanairlines.tt.omtrdc.net CNAME .
+dnsbl.test.anntaylorinc.tt.omtrdc.net CNAME .
 dnsbl.test.bestbuycanada.tt.omtrdc.net CNAME .
 dnsbl.test.bootsuk.tt.omtrdc.net CNAME .
 dnsbl.test.canadiantire.tt.omtrdc.net CNAME .
@@ -8229,10 +8317,14 @@ dnsbl.test.citbank.tt.omtrdc.net CNAME .
 dnsbl.test.fmrcorp.tt.omtrdc.net CNAME .
 dnsbl.test.gsmosaic.tt.omtrdc.net CNAME .
 dnsbl.test.homedepot.tt.omtrdc.net CNAME .
+dnsbl.test.hyattcorporation.tt.omtrdc.net CNAME .
 dnsbl.test.jpbodenandco.tt.omtrdc.net CNAME .
 dnsbl.test.ldschurch.tt.omtrdc.net CNAME .
 dnsbl.test.mtb.tt.omtrdc.net CNAME .
+dnsbl.test.pncnationalbank.tt.omtrdc.net CNAME .
 dnsbl.test.postofficeltd.tt.omtrdc.net CNAME .
+dnsbl.test.potterybarn.tt.omtrdc.net CNAME .
+dnsbl.test.recreationalequipmen.tt.omtrdc.net CNAME .
 dnsbl.test.tractorsupply.tt.omtrdc.net CNAME .
 dnsbl.test.troweprice.tt.omtrdc.net CNAME .
 dnsbl.test.usbank.tt.omtrdc.net CNAME .
@@ -8263,6 +8355,7 @@ dogo.intel.pl CNAME .
 doitbest.tt.omtrdc.net CNAME .
 dollargeneral.tt.omtrdc.net CNAME .
 dollarthriftyautomot.tt.omtrdc.net CNAME .
+domain.newwave.tt.omtrdc.net CNAME .
 domainadmin-as82.citizensbank.tt.omtrdc.net CNAME .
 domains-mboxedge30.tt.omtrdc.net CNAME .
 domains6.blog.tt.omtrdc.net CNAME .
@@ -8279,6 +8372,7 @@ dr3384849mongodbmkto.tt.omtrdc.net CNAME .
 drbatras.tt.omtrdc.net CNAME .
 dreyers.tt.omtrdc.net CNAME .
 drops4e2.tt.omtrdc.net CNAME .
+drum-147-198-151-60.tt.omtrdc.net CNAME .
 drum-147-198-94-125.tt.omtrdc.net CNAME .
 drupalmetrics.ppg.apple.com CNAME .
 dsg.tt.omtrdc.net CNAME .
@@ -8423,6 +8517,7 @@ eitb.tt.omtrdc.net CNAME .
 ekctechinc.tt.omtrdc.net CNAME .
 ekornes.tt.omtrdc.net CNAME .
 elal.tt.omtrdc.net CNAME .
+elalane.edge48.testandtarget.omniture.com CNAME .
 eldersrural.tt.omtrdc.net CNAME .
 elkjop.tt.omtrdc.net CNAME .
 elsevierlimited.tt.omtrdc.net CNAME .
@@ -8496,9 +8591,9 @@ equipsuper.tt.omtrdc.net CNAME .
 ergode.tt.omtrdc.net CNAME .
 erstegroupitinternat.tt.omtrdc.net CNAME .
 es.tt.omtrdc.net CNAME .
-es8b6ema1n0ac.admin-silver-cicd.tt-qe5.omtrdc.net CNAME .
 eset.tt.omtrdc.net CNAME .
 espndotcom.tt.omtrdc.net CNAME .
+espritnewmedia.hb.tt.omtrdc.net CNAME .
 essiloronline.allnipponairwayscolt.tt.omtrdc.net CNAME .
 etelasticbeanstalk.rolt7it2lhml5rxa.edge41.testandtarget.omniture.com CNAME .
 ethiassa.tt.omtrdc.net CNAME .
@@ -8511,6 +8606,7 @@ europe.tt.omtrdc.net CNAME .
 europewest.tt.omtrdc.net CNAME .
 eurowingsaviationgmb.tt.omtrdc.net CNAME .
 euw1d.edge44.testandtarget.omniture.com CNAME .
+eventhorizonimg3.edge47.testandtarget.omniture.com CNAME .
 ewz.tt.omtrdc.net CNAME .
 experianltd.tt.omtrdc.net CNAME .
 experience.deceuninck.be CNAME .
@@ -8519,6 +8615,7 @@ expressllc.tt.omtrdc.net CNAME .
 expresspros.tt.omtrdc.net CNAME .
 ext.tt.omtrdc.net CNAME .
 eydemolp.eydemo.adobesandbox.com CNAME .
+f5networks.tt.omtrdc.net CNAME .
 faef.tt.omtrdc.net CNAME .
 fairfaxnz.tt.omtrdc.net CNAME .
 fairstone.tt.omtrdc.net CNAME .
@@ -8528,6 +8625,7 @@ fastmoney.tt.omtrdc.net CNAME .
 fbm.tt.omtrdc.net CNAME .
 fcaemea.tt.omtrdc.net CNAME .
 fedex.tt.omtrdc.net CNAME .
+feedback.airindia.com CNAME .
 felissimocorporation.tt.omtrdc.net CNAME .
 ferrari.tt.omtrdc.net CNAME .
 ferroviedellostatosp.tt.omtrdc.net CNAME .
@@ -8540,6 +8638,7 @@ finning.tt.omtrdc.net CNAME .
 firstcitizens.tt.omtrdc.net CNAME .
 firstdatacorporation.tt.omtrdc.net CNAME .
 firstnationalbankofo.tt.omtrdc.net CNAME .
+firstscribe.tt.omtrdc.net CNAME .
 firststop.tt.omtrdc.net CNAME .
 fiservsolution.tt.omtrdc.net CNAME .
 flashnotes.flashnotes.ng.tt.omtrdc.net CNAME .
@@ -8549,15 +8648,18 @@ flower.tasks.tt.omtrdc.net CNAME .
 fmrcorp.tt.omtrdc.net CNAME .
 folksam.tt.omtrdc.net CNAME .
 follettschool.tt.omtrdc.net CNAME .
+fontem.20.edge46.testandtarget.omniture.com CNAME .
 footlockeratmosjp.tt.omtrdc.net CNAME .
 ford.tt.omtrdc.net CNAME .
 fordapa.tt.omtrdc.net CNAME .
 fordeu.tt.omtrdc.net CNAME .
+fordql1.tt.omtrdc.net CNAME .
 forem.tt.omtrdc.net CNAME .
 forevernew.tt.omtrdc.net CNAME .
 form-submission-workspace.ajo-stage.srv.smart.com CNAME .
 form-submission.marketing.smart.com CNAME .
 form.e.silverfernfarms.com CNAME .
+foro.0tfsd2rwwu3xjstb.edge41.testandtarget.omniture.com CNAME .
 fortinet.tt.omtrdc.net CNAME .
 fossilgroup.tt.omtrdc.net CNAME .
 foxnews.tt.omtrdc.net CNAME .
@@ -8588,9 +8690,11 @@ fpxptg.tt.omtrdc.net CNAME .
 frasersproperty.tt.omtrdc.net CNAME .
 free.tt.omtrdc.net CNAME .
 freseniuskabi.tt.omtrdc.net CNAME .
+freseniusmedicalcare.tt.omtrdc.net CNAME .
 freudamerica.tt.omtrdc.net CNAME .
 frontiercomm.tt.omtrdc.net CNAME .
 fss.tt.omtrdc.net CNAME .
+ftcaroline.hsbcbankglobal.tt.omtrdc.net CNAME .
 fullnode.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net CNAME .
 fundaciongruposocial.tt.omtrdc.net CNAME .
 fusionmarketing.tt.omtrdc.net CNAME .
@@ -8600,6 +8704,7 @@ gaasaempvpnc11.tt.omtrdc.net CNAME .
 galp.tt.omtrdc.net CNAME .
 gaprz74ma.ddns.tt.omtrdc.net CNAME .
 garantibank.tt.omtrdc.net CNAME .
+gearytech-ewr.tt.omtrdc.net CNAME .
 gedigital.tt.omtrdc.net CNAME .
 gehealthcare.tt.omtrdc.net CNAME .
 geico.tt.omtrdc.net CNAME .
@@ -8614,6 +8719,7 @@ georgfischerag.tt.omtrdc.net CNAME .
 gepowerandwater.tt.omtrdc.net CNAME .
 get.tt.omtrdc.net CNAME .
 gi471admin.tt.omtrdc.net CNAME .
+giffgaff.rolt7it2lhml5rxa.edge41.testandtarget.omniture.com CNAME .
 gigamon.tt.omtrdc.net CNAME .
 girlscoutsoftheusa.tt.omtrdc.net CNAME .
 github.tt.omtrdc.net CNAME .
@@ -8621,6 +8727,7 @@ glaxosmithklinebeech.tt.omtrdc.net CNAME .
 global.tt.omtrdc.net CNAME .
 globetelecom.tt.omtrdc.net CNAME .
 gmfinancial.tt.omtrdc.net CNAME .
+gmmft.edge44.testandtarget.omniture.com CNAME .
 go.buick.com CNAME .
 go.cadillac.com CNAME .
 go.dg.test.ajo.adobe.com CNAME .
@@ -8628,6 +8735,7 @@ go.gm.com CNAME .
 go.gmc.com CNAME .
 go.onstar.com CNAME .
 goddardsystems.tt.omtrdc.net CNAME .
+gogoair.tt.omtrdc.net CNAME .
 goodlifefitnesscentr.tt.omtrdc.net CNAME .
 goodyear.tt.omtrdc.net CNAME .
 goodyeardunloptiress.tt.omtrdc.net CNAME .
@@ -8695,9 +8803,11 @@ holmesglen.tt.omtrdc.net CNAME .
 holsam.technicalhandsonlabs.dev.cjmadobe.com CNAME .
 homedepot.tt.omtrdc.net CNAME .
 homedepotcanada.tt.omtrdc.net CNAME .
+hondaaustraliaptyltd.tt.omtrdc.net CNAME .
 hondaautomobilethail.tt.omtrdc.net CNAME .
 honeywellintaeros.tt.omtrdc.net CNAME .
 honeywellinternation.tt.omtrdc.net CNAME .
+honeywellsolsticeadv.tt.omtrdc.net CNAME .
 hongleongassurance.tt.omtrdc.net CNAME .
 host-183-017.tt.omtrdc.net CNAME .
 host-213-104.tt.omtrdc.net CNAME .
@@ -8804,7 +8914,6 @@ investorsgroup.tt.omtrdc.net CNAME .
 invitrogen.tt.omtrdc.net CNAME .
 invocareaustraliapty.tt.omtrdc.net CNAME .
 ip-172-16-162-24.accountchef-api-backup-s3-cache-production.tt.omtrdc.net CNAME .
-ip-172-16-168-165.tt-qe-ci1.omtrdc.net CNAME .
 ipv6.mboxedge35-alb.tt.omtrdc.net CNAME .
 iqmetrics.11freunde.de CNAME .
 iqmetrics.ariva.de CNAME .
@@ -8891,6 +9000,7 @@ kotakmahindrabank.tt.omtrdc.net CNAME .
 kpmg.tt.omtrdc.net CNAME .
 kpnbv.tt.omtrdc.net CNAME .
 ktolleh.tt.omtrdc.net CNAME .
+kunden.tt.omtrdc.net CNAME .
 l.ajo.levtech.jp CNAME .
 l.dev2-page.worldvision.ca CNAME .
 l.dm.casio.com CNAME .
@@ -8929,11 +9039,14 @@ lasalle.tt.omtrdc.net CNAME .
 launch.insightsc3m.com CNAME .
 lazard.tt.omtrdc.net CNAME .
 lch.tt.omtrdc.net CNAME .
+ld.lilly.com CNAME .
 ldschurch.tt.omtrdc.net CNAME .
 lebara.tt.omtrdc.net CNAME .
 ledcorinc.tt.omtrdc.net CNAME .
+legal-ext.tt.omtrdc.net CNAME .
 legalandgeneral.tt.omtrdc.net CNAME .
 lendingtreellc.tt.omtrdc.net CNAME .
+lendio.tt.omtrdc.net CNAME .
 lenovo.tt.omtrdc.net CNAME .
 leviton.tt.omtrdc.net CNAME .
 lgadamericas.tt.omtrdc.net CNAME .
@@ -8946,6 +9059,7 @@ lifemart.greendot.tt.omtrdc.net CNAME .
 lifeplus-aps.rewards1.tt.omtrdc.net CNAME .
 lifetimefitness.tt.omtrdc.net CNAME .
 lifetimeproducts.tt.omtrdc.net CNAME .
+lifewaychristianreso.tt.omtrdc.net CNAME .
 lilly.tt.omtrdc.net CNAME .
 limte29aufgkwbho.sparta.members.tt.omtrdc.net CNAME .
 lincoln.tt.omtrdc.net CNAME .
@@ -8955,6 +9069,7 @@ lion-acc.ing.de CNAME .
 lion-test.ing.de CNAME .
 lion.ing.de CNAME .
 liuchang-xz.tt.omtrdc.net CNAME .
+live2-apoteket.0tfsd2rwwu3xjstb.edge41.testandtarget.omniture.com CNAME .
 lmisharedservicesltd.tt.omtrdc.net CNAME .
 lms-acc.rolt7it2lhml5rxa.edge41.testandtarget.omniture.com CNAME .
 lnd.cvsemail.imsdc.co.uk CNAME .
@@ -8963,6 +9078,7 @@ load.add.my.tt.omtrdc.net CNAME .
 loadbalancer-incommholdings.tt.omtrdc.net CNAME .
 loadbalancer.wmrreno.citizensbank.tt.omtrdc.net CNAME .
 loblawsinc.tt.omtrdc.net CNAME .
+localsearch.tt.omtrdc.net CNAME .
 loewshotels.page.tt.omtrdc.net CNAME .
 loewshotels.tt.omtrdc.net CNAME .
 log-busoni.tt.omtrdc.net CNAME .
@@ -8990,6 +9106,7 @@ logistics.external-eay-01.tt.omtrdc.net CNAME .
 logosetgosound.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net CNAME .
 logsink.tt.omtrdc.net CNAME .
 logstack.malaysiaairlines.tt.omtrdc.net CNAME .
+loja.cacti.azullinhasaereas.tt.omtrdc.net CNAME .
 longyanqipaileguanfangxiazai.hyattcorporation.tt.omtrdc.net CNAME .
 lonmail011.tt.omtrdc.net CNAME .
 lonmail2.hkmail.tt.omtrdc.net CNAME .
@@ -9007,6 +9124,7 @@ looper1.aws1.tt.omtrdc.net CNAME .
 lot.tt.omtrdc.net CNAME .
 lottecoltd.tt.omtrdc.net CNAME .
 lotterental.tt.omtrdc.net CNAME .
+lotteshopping.tt.omtrdc.net CNAME .
 lowes.tt.omtrdc.net CNAME .
 loyaltypacificptyltd.tt.omtrdc.net CNAME .
 lp-dev.pal-dev.test.ajo.adobe.com CNAME .
@@ -9018,6 +9136,7 @@ lp.autopass.com.br CNAME .
 lp.b2bmail.adobe.com CNAME .
 lp.boradetop.com.br CNAME .
 lp.club.costacoffee.pl CNAME .
+lp.cm.pldthome.com CNAME .
 lp.communications.manulife.ca CNAME .
 lp.customer-success-apac.adobe.com CNAME .
 lp.cxo.adobedemo.com CNAME .
@@ -9179,6 +9298,7 @@ mail-pj1-f43.tt.omtrdc.net CNAME .
 mail-qual.arrowfest.tt.omtrdc.net CNAME .
 makeawish.tt.omtrdc.net CNAME .
 makemytrip.tt.omtrdc.net CNAME .
+malayalamanorama.tt.omtrdc.net CNAME .
 malaysiaairlines.tt.omtrdc.net CNAME .
 mammothmountainskiar.tt.omtrdc.net CNAME .
 manage.discover.humana.com CNAME .
@@ -9193,6 +9313,7 @@ marketing.mail.chasecenter.com CNAME .
 marketing.mail.valkyries.com CNAME .
 marketing.mail.warriors.com CNAME .
 marketing.news.riyadhair.com CNAME .
+marketing.unsubscription.email.belgiantrain.be CNAME .
 marriottinternationa.tt.omtrdc.net CNAME .
 marriottownershipres.tt.omtrdc.net CNAME .
 marvel.tt.omtrdc.net CNAME .
@@ -9227,6 +9348,7 @@ mboxedge37-alb.tt.omtrdc.net CNAME .
 mboxedge39.tt.omtrdc.net CNAME .
 mboxpc.adobe.tt.omtrdc.net CNAME .
 mboxverizontelecom37-02.tt.omtrdc.net CNAME .
+mc9r6ljdrz3ymg.edge45.testandtarget.omniture.com CNAME .
 mcafee12.tt.omtrdc.net CNAME .
 mcapp-ch2-s.g.cable.tt.omtrdc.net CNAME .
 mcc.qiagen.tt.omtrdc.net CNAME .
@@ -9672,6 +9794,7 @@ modernphysician.com.d1.sc.tt.omtrdc.net CNAME .
 molex.tt.omtrdc.net CNAME .
 monelimited.tt.omtrdc.net CNAME .
 monsanto.tt.omtrdc.net CNAME .
+monsterworldwide.tt.omtrdc.net CNAME .
 moog.analytics-dev-sherrypan.tt-stage1.omtrdc.net CNAME .
 moomooherd.tt.omtrdc.net CNAME .
 moriguchikadoma.tt.omtrdc.net CNAME .
@@ -9704,6 +9827,7 @@ moveitsecurely.tt.omtrdc.net CNAME .
 moviecard.medtronicinc.tt.omtrdc.net CNAME .
 mp3.equinoxfitnessclubs.tt.omtrdc.net CNAME .
 mphasislimited.tt.omtrdc.net CNAME .
+mpptarget.tt.omtrdc.net CNAME .
 mre.staples.tt.omtrdc.net CNAME .
 mrfreeze102.tt.omtrdc.net CNAME .
 mriceorigin.traderinteractive.tt.omtrdc.net CNAME .
@@ -9868,6 +9992,7 @@ navitas.tt.omtrdc.net CNAME .
 navitastarget.tt.omtrdc.net CNAME .
 navyfederalcu.tt.omtrdc.net CNAME .
 nbaprop.tt.omtrdc.net CNAME .
+nbcunivesalhollywood.tt.omtrdc.net CNAME .
 nbicompany.tt.omtrdc.net CNAME .
 nbly.tt.omtrdc.net CNAME .
 ncld.tt.omtrdc.net CNAME .
@@ -9886,6 +10011,7 @@ neccorp.tt.omtrdc.net CNAME .
 nehealthinsurance.tt.omtrdc.net CNAME .
 neimanmarcus.tt.omtrdc.net CNAME .
 neoviafinancial.tt.omtrdc.net CNAME .
+net.tt.omtrdc.net CNAME .
 netdreamers.tt.omtrdc.net CNAME .
 netherlands.bladder.tt.omtrdc.net CNAME .
 netiqkdbcluster.comraw.tt.omtrdc.net CNAME .
@@ -9900,6 +10026,7 @@ network-ip-citation.citizensbank.tt.omtrdc.net CNAME .
 network-ip.rainy.citizensbank.tt.omtrdc.net CNAME .
 network-ipusaisd-aims.citizensbank.tt.omtrdc.net CNAME .
 networking.2fbankofamerica.tt.omtrdc.net CNAME .
+neubergerberman.tt.omtrdc.net CNAME .
 newco.tt.omtrdc.net CNAME .
 newlook.tt.omtrdc.net CNAME .
 newsletter-info-consumercellular.info.consumercellular.com CNAME .
@@ -10065,7 +10192,6 @@ omtr.uob.com CNAME .
 omtr.uob.com.my CNAME .
 omtr.uob.com.sg CNAME .
 omtr.uob.com.vn CNAME .
-omtr.uobaim.com.sg CNAME .
 omtr.uobam.com.sg CNAME .
 omtr.uobgroup.com CNAME .
 omtr.uobthailand.com CNAME .
@@ -10111,6 +10237,7 @@ optout.email.firestonetire.com CNAME .
 optout.experience-platform.disneytech.com CNAME .
 optout.pb.nordea.fi CNAME .
 optout.pb.nordea.no CNAME .
+optout.tt.omtrdc.net CNAME .
 orabankbj.versacespa.tt.omtrdc.net CNAME .
 oracle-mboxedge38-alb02.tt.omtrdc.net CNAME .
 oracle-mirin.citizensbank.tt.omtrdc.net CNAME .
@@ -10248,6 +10375,7 @@ pastsighttransc-review.tt-stage1.omtrdc.net CNAME .
 pat.arcaid.tt.omtrdc.net CNAME .
 pattysuarez.tt.omtrdc.net CNAME .
 paul-mellon-centre-ac-uk.tt.omtrdc.net CNAME .
+paybackloyaltypartne.tt.omtrdc.net CNAME .
 paycomonline.tt.omtrdc.net CNAME .
 paywall.tt.omtrdc.net CNAME .
 pbrainrehaarerx.tt.omtrdc.net CNAME .
@@ -10282,6 +10410,7 @@ pentest6.gmfinancial.tt.omtrdc.net CNAME .
 peoplesunitedbank.tt.omtrdc.net CNAME .
 pepboys.tt.omtrdc.net CNAME .
 peppermoneyltd.tt.omtrdc.net CNAME .
+pepperstone.tt.omtrdc.net CNAME .
 perchsimulator.axsgroup.tt.omtrdc.net CNAME .
 perf-and-sysadmin.tt.omtrdc.net CNAME .
 perf.apcorecrediti-credit.cc-pod2.infra.tt.omtrdc.net CNAME .
@@ -10482,7 +10611,6 @@ purestorage.tt.omtrdc.net CNAME .
 pvhnorthamerica.tt.omtrdc.net CNAME .
 pwc.tt.omtrdc.net CNAME .
 pwcitalyemeaptrsd.tt.omtrdc.net CNAME .
-qa-mymateco.admin-silver-cicd.tt-qe5.omtrdc.net CNAME .
 qa.smshello.consumercellular.com CNAME .
 qantasairways.tt.omtrdc.net CNAME .
 qasms.mcafee.com CNAME .
@@ -10557,6 +10685,7 @@ recruitstaffing.tt.omtrdc.net CNAME .
 recruitsuumo.tt.omtrdc.net CNAME .
 redenvelope.mboxedge37-02.tt.omtrdc.net CNAME .
 redhat.tt.omtrdc.net CNAME .
+redirector.mboxedge37-old.tt.omtrdc.net CNAME .
 redtag.tt.omtrdc.net CNAME .
 reedbusinessinternat.tt.omtrdc.net CNAME .
 reedexhibitions.tt.omtrdc.net CNAME .
@@ -10623,13 +10752,16 @@ ryanair.tt.omtrdc.net CNAME .
 s.bramptonguardian.com CNAME .
 s.caledonenterprise.com CNAME .
 s.cambridgetimes.ca CNAME .
+s.columbiathreadneedle.at CNAME .
 s.columbiathreadneedle.ch CNAME .
 s.columbiathreadneedle.co.uk CNAME .
 s.columbiathreadneedle.com CNAME .
 s.columbiathreadneedle.com.au CNAME .
+s.columbiathreadneedle.de CNAME .
 s.columbiathreadneedle.es CNAME .
 s.columbiathreadneedle.hk CNAME .
 s.columbiathreadneedle.ie CNAME .
+s.columbiathreadneedle.nl CNAME .
 s.columbiathreadneedle.pt CNAME .
 s.durhamregion.com CNAME .
 s.email-mobiledx.cjm.adobe.com CNAME .
@@ -10660,6 +10792,7 @@ s.sachem.ca CNAME .
 s.save.ca CNAME .
 s.service.firestonecompleteautocare.com CNAME .
 s.service.tiresplus.com CNAME .
+s.service.wheelworks.net CNAME .
 s.simcoe.com CNAME .
 s.stcatharinesstandard.ca CNAME .
 s.tccc-comms.com CNAME .
@@ -10789,6 +10922,7 @@ safaricom.tt.omtrdc.net CNAME .
 safewayinc.tt.omtrdc.net CNAME .
 safgtechnologies.tt.omtrdc.net CNAME .
 sagagrouplimitedsaga.tt.omtrdc.net CNAME .
+sainsburys.tt.omtrdc.net CNAME .
 saintgobainbuildingd.tt.omtrdc.net CNAME .
 salesforcecom.tt.omtrdc.net CNAME .
 salliemae.tt.omtrdc.net CNAME .
@@ -10813,6 +10947,7 @@ samsungchina.tt.omtrdc.net CNAME .
 samsungcis.tt.omtrdc.net CNAME .
 samsungeucdm.tt.omtrdc.net CNAME .
 samsungfrance.tt.omtrdc.net CNAME .
+samsunggermany.tt.omtrdc.net CNAME .
 samsungitaly.tt.omtrdc.net CNAME .
 samsungkorea.tt.omtrdc.net CNAME .
 samsunglatam.tt.omtrdc.net CNAME .
@@ -11050,6 +11185,7 @@ sicas.ikea.net CNAME .
 siemens.tt.omtrdc.net CNAME .
 sigfig.tt.omtrdc.net CNAME .
 sigmasports.tt.omtrdc.net CNAME .
+signaliduna.tt.omtrdc.net CNAME .
 signup.crm.lizearle.com CNAME .
 signup.elal.tt.omtrdc.net CNAME .
 siliconlabs.tt.omtrdc.net CNAME .
@@ -11219,10 +11355,12 @@ smetrics.alfalaval.kr CNAME .
 smetrics.alfalaval.lat CNAME .
 smetrics.alfalaval.lt CNAME .
 smetrics.alfalaval.lv CNAME .
+smetrics.alfalaval.mx CNAME .
 smetrics.alfalaval.my CNAME .
 smetrics.alfalaval.nl CNAME .
 smetrics.alfalaval.no CNAME .
 smetrics.alfalaval.pl CNAME .
+smetrics.alfalaval.se CNAME .
 smetrics.alfalaval.sg CNAME .
 smetrics.alfalaval.sk CNAME .
 smetrics.alfalaval.tw CNAME .
@@ -11394,6 +11532,7 @@ smetrics.bhhsbenchmark.com CNAME .
 smetrics.bhhsblakerealtors.com CNAME .
 smetrics.bhhsbre.com CNAME .
 smetrics.bhhsbrickandmortar.com CNAME .
+smetrics.bhhscalirealty.com CNAME .
 smetrics.bhhscalrealty.com CNAME .
 smetrics.bhhscangianoestates.com CNAME .
 smetrics.bhhscarolinapremierproperties.com CNAME .
@@ -11642,6 +11781,7 @@ smetrics.chemistanddruggist.co.uk CNAME .
 smetrics.chicos.com CNAME .
 smetrics.childrenshospital.org CNAME .
 smetrics.chip1stop.com CNAME .
+smetrics.chugai-pharm.jp CNAME .
 smetrics.cibinqo.com CNAME .
 smetrics.cibinqo.pfizerpro.com CNAME .
 smetrics.cigna.com CNAME .
@@ -11661,6 +11801,7 @@ smetrics.clementia.cz CNAME .
 smetrics.cliffordchance.com CNAME .
 smetrics.climate.com CNAME .
 smetrics.climatefieldview.be CNAME .
+smetrics.climatefieldview.ca CNAME .
 smetrics.climatefieldview.com.br CNAME .
 smetrics.climatefieldview.com.ua CNAME .
 smetrics.climatefieldview.de CNAME .
@@ -12053,6 +12194,7 @@ smetrics.holcimelevate.com CNAME .
 smetrics.homegoods.com CNAME .
 smetrics.horizonblue.com CNAME .
 smetrics.horizonnjhealth.com CNAME .
+smetrics.horse-care.nl CNAME .
 smetrics.horsexperts.be CNAME .
 smetrics.hossintropia.com CNAME .
 smetrics.hossintropia.mx CNAME .
@@ -12100,6 +12242,7 @@ smetrics.intactarr2pro.com.ar CNAME .
 smetrics.intactarr2pro.com.py CNAME .
 smetrics.intactarr2pro.uy CNAME .
 smetrics.io-en-bref.ch CNAME .
+smetrics.io-portal.be CNAME .
 smetrics.ioteachwithme.com CNAME .
 smetrics.ipb.citibank.co.uk CNAME .
 smetrics.iq.cropscience.bayer.com CNAME .
@@ -12110,6 +12253,7 @@ smetrics.jacuzzi.com CNAME .
 smetrics.jacuzzibathremodel.com CNAME .
 smetrics.jarboes.com CNAME .
 smetrics.jardiance.com CNAME .
+smetrics.jardiance.de CNAME .
 smetrics.jardiance.in CNAME .
 smetrics.jardineschindler.com CNAME .
 smetrics.jbwere.com.au CNAME .
@@ -12381,6 +12525,7 @@ smetrics.minisom.pt CNAME .
 smetrics.minsteronline.co.uk CNAME .
 smetrics.minunlaakehoitoni.fi CNAME .
 smetrics.minunsyopani.fi CNAME .
+smetrics.miocardiopatiahipertrofica.com CNAME .
 smetrics.miracle-ear.com CNAME .
 smetrics.mitrelinen.co.uk CNAME .
 smetrics.mobile.bbva.it CNAME .
@@ -12513,6 +12658,7 @@ smetrics.nottingham.ac.uk CNAME .
 smetrics.nuanceaudio.com CNAME .
 smetrics.nuedexta.com CNAME .
 smetrics.nuedextahcp.com CNAME .
+smetrics.nurtec-hcp.com CNAME .
 smetrics.nurtec.com CNAME .
 smetrics.nurturhealth.com CNAME .
 smetrics.nutraxin.de CNAME .
@@ -12726,6 +12872,7 @@ smetrics.pwcalgerie.pwc.fr CNAME .
 smetrics.pwcavocats.com CNAME .
 smetrics.pwccn.com CNAME .
 smetrics.pwcconsulting.co.kr CNAME .
+smetrics.pwccs.co.kr CNAME .
 smetrics.pwchk.com CNAME .
 smetrics.pwclegal.at CNAME .
 smetrics.pwclegal.be CNAME .
@@ -12765,9 +12912,11 @@ smetrics.ramtrucks.com CNAME .
 smetrics.rate.com CNAME .
 smetrics.rbctrust.com CNAME .
 smetrics.rbmofatlanta.com CNAME .
+smetrics.rea-hybrids.com CNAME .
 smetrics.rebalancinghemophilia.com CNAME .
 smetrics.reblozyl-dosing-webapp.pl CNAME .
 smetrics.reblozyl.com CNAME .
+smetrics.reblozylondemand.com CNAME .
 smetrics.recombitek.com.br CNAME .
 smetrics.recruit.co.jp CNAME .
 smetrics.redcapnow.com CNAME .
@@ -12830,6 +12979,7 @@ smetrics.sbo-invest.de CNAME .
 smetrics.sc.com CNAME .
 smetrics.scarboroughtoyota.ca CNAME .
 smetrics.schaefer-shop.com CNAME .
+smetrics.schaefer-shop.lu CNAME .
 smetrics.schindler-berufsbildung.ch CNAME .
 smetrics.schindler-cz.cz CNAME .
 smetrics.schindler-marine.com CNAME .
@@ -13557,6 +13707,7 @@ ssc.insidevoa.com CNAME .
 ssc.isleofmtv.com CNAME .
 ssc.kavkazr.com CNAME .
 ssc.kca.nickelodeon.lt CNAME .
+ssc.kca.nickelodeon.ro CNAME .
 ssc.kca.nickelodeon.se CNAME .
 ssc.kca.nickelodeon.ua CNAME .
 ssc.kca.nickelodeonafrica.com CNAME .
@@ -13630,6 +13781,7 @@ ssc.severreal.org CNAME .
 ssc.sibreal.org CNAME .
 ssc.slobodnaevropa.mk CNAME .
 ssc.slobodnaevropa.org CNAME .
+ssc.smithsonianchannel.co.uk CNAME .
 ssc.smithsonianchannel.com CNAME .
 ssc.smithsonianchannellatam.com CNAME .
 ssc.supertv.it CNAME .
@@ -13734,6 +13886,7 @@ st.bahnbusiness.de CNAME .
 st.bahnhof.de CNAME .
 st.der-kleine-ice.de CNAME .
 st.discover-bavaria.com CNAME .
+st.entdecke-deutschland-bahn.de CNAME .
 st.fahrkartenshop2-bahn.de CNAME .
 st.iceportal.de CNAME .
 st.nylannuities.com CNAME .
@@ -13791,8 +13944,6 @@ statse.deka-institutionell.de CNAME .
 statse.deka-private-wealth.de CNAME .
 statse.ihr-partner-deka.de CNAME .
 statse.s-investmanager.de CNAME .
-stbg.liberty.co.za CNAME .
-stbg.standardbank.com CNAME .
 ste.siemens-healthineers.cloud CNAME .
 ste.siemens-healthineers.com CNAME .
 steelcase.tt.omtrdc.net CNAME .
@@ -13856,6 +14007,7 @@ sunrise.tt.omtrdc.net CNAME .
 sunstarsuissesa.tt.omtrdc.net CNAME .
 support03.tt.omtrdc.net CNAME .
 survey.transaction.giftcards.com CNAME .
+surveymonkeycom.tt.omtrdc.net CNAME .
 sw88.24kitchen.bg CNAME .
 sw88.24kitchen.com.hr CNAME .
 sw88.24kitchen.com.tr CNAME .
@@ -13962,6 +14114,7 @@ tcs.tt.omtrdc.net CNAME .
 tdbankfinancialgroup.tt.omtrdc.net CNAME .
 techmahindra.tt.omtrdc.net CNAME .
 techmarketingdemos.tt.omtrdc.net CNAME .
+teknorapex.tt.omtrdc.net CNAME .
 telecolumbusag.tt.omtrdc.net CNAME .
 telecomitalia.tt.omtrdc.net CNAME .
 telecomsqure.tt.omtrdc.net CNAME .
@@ -14014,6 +14167,7 @@ test-lp-preset.ssb.test.ajo.adobe.com CNAME .
 test-lp.m2.disneydestinations.com CNAME .
 test-move-skms.tt-stage-ci1.omtrdc.net CNAME .
 test-va7-prod.int.cjmadobe.com CNAME .
+test.att.adobejourneys.com CNAME .
 test.audible.tt.omtrdc.net CNAME .
 test.e2eche2.test.ajo.adobe.com CNAME .
 test.homedepot.tt.omtrdc.net CNAME .
@@ -14031,6 +14185,7 @@ testing-prod-1.int.cjmadobe.com CNAME .
 testing.aepgdcdevenablement2-2.cjmadobe.com CNAME .
 testing.e2e-personalisationche2.e2e.cjmadobe.com CNAME .
 testing123.inbound.e2e.cjmadobe.com CNAME .
+testing123.s.pnc.com CNAME .
 testlp.test.superloop.com CNAME .
 testprojects.junipernetworks.tt.omtrdc.net CNAME .
 testz.ps.test.ajo.adobe.com CNAME .
@@ -14201,6 +14356,7 @@ tracking.mikroflota24.orlen.pl CNAME .
 tracking.myorlen.pl CNAME .
 tracking.rogersbank.com CNAME .
 tracking.shorturl.indigoaviation.tt.omtrdc.net CNAME .
+tracking.vitay.pl CNAME .
 trackingaa.hitachi-powergrids.com CNAME .
 trackingaa.hitachienergy.com CNAME .
 tracmboxedge17.tt.omtrdc.net CNAME .
@@ -14344,6 +14500,7 @@ u.eu.genuinepartscompany.tt.omtrdc.net CNAME .
 u.makro.es CNAME .
 u.makro.pl CNAME .
 u.makro.pt CNAME .
+u.metro-cc.hr CNAME .
 u.metro.fr CNAME .
 u.metro.hu CNAME .
 u0005331m0100jp.mintit.umuc.tt.omtrdc.net CNAME .
@@ -14426,6 +14583,7 @@ uhc.tt.omtrdc.net CNAME .
 uhwwrsqfkbbmbsj9.accountfcanr.tt.omtrdc.net CNAME .
 ui-connect-search-panel.tt.omtrdc.net CNAME .
 uidapi.ihs.tt.omtrdc.net CNAME .
+uima1.apps.tt.omtrdc.net CNAME .
 uinc05.flag.tt.omtrdc.net CNAME .
 uiny1.oalj.tt.omtrdc.net CNAME .
 uitn02.oig.tt.omtrdc.net CNAME .
@@ -14677,6 +14835,7 @@ virginatlantic.com.sc.tt.omtrdc.net CNAME .
 virginatlantic.tt.omtrdc.net CNAME .
 virginaustralia.tt.hb-fa-dev.tt.omtrdc.net CNAME .
 virginaustralia.tt.omtrdc.net CNAME .
+virginautsralia.tt.omtrdc.net CNAME .
 virginmedia.tt.omtrdc.net CNAME .
 virginmobilecanada.tt.omtrdc.net CNAME .
 virginmobileusa.tt.omtrdc.net CNAME .
@@ -14724,6 +14883,7 @@ vodafoneromania.tt.omtrdc.net CNAME .
 vodafoneturkey.tt.omtrdc.net CNAME .
 vodafoneuk.tt.omtrdc.net CNAME .
 voipnx.sunrise.tt.omtrdc.net CNAME .
+volar.tt.omtrdc.net CNAME .
 volatility.proximusnv.tt.omtrdc.net CNAME .
 volkswagenag.tt.omtrdc.net CNAME .
 volkswagengroupofame.tt.omtrdc.net CNAME .
@@ -14734,6 +14894,7 @@ volvo-pool-pool.tt.tt.omtrdc.net CNAME .
 volvo.tt.omtrdc.net CNAME .
 vonagemarketingllc.tt.omtrdc.net CNAME .
 vongsay.tt.omtrdc.net CNAME .
+voodoodigital.users.belgiantrain.tt.omtrdc.net CNAME .
 voorkeuren.update.movir.nl CNAME .
 vp9.centurylink.tt.omtrdc.net CNAME .
 vpn-1ps6e7sort397gy9.edge46.testandtarget.omniture.com CNAME .
@@ -14760,6 +14921,7 @@ vwszczecin5.tt.omtrdc.net CNAME .
 vww04.tt.omtrdc.net CNAME .
 vxkip-ppprd013.tt.omtrdc.net CNAME .
 w040t215305-eu1-n9t6i9b.accountfcanr.tt.omtrdc.net CNAME .
+w0duluthtrading.tt.omtrdc.net CNAME .
 w1.egeo2.tt.omtrdc.net CNAME .
 w140192.ppp.tt.omtrdc.net CNAME .
 w167094.ppp.tt.omtrdc.net CNAME .
@@ -14934,6 +15096,7 @@ wintrustfinancialcor.tt.omtrdc.net CNAME .
 wisedialogbankspa.tt.omtrdc.net CNAME .
 wisekb-web.elal.tt.omtrdc.net CNAME .
 wistia44.start.tt.omtrdc.net CNAME .
+wizardryfc1.blog.tt.omtrdc.net CNAME .
 wizinkbank.tt.omtrdc.net CNAME .
 wlkv5mlqtr1a5x4r.edge41.testandtarget.omniture.com CNAME .
 wmpd483c.tt.omtrdc.net CNAME .
@@ -14997,6 +15160,7 @@ www.geo.veritastechnologiesl.tt.omtrdc.net CNAME .
 www.goodyear.tt.omtrdc.net CNAME .
 www.hdfcfund.tt.omtrdc.net CNAME .
 www.intranet.brown.ehealthinsurance.tt.omtrdc.net CNAME .
+www.jiayumagyarorszag-hu.tt.omtrdc.net CNAME .
 www.jobs-api.tt.omtrdc.net CNAME .
 www.lascondes.tt.omtrdc.net CNAME .
 www.louizkheng.tt.omtrdc.net CNAME .
@@ -15004,6 +15168,7 @@ www.mcafee12.tt.omtrdc.net CNAME .
 www.msn3hk.tt.omtrdc.net CNAME .
 www.new-vinci-m5.new.tt.omtrdc.net CNAME .
 www.newlanguagecenter.tt.omtrdc.net CNAME .
+www.palaeoflora.tt.omtrdc.net CNAME .
 www.parasuco.tt.omtrdc.net CNAME .
 www.pradaspa.tt.omtrdc.net CNAME .
 www.productsafetyfirst.tt.omtrdc.net CNAME .
@@ -15051,6 +15216,7 @@ yrcworldwide.tt.omtrdc.net CNAME .
 yunakagawa.tt.omtrdc.net CNAME .
 z82726211.tt.omtrdc.net CNAME .
 zebratechnologies.tt.omtrdc.net CNAME .
+zefiles.administrador.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net CNAME .
 zegna.tt.omtrdc.net CNAME .
 zh.doitbest.tt.omtrdc.net CNAME .
 zimmerbiomet.tt.omtrdc.net CNAME .
@@ -15162,6 +15328,7 @@ adb.kijk.nl CNAME .
 adb.superrtl.de CNAME .
 adb.toggo.de CNAME .
 adb.toggoeltern.de CNAME .
+adbelytics.munichre.com CNAME .
 adbmetrics.abc.es CNAME .
 adbmetrics.blogasturias.com CNAME .
 adbmetrics.canarias7.es CNAME .
@@ -15388,7 +15555,6 @@ analytics.ratioform.ch CNAME .
 analytics.ratioform.de CNAME .
 analytics.ratioform.it CNAME .
 analytics.safety-health-expo.co.uk CNAME .
-analytics.sanofipasteurpregnancyregistry.com CNAME .
 analytics.securebanklogin.com CNAME .
 analytics.simplyhealth.co.uk CNAME .
 analytics.sixt.ch CNAME .
@@ -15629,6 +15795,7 @@ dii2.zooplus.pl CNAME .
 dii2.zooplus.pt CNAME .
 dii2.zooplus.ro CNAME .
 dii2.zooplus.se CNAME .
+discount.deloitteemeanorthps.adobesandbox.com CNAME .
 dplp1.ibmnorthamerica.adobesandbox.com CNAME .
 dtmssl.bobcat.com CNAME .
 ecn-analytics-nssl.emc.com CNAME .
@@ -15779,7 +15946,6 @@ mdws.victorycreditunion.ca CNAME .
 mdws.wpcu.ca CNAME .
 measure.jstor.org CNAME .
 measurement.infiniti.ca CNAME .
-measurement.nissan.ca CNAME .
 med.linzess.com CNAME .
 med.vraylar.com CNAME .
 meds.linzess.com CNAME .
@@ -15862,6 +16028,7 @@ metric.schwabinstitutional.com CNAME .
 metric.schwabplan.com CNAME .
 metric.sciencemag.org CNAME .
 metric.sgproof.com CNAME .
+metric.silverdollarcity.com CNAME .
 metric.sysco.com CNAME .
 metric.thecapitalburger.com CNAME .
 metric.timewarnercable.com CNAME .
@@ -16041,7 +16208,7 @@ metrics.baitoru.com CNAME .
 metrics.bakerbrothersplumbing.com CNAME .
 metrics.bananarepublic.eu CNAME .
 metrics.bankatfirst.com CNAME .
-metrics.bankcoop.ch CNAME .
+metrics.bankinter.com CNAME .
 metrics.bankofmelbourne.com.au CNAME .
 metrics.banksa.com.au CNAME .
 metrics.bankwest.com.au CNAME .
@@ -16211,6 +16378,7 @@ metrics.commonclaimsmistakesvideo.com CNAME .
 metrics.concierto.cl CNAME .
 metrics.converse.com CNAME .
 metrics.coordinatedcarehealth.com CNAME .
+metrics.corazon.cl CNAME .
 metrics.cornandsoybeandigest.com CNAME .
 metrics.corner.ch CNAME .
 metrics.cornerbanca.ch CNAME .
@@ -16288,7 +16456,6 @@ metrics.dlalekarzy.roche.pl CNAME .
 metrics.dockers.com CNAME .
 metrics.dominos.com CNAME .
 metrics.donaldson.com CNAME .
-metrics.driveshare.com CNAME .
 metrics.droidsc.natwest.com CNAME .
 metrics.droidsc.rbs.co.uk CNAME .
 metrics.drugpricinglaw.com CNAME .
@@ -16936,7 +17103,6 @@ metrics.rituxanforra-hcp.com CNAME .
 metrics.rituxanforra.com CNAME .
 metrics.rituxanhycela.com CNAME .
 metrics.rlicorp.com CNAME .
-metrics.robeco.com CNAME .
 metrics.robeco.nl CNAME .
 metrics.roche-applied-science.com CNAME .
 metrics.roche-infohub.co.za CNAME .
@@ -17215,6 +17381,7 @@ metrics.u-can.co.jp CNAME .
 metrics.ubi.com CNAME .
 metrics.ubrocare.de CNAME .
 metrics.umiloans.com.au CNAME .
+metrics.unipol.it CNAME .
 metrics.unipolsai.it CNAME .
 metrics.upload-test.carnival.com CNAME .
 metrics.ups.com CNAME .
@@ -17433,6 +17600,7 @@ oimg.universalorlandovacations.com CNAME .
 oimg.universalstudioshollywood.com CNAME .
 om-ssl.consorsbank.de CNAME .
 om.barrons.com CNAME .
+om.bttoronto.ca CNAME .
 om.cbsi.com CNAME .
 om.churchofjesuschrist.org CNAME .
 om.craftsman.com CNAME .
@@ -18123,6 +18291,7 @@ sanl.six02.com CNAME .
 sanmet.originenergy.com.au CNAME .
 sawap.equifax.com CNAME .
 sc.bellator.com CNAME .
+sc.blurb.es CNAME .
 sc.blurb.fr CNAME .
 sc.cc.com CNAME .
 sc.cmt.com CNAME .
@@ -18157,6 +18326,7 @@ sc.newnownext.com CNAME .
 sc.nick.co.uk CNAME .
 sc.nick.com.au CNAME .
 sc.nick.tv CNAME .
+sc.nickatnite.com CNAME .
 sc.nickelodeon.fr CNAME .
 sc.nickelodeon.ru CNAME .
 sc.nickelodeon.se CNAME .
@@ -18168,6 +18338,7 @@ sc.rbs.co.uk CNAME .
 sc.rbs.com CNAME .
 sc.sanitas.com CNAME .
 sc.sonystyle.com.cn CNAME .
+sc.southpark.de CNAME .
 sc.supertv.it CNAME .
 sc.tvland.com CNAME .
 sc.ulsterbank.co.uk CNAME .
@@ -18206,7 +18377,6 @@ sdcs.felissimo.co.jp CNAME .
 sdome.underarmour.co.jp CNAME .
 sec-analytics.panasonic.co.uk CNAME .
 sec-analytics.panasonic.de CNAME .
-secmetrics.bankcoop.ch CNAME .
 secmetrics.bkb.ch CNAME .
 secmetrics.friendscout24.be CNAME .
 secmetrics.friendscout24.es CNAME .
@@ -18238,6 +18408,7 @@ secure.info.m.seek.co.nz CNAME .
 secure.info.m.seek.com.au CNAME .
 secure.info.seek.com CNAME .
 secure.realwomenofphiladelphia.ca CNAME .
+secure.realwomenofphiladelphia.com CNAME .
 secure.stat.canal-plus.net CNAME .
 secure.whattoexpect.co.uk CNAME .
 secure.whattoexpect.com CNAME .
@@ -18678,6 +18849,7 @@ smetrics.builddirect.com CNAME .
 smetrics.bulktransporter.com CNAME .
 smetrics.bupa.com.au CNAME .
 smetrics.businessextra.com CNAME .
+smetrics.businessinsurance.com CNAME .
 smetrics.businessinteriors.co.nz CNAME .
 smetrics.businessinteriors.com.au CNAME .
 smetrics.buyagift.co.uk CNAME .
@@ -18922,11 +19094,11 @@ smetrics.escabona.com CNAME .
 smetrics.esrx.com CNAME .
 smetrics.essomastercard.no CNAME .
 smetrics.estascontratado.com CNAME .
+smetrics.estore-tco.jp CNAME .
 smetrics.etcanada.com CNAME .
 smetrics.etihad.com CNAME .
 smetrics.etihadairways.com CNAME .
 smetrics.etihadhub.com CNAME .
-smetrics.etihadsecurelogistics.com CNAME .
 smetrics.eu.playstation.com CNAME .
 smetrics.eurobet.it CNAME .
 smetrics.eurocard.com CNAME .
@@ -19144,6 +19316,7 @@ smetrics.ilyouthcare.com CNAME .
 smetrics.immoregion.fr CNAME .
 smetrics.impress-web.com CNAME .
 smetrics.independentcitymarket.ca CNAME .
+smetrics.indianaprairiefarmer.com CNAME .
 smetrics.industryweek.com CNAME .
 smetrics.infinitiusa.com CNAME .
 smetrics.infomedics.it CNAME .
@@ -19239,6 +19412,7 @@ smetrics.kone-major-projects.com CNAME .
 smetrics.kone-marine.com CNAME .
 smetrics.kone.ae CNAME .
 smetrics.kone.at CNAME .
+smetrics.kone.ba CNAME .
 smetrics.kone.be CNAME .
 smetrics.kone.bg CNAME .
 smetrics.kone.bh CNAME .
@@ -19609,6 +19783,7 @@ smetrics.princess.com CNAME .
 smetrics.privilege.com CNAME .
 smetrics.pro.roche.fi CNAME .
 smetrics.promod.co.uk CNAME .
+smetrics.promod.de CNAME .
 smetrics.promod.es CNAME .
 smetrics.promod.eu CNAME .
 smetrics.promod.fr CNAME .
@@ -19696,7 +19871,6 @@ smetrics.rituxanforra-hcp.com CNAME .
 smetrics.rituxanforra.com CNAME .
 smetrics.rituxanhycela.com CNAME .
 smetrics.rlicorp.com CNAME .
-smetrics.robeco.com CNAME .
 smetrics.robeco.nl CNAME .
 smetrics.roche-applied-science.com CNAME .
 smetrics.roche-infohub.co.za CNAME .
@@ -20891,7 +21065,6 @@ sstats.tiffany.it CNAME .
 sstats.vacationclub.com CNAME .
 sstats.vanityfair.com CNAME .
 sstats.vattenfall.nl CNAME .
-sstats.vattenfall.se CNAME .
 sstats.vizergy.com CNAME .
 sstats.vogue.com CNAME .
 sstats.voyages-sncf.com CNAME .
@@ -21048,6 +21221,7 @@ stats.mdanderson.org CNAME .
 stats.mora.jp CNAME .
 stats.mt.com CNAME .
 stats.myafco.com CNAME .
+stats.n-tvgo.de CNAME .
 stats.nana-maghreb.com CNAME .
 stats.nana-me.com CNAME .
 stats.nuvenia.it CNAME .
@@ -21105,7 +21279,6 @@ stats.truistleadershipinstitute.com CNAME .
 stats.truistsecurities.com CNAME .
 stats.vacationclub.com CNAME .
 stats.vattenfall.nl CNAME .
-stats.vattenfall.se CNAME .
 stats.voyages-sncf.com CNAME .
 stats.wallisfashion.com CNAME .
 stats.williamoneil.com CNAME .
@@ -21374,6 +21547,7 @@ testlp.nespressopreprod.dev.cjmadobe.com CNAME .
 tms.53.com CNAME .
 toolboxadobe.inter-ikea.com CNAME .
 tr-ssl.twcc.com CNAME .
+tr.rr.com CNAME .
 tr.twcc.com CNAME .
 tr1.kaspersky.ca CNAME .
 tr1.kaspersky.com.tr CNAME .
@@ -22194,7 +22368,6 @@ dashboard-api.tt-qe-ci1.omtrdc.net CNAME .
 dashboard-v3.tt-qe-ci1.omtrdc.net CNAME .
 data-presto-metabase-primary-a.adminintpoc.accountart-of-falco.tt-qe-ci1.omtrdc.net CNAME .
 data-service-production.tt-qe2.omtrdc.net CNAME .
-data-staging-web-oceania-uat.tt-qe5.omtrdc.net CNAME .
 dataacc-accantiviruspre.tt-qe2.omtrdc.net CNAME .
 dataalpha-en-users.tt-qe2.omtrdc.net CNAME .
 datt-sms.tt-qe2.omtrdc.net CNAME .
@@ -22219,6 +22392,7 @@ ddfd268960d59b99c04bccd3a9416820.adminhosting.accountart-of-falco.tt-qe-ci1.omtr
 de4ddebc66d44d42698ebd1c31751642.tt-qe2.omtrdc.net CNAME .
 de8f13fb83afe64ec2d9aa5d948ab0bc.analytics-hs-test.admin-silver-cicd.tt-qe5.omtrdc.net CNAME .
 deac.tt-qe2.omtrdc.net CNAME .
+deadcheck-wc-1ef144c5c730.analytics-hs-test.admin-silver-cicd.tt-qe5.omtrdc.net CNAME .
 deaddrop-2.accountausflphdisp01-vip.tt-qe2.omtrdc.net CNAME .
 deals-api.tt-qe5.omtrdc.net CNAME .
 debug-internal-adfs2.tt-qe-ci1.omtrdc.net CNAME .
@@ -22643,6 +22817,7 @@ errorbackupssso-miembros.tt-qe2.omtrdc.net CNAME .
 errordelmarcollege.tt-qe-ci1.omtrdc.net CNAME .
 errordrwilliamkondo.tt-qe5.omtrdc.net CNAME .
 errserv.tt-qe-ci1.omtrdc.net CNAME .
+es8b6ema1n0ac.admin-silver-cicd.tt-qe5.omtrdc.net CNAME .
 eset-nod32-antivirus-cloudfront.tt-qe-ci1.omtrdc.net CNAME .
 espeon.accountart-of-falco.tt-qe-ci1.omtrdc.net CNAME .
 espn.tt-qe5.omtrdc.net CNAME .
@@ -23638,6 +23813,7 @@ ip-172-16-167-235.accountausflphdisp01-vip.tt-qe2.omtrdc.net CNAME .
 ip-172-16-167-4.tt-qe5.omtrdc.net CNAME .
 ip-172-16-167-55.accountart-of-falco.tt-qe-ci1.omtrdc.net CNAME .
 ip-172-16-168-142.accountart-of-falco.tt-qe-ci1.omtrdc.net CNAME .
+ip-172-16-168-165.tt-qe-ci1.omtrdc.net CNAME .
 ip-172-16-168-43.tt-qe-ci1.omtrdc.net CNAME .
 ip-172-16-169-201.accountart-of-falco.tt-qe-ci1.omtrdc.net CNAME .
 ip-172-16-169-205.tt-qe-ci1.omtrdc.net CNAME .
@@ -24269,6 +24445,7 @@ qa-backup.eu-central-1.mboxedge1.tt-qe5.omtrdc.net CNAME .
 qa-beta.accountart-of-falco.tt-qe-ci1.omtrdc.net CNAME .
 qa-cancel-created-boleto.accountausflphdisp01-vip.tt-qe2.omtrdc.net CNAME .
 qa-cloud-us-west-1.app-mboxedge1.tt-qe2.omtrdc.net CNAME .
+qa-mymateco.admin-silver-cicd.tt-qe5.omtrdc.net CNAME .
 qa-noc2.tt-qe-ci1.omtrdc.net CNAME .
 qabundle164maverick.tt-qe2.omtrdc.net CNAME .
 qac02-reco.accountart-of-falco.tt-qe-ci1.omtrdc.net CNAME .
@@ -25224,8 +25401,6 @@ mcdmetrics2.aaa.com CNAME .
 metrics-target.siriusxm.com CNAME .
 metrics.adobeprimetime.com CNAME .
 metrics.cartoonnetworkla.com CNAME .
-metrics.mysanantonio.com CNAME .
-som.sfgate.com CNAME .
 omni.bcg.com CNAME .
 oopt.auto5.be CNAME .
 oopt.norauto.es CNAME .
@@ -25278,7 +25453,6 @@ starget.showtickets.com CNAME .
 starget.ticketsatwork.com CNAME .
 starget.workingadvantage.com CNAME .
 starget.bitdefender.com CNAME .
-starget.collegeboard.org CNAME .
 starget.huntington.com CNAME .
 starget.ladbrokes.be CNAME .
 starget.latrobe.edu.au CNAME .
@@ -25508,7 +25682,6 @@ target.vr-bankenportal.de CNAME .
 target.eaton.com CNAME .
 target.edb.gov.sg CNAME .
 target.element14.cn CNAME .
-target.eon.de CNAME .
 target.ey.com CNAME .
 target.fandango.com CNAME .
 target.firestone-pondeasy.com CNAME .

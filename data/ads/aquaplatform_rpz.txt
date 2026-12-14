@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796641791302        ; Serial
+           1797257396388        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -19,7 +19,6 @@ adconsole.i-bidder.com CNAME .
 adconsole.kozoom.com CNAME .
 adconsole.lot-tissimo.com CNAME .
 adconsole.proxibid.com CNAME .
-adconsole.sniffies.com CNAME .
 adconsole.the-saleroom.com CNAME .
 addurance-delivery.reviveservers.com CNAME .
 adimages.associationheadquarters.com CNAME .
@@ -63,6 +62,7 @@ api.ads.qapla.it CNAME .
 api.aqua-adserver.com CNAME .
 api.metrike.com CNAME .
 api.revive-adserver.net CNAME .
+as.thoroughbreddailynews.com CNAME .
 banners.atlantamagazine.com CNAME .
 banners.cincinnatimagazine.com CNAME .
 banners.geminipub.com CNAME .
@@ -71,6 +71,7 @@ banners.leightonbroadcasting.com CNAME .
 brandmovers-delivery.reviveservers.com CNAME .
 brandmovers-images.reviveservers.com CNAME .
 by.addrecipes.com CNAME .
+by.informingnews.com CNAME .
 cdn-adv.unionesarda.it CNAME .
 cdn-thinkresult.revive-adserver.net CNAME .
 cdn.conservativestar.com CNAME .
@@ -177,7 +178,6 @@ images.proxena-adserver.com CNAME .
 images.sacommunications.com CNAME .
 images.swiss-equestrian.ch CNAME .
 images.worldofshowjumping.com CNAME .
-images.xtraa.org CNAME .
 informatm-static.reviveservers.com CNAME .
 infotorg-delivery.reviveservers.com CNAME .
 jacilla-static.reviveservers.com CNAME .
@@ -259,7 +259,6 @@ servedby.tahoe.com CNAME .
 servedby.thinkresult.in CNAME .
 servedby.trackandfieldnews.com CNAME .
 servedby.walaplusadserver.com CNAME .
-servedby.xtraa.org CNAME .
 server.ad.logic-prod.viasat.io CNAME .
 server.ad.logic-test.viasat.io CNAME .
 server.ad.logic.viasat.io CNAME .

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796651044678        ; Serial
+           1797255599381        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -17,12 +17,16 @@ sniffer.nitro-test-extern.otto.boreus.de CNAME .
 te.ackermann.ch CNAME .
 te.baur.de CNAME .
 te.creation-l.de CNAME .
+te.frankonia.at CNAME .
 te.frankonia.com CNAME .
 te.frankonia.de CNAME .
 te.frankoniamoda.ch CNAME .
 te.heine-shop.nl CNAME .
 te.heine.at CNAME .
+te.heine.ch CNAME .
 te.heine.de CNAME .
+te.helline.fr CNAME .
+te.imwalking.de CNAME .
 te.jelmoli-shop.ch CNAME .
 te.lascana.ch CNAME .
 te.limango.de CNAME .
@@ -40,6 +44,7 @@ te.witt-international.cz CNAME .
 te.witt-international.sk CNAME .
 te.witt-weiden.ch CNAME .
 te.witt-weiden.de CNAME .
+te.your-look-for-less.nl CNAME .
 te.your-look-for-less.se CNAME .
 test-extern.nitrosniffer.ottogroup.io CNAME .
 tp.ackermann.ch CNAME .

@@ -34,7 +34,6 @@
 | adserving.menatech.net | serving.stat-rock.com |
 | cdn33.protagcdn.com | serving.stat-rock.com |
 | player.collectiveaudience.co | serving.stat-rock.com |
-| player.urdupoint.com | serving.stat-rock.com |
 | serving.adopsify.com | serving.stat-rock.com |
 | serving.alcancemg.com | serving.stat-rock.com |
 | serving.ausdoc.com.au | serving.stat-rock.com |

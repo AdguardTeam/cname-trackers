@@ -137,7 +137,6 @@ al.yamachu.net
 al.yamashiro.biz
 al.yobomedical.clinic
 al.yokumoku.co.jp
-al.yokumoku.jp
 al.yslabo.net
 al.zenjirou.jp
 al.zuica.jp

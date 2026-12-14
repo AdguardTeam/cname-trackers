@@ -168,7 +168,6 @@
 ||tr.brand.labelleadresse.com^
 ||tr.btob-afaceri.ro^
 ||tr.btob-cwf.com^
-||tr.btob-deals.co.uk^
 ||tr.btob-pro.be^
 ||tr.btob-pro.pt^
 ||tr.btob.mhdfrance.fr^
@@ -229,6 +228,7 @@
 ||tr.clients.compagnie-hyperactive.com^
 ||tr.clients.europrogres.fr^
 ||tr.clients.gemy.fr^
+||tr.clients.pndata.fr^
 ||tr.cnaf.espmp-nifr.net^
 ||tr.cobranca.younited-credit.com^
 ||tr.cogedim.espmp-agfr.net^
@@ -242,7 +242,6 @@
 ||tr.com.neoliane.fr^
 ||tr.com.santiane.fr^
 ||tr.com.sfr.fr^
-||tr.combca.fr^
 ||tr.cominterne.moethennessy.com^
 ||tr.commande.location.boulanger.com^
 ||tr.commande.lokeo.fr^
@@ -669,6 +668,7 @@
 ||tr.mail.vo3000.com^
 ||tr.mail1.macif.fr^
 ||tr.mail306.com^
+||tr.mailing.associationici.fr^
 ||tr.mailing.heliades.fr^
 ||tr.mailing.lvmhappening.com^
 ||tr.mailmp.macif.net^
@@ -721,6 +721,7 @@
 ||tr.monagenligne.fr^
 ||tr.mondevis-b2b.com^
 ||tr.mondevis-pro.com^
+||tr.monoffre.renowizz.be^
 ||tr.moving.espmp-agfr.net^
 ||tr.moving.fr^
 ||tr.mp.aconclue-business.com^
@@ -885,6 +886,7 @@
 ||tr.news.sport2000.fr^
 ||tr.news.sunelia.com^
 ||tr.news.supercasino.fr^
+||tr.news.teetravel.com^
 ||tr.news.tf1licences.com^
 ||tr.news.thelist-emirates.fr^
 ||tr.news.themedtechforum.eu^

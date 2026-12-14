@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796641791302        ; Serial
+           1797252725485        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -290,6 +290,7 @@ doporuc.krmimkvalitne.cz CNAME .
 doporuc.necojakocola.cz CNAME .
 doporuc.promujdomov.cz CNAME .
 doporuc.shopiam4u.cz CNAME .
+doporuc.vlasovagalerie.cz CNAME .
 doporucim.zjistitcenu.cz CNAME .
 equilist.raj-ohlavek.cz CNAME .
 gitlab.algomoneo.com CNAME .
@@ -457,6 +458,7 @@ partner.cakemarket.eu CNAME .
 partner.candy.cz CNAME .
 partner.caskrmeni.cz CNAME .
 partner.cbdcko.cz CNAME .
+partner.cbdstar.cz CNAME .
 partner.cbdsuperhero.cz CNAME .
 partner.cebia.com CNAME .
 partner.cebia.cz CNAME .
@@ -483,10 +485,10 @@ partner.cshop.sk CNAME .
 partner.cukrarskaskola.cz CNAME .
 partner.cukrarskyklub.cz CNAME .
 partner.cukraszvilag.hu CNAME .
-partner.danfil.co.uk CNAME .
 partner.danfil.cz CNAME .
 partner.darabags.com CNAME .
 partner.darinapetrakova.cz CNAME .
+partner.davidkirs.cz CNAME .
 partner.dellinger.cz CNAME .
 partner.denato.cz CNAME .
 partner.denato.fr CNAME .
@@ -675,6 +677,7 @@ partner.patrondeti.cz CNAME .
 partner.perfect-dress.eu CNAME .
 partner.pesar.cz CNAME .
 partner.pinkasistent.sk CNAME .
+partner.pixada.cz CNAME .
 partner.pletemesi.cz CNAME .
 partner.plotmarket.sk CNAME .
 partner.plotshop.sk CNAME .
@@ -779,6 +782,7 @@ partner.whoopdedoo.love CNAME .
 partner.whoopdedoo.me CNAME .
 partner.xm.cz CNAME .
 partner.yummy.sk CNAME .
+partner.zaplabs.eu CNAME .
 partner.zapper-centrum.cz CNAME .
 partner.zdravi.online CNAME .
 partner.zenlu.eu CNAME .
@@ -950,6 +954,7 @@ spolu.kuskakaa.cz CNAME .
 spoluhraci.decathlon.cz CNAME .
 spolupraca.aretacia-rozvodov.sk CNAME .
 spolupraca.easylight.sk CNAME .
+spolupraca.kabefarben.sk CNAME .
 spolupraca.vivobarefoot.sk CNAME .
 spoluprace.aretacni-pripravky.cz CNAME .
 spoluprace.bafoo.cz CNAME .

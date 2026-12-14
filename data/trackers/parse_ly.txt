@@ -6,6 +6,7 @@
 ||fpa-api.hip2keto.com^
 ||fpa-api.jta.org^
 ||fpa-api.missionlocal.org^
+||fpa-api.pressherald.com^
 ||fpa-api.prideofdetroit.com^
 ||fpa-api.propublica.org^
 ||fpa-api.rollingstone.com^
@@ -48,10 +49,12 @@
 ||fpa-cdn.nbcnews.com^
 ||fpa-cdn.newsday.com^
 ||fpa-cdn.newsweek.com^
+||fpa-cdn.noemamag.com^
 ||fpa-cdn.northstartravelgroup.com^
 ||fpa-cdn.olympic.ca^
 ||fpa-cdn.olympique.ca^
 ||fpa-cdn.pewresearch.org^
+||fpa-cdn.phocuswire.com^
 ||fpa-cdn.polksports.com^
 ||fpa-cdn.pressherald.com^
 ||fpa-cdn.prideofdetroit.com^
@@ -101,6 +104,7 @@
 ||fpa-events.nbcnews.com^
 ||fpa-events.newsday.com^
 ||fpa-events.newsweek.com^
+||fpa-events.noemamag.com^
 ||fpa-events.northstarmeetingsgroup.com^
 ||fpa-events.olympic.ca^
 ||fpa-events.olympique.ca^

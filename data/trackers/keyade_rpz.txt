@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796641637245        ; Serial
+           1797246540485        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -17,6 +17,7 @@ k.brandalley.fr CNAME .
 k.calledelregalo.es CNAME .
 k.clubmed.co.za CNAME .
 k.hofmann.es CNAME .
+k.hofmann.pt CNAME .
 k.laredoute.ch CNAME .
 k.laredoute.co.uk CNAME .
 k.laredoute.com CNAME .

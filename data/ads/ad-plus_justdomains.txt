@@ -20,7 +20,6 @@ dashboard.viewtraff.com
 dashboard.xqubemedia.com
 player.collectiveaudience.co
 player.resonance.pk
-player.urdupoint.com
 serving.adopsify.com
 serving.alcancemg.com
 serving.ausdoc.com.au

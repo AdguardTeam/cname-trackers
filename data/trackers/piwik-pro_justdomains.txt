@@ -1,6 +1,7 @@
 #
 # Company name: Piwik PRO
 a.uwhealth.org
+alice.piwiksandbox.com
 analysis-test.sozialversicherung.at
 analysis.sozialversicherung.at
 analytics.akvo.org
@@ -16,19 +17,23 @@ analytics.ravelz.com
 analytics.wavelz.com
 analytics.webanalytics.op.europa.eu
 analytics.witglobal.net
+atc.piwiksandbox.com
 d.hypobank.ch
 d.hypovbg.at
 dap.amsterdam.nl
 dgm.imaway.fr
 dnsbl.test.tag.aumago.com
 epiphany.masterworks.digital
+expo.piwiksandbox.com
 fse.piwikpro.pl
 game.tag.aumago.com
 gmn.gloo.com
+halo.piwiksandbox.com
 intranetstats.tennet.eu
 inzicht.cz.nl
 logfiles.storck.com
 metrics.equans.ch
+mo.piwiksandbox.com
 mphdd.multipharma.be
 mwt-nhpgrcdu.kajtek.pro
 old.piwikpro.fr
@@ -49,6 +54,7 @@ piwik.vegasaces.com
 piwikpro.amrest.eu
 purple.fitchconnect.com
 pwk.tweedekamer.nl
+sigma.piwiksandbox.com
 site-analytics.iop.ohio.gov
 stat.kela.fi
 statistics.ind.nl
@@ -61,11 +67,14 @@ stats.arinet.com
 stats.manz.at
 stats.netdriven.com
 stats.tcstire.com
+sudosuraj.piwiksandbox.com
 t-pan.triodos.com
 tag.aumago.com
 tag2.uwv.nl
 tagadmin.aumago.com
 test.piwiksandbox.com
+test1.piwiksandbox.com
+tester.piwiksandbox.com
 tracking.we-online.com
 webanalytics.helen.fi
 www.webanalytics-az.acc.fpfis.tech.ec.europa.eu

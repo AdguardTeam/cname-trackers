@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796655175272        ; Serial
+           1797257396388        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -17,6 +17,7 @@ fpa-api.golfdigest.com CNAME .
 fpa-api.hip2keto.com CNAME .
 fpa-api.jta.org CNAME .
 fpa-api.missionlocal.org CNAME .
+fpa-api.pressherald.com CNAME .
 fpa-api.prideofdetroit.com CNAME .
 fpa-api.propublica.org CNAME .
 fpa-api.rollingstone.com CNAME .
@@ -59,10 +60,12 @@ fpa-cdn.myjewishlearning.com CNAME .
 fpa-cdn.nbcnews.com CNAME .
 fpa-cdn.newsday.com CNAME .
 fpa-cdn.newsweek.com CNAME .
+fpa-cdn.noemamag.com CNAME .
 fpa-cdn.northstartravelgroup.com CNAME .
 fpa-cdn.olympic.ca CNAME .
 fpa-cdn.olympique.ca CNAME .
 fpa-cdn.pewresearch.org CNAME .
+fpa-cdn.phocuswire.com CNAME .
 fpa-cdn.polksports.com CNAME .
 fpa-cdn.pressherald.com CNAME .
 fpa-cdn.prideofdetroit.com CNAME .
@@ -112,6 +115,7 @@ fpa-events.myjewishlearning.com CNAME .
 fpa-events.nbcnews.com CNAME .
 fpa-events.newsday.com CNAME .
 fpa-events.newsweek.com CNAME .
+fpa-events.noemamag.com CNAME .
 fpa-events.northstarmeetingsgroup.com CNAME .
 fpa-events.olympic.ca CNAME .
 fpa-events.olympique.ca CNAME .

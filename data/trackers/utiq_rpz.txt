@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796655175272        ; Serial
+           1797257396388        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -13,6 +13,7 @@ $TTL 300
 
 a1at.mno.link CNAME .
 bgtfr-test.mno.link CNAME .
+bgtfr6.mno.link CNAME .
 bob-a1at.mno.link CNAME .
 dtde-test.mno.link CNAME .
 dtpen-test.mno.link CNAME .
@@ -104,7 +105,6 @@ utiq.centrepresseaveyron.fr CNAME .
 utiq.cesoirtv.com CNAME .
 utiq.charentelibre.fr CNAME .
 utiq.chartsinfrance.net CNAME .
-utiq.chefkoch.de CNAME .
 utiq.cheriefm.fr CNAME .
 utiq.chip.de CNAME .
 utiq.clara.es CNAME .
@@ -147,6 +147,7 @@ utiq.diverto.tv CNAME .
 utiq.dnn.de CNAME .
 utiq.doctissimo.fr CNAME .
 utiq.donaukurier.de CNAME .
+utiq.donna-magazin.de CNAME .
 utiq.donnemagazine.it CNAME .
 utiq.dordognelibre.fr CNAME .
 utiq.duden.de CNAME .
@@ -276,6 +277,7 @@ utiq.jdelhommeau.fr CNAME .
 utiq.jeuxvideo.com CNAME .
 utiq.journaldesfemmes.fr CNAME .
 utiq.journaldunet.com CNAME .
+utiq.joyn.de CNAME .
 utiq.jux.news CNAME .
 utiq.kino.de CNAME .
 utiq.kn-online.de CNAME .
@@ -470,6 +472,7 @@ utiq.radio.net CNAME .
 utiq.radio.pl CNAME .
 utiq.radio.pt CNAME .
 utiq.radio.se CNAME .
+utiq.rakuten.tv CNAME .
 utiq.regio7.cat CNAME .
 utiq.reisefrage.net CNAME .
 utiq.reisereporter.de CNAME .
@@ -479,6 +482,7 @@ utiq.release.im-slate.com CNAME .
 utiq.remszeitung.de CNAME .
 utiq.renault.fr CNAME .
 utiq.renew.auto CNAME .
+utiq.reviersport.de CNAME .
 utiq.rga.de CNAME .
 utiq.rireetchansons.fr CNAME .
 utiq.rmcbfmplay.com CNAME .
@@ -539,6 +543,8 @@ utiq.testfaz.net CNAME .
 utiq.thenewretail.es CNAME .
 utiq.thescottishsun.co.uk CNAME .
 utiq.thestar.com CNAME .
+utiq.thesun.co.uk CNAME .
+utiq.thesun.ie CNAME .
 utiq.thewatmag.com CNAME .
 utiq.thueringen24.de CNAME .
 utiq.thueringer-allgemeine.de CNAME .
@@ -553,6 +559,7 @@ utiq.traum-deutung.de CNAME .
 utiq.travelbook.de CNAME .
 utiq.trendencias.com CNAME .
 utiq.tuobenessere.it CNAME .
+utiq.tvdigital.de CNAME .
 utiq.tvspielfilm.de CNAME .
 utiq.tvtoday.de CNAME .
 utiq.tvzap.it CNAME .
@@ -581,6 +588,7 @@ utiq.webnachrichten.de CNAME .
 utiq.welt-ctv.com CNAME .
 utiq.welt.de CNAME .
 utiq.werra-rundschau.de CNAME .
+utiq.werstreamt.es CNAME .
 utiq.wetterauer-zeitung.de CNAME .
 utiq.wieistmeineip.de CNAME .
 utiq.wiesn.bayern CNAME .

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796646887625        ; Serial
+           1797247610129        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire

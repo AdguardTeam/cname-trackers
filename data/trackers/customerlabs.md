@@ -50,6 +50,7 @@
     * wvykoqi.customers.1p-data.co
     * xjoipse.customers.1p-data.co
     * xqvsjtz.customers.1p-data.co
+    * zmjewru.customers.1p-data.co
 
 ## Cloaking domains
 
@@ -102,3 +103,4 @@
 | wvykoqi.kobocandles.com | wvykoqi.customers.1p-data.co |
 | xjoipse.vivarawpets.com | xjoipse.customers.1p-data.co |
 | xqvsjtz.danielleguiziony.com | xqvsjtz.customers.1p-data.co |
+| zmjewru.nakedharvestsupplements.com | zmjewru.customers.1p-data.co |

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796651044678        ; Serial
+           1797251141277        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -148,7 +148,6 @@ al.yamachu.net CNAME .
 al.yamashiro.biz CNAME .
 al.yobomedical.clinic CNAME .
 al.yokumoku.co.jp CNAME .
-al.yokumoku.jp CNAME .
 al.yslabo.net CNAME .
 al.zenjirou.jp CNAME .
 al.zuica.jp CNAME .

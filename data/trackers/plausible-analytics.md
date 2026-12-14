@@ -62,7 +62,6 @@
 | besucher.nona.de | custom.plausible.io |
 | bob.gitclear.com | custom.plausible.io |
 | btstats.benakt.com | custom.plausible.io |
-| cdn.arcstudiopro.com | custom.plausible.io |
 | channelwatcher.panda.tech | custom.plausible.io |
 | cheese.guac.live | custom.plausible.io |
 | churro.noteapps.info | custom.plausible.io |
@@ -369,7 +368,6 @@
 | stats.engel-apotheke.de | custom.plausible.io |
 | stats.engeldirekt.de | custom.plausible.io |
 | stats.erik.joling.me | custom.plausible.io |
-| stats.erikinthekitchen.com | custom.plausible.io |
 | stats.erikkemp.eu | custom.plausible.io |
 | stats.evenchilada.com | custom.plausible.io |
 | stats.executebig.org | custom.plausible.io |
@@ -405,7 +403,6 @@
 | stats.gounified.com | custom.plausible.io |
 | stats.gras-system.org | custom.plausible.io |
 | stats.gravitaswins.com | custom.plausible.io |
-| stats.groupconsent.eu | custom.plausible.io |
 | stats.gslc.utah.edu | custom.plausible.io |
 | stats.guersanguillaume.com | custom.plausible.io |
 | stats.guidingwallet.app | custom.plausible.io |
@@ -512,7 +509,6 @@
 | stats.ntietz.com | custom.plausible.io |
 | stats.nullsecure.com | custom.plausible.io |
 | stats.nytecomics.com | custom.plausible.io |
-| stats.obiit.co | custom.plausible.io |
 | stats.obokat.se | custom.plausible.io |
 | stats.odysseeseine.org | custom.plausible.io |
 | stats.officefoosball.com | custom.plausible.io |
@@ -598,7 +594,6 @@
 | stats.ski.com | custom.plausible.io |
 | stats.sparkloop.app | custom.plausible.io |
 | stats.spreadtheworld.net | custom.plausible.io |
-| stats.sprune.com | custom.plausible.io |
 | stats.sqlteam.com | custom.plausible.io |
 | stats.stack11.io | custom.plausible.io |
 | stats.stackingthebricks.com | custom.plausible.io |
@@ -668,7 +663,6 @@
 | tics.techdirt.com | custom.plausible.io |
 | tipstats.onepagelove.com | custom.plausible.io |
 | tock.weg.plus | custom.plausible.io |
-| track.slickinbox.com | custom.plausible.io |
 | triton.companyegg.com | custom.plausible.io |
 | usage.growthbook.io | custom.plausible.io |
 | varys.asongofzandc.xyz | custom.plausible.io |

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796641637245        ; Serial
+           1797246540485        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -12,6 +12,7 @@ $TTL 300
 @    IN   NS    localhost.
 
 a.uwhealth.org CNAME .
+alice.piwiksandbox.com CNAME .
 analysis-test.sozialversicherung.at CNAME .
 analysis.sozialversicherung.at CNAME .
 analytics.akvo.org CNAME .
@@ -27,19 +28,23 @@ analytics.ravelz.com CNAME .
 analytics.wavelz.com CNAME .
 analytics.webanalytics.op.europa.eu CNAME .
 analytics.witglobal.net CNAME .
+atc.piwiksandbox.com CNAME .
 d.hypobank.ch CNAME .
 d.hypovbg.at CNAME .
 dap.amsterdam.nl CNAME .
 dgm.imaway.fr CNAME .
 dnsbl.test.tag.aumago.com CNAME .
 epiphany.masterworks.digital CNAME .
+expo.piwiksandbox.com CNAME .
 fse.piwikpro.pl CNAME .
 game.tag.aumago.com CNAME .
 gmn.gloo.com CNAME .
+halo.piwiksandbox.com CNAME .
 intranetstats.tennet.eu CNAME .
 inzicht.cz.nl CNAME .
 logfiles.storck.com CNAME .
 metrics.equans.ch CNAME .
+mo.piwiksandbox.com CNAME .
 mphdd.multipharma.be CNAME .
 mwt-nhpgrcdu.kajtek.pro CNAME .
 old.piwikpro.fr CNAME .
@@ -60,6 +65,7 @@ piwik.vegasaces.com CNAME .
 piwikpro.amrest.eu CNAME .
 purple.fitchconnect.com CNAME .
 pwk.tweedekamer.nl CNAME .
+sigma.piwiksandbox.com CNAME .
 site-analytics.iop.ohio.gov CNAME .
 stat.kela.fi CNAME .
 statistics.ind.nl CNAME .
@@ -72,11 +78,14 @@ stats.arinet.com CNAME .
 stats.manz.at CNAME .
 stats.netdriven.com CNAME .
 stats.tcstire.com CNAME .
+sudosuraj.piwiksandbox.com CNAME .
 t-pan.triodos.com CNAME .
 tag.aumago.com CNAME .
 tag2.uwv.nl CNAME .
 tagadmin.aumago.com CNAME .
 test.piwiksandbox.com CNAME .
+test1.piwiksandbox.com CNAME .
+tester.piwiksandbox.com CNAME .
 tracking.we-online.com CNAME .
 webanalytics.helen.fi CNAME .
 www.webanalytics-az.acc.fpfis.tech.ec.europa.eu CNAME .

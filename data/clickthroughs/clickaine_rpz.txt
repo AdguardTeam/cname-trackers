@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796641637245        ; Serial
+           1797247610129        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -73,7 +73,7 @@ ddd.sexstories69.com CNAME .
 drt.cliomovies.com CNAME .
 ejjjkil2121.gimmeporn.xyz CNAME .
 en.rtnews.pro CNAME .
-excavajo71.gimmeporn.xyz CNAME .
+excavajo72.gimmeporn.xyz CNAME .
 faq.brandnewapp.pro CNAME .
 flw.camcaps.ac CNAME .
 fotos.brandnewapp.pro CNAME .
@@ -108,7 +108,6 @@ s2.rtnews.pro CNAME .
 s3.rtnews.pro CNAME .
 s4.rtnews.pro CNAME .
 s5.rtnews.pro CNAME .
-ssp.lbanez.net CNAME .
 station54k.brandnewapp.pro CNAME .
 v040419.badjojo.com CNAME .
 v2.brandnewapp.pro CNAME .
@@ -136,7 +135,6 @@ www.station54k.brandnewapp.pro CNAME .
 www.telford.brandnewapp.pro CNAME .
 www.web5603.brandnewapp.pro CNAME .
 www.wp.brandnewapp.pro CNAME .
-www.xn--www-hn0a.rtnews.pro CNAME .
 xd3r.javgg.eu CNAME .
 z37.web.core.brandnewapp.pro CNAME .
 zheng.brandnewapp.pro CNAME .

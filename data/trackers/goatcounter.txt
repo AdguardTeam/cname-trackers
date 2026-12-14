@@ -193,6 +193,7 @@
 ||stats.hugovk.dev^
 ||stats.ifknow.ru^
 ||stats.ignatuque.xyz^
+||stats.insolentconstruct.net^
 ||stats.interactiveprimer.com^
 ||stats.isaacfreund.com^
 ||stats.issues.cooking^
@@ -221,6 +222,7 @@
 ||stats.liang.today^
 ||stats.linerly.xyz^
 ||stats.lockhart.me^
+||stats.lofonnetwork.com^
 ||stats.look.itsmetimotheus.fi^
 ||stats.louis-andre.net^
 ||stats.lspeed.org^
@@ -279,6 +281,7 @@
 ||stats.snowman.carlomega.it^
 ||stats.sophia.fish^
 ||stats.soundboardio.com^
+||stats.spflow.com^
 ||stats.stegzero.com^
 ||stats.studiodeerenberg.nl^
 ||stats.svc.lol^
@@ -302,6 +305,7 @@
 ||stats.transactional.blog^
 ||stats.tsv-eppstein-badminton.de^
 ||stats.tungjung.nz^
+||stats.twop0intfive.xyz^
 ||stats.umcconnell.net^
 ||stats.unpredictable.tech^
 ||stats.unpressed.pub^

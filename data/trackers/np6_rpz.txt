@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796655175272        ; Serial
+           1797251141277        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -179,7 +179,6 @@ tr.bouyguestelecom.espmp-aufr.net CNAME .
 tr.brand.labelleadresse.com CNAME .
 tr.btob-afaceri.ro CNAME .
 tr.btob-cwf.com CNAME .
-tr.btob-deals.co.uk CNAME .
 tr.btob-pro.be CNAME .
 tr.btob-pro.pt CNAME .
 tr.btob.mhdfrance.fr CNAME .
@@ -240,6 +239,7 @@ tr.clients.boursorama.info CNAME .
 tr.clients.compagnie-hyperactive.com CNAME .
 tr.clients.europrogres.fr CNAME .
 tr.clients.gemy.fr CNAME .
+tr.clients.pndata.fr CNAME .
 tr.cnaf.espmp-nifr.net CNAME .
 tr.cobranca.younited-credit.com CNAME .
 tr.cogedim.espmp-agfr.net CNAME .
@@ -253,7 +253,6 @@ tr.com-web.sfr.fr CNAME .
 tr.com.neoliane.fr CNAME .
 tr.com.santiane.fr CNAME .
 tr.com.sfr.fr CNAME .
-tr.combca.fr CNAME .
 tr.cominterne.moethennessy.com CNAME .
 tr.commande.location.boulanger.com CNAME .
 tr.commande.lokeo.fr CNAME .
@@ -680,6 +679,7 @@ tr.mail.vipmag.fr CNAME .
 tr.mail.vo3000.com CNAME .
 tr.mail1.macif.fr CNAME .
 tr.mail306.com CNAME .
+tr.mailing.associationici.fr CNAME .
 tr.mailing.heliades.fr CNAME .
 tr.mailing.lvmhappening.com CNAME .
 tr.mailmp.macif.net CNAME .
@@ -732,6 +732,7 @@ tr.moja-wycena.pl CNAME .
 tr.monagenligne.fr CNAME .
 tr.mondevis-b2b.com CNAME .
 tr.mondevis-pro.com CNAME .
+tr.monoffre.renowizz.be CNAME .
 tr.moving.espmp-agfr.net CNAME .
 tr.moving.fr CNAME .
 tr.mp.aconclue-business.com CNAME .
@@ -896,6 +897,7 @@ tr.news.solocalms.fr CNAME .
 tr.news.sport2000.fr CNAME .
 tr.news.sunelia.com CNAME .
 tr.news.supercasino.fr CNAME .
+tr.news.teetravel.com CNAME .
 tr.news.tf1licences.com CNAME .
 tr.news.thelist-emirates.fr CNAME .
 tr.news.themedtechforum.eu CNAME .

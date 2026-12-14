@@ -28,6 +28,7 @@ click.easycosmetic.be
 click.easycosmetic.ch
 click.easycosmetic.de
 click.easycosmetic.nl
+cloud.help-ev.de
 community.onofficeom.com
 connect.exportarts.io
 connect.glowtox.de
@@ -62,7 +63,6 @@ e.gabor.com
 e.heimat.style
 e.mediherz-shop.de
 e.medikamente-per-klick.de
-e.pflegecampus.de
 e.preisapo.de
 e.vector.com
 eck.brettspieleck.de
@@ -75,6 +75,7 @@ estats.globus.de
 et.akademie-handel.de
 et.alphalas.com
 et.asx.eu
+et.backwinkel.de
 et.bleibwacker.com
 et.corpuls.hospital
 et.corpuls.world
@@ -262,6 +263,7 @@ node.azur-online.de
 node.juve-patent.com
 node.juve-steuermarkt.de
 node.juve.de
+numbers.andqfive.com
 plugin.gartivo-living.de
 pse.gabor.com
 ric.arrive-im-herzogpark.de
@@ -481,7 +483,6 @@ webcontr.institut-fuer-achtsamkeit.de
 webcontr.jalousiescout.at
 webcontr.jalousiescout.de
 webcontr.kabelschuhe-shop.de
-webcontr.karbenopenair.de
 webcontr.kindergartenbedarf-haidig.de
 webcontr.kontor4.de
 webcontr.kues-selm.de
@@ -489,6 +490,7 @@ webcontr.l.de
 webcontr.labelup.io
 webcontr.leisure.one
 webcontr.lhbl.de
+webcontr.lifevital.net
 webcontr.lindy.com
 webcontr.lindy.de
 webcontr.lmz-bw.de
@@ -529,6 +531,7 @@ webcontr.stadtwerke-ahrensburg.de
 webcontr.strandvogtei.de
 webcontr.synvia.de
 webcontr.taxando.de
+webcontr.techtwice.de
 webcontr.thechefsstories.de
 webcontr.tuul.zone
 webcontr.tuulzone.ch

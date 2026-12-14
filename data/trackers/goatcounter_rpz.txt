@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796655175272        ; Serial
+           1797252725485        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -204,6 +204,7 @@ stats.htunteza.com CNAME .
 stats.hugovk.dev CNAME .
 stats.ifknow.ru CNAME .
 stats.ignatuque.xyz CNAME .
+stats.insolentconstruct.net CNAME .
 stats.interactiveprimer.com CNAME .
 stats.isaacfreund.com CNAME .
 stats.issues.cooking CNAME .
@@ -232,6 +233,7 @@ stats.lena-binkowski.de CNAME .
 stats.liang.today CNAME .
 stats.linerly.xyz CNAME .
 stats.lockhart.me CNAME .
+stats.lofonnetwork.com CNAME .
 stats.look.itsmetimotheus.fi CNAME .
 stats.louis-andre.net CNAME .
 stats.lspeed.org CNAME .
@@ -290,6 +292,7 @@ stats.sjzjxj.com CNAME .
 stats.snowman.carlomega.it CNAME .
 stats.sophia.fish CNAME .
 stats.soundboardio.com CNAME .
+stats.spflow.com CNAME .
 stats.stegzero.com CNAME .
 stats.studiodeerenberg.nl CNAME .
 stats.svc.lol CNAME .
@@ -313,6 +316,7 @@ stats.trainsley69.me CNAME .
 stats.transactional.blog CNAME .
 stats.tsv-eppstein-badminton.de CNAME .
 stats.tungjung.nz CNAME .
+stats.twop0intfive.xyz CNAME .
 stats.umcconnell.net CNAME .
 stats.unpredictable.tech CNAME .
 stats.unpressed.pub CNAME .

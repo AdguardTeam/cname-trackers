@@ -117,6 +117,7 @@
 ||l.dailysports.fr^
 ||l.deco.fr^
 ||l.destimed.fr^
+||l.dhnet.be^
 ||l.diapasonmag.fr^
 ||l.directoalpaladar.com.mx^
 ||l.diverto.tv^

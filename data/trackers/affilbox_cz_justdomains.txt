@@ -279,6 +279,7 @@ doporuc.krmimkvalitne.cz
 doporuc.necojakocola.cz
 doporuc.promujdomov.cz
 doporuc.shopiam4u.cz
+doporuc.vlasovagalerie.cz
 doporucim.zjistitcenu.cz
 equilist.raj-ohlavek.cz
 gitlab.algomoneo.com
@@ -446,6 +447,7 @@ partner.cakemarket.eu
 partner.candy.cz
 partner.caskrmeni.cz
 partner.cbdcko.cz
+partner.cbdstar.cz
 partner.cbdsuperhero.cz
 partner.cebia.com
 partner.cebia.cz
@@ -472,10 +474,10 @@ partner.cshop.sk
 partner.cukrarskaskola.cz
 partner.cukrarskyklub.cz
 partner.cukraszvilag.hu
-partner.danfil.co.uk
 partner.danfil.cz
 partner.darabags.com
 partner.darinapetrakova.cz
+partner.davidkirs.cz
 partner.dellinger.cz
 partner.denato.cz
 partner.denato.fr
@@ -664,6 +666,7 @@ partner.patrondeti.cz
 partner.perfect-dress.eu
 partner.pesar.cz
 partner.pinkasistent.sk
+partner.pixada.cz
 partner.pletemesi.cz
 partner.plotmarket.sk
 partner.plotshop.sk
@@ -768,6 +771,7 @@ partner.whoopdedoo.love
 partner.whoopdedoo.me
 partner.xm.cz
 partner.yummy.sk
+partner.zaplabs.eu
 partner.zapper-centrum.cz
 partner.zdravi.online
 partner.zenlu.eu
@@ -939,6 +943,7 @@ spolu.kuskakaa.cz
 spoluhraci.decathlon.cz
 spolupraca.aretacia-rozvodov.sk
 spolupraca.easylight.sk
+spolupraca.kabefarben.sk
 spolupraca.vivobarefoot.sk
 spoluprace.aretacni-pripravky.cz
 spoluprace.bafoo.cz

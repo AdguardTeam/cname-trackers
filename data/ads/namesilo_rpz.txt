@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796646860601        ; Serial
+           1797257396388        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -390,6 +390,7 @@ $TTL 300
 3505983.notifysrv.com CNAME .
 3506005.notify6.com CNAME .
 3508759.notifysrv.com CNAME .
+3508819.notifysrv.com CNAME .
 3512011.notifysrv.com CNAME .
 3512423.notifysrv.com CNAME .
 3512929.notifysrv.com CNAME .
@@ -646,6 +647,7 @@ $TTL 300
 4022504.notify6.com CNAME .
 4031266.notify6.com CNAME .
 4035148.notify6.com CNAME .
+4035234.notify6.com CNAME .
 4035244.notify6.com CNAME .
 4037374.notify6.com CNAME .
 4037382.notify6.com CNAME .
@@ -836,27 +838,23 @@ $TTL 300
 8.notify.bizonads-ssp.com CNAME .
 _sips._tcp.3323174.notifysrv.com CNAME .
 a.18ramp.com CNAME .
+a.adreload.net CNAME .
 a.advantageclicks.net CNAME .
-a.allureanews.com CNAME .
 a.am7srv.com CNAME .
-a.asvsm.com CNAME .
 a.b2bstars.com CNAME .
 a.b7q9v8z.com CNAME .
 a.cant3am.com CNAME .
 a.chmsrv.com CNAME .
 a.crme7srv.com CNAME .
 a.eunow4u.com CNAME .
-a.flirtads.net CNAME .
 a.gentlefieldpattern.com CNAME .
 a.happyleafmotion.com CNAME .
-a.humnert.com CNAME .
+a.klico.biz CNAME .
 a.ma3ion.com CNAME .
 a.mx.notifysrv.com CNAME .
-a.n4m5x60.com CNAME .
 a.ns.notifysrv.com CNAME .
 a.pinkads.org CNAME .
 a.playa.to CNAME .
-a.q88z1s3.com CNAME .
 a.rw10srv.com CNAME .
 a.smartfloralab.com CNAME .
 a.t5z3w0p.com CNAME .
@@ -1042,6 +1040,7 @@ s.18ramp.com CNAME .
 s.6hd49jng.com CNAME .
 s.a4truck.com CNAME .
 s.adnflow.com CNAME .
+s.adreload.net CNAME .
 s.adsession.com CNAME .
 s.advantageclicks.net CNAME .
 s.advertrek.com CNAME .
@@ -1420,9 +1419,15 @@ zooplus.it4060008.notify6.com CNAME .
 a.6hd49jng.com CNAME .
 a.adsession.com CNAME .
 a.advertrek.com CNAME .
+a.allureanews.com CNAME .
+a.asvsm.com CNAME .
 a.bizonads-ssp.com CNAME .
 a.etology.com CNAME .
+a.flirtads.net CNAME .
+a.humnert.com CNAME .
 a.klico.link CNAME .
+a.n4m5x60.com CNAME .
+a.q88z1s3.com CNAME .
 a.r8lnet.com CNAME .
 a.rocoads.net CNAME .
 a.santabrowser.com CNAME .

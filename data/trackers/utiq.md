@@ -93,7 +93,6 @@
 | utiq.cesoirtv.com | frontend.prod.utiq-aws.net |
 | utiq.charentelibre.fr | frontend.prod.utiq-aws.net |
 | utiq.chartsinfrance.net | frontend.prod.utiq-aws.net |
-| utiq.chefkoch.de | frontend.prod.utiq-aws.net |
 | utiq.cheriefm.fr | frontend.prod.utiq-aws.net |
 | utiq.chip.de | frontend.prod.utiq-aws.net |
 | utiq.clara.es | frontend.prod.utiq-aws.net |
@@ -136,6 +135,7 @@
 | utiq.dnn.de | frontend.prod.utiq-aws.net |
 | utiq.doctissimo.fr | frontend.prod.utiq-aws.net |
 | utiq.donaukurier.de | frontend.prod.utiq-aws.net |
+| utiq.donna-magazin.de | frontend.prod.utiq-aws.net |
 | utiq.donnemagazine.it | frontend.prod.utiq-aws.net |
 | utiq.dordognelibre.fr | frontend.prod.utiq-aws.net |
 | utiq.duden.de | frontend.prod.utiq-aws.net |
@@ -265,6 +265,7 @@
 | utiq.jeuxvideo.com | frontend.prod.utiq-aws.net |
 | utiq.journaldesfemmes.fr | frontend.prod.utiq-aws.net |
 | utiq.journaldunet.com | frontend.prod.utiq-aws.net |
+| utiq.joyn.de | frontend.prod.utiq-aws.net |
 | utiq.jux.news | frontend.prod.utiq-aws.net |
 | utiq.kino.de | frontend.prod.utiq-aws.net |
 | utiq.kn-online.de | frontend.prod.utiq-aws.net |
@@ -458,6 +459,7 @@
 | utiq.radio.pl | frontend.prod.utiq-aws.net |
 | utiq.radio.pt | frontend.prod.utiq-aws.net |
 | utiq.radio.se | frontend.prod.utiq-aws.net |
+| utiq.rakuten.tv | frontend.prod.utiq-aws.net |
 | utiq.regio7.cat | frontend.prod.utiq-aws.net |
 | utiq.reisefrage.net | frontend.prod.utiq-aws.net |
 | utiq.reisereporter.de | frontend.prod.utiq-aws.net |
@@ -467,6 +469,7 @@
 | utiq.remszeitung.de | frontend.prod.utiq-aws.net |
 | utiq.renault.fr | frontend.prod.utiq-aws.net |
 | utiq.renew.auto | frontend.prod.utiq-aws.net |
+| utiq.reviersport.de | frontend.prod.utiq-aws.net |
 | utiq.rga.de | frontend.prod.utiq-aws.net |
 | utiq.rireetchansons.fr | frontend.prod.utiq-aws.net |
 | utiq.rmcbfmplay.com | frontend.prod.utiq-aws.net |
@@ -527,6 +530,8 @@
 | utiq.thenewretail.es | frontend.prod.utiq-aws.net |
 | utiq.thescottishsun.co.uk | frontend.prod.utiq-aws.net |
 | utiq.thestar.com | frontend.prod.utiq-aws.net |
+| utiq.thesun.co.uk | frontend.prod.utiq-aws.net |
+| utiq.thesun.ie | frontend.prod.utiq-aws.net |
 | utiq.thewatmag.com | frontend.prod.utiq-aws.net |
 | utiq.thueringen24.de | frontend.prod.utiq-aws.net |
 | utiq.thueringer-allgemeine.de | frontend.prod.utiq-aws.net |
@@ -541,6 +546,7 @@
 | utiq.travelbook.de | frontend.prod.utiq-aws.net |
 | utiq.trendencias.com | frontend.prod.utiq-aws.net |
 | utiq.tuobenessere.it | frontend.prod.utiq-aws.net |
+| utiq.tvdigital.de | frontend.prod.utiq-aws.net |
 | utiq.tvspielfilm.de | frontend.prod.utiq-aws.net |
 | utiq.tvtoday.de | frontend.prod.utiq-aws.net |
 | utiq.tvzap.it | frontend.prod.utiq-aws.net |
@@ -566,6 +572,7 @@
 | utiq.welt-ctv.com | frontend.prod.utiq-aws.net |
 | utiq.welt.de | frontend.prod.utiq-aws.net |
 | utiq.werra-rundschau.de | frontend.prod.utiq-aws.net |
+| utiq.werstreamt.es | frontend.prod.utiq-aws.net |
 | utiq.wetterauer-zeitung.de | frontend.prod.utiq-aws.net |
 | utiq.wieistmeineip.de | frontend.prod.utiq-aws.net |
 | utiq.wiesn.bayern | frontend.prod.utiq-aws.net |
@@ -607,5 +614,6 @@
 | vfdemsp.mno.link | frontend.test.utiq-aws.net |
 | vfesmsp.mno.link | frontend.test.utiq-aws.net |
 | vfuk-test.mno.link | frontend.test.utiq-aws.net |
+| bgtfr6.mno.link | frontend6.prod.utiq-aws.net |
 | vfde-fixed6.mno.link | frontend6.prod.utiq-aws.net |
 | vmo2uk.mno.link | vmo2uk.frontend.prod.utiq-aws.net |

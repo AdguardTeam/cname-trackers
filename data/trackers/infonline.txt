@@ -3,7 +3,7 @@
 ||0186141170.apps.iocnt.de^
 ||39db8b138f.apps.iocnt.de^
 ||5bf0fdacd2.apps.iocnt.de^
-||acksrc.chip.de^
+||acsam-script.ivwonline.org^
 ||at_w_atexxpressdata-c3a3188a23.exxpress.at^
 ||boa.apps.iocnt.de^
 ||c4b720ded1.apps.iocnt.de^
@@ -368,6 +368,7 @@
 ||data-3698886e7b.manager-magazin.de^
 ||data-3698886e7b.spiegel.de^
 ||data-36eb08aa0f.autozeitung.de^
+||data-36fd9d40cb.apps.iocnt.de^
 ||data-3706a2ecb0.bauletter.de^
 ||data-3706a2ecb0.baulinks.de^
 ||data-379665bfa7.apps.iocnt.de^
@@ -1042,7 +1043,6 @@
 ||data-8468e8ebc5.laola1.at^
 ||data-849004cc69.radio-regenbogen.de^
 ||data-849004cc69.regenbogen.de^
-||data-84926a5f67.energie-und-management.de^
 ||data-84bc7eaa45.kabelmail.de^
 ||data-84bc7eaa45.vodafone.de^
 ||data-84bc7eaa45.vodafonemail.de^
@@ -1828,6 +1828,7 @@
 ||data-ed1ee98a6c.portal-der-maenner.de^
 ||data-ed1ee98a6c.portal-der-orthopaedie.de^
 ||data-ed1ee98a6c.portal-der-psyche.de^
+||data-ed1ee98a6c.portal-der-schoenheit.de^
 ||data-ed1ee98a6c.portal-der-zahnmedizin.de^
 ||data-ed1ee98a6c.schoenheit-und-medizin.de^
 ||data-ed27128fae.apps.iocnt.de^
@@ -1963,6 +1964,7 @@
 ||data-fa59f9f6b5.ge-kinos.de^
 ||data-fa59f9f6b5.groebenlichtspiele.de^
 ||data-fa59f9f6b5.haveltorkino.de^
+||data-fa59f9f6b5.insel-kinos.de^
 ||data-fa59f9f6b5.kino-bad-salzuflen.de^
 ||data-fa59f9f6b5.kino-buedingen.de^
 ||data-fa59f9f6b5.kino-holzminden.de^
@@ -2073,6 +2075,7 @@
 ||pool4.ioam.de^
 ||pool5.ioam.de^
 ||report.oewa.at^
+||source-66584305d5.mainpost.de^
 ||source-ed91a21bf0.dastelefonbuch.de^
 ||stage2.apps.iocnt.de^
 ||storefront-api-gateway-market-dev.apps.iocnt.de^
@@ -2083,4 +2086,4 @@
 ||www.apps.iocnt.de^
 ||www2.dk-online.de^
 ||xnasldata-63224ea7ba.apps.iocnt.de^
-||source-66584305d5.mainpost.de^
+||acksrc.chip.de^

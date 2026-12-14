@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796646860601        ; Serial
+           1797255599381        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -68,6 +68,7 @@ aaaa.kinkscams.com CNAME .
 aaaa.mycamtv.com CNAME .
 aaaa.omg.adult CNAME .
 aaaa.spankbanglive.com CNAME .
+aaaa.strip.chat CNAME .
 aaaa.stripchat.beeg.com CNAME .
 aaaa.stripchat.ooo CNAME .
 aaaa.strp.chat CNAME .
@@ -583,6 +584,7 @@ ar.drtuberlive.com CNAME .
 ar.eronite.chat CNAME .
 ar.fikfapcams.com CNAME .
 ar.hot-india.com CNAME .
+ar.hotchinacams.com CNAME .
 ar.hotliveporn.com CNAME .
 ar.hotzcam.com CNAME .
 ar.instantfapcams.com CNAME .
@@ -689,6 +691,7 @@ assets.cambaddies.com CNAME .
 assets.drtuberlive.com CNAME .
 assets.fikfapcams.com CNAME .
 assets.hot-india.com CNAME .
+assets.hotzcam.com CNAME .
 assets.instantfapcams.com CNAME .
 assets.myavlive.com CNAME .
 assets.mycamtv.com CNAME .
@@ -700,12 +703,14 @@ assets.sexfortokens.com CNAME .
 assets.sexygirlspics.live CNAME .
 assets.spankbanglive.com CNAME .
 assets.strip.chat CNAME .
+assets.stripcamshows.com CNAME .
 assets.stripchat.beeg.com CNAME .
 assets.stripchat.dk CNAME .
 assets.stripchat.io CNAME .
 assets.stripchat.ooo CNAME .
 assets.stripchat.plus CNAME .
 assets.stripchat2.com CNAME .
+assets.stripchatsex.com CNAME .
 assets.tiktits.com CNAME .
 assets.tklivechat.com CNAME .
 assets.xham.live CNAME .
@@ -935,9 +940,11 @@ bg.boyfriend.show CNAME .
 bg.drtuberlive.com CNAME .
 bg.fikfapcams.com CNAME .
 bg.hot-india.com CNAME .
+bg.hotchinacams.com CNAME .
 bg.hotliveporn.com CNAME .
 bg.myavlive.com CNAME .
 bg.mycamtv.com CNAME .
+bg.omg.adult CNAME .
 bg.sc7.com CNAME .
 bg.sc8.com CNAME .
 bg.sexchatters.com CNAME .
@@ -1008,6 +1015,7 @@ bn.campirates.com CNAME .
 bn.drtuberlive.com CNAME .
 bn.fikfapcams.com CNAME .
 bn.hot-india.com CNAME .
+bn.hotchinacams.com CNAME .
 bn.hotliveporn.com CNAME .
 bn.hotzcam.com CNAME .
 bn.hotzcam.combn.hotzcam.com CNAME .
@@ -1095,6 +1103,7 @@ br.darmowesexkamerki.com CNAME .
 br.drtuberlive.com CNAME .
 br.fikfapcams.com CNAME .
 br.hot-india.com CNAME .
+br.hotchinacams.com CNAME .
 br.hotliveporn.com CNAME .
 br.hotzcam.com CNAME .
 br.instantfapcams.com CNAME .
@@ -2429,6 +2438,7 @@ cs.celebjihad.live CNAME .
 cs.drtuberlive.com CNAME .
 cs.fikfapcams.com CNAME .
 cs.hot-india.com CNAME .
+cs.hotchinacams.com CNAME .
 cs.hotliveporn.com CNAME .
 cs.hotzcam.com CNAME .
 cs.hotzcam.comcs.hotzcam.com CNAME .
@@ -2457,6 +2467,7 @@ cs.stripchat.porn CNAME .
 cs.stripchat2.com CNAME .
 cs.strp.chat CNAME .
 cs.tiktits.com CNAME .
+cs.tklivechat.com CNAME .
 cs.tranny.show CNAME .
 cs.xham.live CNAME .
 cs.xhlive.net CNAME .
@@ -2526,7 +2537,9 @@ d8c38273daff0d530a1da5473338bb6a.myavlive.com CNAME .
 da.aznudelive.com CNAME .
 da.boyfriend.show CNAME .
 da.cambaddies.com CNAME .
+da.celebjihad.live CNAME .
 da.fikfapcams.com CNAME .
+da.hotchinacams.com CNAME .
 da.hotliveporn.com CNAME .
 da.hotzcam.com CNAME .
 da.myavlive.com CNAME .
@@ -2543,6 +2556,7 @@ da.strip.chat CNAME .
 da.stripchat.dk CNAME .
 da.stripchat.io CNAME .
 da.tiktits.com CNAME .
+da.tranny.show CNAME .
 da.xham.live CNAME .
 da.xhlive.net CNAME .
 da.xhlive.org CNAME .
@@ -2665,6 +2679,7 @@ de.86cams.com CNAME .
 de.aznudelive.com CNAME .
 de.boyfriend.show CNAME .
 de.cambaddies.com CNAME .
+de.cams-showtime.live CNAME .
 de.camsplanetlive.com CNAME .
 de.camsvibes.com CNAME .
 de.celebjihad.live CNAME .
@@ -2677,8 +2692,10 @@ de.hotchinacams.com CNAME .
 de.hotliveporn.com CNAME .
 de.hotzcam.com CNAME .
 de.instantfapcams.com CNAME .
+de.jerkandsquirtcam.com CNAME .
 de.liveandsexy.cam CNAME .
 de.livecamlovetr.com CNAME .
+de.livesextape.com CNAME .
 de.myavlive.com CNAME .
 de.mycamtv.com CNAME .
 de.nsfwlivechat.com CNAME .
@@ -2699,6 +2716,8 @@ de.showtime-cams.live CNAME .
 de.spankbanglive.com CNAME .
 de.strip-chat.club CNAME .
 de.strip.chat CNAME .
+de.stripcamshows.com CNAME .
+de.stripchat.be CNAME .
 de.stripchat.beeg.com CNAME .
 de.stripchat.direct CNAME .
 de.stripchat.dk CNAME .
@@ -2707,8 +2726,11 @@ de.stripchat.lgbt CNAME .
 de.stripchat.ooo CNAME .
 de.stripchat.porn CNAME .
 de.stripchat.run CNAME .
+de.stripchat.vision CNAME .
 de.stripchat2.com CNAME .
+de.stripchatrooms.com CNAME .
 de.stripchats.global CNAME .
+de.stripchatsex.com CNAME .
 de.stripxlive.com CNAME .
 de.strp.chat CNAME .
 de.tiktits.com CNAME .
@@ -2721,6 +2743,8 @@ de.xhlive.net CNAME .
 de.xhlive.org CNAME .
 de.xmates.com CNAME .
 de66-view.myavlive.com CNAME .
+deadcheck-wc-24521ed5dc0c.stripchat.run CNAME .
+deadcheck-wc-2c176892334c.hotzcam.com CNAME .
 deadcheck-wc-c9e323f770bf.hotzcam.com CNAME .
 deals.aznudelive.com CNAME .
 deals.boyfriend.show CNAME .
@@ -3364,10 +3388,12 @@ el.colsex.comel.colsex.com CNAME .
 el.drtuberlive.com CNAME .
 el.fikfapcams.com CNAME .
 el.hot-india.com CNAME .
+el.hotchinacams.com CNAME .
 el.hotliveporn.com CNAME .
 el.hotzcam.com CNAME .
 el.instantfapcams.com CNAME .
 el.kinkscams.com CNAME .
+el.live7mm.tv CNAME .
 el.myavlive.com CNAME .
 el.mycamtv.com CNAME .
 el.nsfwlivechat.com CNAME .
@@ -3446,6 +3472,7 @@ eli-dev1.myavlive.com CNAME .
 elino01.myavlive.com CNAME .
 elneon.stripchat.beeg.com CNAME .
 elpegasus.stripchat.beeg.com CNAME .
+email.hot-india.com CNAME .
 email.setup.go.xham.live CNAME .
 email.wing.go.xham.live CNAME .
 email19.myavlive.com CNAME .
@@ -3578,6 +3605,7 @@ es.darmowesexkamerki.com CNAME .
 es.drtuberlive.com CNAME .
 es.fikfapcams.com CNAME .
 es.hot-india.com CNAME .
+es.hotchinacams.com CNAME .
 es.hotliveporn.com CNAME .
 es.hotzcam.com CNAME .
 es.instantfapcams.com CNAME .
@@ -3884,6 +3912,7 @@ fi.cambaddies.com CNAME .
 fi.celebjihad.live CNAME .
 fi.fikfapcams.com CNAME .
 fi.hot-india.com CNAME .
+fi.hotchinacams.com CNAME .
 fi.hotliveporn.com CNAME .
 fi.hotzcam.com CNAME .
 fi.instantfapcams.com CNAME .
@@ -4087,6 +4116,7 @@ fr.showtime-cams.live CNAME .
 fr.spankbanglive.com CNAME .
 fr.strip-chat.club CNAME .
 fr.strip.chat CNAME .
+fr.stripcamshows.com CNAME .
 fr.stripchat.be CNAME .
 fr.stripchat.beeg.com CNAME .
 fr.stripchat.direct CNAME .
@@ -4098,8 +4128,10 @@ fr.stripchat.porn CNAME .
 fr.stripchat.run CNAME .
 fr.stripchat.vision CNAME .
 fr.stripchat2.com CNAME .
+fr.stripchatrooms.com CNAME .
 fr.stripchats.global CNAME .
 fr.stripchats.globalfr.stripchats.global CNAME .
+fr.stripchatsex.com CNAME .
 fr.strp.chat CNAME .
 fr.tiktits.com CNAME .
 fr.tklivechat.com CNAME .
@@ -4390,6 +4422,7 @@ go.aznudelive.com CNAME .
 go.bbbb.spankbanglive.com CNAME .
 go.bbbb.stripchat.beeg.com CNAME .
 go.bbbb.stripchat.ooo CNAME .
+go.bbbb.strp.chat CNAME .
 go.bn.sexchatters.com CNAME .
 go.bn.xham.live CNAME .
 go.boyfriend.show CNAME .
@@ -4409,6 +4442,7 @@ go.eronite.chat CNAME .
 go.fi.xhlive.org CNAME .
 go.fikfapcams.com CNAME .
 go.hot-india.com CNAME .
+go.hotchinacams.com CNAME .
 go.hotliveporn.com CNAME .
 go.hotzcam.com CNAME .
 go.id.cambaddies.com CNAME .
@@ -4447,6 +4481,7 @@ go.showtime-cams.live CNAME .
 go.spankbanglive.com CNAME .
 go.strip-chat.club CNAME .
 go.strip.chat CNAME .
+go.stripcamshows.com CNAME .
 go.stripchat.be CNAME .
 go.stripchat.beeg.com CNAME .
 go.stripchat.direct CNAME .
@@ -4644,12 +4679,14 @@ he.celebjihad.live CNAME .
 he.drtuberlive.com CNAME .
 he.fikfapcams.com CNAME .
 he.hot-india.com CNAME .
+he.hotchinacams.com CNAME .
 he.hotliveporn.com CNAME .
 he.hotzcam.com CNAME .
 he.myavlive.com CNAME .
 he.mycamtv.com CNAME .
 he.nsfwlivechat.com CNAME .
 he.omg.adult CNAME .
+he.porndudecams.com CNAME .
 he.sc7.com CNAME .
 he.sc8.com CNAME .
 he.sexchatters.com CNAME .
@@ -4784,6 +4821,7 @@ hr.drtuberlive.com CNAME .
 hr.edm.go.xham.live CNAME .
 hr.fikfapcams.com CNAME .
 hr.hot-india.com CNAME .
+hr.hotchinacams.com CNAME .
 hr.hotliveporn.com CNAME .
 hr.hotzcam.com CNAME .
 hr.live7mm.tv CNAME .
@@ -4841,6 +4879,7 @@ hu.drtuberlive.com CNAME .
 hu.enterpriseregistration.stripchat.beeg.com CNAME .
 hu.fikfapcams.com CNAME .
 hu.hot-india.com CNAME .
+hu.hotchinacams.com CNAME .
 hu.hotliveporn.com CNAME .
 hu.hotzcam.com CNAME .
 hu.instantfapcams.com CNAME .
@@ -4937,6 +4976,7 @@ id.colsex.com CNAME .
 id.drtuberlive.com CNAME .
 id.fikfapcams.com CNAME .
 id.hot-india.com CNAME .
+id.hotchinacams.com CNAME .
 id.hotliveporn.com CNAME .
 id.hotzcam.com CNAME .
 id.instantfapcams.com CNAME .
@@ -5020,6 +5060,8 @@ imap.stripchat.tips CNAME .
 imap.tiktits.com CNAME .
 imap.xmates.com CNAME .
 imap0dno.stripchat.beeg.com CNAME .
+imap4.hot-india.com CNAME .
+img-sa.stripchatsex.com CNAME .
 img.aznudelive.com CNAME .
 img.boyfriend.show CNAME .
 img.cambaddies.com CNAME .
@@ -5241,6 +5283,7 @@ it.darmowesexkamerki.com CNAME .
 it.drtuberlive.com CNAME .
 it.fikfapcams.com CNAME .
 it.hot-india.com CNAME .
+it.hotchinacams.com CNAME .
 it.hotliveporn.com CNAME .
 it.hotzcam.com CNAME .
 it.instantfapcams.com CNAME .
@@ -5283,6 +5326,7 @@ it.xhlive.netit.xhlive.net CNAME .
 it.xhlive.org CNAME .
 it.xmates.com CNAME .
 it3-ascent.myavlive.com CNAME .
+ita.hotchinacams.com CNAME .
 ita.myavlive.com CNAME .
 ita.strip-chat.club CNAME .
 ita.stripchat.dk CNAME .
@@ -5310,6 +5354,7 @@ ja.colsex.comja.colsex.com CNAME .
 ja.drtuberlive.com CNAME .
 ja.fikfapcams.com CNAME .
 ja.hot-india.com CNAME .
+ja.hotchinacams.com CNAME .
 ja.hotliveporn.com CNAME .
 ja.hotzcam.com CNAME .
 ja.instantfapcams.com CNAME .
@@ -5610,6 +5655,7 @@ ko.colsex.com CNAME .
 ko.drtuberlive.com CNAME .
 ko.fikfapcams.com CNAME .
 ko.hot-india.com CNAME .
+ko.hotchinacams.com CNAME .
 ko.hotliveporn.com CNAME .
 ko.hotzcam.com CNAME .
 ko.instantfapcams.com CNAME .
@@ -6451,6 +6497,7 @@ ms.celebjihad.live CNAME .
 ms.drtuberlive.com CNAME .
 ms.fikfapcams.com CNAME .
 ms.hot-india.com CNAME .
+ms.hotchinacams.com CNAME .
 ms.hotliveporn.com CNAME .
 ms.hotzcam.com CNAME .
 ms.myavlive.com CNAME .
@@ -6690,6 +6737,7 @@ nl.colsex.comnl.colsex.com CNAME .
 nl.drtuberlive.com CNAME .
 nl.fikfapcams.com CNAME .
 nl.hot-india.com CNAME .
+nl.hotchinacams.com CNAME .
 nl.hotliveporn.com CNAME .
 nl.hotzcam.com CNAME .
 nl.instantfapcams.com CNAME .
@@ -6766,6 +6814,7 @@ no.colsex.com CNAME .
 no.drtuberlive.com CNAME .
 no.fikfapcams.com CNAME .
 no.hot-india.com CNAME .
+no.hotchinacams.com CNAME .
 no.hotliveporn.com CNAME .
 no.hotzcam.com CNAME .
 no.instantfapcams.com CNAME .
@@ -6783,6 +6832,7 @@ no.sexfortokens.com CNAME .
 no.sexygirlspics.live CNAME .
 no.shemale.show CNAME .
 no.spankbanglive.com CNAME .
+no.strip.chat CNAME .
 no.stripchat.be CNAME .
 no.stripchat.beeg.com CNAME .
 no.stripchat.dk CNAME .
@@ -7582,6 +7632,7 @@ poc-analytic.omg.adult CNAME .
 poc-set.xmates.com CNAME .
 poczta.hot-india.com CNAME .
 pocztajp.stripchat.beeg.com CNAME .
+pol.hotchinacams.com CNAME .
 pol.myavlive.com CNAME .
 pol.stripchat.dk CNAME .
 pol.stripchat.io CNAME .
@@ -8037,6 +8088,7 @@ pt.darmowesexkamerki.com CNAME .
 pt.drtuberlive.com CNAME .
 pt.fikfapcams.com CNAME .
 pt.hot-india.com CNAME .
+pt.hotchinacams.com CNAME .
 pt.hotliveporn.com CNAME .
 pt.hotzcam.com CNAME .
 pt.instantfapcams.com CNAME .
@@ -8471,6 +8523,7 @@ ro.drtuberlive.com CNAME .
 ro.eronite.chat CNAME .
 ro.fikfapcams.com CNAME .
 ro.hot-india.com CNAME .
+ro.hotchinacams.com CNAME .
 ro.hotliveporn.com CNAME .
 ro.hotzcam.com CNAME .
 ro.instantfapcams.com CNAME .
@@ -8551,6 +8604,7 @@ ru.drtuberlive.com CNAME .
 ru.eronite.chat CNAME .
 ru.fikfapcams.com CNAME .
 ru.hot-india.com CNAME .
+ru.hotchinacams.com CNAME .
 ru.hotliveporn.com CNAME .
 ru.hotzcam.com CNAME .
 ru.hotzcam.comru.hotzcam.com CNAME .
@@ -9051,6 +9105,7 @@ sk.celebjihad.live CNAME .
 sk.drtuberlive.com CNAME .
 sk.fikfapcams.com CNAME .
 sk.hot-india.com CNAME .
+sk.hotchinacams.com CNAME .
 sk.hotliveporn.com CNAME .
 sk.hotzcam.com CNAME .
 sk.myavlive.com CNAME .
@@ -9709,6 +9764,7 @@ sv.drtuberlive.com CNAME .
 sv.eronite.chat CNAME .
 sv.fikfapcams.com CNAME .
 sv.hot-india.com CNAME .
+sv.hotchinacams.com CNAME .
 sv.hotliveporn.com CNAME .
 sv.hotzcam.com CNAME .
 sv.hotzcam.comsv.hotzcam.com CNAME .
@@ -9790,6 +9846,7 @@ sync.tranny.show CNAME .
 sync.xhlive.cam CNAME .
 sysadmin.drtuberlive.com CNAME .
 system37.chiccams.com CNAME .
+t.spankbanglive.com CNAME .
 t.xhlive.org CNAME .
 ta.myavlive.com CNAME .
 tamilsex-stories4u.myavlive.com CNAME .
@@ -9998,6 +10055,7 @@ th.colsex.com CNAME .
 th.drtuberlive.com CNAME .
 th.fikfapcams.com CNAME .
 th.hot-india.com CNAME .
+th.hotchinacams.com CNAME .
 th.hotliveporn.com CNAME .
 th.hotzcam.com CNAME .
 th.instantfapcams.com CNAME .
@@ -10021,6 +10079,7 @@ th.stripchat.io CNAME .
 th.stripchat.ooo CNAME .
 th.stripchat2.com CNAME .
 th.strp.chat CNAME .
+th.t.spankbanglive.com CNAME .
 th.tiktits.com CNAME .
 th.tklivechat.com CNAME .
 th.tranny.show CNAME .
@@ -10147,6 +10206,7 @@ tr.eronite.chat CNAME .
 tr.fikfapcams.com CNAME .
 tr.hornygirls.chat CNAME .
 tr.hot-india.com CNAME .
+tr.hotchinacams.com CNAME .
 tr.hotliveporn.com CNAME .
 tr.hotzcam.com CNAME .
 tr.instantfapcams.com CNAME .
@@ -10344,6 +10404,7 @@ ua.colsex.com CNAME .
 ua.drtuberlive.com CNAME .
 ua.fikfapcams.com CNAME .
 ua.hot-india.com CNAME .
+ua.hotchinacams.com CNAME .
 ua.hotliveporn.com CNAME .
 ua.hotzcam.com CNAME .
 ua.hotzcam.comua.hotzcam.com CNAME .
@@ -10726,6 +10787,7 @@ vi.cz.stripchat.beeg.com CNAME .
 vi.drtuberlive.com CNAME .
 vi.fikfapcams.com CNAME .
 vi.hot-india.com CNAME .
+vi.hotchinacams.com CNAME .
 vi.hotliveporn.com CNAME .
 vi.hotzcam.com CNAME .
 vi.live.herecams.com CNAME .
@@ -11537,11 +11599,13 @@ www.stripchat.porn CNAME .
 www.stripchat.run CNAME .
 www.stripchat2.com CNAME .
 www.stripchats.global CNAME .
+www.stripchatsex.com CNAME .
 www.stripxlive.com CNAME .
 www.strp.chat CNAME .
 www.sv.colsex.comsv.colsex.com CNAME .
 www.sv.hotzcam.com CNAME .
 www.tiktits.com CNAME .
+www.tklivechat.com CNAME .
 www.tr.hotliveporn.com CNAME .
 www.tr.live7mm.tv CNAME .
 www.tr.sc8.com CNAME .
@@ -11907,13 +11971,16 @@ zh.stripchat.porn CNAME .
 zh.stripchat.run CNAME .
 zh.stripchat.vision CNAME .
 zh.stripchat2.com CNAME .
+zh.stripchatrooms.com CNAME .
 zh.stripchats.global CNAME .
+zh.stripchatsex.com CNAME .
 zh.strp.chat CNAME .
 zh.tiktits.com CNAME .
 zh.tklivechat.com CNAME .
 zh.tranny.show CNAME .
 zh.vrhub.live CNAME .
 zh.xham.live CNAME .
+zh.xhamsterlive.info CNAME .
 zh.xhlive.cam CNAME .
 zh.xhlive.net CNAME .
 zh.xhlive.org CNAME .
@@ -11964,6 +12031,7 @@ zt.hot-india.com CNAME .
 zt.hotchinacams.com CNAME .
 zt.hotliveporn.com CNAME .
 zt.hotzcam.com CNAME .
+zt.jerkandsquirtcam.com CNAME .
 zt.live7mm.tv CNAME .
 zt.liveandsexy.cam CNAME .
 zt.myavlive.com CNAME .
@@ -11982,7 +12050,10 @@ zt.sexygirlspics.live CNAME .
 zt.shemale.show CNAME .
 zt.spankbanglive.com CNAME .
 zt.strip.chat CNAME .
+zt.stripcamshows.com CNAME .
+zt.stripchat.be CNAME .
 zt.stripchat.beeg.com CNAME .
+zt.stripchat.direct CNAME .
 zt.stripchat.dk CNAME .
 zt.stripchat.io CNAME .
 zt.stripchat.lgbt CNAME .
@@ -11990,7 +12061,9 @@ zt.stripchat.ooo CNAME .
 zt.stripchat.porn CNAME .
 zt.stripchat.run CNAME .
 zt.stripchat2.com CNAME .
+zt.stripchatrooms.com CNAME .
 zt.stripchats.globalzt.stripchats.global CNAME .
+zt.stripchatsex.com CNAME .
 zt.strp.chat CNAME .
 zt.tiktits.com CNAME .
 zt.tklivechat.com CNAME .

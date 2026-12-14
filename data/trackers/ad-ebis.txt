@@ -252,7 +252,6 @@
 ||ebis.delis.co.jp^
 ||ebis.eiyoushi-tensyoku.com^
 ||ebis.forcas.com^
-||ebis.funai-finance.com^
 ||ebis.funaisoken.co.jp^
 ||ebis.glico-direct.jp^
 ||ebis.gokusen-ichiba.com^
@@ -262,7 +261,6 @@
 ||ebis.ihistory.inc^
 ||ebis.ihistory.site^
 ||ebis.j-l-m.co.jp^
-||ebis.jinzai-business.com^
 ||ebis.jobcan.jp^
 ||ebis.jobcan.ne.jp^
 ||ebis.jojoble.jp^

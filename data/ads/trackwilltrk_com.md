@@ -33,6 +33,7 @@
 | t.flowtrck.uno | r.trackwilltrk.com |
 | t.fluxmetric.website | r.trackwilltrk.com |
 | t.fluxtrck.site | r.trackwilltrk.com |
+| t.forgetrck.store | r.trackwilltrk.com |
 | t.gjtyhag.top | r.trackwilltrk.com |
 | t.gridtrck.tech | r.trackwilltrk.com |
 | t.javhd-trk.com | r.trackwilltrk.com |

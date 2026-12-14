@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796646860601        ; Serial
+           1797252725485        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -35,6 +35,7 @@ t.fasttrck.tech CNAME .
 t.flowtrck.uno CNAME .
 t.fluxmetric.website CNAME .
 t.fluxtrck.site CNAME .
+t.forgetrck.store CNAME .
 t.gjtyhag.top CNAME .
 t.gridtrck.tech CNAME .
 t.javhd-trk.com CNAME .

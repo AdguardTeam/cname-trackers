@@ -16,11 +16,11 @@
     * 100conversions.xml-eu-v4.ak-is2.net
     * 100conversions.xml-v4.ak-is2.net
     * 100conversions.xml.ak-is2.net
-    * 100conversions.xs.ak-is2.net
     * 152media.rtb-apac-v4.ak-is2.net
     * 152media.rtb-eu-v4.ak-is2.net
     * 152media.rtb-eu.ak-is2.net
     * 152media.rtb-useast-v4.ak-is2.net
+    * 152media.rtb-useast.ak-is2.net
     * 152media.rtb-uswest-v4.ak-is2.net
     * 152media.rtb-uswest.ak-is2.net
     * 152media.ui.ak-is2.net
@@ -67,13 +67,10 @@
     * ad-maven.xml-eu.ak-is2.net
     * ad-maven.xml.ak-is2.net
     * ad-maven.xs.ak-is2.net
-    * ad.iadxchange.xs.ak-is2.net
-    * adapace.cpm.ak-is2.net
     * adapace.rtb-apac.ak-is2.net
     * adapace.rtb-eu.ak-is2.net
     * adapace.rtb-useast.ak-is2.net
     * adapace.xml.ak-is2.net
-    * adapace.xs.ak-is2.net
     * adbidglobal.rtb-apac.ak-is2.net
     * adbidglobal.rtb-eu.ak-is2.net
     * adbidglobal.rtb-useast.ak-is2.net
@@ -100,8 +97,10 @@
     * adcanny.xml-v4.ak-is2.net
     * adcanny.xml.ak-is2.net
     * adcannyxml.aui.ak-is2.net
+    * adconclave.fs-eu.ak-is2.net
     * adconclave.fs.ak-is2.net
     * adconclave.rtb-eu-v4.ak-is2.net
+    * adconclave.xml-eu-v4.ak-is2.net
     * adconclave.xml-v4.ak-is2.net
     * adconclave.xml.ak-is2.net
     * adconflux.rtb-apac-v4.ak-is2.net
@@ -139,6 +138,7 @@
     * adflores.rtb-uswest.ak-is2.net
     * adflores.ui.ak-is2.net
     * adflores.xml.ak-is2.net
+    * adflores.xs.ak-is2.net
     * adflyer.fs-eu.ak-is2.net
     * adflyer.fs.ak-is2.net
     * adflyer.ui.ak-is2.net
@@ -150,10 +150,10 @@
     * adfootmedia.fs.ak-is2.net
     * adfootmedia.ui.ak-is2.net
     * adfootmedia.xml.ak-is2.net
+    * adgebra.cpm.ak-is2.net
     * adgebra.rtb-apac-v4.ak-is2.net
     * adgebra.rtb-apac.ak-is2.net
     * adgebra.ui.ak-is2.net
-    * adgebra.xs.ak-is2.net
     * adglister.fs-eu.ak-is2.net
     * adglister.fs.ak-is2.net
     * adglister.xml-eu-v4.ak-is2.net
@@ -237,6 +237,7 @@
     * adora.rtb-eu.ak-is2.net
     * adora.rtb-useast-v4.ak-is2.net
     * adora.rtb-useast.ak-is2.net
+    * adora.rtb-uswest.ak-is2.net
     * adora.xml-eu-v4.ak-is2.net
     * adora.xml-eu.ak-is2.net
     * adora.xml-v4.ak-is2.net
@@ -246,6 +247,7 @@
     * adpalladium.ui.ak-is2.net
     * adpalladium.xml.ak-is2.net
     * adpix.rtb-as-useast.ak-is2.net
+    * adpix.rtb-xs.ak-is2.net
     * adpluto.cpm.ak-is2.net
     * adpluto.rtb-apac-v4.ak-is2.net
     * adpluto.rtb-eu-v4.ak-is2.net
@@ -296,6 +298,7 @@
     * adsailor.xml-eu.ak-is2.net
     * adsailor.xml.ak-is2.net
     * adsbrain.xml.ak-is2.net
+    * adsbrain.xs.ak-is2.net
     * adscholars.fs-eu.ak-is2.net
     * adscholars.fs.ak-is2.net
     * adscholars.rtb-apac-v4.ak-is2.net
@@ -307,7 +310,9 @@
     * adscholars.xml-eu.ak-is2.net
     * adscholars.xml-v4.ak-is2.net
     * adscholars.xml.ak-is2.net
+    * adselect.fs.ak-is2.net
     * adselect.rtb-useast-v4.ak-is2.net
+    * adselect.rtb-useast.ak-is2.net
     * adselect.xml-v4.ak-is2.net
     * adsfloow.fs-eu.ak-is2.net
     * adsfloow.fs.ak-is2.net
@@ -328,7 +333,6 @@
     * adsimilate.ui.ak-is2.net
     * adsimilate.xml-v4.ak-is2.net
     * adsimilate.xml.ak-is2.net
-    * adsimilate.xs.ak-is2.net
     * adsolut.cpm.ak-is2.net
     * adsolut.rtb-apac.ak-is2.net
     * adsolut.rtb-eu.ak-is2.net
@@ -340,10 +344,6 @@
     * adsupplyexchange.fs.ak-is2.net
     * adsupplyexchange.xml-eu-v4.ak-is2.net
     * adsupplyexchange.xml-v4.ak-is2.net
-    * adsupplyexchange.xs.ak-is2.net
-    * adsyncglobal.click-useast.ak-is2.net
-    * adsyncglobal.rtb-as-useast.ak-is2.net
-    * adsyncglobal.win-useast.ak-is2.net
     * adtapmedia.fs-eu.ak-is2.net
     * adtapmedia.fs.ak-is2.net
     * adtapmedia.rtb-apac-v4.ak-is2.net
@@ -364,6 +364,7 @@
     * adtube.xml-eu.ak-is2.net
     * adtube.xml-v4.ak-is2.net
     * adtube.xml.ak-is2.net
+    * advantagedsp.rtb-xs.ak-is2.net
     * adventurefeeds.fs-eu.ak-is2.net
     * adventurefeeds.fs.ak-is2.net
     * adventurefeeds.rtb-apac.ak-is2.net
@@ -403,6 +404,7 @@
     * advlistings.xml-eu.ak-is2.net
     * advlistings.xml-v4.ak-is2.net
     * advlistings.xml.ak-is2.net
+    * advolt.xs.ak-is2.net
     * adxcircle.fs-eu.ak-is2.net
     * adxcircle.fs.ak-is2.net
     * adxcircle.xml-eu-v4.ak-is2.net
@@ -418,6 +420,7 @@
     * adxfactory.ui.ak-is2.net
     * adxfactory.xml-eu.ak-is2.net
     * adxfactory.xml.ak-is2.net
+    * adxmetric.fs-eu.ak-is2.net
     * adxmetric.fs.ak-is2.net
     * adxmetric.xml-eu-v4.ak-is2.net
     * adxmetric.xml-eu.ak-is2.net
@@ -432,6 +435,7 @@
     * adxpoint.xml-eu.ak-is2.net
     * adxpoint.xml-v4.ak-is2.net
     * adxpoint.xml.ak-is2.net
+    * adxpoint.xs.ak-is2.net
     * adxpointad.rtb-apac-v4.ak-is2.net
     * adxpointad.rtb-eu-v4.ak-is2.net
     * adxpointad.rtb-eu.ak-is2.net
@@ -509,8 +513,6 @@
     * amplifai.xml.ak-is2.net
     * ampx.rtb-as-useast.ak-is2.net
     * ampx.rtb-xs.ak-is2.net
-    * amtechads.ui.ak-is2.net
-    * amtechads.xml-v4.ak-is2.net
     * andbeyond.cpm.ak-is2.net
     * andbeyond.rtb-apac.ak-is2.net
     * andbeyond.rtb-eu.ak-is2.net
@@ -524,11 +526,11 @@
     * anytheengmedia.xml-eu.ak-is2.net
     * anytheengmedia.xml-v4.ak-is2.net
     * anytheengmedia.xml.ak-is2.net
-    * apexnative.xs.ak-is2.net
     * app-shake.aui.ak-is2.net
     * app-shake.ui.ak-is2.net
     * app-shake.xml-eu.ak-is2.net
     * app-shake.xml.ak-is2.net
+    * app-shake.xs.ak-is2.net
     * appbroda.rtb-useast-v4.ak-is2.net
     * appbroda.rtb-useast.ak-is2.net
     * appbroda.ui.ak-is2.net
@@ -556,6 +558,7 @@
     * appmonsta.rtb-ui.ak-is2.net
     * appmonsta.rtb-useast-v4.ak-is2.net
     * appmonsta.rtb-useast.ak-is2.net
+    * appmonsta.rtb-xs.ak-is2.net
     * appmonsta.ui.ak-is2.net
     * appmonsta.win-apac.ak-is2.net
     * appmonsta.win-eu.ak-is2.net
@@ -574,7 +577,9 @@
     * appocean.xs.ak-is2.net
     * apptimus.ui.ak-is2.net
     * arbigo.rtb-useast.ak-is2.net
+    * arteabee.rtb-xs.ak-is2.net
     * arteabee.ui.ak-is2.net
+    * artilleryads.rtb-xs.ak-is2.net
     * aserve1.cpm.ak-is2.net
     * aserve1.rtb-apac-v4.ak-is2.net
     * aserve1.rtb-apac.ak-is2.net
@@ -590,7 +595,6 @@
     * assemblyexchange.rtb-as-useast.ak-is2.net
     * assemblyexchange.win-useast.ak-is2.net
     * atunwadigital.ui.ak-is2.net
-    * audience.xs.ak-is2.net
     * audiencelab.rtb-as-useast.ak-is2.net
     * audiencesignal.ui.ak-is2.net
     * audienceye.fs-eu.ak-is2.net
@@ -600,6 +604,7 @@
     * audienceye.xml-eu.ak-is2.net
     * audienceye.xml-v4.ak-is2.net
     * audienceye.xml.ak-is2.net
+    * auspertv.xs.ak-is2.net
     * axiombid.fs-eu.ak-is2.net
     * axiombid.fs.ak-is2.net
     * axiombid.rtb-apac-v4.ak-is2.net
@@ -622,20 +627,19 @@
     * bappaads.ui.ak-is2.net
     * bappaads.xml-eu.ak-is2.net
     * bappaads.xml.ak-is2.net
+    * bappaads.xs.ak-is2.net
     * barcelona-backlinks.xml-v4.ak-is2.net
     * barcelona-backlinks.xml.ak-is2.net
-    * barcelona-backlinks.xs.ak-is2.net
     * bat-ads.rtb-uswest.ak-is2.net
     * bat-ads.ui.ak-is2.net
     * bcm.cpm.ak-is2.net
     * bcm.rtb-apac.ak-is2.net
     * bcm.rtb-eu.ak-is2.net
     * bcm.rtb-uswest.ak-is2.net
-    * bcm.xs.ak-is2.net
     * bcnmonetize.aui.ak-is2.net
     * bcnmonetize.fs.ak-is2.net
     * bcnmonetize.xml.ak-is2.net
-    * bedroombid.xs.ak-is2.net
+    * beenbid.xs.ak-is2.net
     * benrif-solutions.fs-eu.ak-is2.net
     * benrif-solutions.fs.ak-is2.net
     * benrif-solutions.ui.ak-is2.net
@@ -655,6 +659,7 @@
     * bidargo.fs-eu.ak-is2.net
     * bidargo.fs.ak-is2.net
     * bidargo.rtb-eu-v4.ak-is2.net
+    * bidargo.rtb-eu.ak-is2.net
     * bidargo.rtb-useast-v4.ak-is2.net
     * bidargo.rtb-useast.ak-is2.net
     * bidargo.xml-eu-v4.ak-is2.net
@@ -670,16 +675,17 @@
     * bidderads.xml-eu-v4.ak-is2.net
     * bidderads.xml-v4.ak-is2.net
     * bidderads.xml.ak-is2.net
-    * bidderads.xs.ak-is2.net
     * bidmetrix.rtb-as-useast.ak-is2.net
     * bidmonetize.xml.ak-is2.net
     * bidqon.rtb-useast-v4.ak-is2.net
     * bidqon.rtb-useast.ak-is2.net
+    * bidqon.xs.ak-is2.net
     * billyrtb.fs.ak-is2.net
     * billyrtb.ui.ak-is2.net
     * blastmedia.fs-eu.ak-is2.net
     * blastmedia.fs.ak-is2.net
     * blastmedia.rtb-apac-v4.ak-is2.net
+    * blastmedia.rtb-apac.ak-is2.net
     * blastmedia.rtb-eu-v4.ak-is2.net
     * blastmedia.rtb-eu.ak-is2.net
     * blastmedia.rtb-useast-v4.ak-is2.net
@@ -709,6 +715,7 @@
     * blueparrot.xml.ak-is2.net
     * blutonic.cpm.ak-is2.net
     * blutonic.rtb-apac-v4.ak-is2.net
+    * blutonic.rtb-eu-v4.ak-is2.net
     * blutonic.rtb-useast-v4.ak-is2.net
     * blutonic.rtb-uswest-v4.ak-is2.net
     * blutonic.xs.ak-is2.net
@@ -730,6 +737,7 @@
     * boldthrives.xml-eu.ak-is2.net
     * boldthrives.xml-v4.ak-is2.net
     * boldthrives.xml.ak-is2.net
+    * bonanza.rtb-xs.ak-is2.net
     * branchdiscovery.rtb-apac-v4.ak-is2.net
     * branchdiscovery.rtb-apac.ak-is2.net
     * branchdiscovery.rtb-eu-v4.ak-is2.net
@@ -746,6 +754,7 @@
     * branchdsp.win-useast.ak-is2.net
     * branchdsp.win-uswest.ak-is2.net
     * brightmountainads.rtb-eu.ak-is2.net
+    * buhomedia.rtb-xs.ak-is2.net
     * busyads.ui.ak-is2.net
     * bvsrv.wp.ak-is2.net
     * bvsrv.xml.ak-is2.net
@@ -781,8 +790,8 @@
     * cerineas.wp.ak-is2.net
     * cerineas.xml-eu.ak-is2.net
     * cerineas.xml.ak-is2.net
+    * cerineas.xs.ak-is2.net
     * chaching.ui.ak-is2.net
-    * chaoticinteractions.xs.ak-is2.net
     * chocolateplatform.cpm.ak-is2.net
     * chocolateplatform.rtb-apac-v4.ak-is2.net
     * chocolateplatform.rtb-apac.ak-is2.net
@@ -800,7 +809,6 @@
     * clearbidtechnologies.xml-eu.ak-is2.net
     * clearbidtechnologies.xml-v4.ak-is2.net
     * clearbidtechnologies.xml.ak-is2.net
-    * clearsbid.xs.ak-is2.net
     * clickmenia.fs.ak-is2.net
     * clickmenia.ui.ak-is2.net
     * clickmenia.xml.ak-is2.net
@@ -817,13 +825,14 @@
     * clickmi.xml-eu.ak-is2.net
     * clickmi.xml-v4.ak-is2.net
     * clickmi.xml.ak-is2.net
-    * clickmi.xs.ak-is2.net
+    * clickoutmedia.rtb-xs.ak-is2.net
     * clicktoring.fs.ak-is2.net
     * clicktoring.ui.ak-is2.net
     * clicktoring.xml.ak-is2.net
     * clickvoraads.fs-eu.ak-is2.net
     * clickvoraads.fs.ak-is2.net
     * clickvoraads.xml-eu-v4.ak-is2.net
+    * clickvoraads.xml-eu.ak-is2.net
     * clickvoraads.xml-v4.ak-is2.net
     * clickvoraads.xml.ak-is2.net
     * clixcrafts.fs-eu.ak-is2.net
@@ -848,9 +857,11 @@
     * clixwells.rtb.ak-is2.net
     * clixwells.ui.ak-is2.net
     * clixwells.xml.ak-is2.net
+    * comebid.xs.ak-is2.net
     * contentsrch.fs.ak-is2.net
     * contentsrch.wp.ak-is2.net
     * contentsrch.xml-v4.ak-is2.net
+    * contentsrch.xs.ak-is2.net
     * convergeselect.click-eu.ak-is2.net
     * convergeselect.click-uswest.ak-is2.net
     * convergeselect.cpm.ak-is2.net
@@ -872,6 +883,7 @@
     * convertap.rtb-useast.ak-is2.net
     * convertap.xml-v4.ak-is2.net
     * conxstream.xml.ak-is2.net
+    * conxstream.xs.ak-is2.net
     * cookies.rtb-ui.ak-is2.net
     * cortexbid.fs-eu.ak-is2.net
     * cortexbid.fs.ak-is2.net
@@ -925,8 +937,8 @@
     * crakrevenue.xml.ak-is2.net
     * crakrevenue.xs.ak-is2.net
     * cranberryads.rtb-useast-v4.ak-is2.net
+    * cranberryads.xs.ak-is2.net
     * critic.ui.ak-is2.net
-    * critic.xs.ak-is2.net
     * crowdegic.rtb-eu.ak-is2.net
     * crowdegic.rtb-useast.ak-is2.net
     * crowdegic.ui.ak-is2.net
@@ -938,7 +950,6 @@
     * ctrtraffic.xml-eu.ak-is2.net
     * ctrtraffic.xml-v4.ak-is2.net
     * ctrtraffic.xml.ak-is2.net
-    * cue7ven.xs.ak-is2.net
     * danarimedia.fs.ak-is2.net
     * danarimedia.ui.ak-is2.net
     * danarimedia.xml-v4.ak-is2.net
@@ -950,14 +961,17 @@
     * dataverixa.xml-eu.ak-is2.net
     * dataverixa.xml-v4.ak-is2.net
     * dataverixa.xml.ak-is2.net
+    * dataverixa.xs.ak-is2.net
     * datawrkz.rtb-useast-v4.ak-is2.net
     * datawrkz.ui.ak-is2.net
     * dbegantotireo.xml.ak-is2.net
     * degpeg.rtb-useast.ak-is2.net
+    * degpeg.xs.ak-is2.net
     * delivrdsp.click-useast.ak-is2.net
     * delivrdsp.rtb-as-useast.ak-is2.net
     * delivrdsp.rtb-xs.ak-is2.net
     * delivrdsp.win-useast.ak-is2.net
+    * delivrdsp.xs.ak-is2.net
     * demandzoo.click-useast.ak-is2.net
     * demandzoo.rtb-as-apac.ak-is2.net
     * demandzoo.rtb-as-eu.ak-is2.net
@@ -978,6 +992,9 @@
     * didna.ui.ak-is2.net
     * digidayin.rtb-useast-v4.ak-is2.net
     * digidayin.ui.ak-is2.net
+    * digidayin.xs.ak-is2.net
+    * digimodo.rtb-xs.ak-is2.net
+    * displayio.cpm.ak-is2.net
     * displayio.rtb-apac.ak-is2.net
     * displayio.rtb-eu.ak-is2.net
     * displayio.rtb-useast.ak-is2.net
@@ -1003,8 +1020,8 @@
     * domitize.xml-eu-v4.ak-is2.net
     * domitize.xml-v4.ak-is2.net
     * domitize.xml.ak-is2.net
-    * domitize.xs.ak-is2.net
     * droundhertou.xml.ak-is2.net
+    * dynatondata.xs.ak-is2.net
     * e-volution.click-apac.ak-is2.net
     * e-volution.click-eu.ak-is2.net
     * e-volution.click-useast.ak-is2.net
@@ -1017,6 +1034,7 @@
     * e-volution.ui.ak-is2.net
     * e-volution.win-eu.ak-is2.net
     * e-volution.win-uswest.ak-is2.net
+    * e-volution.xs.ak-is2.net
     * edgexml.fs-eu.ak-is2.net
     * edgexml.fs.ak-is2.net
     * edgexml.ui.ak-is2.net
@@ -1030,6 +1048,7 @@
     * engagesimply.rtb-as-useast.ak-is2.net
     * entravision.ui.ak-is2.net
     * epeex.xml.ak-is2.net
+    * epeex.xs.ak-is2.net
     * epikads.fs-eu.ak-is2.net
     * epikads.fs.ak-is2.net
     * epikads.rtb-apac-v4.ak-is2.net
@@ -1043,12 +1062,13 @@
     * epikads.xml-eu.ak-is2.net
     * epikads.xml-v4.ak-is2.net
     * epikads.xml.ak-is2.net
+    * epikads.xs.ak-is2.net
     * ergadx.rtb-apac.ak-is2.net
     * ergadx.rtb-eu.ak-is2.net
     * ergadx.rtb-useast.ak-is2.net
     * ergadx.rtb-uswest.ak-is2.net
-    * ergadx.xs.ak-is2.net
     * ertisaridiculouta.xml.ak-is2.net
+    * ertisaridiculouta.xs.ak-is2.net
     * evidnt.rtb-as-useast.ak-is2.net
     * eximdigital.fs-eu.ak-is2.net
     * eximdigital.fs.ak-is2.net
@@ -1068,14 +1088,16 @@
     * explorads.aui.ak-is2.net
     * explorads.fs-eu.ak-is2.net
     * explorads.fs.ak-is2.net
+    * explorads.rtb.ak-is2.net
     * explorads.ui.ak-is2.net
     * explorads.xml-eu-v4.ak-is2.net
     * explorads.xml-eu.ak-is2.net
     * explorads.xml-v4.ak-is2.net
     * explorads.xml.ak-is2.net
     * extvlabs.rtb-ui.ak-is2.net
-    * extvlabs.xs.ak-is2.net
+    * extvlabs.rtb-xs.ak-is2.net
     * eyandfarto.xml.ak-is2.net
+    * eyandfarto.xs.ak-is2.net
     * ezmob.aui.ak-is2.net
     * ezmob.cpm.ak-is2.net
     * ezmob.fs-eu.ak-is2.net
@@ -1094,6 +1116,7 @@
     * ezmob.xml.ak-is2.net
     * ezmob.xs.ak-is2.net
     * fastbid.xml.ak-is2.net
+    * fastbid.xs.ak-is2.net
     * feedad.rtb-as-eu.ak-is2.net
     * feedad.rtb-ui.ak-is2.net
     * felixads.fs-eu.ak-is2.net
@@ -1102,7 +1125,9 @@
     * felixads.rtb-useast.ak-is2.net
     * felixads.ui.ak-is2.net
     * felixads.xml-v4.ak-is2.net
+    * felixads.xs.ak-is2.net
     * fidgiant.xml.ak-is2.net
+    * fidgiant.xs.ak-is2.net
     * fidmakr.xml-v4.ak-is2.net
     * flairads.fs.ak-is2.net
     * flairads.rtb-apac.ak-is2.net
@@ -1138,9 +1163,11 @@
     * foremedia.rtb-ui.ak-is2.net
     * foremedia.rtb-useast.ak-is2.net
     * foremedia.rtb-uswest.ak-is2.net
+    * foremedia.rtb-xs.ak-is2.net
     * foremedia.ui.ak-is2.net
     * foremedia.xml-eu.ak-is2.net
     * foremedia.xml.ak-is2.net
+    * foremedia.xs.ak-is2.net
     * freevpnplanet.rtb-apac-v4.ak-is2.net
     * freevpnplanet.rtb-apac.ak-is2.net
     * freevpnplanet.rtb-eu-v4.ak-is2.net
@@ -1152,6 +1179,7 @@
     * freevpnplanet.ui.ak-is2.net
     * freevpnplanet.xml-v4.ak-is2.net
     * freevpnplanet.xml.ak-is2.net
+    * freevpnplanet.xs.ak-is2.net
     * frequency.fs-eu.ak-is2.net
     * frequency.fs.ak-is2.net
     * frequency.rtb-apac-v4.ak-is2.net
@@ -1164,6 +1192,7 @@
     * frequency.xml-eu.ak-is2.net
     * frequency.xml-v4.ak-is2.net
     * frequency.xml.ak-is2.net
+    * fusionforcex.xs.ak-is2.net
     * fw.ui.ak-is2.net
     * gammae.rtb-as-useast.ak-is2.net
     * geoadserver.ui.ak-is2.net
@@ -1173,6 +1202,7 @@
     * giantpanda.xml.ak-is2.net
     * globalsun.cpm.ak-is2.net
     * globalsun.ui.ak-is2.net
+    * globalsun.xs.ak-is2.net
     * globlemath.fs-eu.ak-is2.net
     * globlemath.fs.ak-is2.net
     * globlemath.rtb-apac-v4.ak-is2.net
@@ -1188,14 +1218,18 @@
     * globlemath.xml.ak-is2.net
     * go-rilla.ui.ak-is2.net
     * goclickz.ui.ak-is2.net
+    * goleftmedia.rtb-xs.ak-is2.net
     * goodbid.xs.ak-is2.net
+    * goodgamer.rtb-xs.ak-is2.net
     * goodgamer.ui.ak-is2.net
+    * goodgamer.xs.ak-is2.net
     * gravityadnetwork.rtb-as-apac.ak-is2.net
     * gravityadnetwork.rtb-as-useast.ak-is2.net
     * gravityadnetwork.rtb-xs.ak-is2.net
     * greedygame.rtb-useast-v4.ak-is2.net
     * greedygame.rtb-useast.ak-is2.net
     * greedygame.ui.ak-is2.net
+    * greedygame.xs.ak-is2.net
     * greenlightclix.fs-eu.ak-is2.net
     * greenlightclix.fs.ak-is2.net
     * greenlightclix.rtb-uswest.ak-is2.net
@@ -1206,9 +1240,10 @@
     * greenlightclix.xml.ak-is2.net
     * heautumncam.xml.ak-is2.net
     * hefeltlonelya.xml.ak-is2.net
-    * hefeltlonelya.xs.ak-is2.net
     * hehasnoconv.xml.ak-is2.net
+    * hehasnoconv.xs.ak-is2.net
     * hewasinlovewit.xml.ak-is2.net
+    * hewasinlovewit.xs.ak-is2.net
     * hewaterwith.xml.ak-is2.net
     * highonads.fs-eu.ak-is2.net
     * highonads.fs.ak-is2.net
@@ -1218,7 +1253,9 @@
     * highonads.xml-v4.ak-is2.net
     * highonads.xml.ak-is2.net
     * hiswashiscourts.xml.ak-is2.net
+    * hiswashiscourts.xs.ak-is2.net
     * hoomeeyesmanbest.xml.ak-is2.net
+    * hoomeeyesmanbest.xs.ak-is2.net
     * houseofpubs.rtb-apac.ak-is2.net
     * houseofpubs.rtb-eu.ak-is2.net
     * houseofpubs.rtb-useast.ak-is2.net
@@ -1235,16 +1272,21 @@
     * hueadsxml.fs-eu.ak-is2.net
     * hueadsxml.xml-eu.ak-is2.net
     * hyperbrainz.rtb-useast-v4.ak-is2.net
+    * hyperbrainz.xs.ak-is2.net
     * icyads.fs.ak-is2.net
     * icyads.ui.ak-is2.net
     * icyads.wp.ak-is2.net
     * icyads.xml.ak-is2.net
     * idcactivate.rtb-as-useast.ak-is2.net
+    * impchkdsp.rtb-xs.ak-is2.net
     * imprexis.rtb-useast.ak-is2.net
     * imprexis.rtb-uswest.ak-is2.net
+    * imprexis.xs.ak-is2.net
     * indeedtheriverw.xml.ak-is2.net
+    * indeedtheriverw.xs.ak-is2.net
     * infinety.cpm.ak-is2.net
     * infinety.ui.ak-is2.net
+    * infinety.xs.ak-is2.net
     * infinity-info.fs-eu.ak-is2.net
     * infinity-info.fs.ak-is2.net
     * infinity-info.rtb-eu-bid.ak-is2.net
@@ -1266,7 +1308,6 @@
     * infinityexplorers.rtb-useast.ak-is2.net
     * infinityexplorers.rtb-uswest-v4.ak-is2.net
     * infinityexplorers.ui.ak-is2.net
-    * infinityexplorers.xs.ak-is2.net
     * ingdowntheriv.xml.ak-is2.net
     * ingdowntheriv.xs.ak-is2.net
     * insightadz.fs-eu.ak-is2.net
@@ -1284,6 +1325,7 @@
     * intellectscoop.xml-eu-v4.ak-is2.net
     * intellectscoop.xml-v4.ak-is2.net
     * intellectscoop.xml.ak-is2.net
+    * intellectscoop.xs.ak-is2.net
     * ionsandinde.xml.ak-is2.net
     * ionsandinde.xs.ak-is2.net
     * iplexad.fs-eu.ak-is2.net
@@ -1291,6 +1333,8 @@
     * iplexad.xml-eu.ak-is2.net
     * iplexad.xml.ak-is2.net
     * itersatedtheo.xml.ak-is2.net
+    * itersatedtheo.xs.ak-is2.net
+    * ityhereshallpu.xs.ak-is2.net
     * jambojar.click-apac.ak-is2.net
     * jambojar.click-eu.ak-is2.net
     * jambojar.click-useast.ak-is2.net
@@ -1305,7 +1349,6 @@
     * jambojar.rtb-eu-v4.ak-is2.net
     * jambojar.rtb-useast-v4.ak-is2.net
     * jambojar.rtb-uswest-v4.ak-is2.net
-    * jambojar.rtb-xs.ak-is2.net
     * jambojar.win-apac.ak-is2.net
     * jambojar.win-useast.ak-is2.net
     * jambojar.win-uswest.ak-is2.net
@@ -1313,10 +1356,13 @@
     * jotterads.aui.ak-is2.net
     * jotterads.fs.ak-is2.net
     * jotterads.ui.ak-is2.net
+    * jotterads.xs.ak-is2.net
+    * joytech.xs.ak-is2.net
     * keenkale.rtb-uswest.ak-is2.net
     * keenkale.ui.ak-is2.net
     * kellartv.xs.ak-is2.net
     * kerntix.fs.ak-is2.net
+    * kerntix.rtb-useast-v4.ak-is2.net
     * kerntix.xml-v4.ak-is2.net
     * kerntix.xs.ak-is2.net
     * kigoras.rtb-apac-v4.ak-is2.net
@@ -1324,14 +1370,19 @@
     * kigoras.rtb-eu.ak-is2.net
     * kigoras.rtb-useast-v4.ak-is2.net
     * kigoras.rtb-uswest-v4.ak-is2.net
+    * kigoras.xs.ak-is2.net
     * kilobid.xml.ak-is2.net
+    * kilobid.xs.ak-is2.net
+    * knowbid.xs.ak-is2.net
     * konnectads.ui.ak-is2.net
+    * konnectads.xs.ak-is2.net
     * kraftads.fs-eu.ak-is2.net
     * kraftads.fs.ak-is2.net
     * kraftads.ui.ak-is2.net
     * kraftads.xml-eu-v4.ak-is2.net
     * kraftads.xml-v4.ak-is2.net
     * kraftads.xml.ak-is2.net
+    * kraftads.xs.ak-is2.net
     * kraftiworks.fs-eu.ak-is2.net
     * kraftiworks.fs.ak-is2.net
     * kraftiworks.xml-eu-v4.ak-is2.net
@@ -1340,6 +1391,7 @@
     * kremsondigital.rtb-as-uswest.ak-is2.net
     * kremsondigital.rtb-uswest.ak-is2.net
     * kremsondigital.win-useast.ak-is2.net
+    * kremsondigital.xs.ak-is2.net
     * kunvertads.fs-eu.ak-is2.net
     * kunvertads.fs.ak-is2.net
     * kunvertads.rtb-apac-v4.ak-is2.net
@@ -1351,7 +1403,9 @@
     * kunvertads.xml-eu.ak-is2.net
     * kunvertads.xml-v4.ak-is2.net
     * kunvertads.xml.ak-is2.net
+    * kuratedigital.xs.ak-is2.net
     * landingpaged.xml.ak-is2.net
+    * landingpaged.xs.ak-is2.net
     * leoyard.aui.ak-is2.net
     * leoyard.fs.ak-is2.net
     * leoyard.ui.ak-is2.net
@@ -1372,6 +1426,7 @@
     * liftmyads.xml-eu.ak-is2.net
     * liftmyads.xml-v4.ak-is2.net
     * liftmyads.xml.ak-is2.net
+    * liftmyads.xs.ak-is2.net
     * livinads.fs.ak-is2.net
     * livinads.xml-v4.ak-is2.net
     * logicalmind.fs-eu.ak-is2.net
@@ -1388,13 +1443,18 @@
     * looksmartppc.ui.ak-is2.net
     * looksmartppc.xml.ak-is2.net
     * lowsshehasnom.xml.ak-is2.net
+    * lowsshehasnom.xs.ak-is2.net
     * lthroughthesum.xml.ak-is2.net
     * lthroughthesum.xs.ak-is2.net
     * lumobid.xml.ak-is2.net
+    * madebid.xs.ak-is2.net
     * madopi.rtb-useast.ak-is2.net
+    * madopi.rtb-xs.ak-is2.net
+    * magixengage.rtb-xs.ak-is2.net
     * marketjar.xs.ak-is2.net
     * mars.rtb-useast.ak-is2.net
     * marsnative.rtb-ui.ak-is2.net
+    * marsnative.xs.ak-is2.net
     * mediacpc.fs-eu.ak-is2.net
     * mediacpc.fs.ak-is2.net
     * mediacpc.ui.ak-is2.net
@@ -1402,9 +1462,10 @@
     * mediacpc.xml-eu.ak-is2.net
     * mediacpc.xml-v4.ak-is2.net
     * mediacpc.xml.ak-is2.net
-    * mediacpc.xs.ak-is2.net
     * mediadobrasil.xs.ak-is2.net
     * mediahubserver.rtb-useast.ak-is2.net
+    * mediahubserver.xs.ak-is2.net
+    * mediakart.rtb-xs.ak-is2.net
     * mediarise.click-eu.ak-is2.net
     * mediarise.click-useast.ak-is2.net
     * mediarise.click-uswest.ak-is2.net
@@ -1412,12 +1473,15 @@
     * mediarise.rtb-as-useast.ak-is2.net
     * mediarise.rtb-as-uswest.ak-is2.net
     * mediarise.rtb-useast-v4.ak-is2.net
+    * mediarise.rtb-xs.ak-is2.net
     * mediastinct.fs.ak-is2.net
+    * mediastinct.xs.ak-is2.net
     * mediataggus.fs-eu.ak-is2.net
     * mediataggus.fs.ak-is2.net
     * mediataggus.ui.ak-is2.net
     * mediataggus.xml-v4.ak-is2.net
     * mediataggus.xml.ak-is2.net
+    * mediataggus.xs.ak-is2.net
     * mediaxchange.fs-eu.ak-is2.net
     * mediaxchange.fs.ak-is2.net
     * mediaxchange.rtb-apac.ak-is2.net
@@ -1435,9 +1499,12 @@
     * milkywase.rtb-eu.ak-is2.net
     * milkywase.rtb-useast.ak-is2.net
     * milkywase.rtb-uswest.ak-is2.net
+    * milkywase.xs.ak-is2.net
+    * mncametheya.xs.ak-is2.net
     * mobagent.fs.ak-is2.net
     * mobagent.xml.ak-is2.net
     * mobavenue.ui.ak-is2.net
+    * mobavenue.xs.ak-is2.net
     * mobclixs.rtb-uswest.ak-is2.net
     * mobcomedia.rtb-useast.ak-is2.net
     * mobcomedia.ui.ak-is2.net
@@ -1488,6 +1555,7 @@
     * mobuppsrtb.xml.ak-is2.net
     * moola.rtb-eu-v4.ak-is2.net
     * moola.rtb-eu.ak-is2.net
+    * moola.xs.ak-is2.net
     * mostbeautifule.xml.ak-is2.net
     * motionspots.rtb-apac.ak-is2.net
     * motionspots.rtb-eu.ak-is2.net
@@ -1499,12 +1567,15 @@
     * musiciansaudience.win-uswest.ak-is2.net
     * myadcampaigns.fs.ak-is2.net
     * myadcampaigns.xml.ak-is2.net
+    * myadcampaigns.xs.ak-is2.net
     * mybestclick.fs.ak-is2.net
     * mybestclick.ui.ak-is2.net
     * mybestclick.xml.ak-is2.net
     * mymedia.fs.ak-is2.net
     * mymedia.ui.ak-is2.net
     * mymedia.xml.ak-is2.net
+    * mymedia.xs.ak-is2.net
+    * mytrendingstories.rtb-xs.ak-is2.net
     * mywaymedia.fs-eu.ak-is2.net
     * mywaymedia.fs.ak-is2.net
     * mywaymedia.ui.ak-is2.net
@@ -1523,8 +1594,10 @@
     * nasrev.rtb-useast-v4.ak-is2.net
     * nasrev.rtb-useast.ak-is2.net
     * nasrev.ui.ak-is2.net
+    * nasrev.xs.ak-is2.net
     * nativeads.aui.ak-is2.net
     * nativeads.click-useast.ak-is2.net
+    * nativeads.click-uswest.ak-is2.net
     * nativeads.rtb-as-eu.ak-is2.net
     * nativeads.rtb-as-useast.ak-is2.net
     * nativeads.rtb-as-uswest.ak-is2.net
@@ -1537,7 +1610,6 @@
     * nativeadsfeed.fs.ak-is2.net
     * nativeadsfeed.rtb.ak-is2.net
     * nativeadsfeed.xml.ak-is2.net
-    * nativeadsfeed.xs.ak-is2.net
     * newchallenges-dsp.click-apac.ak-is2.net
     * newchallenges-dsp.click-useast.ak-is2.net
     * newchallenges-dsp.rtb-as-apac.ak-is2.net
@@ -1548,6 +1620,7 @@
     * newchallenges-dsp.rtb-xs.ak-is2.net
     * newchallenges-dsp.win-apac.ak-is2.net
     * newchallenges-rtb.ui.ak-is2.net
+    * newchallenges-rtb.xs.ak-is2.net
     * nexobid.xml.ak-is2.net
     * nexrtb.fs-eu.ak-is2.net
     * nexrtb.fs.ak-is2.net
@@ -1559,17 +1632,24 @@
     * nexrtb.xml.ak-is2.net
     * nexrtb.xs.ak-is2.net
     * nexsouk.rtb-as-useast.ak-is2.net
+    * nexsouk.rtb-xs.ak-is2.net
+    * nexsouk.xs.ak-is2.net
+    * nextsbid.xs.ak-is2.net
+    * nexusclouds.rtb-xs.ak-is2.net
+    * nightbid.xs.ak-is2.net
     * novabid.xml.ak-is2.net
     * oakflux.rtb-xs.ak-is2.net
+    * oakflux.xs.ak-is2.net
     * omanyrelurl.xml.ak-is2.net
     * omanyrelurl.xs.ak-is2.net
     * omnijay.rtb-uswest.ak-is2.net
     * omnijay.ui.ak-is2.net
     * onelyandbegan.xml.ak-is2.net
+    * onelyandbegan.xs.ak-is2.net
     * onenativeads.click-apac.ak-is2.net
     * onenativeads.rtb-as-apac.ak-is2.net
+    * onenativeads.rtb-xs.ak-is2.net
     * onenativeads.ui.ak-is2.net
-    * online-adnetwork.cpm.ak-is2.net
     * online-adnetwork.fs.ak-is2.net
     * online-adnetwork.ui.ak-is2.net
     * online-adnetwork.xml.ak-is2.net
@@ -1592,9 +1672,12 @@
     * ovewiththem.xs.ak-is2.net
     * paddlewaver.ui.ak-is2.net
     * paddlewaver.xml-v4.ak-is2.net
+    * paddlewaver.xs.ak-is2.net
     * panelbid.xml.ak-is2.net
+    * panelbid.xs.ak-is2.net
     * pareto21.rtb-useast.ak-is2.net
     * pareto21.rtb-uswest.ak-is2.net
+    * pareto21.xs.ak-is2.net
     * pathfather.xml.ak-is2.net
     * pdn-1.xs.ak-is2.net
     * pixelpluses.cpm.ak-is2.net
@@ -1606,7 +1689,7 @@
     * pixelpluses.rtb-useast.ak-is2.net
     * pixelpluses.rtb-uswest-v4.ak-is2.net
     * pixelpluses.rtb-uswest.ak-is2.net
-    * pixelpluses.xs.ak-is2.net
+    * pixobid.rtb-xs.ak-is2.net
     * pixobid.xml-eu.ak-is2.net
     * plarimo.fs-eu.ak-is2.net
     * plarimo.fs.ak-is2.net
@@ -1616,6 +1699,7 @@
     * plarimo.xml-v4.ak-is2.net
     * plarimo.xml.ak-is2.net
     * plarimo.xs.ak-is2.net
+    * pocndsp.rtb-xs.ak-is2.net
     * popmonetizer.fs.ak-is2.net
     * popmonetizer.ui.ak-is2.net
     * popmonetizer.xml.ak-is2.net
@@ -1632,6 +1716,7 @@
     * popsgg.xml-eu.ak-is2.net
     * popsgg.xml-v4.ak-is2.net
     * popsgg.xml.ak-is2.net
+    * popsgg.xs.ak-is2.net
     * popviking.fs-eu.ak-is2.net
     * popviking.fs.ak-is2.net
     * popviking.ui.ak-is2.net
@@ -1641,7 +1726,9 @@
     * popviking.xml.ak-is2.net
     * popxml.fs.ak-is2.net
     * popxml.xml.ak-is2.net
+    * popxml.xs.ak-is2.net
     * positionbid.xml.ak-is2.net
+    * positionbid.xs.ak-is2.net
     * pressize.aui.ak-is2.net
     * pressize.cpm.ak-is2.net
     * pressize.fs-eu.ak-is2.net
@@ -1663,21 +1750,26 @@
     * pressize.xml.ak-is2.net
     * pressize.xs.ak-is2.net
     * primebid.xml.ak-is2.net
+    * primebid.xs.ak-is2.net
     * programmaticnexus.fs-eu.ak-is2.net
     * programmaticnexus.fs.ak-is2.net
+    * programmaticnexus.ui.ak-is2.net
     * programmaticnexus.xml-eu-v4.ak-is2.net
     * programmaticnexus.xml-eu.ak-is2.net
     * programmaticnexus.xml-v4.ak-is2.net
     * programmaticnexus.xml.ak-is2.net
+    * programmaticnexus.xs.ak-is2.net
     * programmatics.rtb-as-eu.ak-is2.net
     * programmatics.rtb-as-uswest.ak-is2.net
     * programmatics.rtb-ui.ak-is2.net
+    * programmatics.rtb-xs.ak-is2.net
     * programmatics.win-apac.ak-is2.net
     * programmatics.win-eu.ak-is2.net
     * programmatics.win-uswest.ak-is2.net
     * pronivydigital.rtb-useast-v4.ak-is2.net
     * pronivydigital.rtb-useast.ak-is2.net
     * pronivydigital.rtb-uswest.ak-is2.net
+    * pronivydigital.xs.ak-is2.net
     * proxyunlimited.xml-v6.ak-is2.net
     * proxyunlimited.xml.ak-is2.net
     * ptsixweejksbe.xs.ak-is2.net
@@ -1693,9 +1785,10 @@
     * pubsfusion.xml-v4.ak-is2.net
     * pubsfusion.xml.ak-is2.net
     * pubsfusion.xs.ak-is2.net
-    * pulsefintech.cpm.ak-is2.net
     * pulsefintech.rtb-as-uswest.ak-is2.net
+    * pulsefintech.rtb-xs.ak-is2.net
     * pulsefintech.xml.ak-is2.net
+    * pulsefintech.xs.ak-is2.net
     * pureadsltd.fs-eu.ak-is2.net
     * pureadsltd.fs.ak-is2.net
     * pureadsltd.rtb-eu.ak-is2.net
@@ -1738,10 +1831,14 @@
     * pushub.xml-v4.ak-is2.net
     * pushub.xml.ak-is2.net
     * pushub.xs.ak-is2.net
+    * qohere.rtb-xs.ak-is2.net
+    * qohere.xs.ak-is2.net
     * qovolta.fs-eu.ak-is2.net
     * qovolta.xml-eu-v4.ak-is2.net
     * qovolta.xml-eu.ak-is2.net
     * qovolta.xml-v4.ak-is2.net
+    * qovolta.xml.ak-is2.net
+    * quitebid.xs.ak-is2.net
     * rankorate.cpm.ak-is2.net
     * rankorate.fs-eu.ak-is2.net
     * rankorate.fs.ak-is2.net
@@ -1768,6 +1865,7 @@
     * re-media.xml-eu.ak-is2.net
     * re-media.xml-v4.ak-is2.net
     * re-media.xml.ak-is2.net
+    * re-media.xs.ak-is2.net
     * reachableads.cpm.ak-is2.net
     * reachableads.rtb-as-useast.ak-is2.net
     * reachableads.rtb-xs.ak-is2.net
@@ -1777,6 +1875,7 @@
     * readywind.rtb-useast.ak-is2.net
     * readywind.ui.ak-is2.net
     * readywind.xml.ak-is2.net
+    * readywind.xs.ak-is2.net
     * regalrisemedia.fs-eu.ak-is2.net
     * regalrisemedia.fs.ak-is2.net
     * regalrisemedia.ui.ak-is2.net
@@ -1784,9 +1883,11 @@
     * regalrisemedia.xml-eu.ak-is2.net
     * regalrisemedia.xml-v4.ak-is2.net
     * regalrisemedia.xml.ak-is2.net
+    * regalrisemedia.xs.ak-is2.net
     * reklama.ui.ak-is2.net
     * reklama.xml-v4.ak-is2.net
     * reklama.xml.ak-is2.net
+    * reklama.xs.ak-is2.net
     * reklamstore.fs.ak-is2.net
     * reklamstore.ui.ak-is2.net
     * relevanceads.fs-eu.ak-is2.net
@@ -1804,6 +1905,7 @@
     * relevanceads.xml.ak-is2.net
     * reload.cpm.ak-is2.net
     * reload.rtb-eu-v4.ak-is2.net
+    * reload.rtb-uswest-v4.ak-is2.net
     * reload.xs.ak-is2.net
     * resultsmedia.fs.ak-is2.net
     * resultsmedia.wp-ui.ak-is2.net
@@ -1811,11 +1913,13 @@
     * revantagex.fs.ak-is2.net
     * revantagex.xml-eu-v4.ak-is2.net
     * revantagex.xml-v4.ak-is2.net
+    * revantagex.xs.ak-is2.net
     * revbid.rtb-apac-v4.ak-is2.net
     * revbid.rtb-eu-v4.ak-is2.net
     * revbid.rtb-useast-v4.ak-is2.net
     * revbid.rtb-uswest-v4.ak-is2.net
     * revbid.ui.ak-is2.net
+    * revbid.xs.ak-is2.net
     * revenuehits.fs.ak-is2.net
     * revenuehits.ui.ak-is2.net
     * revenuehits.xml.ak-is2.net
@@ -1825,6 +1929,7 @@
     * revrtb.ui.ak-is2.net
     * revrtb.wp.ak-is2.net
     * revrtb.xml.ak-is2.net
+    * revrtb.xs.ak-is2.net
     * ripamatic.fs-eu.ak-is2.net
     * ripamatic.fs.ak-is2.net
     * ripamatic.ui.ak-is2.net
@@ -1836,7 +1941,6 @@
     * rocoads.ui.ak-is2.net
     * rocoads.xml-eu-v4.ak-is2.net
     * rocoads.xml-v4.ak-is2.net
-    * rocoads.xs.ak-is2.net
     * routead.fs.ak-is2.net
     * routead.xml-eu-v4.ak-is2.net
     * routead.xml-v4.ak-is2.net
@@ -1849,7 +1953,6 @@
     * rtbadzesto.rtb-eu.ak-is2.net
     * rtbadzesto.rtb-useast.ak-is2.net
     * rtbadzesto.rtb-uswest.ak-is2.net
-    * rtbanalytica.cpm.ak-is2.net
     * rtbanalytica.rtb-useast.ak-is2.net
     * rtbanalytica.ui.ak-is2.net
     * rtbdemand.fs.ak-is2.net
@@ -1865,8 +1968,10 @@
     * rtbfactory.ui.ak-is2.net
     * rtbfactory.xml-eu.ak-is2.net
     * rtbfactory.xml.ak-is2.net
+    * rtbflairads.xs.ak-is2.net
     * rtbnext.fs.ak-is2.net
     * rtbnext.xml.ak-is2.net
+    * rtbnext.xs.ak-is2.net
     * rtbplatform.rtb-apac.ak-is2.net
     * rtbplatform.rtb-east.ak-is2.net
     * rtbplatform.rtb-eu.ak-is2.net
@@ -1876,6 +1981,7 @@
     * rtbsmartadexchange.rtb-eu-v4.ak-is2.net
     * rtbsmartadexchange.rtb-useast-v4.ak-is2.net
     * rtbsmartadexchange.rtb-useast.ak-is2.net
+    * rtbsmartadexchange.xs.ak-is2.net
     * rtbthebidex.rtb-eu-v4.ak-is2.net
     * rtbthebidex.rtb-useast-v4.ak-is2.net
     * rtbthebidex.ui.ak-is2.net
@@ -1885,6 +1991,7 @@
     * rtbthemediapoint.rtb-useast-v4.ak-is2.net
     * rtbthemediapoint.rtb-useast.ak-is2.net
     * rtbthemediapoint.ui.ak-is2.net
+    * rtbthemediapoint.xs.ak-is2.net
     * rtbwire.ui.ak-is2.net
     * rtbwire.xs.ak-is2.net
     * rtbyield.fs.ak-is2.net
@@ -1895,6 +2002,7 @@
     * rtbyield.rtb-useast.ak-is2.net
     * rtbyield.xml-v4.ak-is2.net
     * rtheyhadgone.xml.ak-is2.net
+    * rtheyhadgone.xs.ak-is2.net
     * rtxfeed.fs-eu.ak-is2.net
     * rtxfeed.fs.ak-is2.net
     * rtxfeed.ui.ak-is2.net
@@ -1903,10 +2011,12 @@
     * rtxfeed.xml-v4.ak-is2.net
     * rtxfeed.xml.ak-is2.net
     * rtxfeed.xs.ak-is2.net
+    * runsbid.xs.ak-is2.net
     * safesearchguard.fs.ak-is2.net
     * safesearchguard.xml-v4.ak-is2.net
     * safesearchguard.xml.ak-is2.net
     * saidndamafrai.xml.ak-is2.net
+    * saidndamafrai.xs.ak-is2.net
     * santaads.fs.ak-is2.net
     * santaads.rtb-eu-v4.ak-is2.net
     * santaads.rtb-eu.ak-is2.net
@@ -1915,6 +2025,7 @@
     * santaads.rtb-uswest-v4.ak-is2.net
     * santaads.xml-v4.ak-is2.net
     * santaads.xml.ak-is2.net
+    * santaads.xs.ak-is2.net
     * saroadexchange.cpm.ak-is2.net
     * saroadexchange.fs-eu.ak-is2.net
     * saroadexchange.fs.ak-is2.net
@@ -1932,19 +2043,25 @@
     * search-house.rtb-eu-v4.ak-is2.net
     * search-house.xml-v4.ak-is2.net
     * search-house.xml.ak-is2.net
+    * search-house.xs.ak-is2.net
     * sedodna.fs.ak-is2.net
     * sedodna.rtb-ui.ak-is2.net
     * sedodna.xml.ak-is2.net
     * semp.xml.ak-is2.net
     * sflyingdownthe.xml.ak-is2.net
+    * sflyingdownthe.xs.ak-is2.net
+    * shallbid.xs.ak-is2.net
+    * shenwhentheau.xs.ak-is2.net
+    * shookbid.xs.ak-is2.net
     * showcasead.aui.ak-is2.net
-    * showcasead.cpm.ak-is2.net
     * showcasead.fs.ak-is2.net
     * showcasead.rtb-eu.ak-is2.net
     * showcasead.rtb-uswest.ak-is2.net
     * showcasead.ui.ak-is2.net
     * showcasead.xml.ak-is2.net
+    * showcasead.xs.ak-is2.net
     * skybid.xs.ak-is2.net
+    * sleepbid.xs.ak-is2.net
     * smoads.cpm.ak-is2.net
     * smoads.xs.ak-is2.net
     * solomath.rtb-uswest.ak-is2.net
@@ -1959,12 +2076,16 @@
     * strongmetrics.rtb-useast.ak-is2.net
     * strongmetrics.ui.ak-is2.net
     * strongmetrics.xml-v4.ak-is2.net
+    * strongmetrics.xs.ak-is2.net
     * supernova.ui.ak-is2.net
+    * supernova.xs.ak-is2.net
     * surfboardinteractive.ui.ak-is2.net
     * surfboardinteractive.xml-v4.ak-is2.net
     * swelltomedia.xml-v4.ak-is2.net
     * swelltomedia.xml.ak-is2.net
     * t3dsp.rtb-as-useast.ak-is2.net
+    * t3dsp.rtb-xs.ak-is2.net
+    * talkdonttext.rtb-xs.ak-is2.net
     * tatadz.fs-eu.ak-is2.net
     * tatadz.fs.ak-is2.net
     * tatadz.ui.ak-is2.net
@@ -1980,6 +2101,7 @@
     * techdoor.xml-eu.ak-is2.net
     * techdoor.xml-v4.ak-is2.net
     * techdoor.xml.ak-is2.net
+    * techdoor.xs.ak-is2.net
     * tenxads.fs-eu.ak-is2.net
     * tenxads.fs.ak-is2.net
     * tenxads.rtb-eu-v4.ak-is2.net
@@ -2015,6 +2137,7 @@
     * thenetwork18.xml-v4.ak-is2.net
     * thenetwork18.xml.ak-is2.net
     * theotherwallows.xml.ak-is2.net
+    * theotherwallows.xs.ak-is2.net
     * thetrafficbid.fs.ak-is2.net
     * thetrafficbid.ui.ak-is2.net
     * thetrafficbid.xml.ak-is2.net
@@ -2024,10 +2147,14 @@
     * thetrafficboss.rtb-xs.ak-is2.net
     * thetrafficboss.ui.ak-is2.net
     * thetrafficboss.xml.ak-is2.net
+    * thetrafficboss.xs.ak-is2.net
     * thing02.fs.ak-is2.net
     * thing02.rtb-useast.ak-is2.net
     * thing02.ui.ak-is2.net
     * thing02.xml.ak-is2.net
+    * thing02.xs.ak-is2.net
+    * tionhesaidnd.xs.ak-is2.net
+    * tonceandthereed.xs.ak-is2.net
     * topclickpick.xml.ak-is2.net
     * topdealad.fs-eu.ak-is2.net
     * topdealad.fs.ak-is2.net
@@ -2036,6 +2163,7 @@
     * topdealad.xml-v4.ak-is2.net
     * topdealad.xml.ak-is2.net
     * topshelfaudienceads.rtb-as-useast.ak-is2.net
+    * topshelfaudienceads.rtb-xs.ak-is2.net
     * topsolutionsmedia.fs-eu.ak-is2.net
     * topsolutionsmedia.fs.ak-is2.net
     * topsolutionsmedia.rtb-eu-v4.ak-is2.net
@@ -2047,7 +2175,6 @@
     * topsolutionsmedia.xml-eu.ak-is2.net
     * topsolutionsmedia.xml-v4.ak-is2.net
     * topsolutionsmedia.xml.ak-is2.net
-    * topsolutionsmedia.xs.ak-is2.net
     * torobid.xml.ak-is2.net
     * trackifyy.fs-eu.ak-is2.net
     * trackifyy.fs.ak-is2.net
@@ -2062,6 +2189,7 @@
     * trackifyy.xml-eu.ak-is2.net
     * trackifyy.xml-v4.ak-is2.net
     * trackifyy.xml.ak-is2.net
+    * trackifyy.xs.ak-is2.net
     * trafficmoose.aui.ak-is2.net
     * trafficmoose.fs-eu.ak-is2.net
     * trafficmoose.fs.ak-is2.net
@@ -2098,11 +2226,12 @@
     * trimedia.xml-v4.ak-is2.net
     * trimedia.xml.ak-is2.net
     * trinytymedia.ui.ak-is2.net
+    * trinytymedia.xs.ak-is2.net
     * tropintech.fs.ak-is2.net
     * tropintech.rtb-useast-v4.ak-is2.net
     * tropintech.xml-v4.ak-is2.net
     * tshipanditlasted.xs.ak-is2.net
-    * tyroo.cpm.ak-is2.net
+    * tungtungcdwt.rtb-xs.ak-is2.net
     * tyroo.ui.ak-is2.net
     * ultrads.xml-eu-v4.ak-is2.net
     * ultrads.xml-eu.ak-is2.net
@@ -2116,6 +2245,7 @@
     * unibots.rtb-useast.ak-is2.net
     * unibots.rtb-uswest.ak-is2.net
     * unibots.ui.ak-is2.net
+    * unibots.xs.ak-is2.net
     * upremium.rtb-eu-v4.ak-is2.net
     * upremium.rtb-useast-v4.ak-is2.net
     * upremium.ui.ak-is2.net
@@ -2135,7 +2265,6 @@
     * vashoot.fs.ak-is2.net
     * vashoot.rtb.ak-is2.net
     * vashoot.xml.ak-is2.net
-    * vashoot.xs.ak-is2.net
     * verafterabigyel.xml.ak-is2.net
     * verrippleshiswa.xml.ak-is2.net
     * verrippleshiswa.xs.ak-is2.net
@@ -2159,7 +2288,6 @@
     * vespymedia.ui.ak-is2.net
     * vespymedia.xml-eu.ak-is2.net
     * vespymedia.xml.ak-is2.net
-    * vespymedia.xs.ak-is2.net
     * vexabid.xml.ak-is2.net
     * veyloramedia.xml-eu-v4.ak-is2.net
     * veyloramedia.xml-v4.ak-is2.net
@@ -2193,13 +2321,13 @@
     * voisetech.rtb-uswest-v4.ak-is2.net
     * voisetech.rtb-uswest.ak-is2.net
     * voisetech.rtb-xs.ak-is2.net
+    * voisetech.xs.ak-is2.net
     * vokut.fs-eu.ak-is2.net
     * vokut.fs.ak-is2.net
     * vokut.rtb-as.ak-is2.net
     * vokut.ui.ak-is2.net
     * vokut.xml-eu.ak-is2.net
     * vokut.xml.ak-is2.net
-    * vokutads.xs.ak-is2.net
     * vuukle.cpm.ak-is2.net
     * vuukle.rtb-apac-v4.ak-is2.net
     * vuukle.rtb-eu-v4.ak-is2.net
@@ -2217,21 +2345,25 @@
     * waardex.rtb-ui.ak-is2.net
     * waardex.rtb-useast.ak-is2.net
     * waardex.rtb-uswest.ak-is2.net
+    * waardex.rtb-xs.ak-is2.net
     * waardex.ui.ak-is2.net
     * waardex.win-eu.ak-is2.net
     * waardex.win-uswest.ak-is2.net
     * waardex.xs.ak-is2.net
     * wawayftertheyh.xml.ak-is2.net
     * wawayftertheyh.xs.ak-is2.net
+    * wearethepoint.rtb-xs.ak-is2.net
     * webfindi.xml-v4.ak-is2.net
+    * webfindi.xs.ak-is2.net
     * webithr.rtb-as-uswest.ak-is2.net
     * webithr.win-useast.ak-is2.net
     * webithr.xml.ak-is2.net
-    * webtradingspot.rtb-xs.ak-is2.net
     * wecall-server.rtb-eu-v4.ak-is2.net
     * wecall-server.rtb-eu.ak-is2.net
     * wecall-server.rtb-useast-v4.ak-is2.net
+    * wecall-server.rtb-xs.ak-is2.net
     * wecall-server.xml.ak-is2.net
+    * wecall-server.xs.ak-is2.net
     * westcom.rtb-useast.ak-is2.net
     * westcom.xs.ak-is2.net
     * winkleads.fs-eu.ak-is2.net
@@ -2264,7 +2396,6 @@
     * xmlfusion.fs.ak-is2.net
     * xmlfusion.ui.ak-is2.net
     * xmlfusion.xml.ak-is2.net
-    * xmlfusion.xs.ak-is2.net
     * xmlking.fs.ak-is2.net
     * xmlking.xml.ak-is2.net
     * xmlmonetize.ui.ak-is2.net
@@ -2301,7 +2432,6 @@
     * xmlthemediapoint.ui.ak-is2.net
     * xmlthemediapoint.xml-v4.ak-is2.net
     * xmlthemediapoint.xml.ak-is2.net
-    * xmlthemediapoint.xs.ak-is2.net
     * xmlwiz.fs.ak-is2.net
     * xmlwiz.xml.ak-is2.net
     * xmlwolf.fs-eu.ak-is2.net
@@ -2315,6 +2445,7 @@
     * xtendad.xml-eu.ak-is2.net
     * xtendad.xml.ak-is2.net
     * xyconversation.xml.ak-is2.net
+    * xyconversation.xs.ak-is2.net
     * yeesshh.aui.ak-is2.net
     * yeesshh.fs.ak-is2.net
     * yeesshh.ui.ak-is2.net
@@ -2323,6 +2454,7 @@
     * yeesshh.xml-v4.ak-is2.net
     * yeesshh.xml.ak-is2.net
     * yeesshh.xs.ak-is2.net
+    * yesbid.xs.ak-is2.net
     * yhisladyloveheh.xml.ak-is2.net
     * yieldoz.fs-eu.ak-is2.net
     * yieldoz.fs.ak-is2.net
@@ -2335,13 +2467,19 @@
     * yieldoz.xml-eu-v4.ak-is2.net
     * yieldoz.xml-v4.ak-is2.net
     * yieldoz.xml.ak-is2.net
+    * yieldoz.xs.ak-is2.net
     * yieldradius.fs-eu.ak-is2.net
     * yieldradius.fs.ak-is2.net
+    * yieldradius.rtb-xs.ak-is2.net
     * yieldradius.wp.ak-is2.net
     * yieldradius.xml-eu-v4.ak-is2.net
     * yieldradius.xml-v4.ak-is2.net
     * yieldradius.xml.ak-is2.net
+    * yieldradius.xs.ak-is2.net
+    * yinthespringas.xs.ak-is2.net
     * yrelationsan.xml.ak-is2.net
+    * yumunmedia.rtb-xs.ak-is2.net
+    * z2adigital.rtb-xs.ak-is2.net
     * zaimads.fs-eu.ak-is2.net
     * zaimads.fs.ak-is2.net
     * zaimads.rtb-apac.ak-is2.net
@@ -2350,7 +2488,6 @@
     * zaimads.rtb-uswest.ak-is2.net
     * zaimads.xml-eu.ak-is2.net
     * zaimads.xml.ak-is2.net
-    * zaimads.xs.ak-is2.net
     * zentrixads.fs-eu.ak-is2.net
     * zentrixads.fs.ak-is2.net
     * zentrixads.ui.ak-is2.net
@@ -2375,6 +2512,7 @@
     * zng.xml-eu-v4.ak-is2.net
     * zng.xml-v4.ak-is2.net
     * zng.xml.ak-is2.net
+    * zng.xs.ak-is2.net
     * zorbitads.fs-eu.ak-is2.net
     * zorbitads.fs.ak-is2.net
     * zorbitads.rtb-useast.ak-is2.net
@@ -2403,7 +2541,6 @@
 | xml.a1.0network.com | 0network.xml.ak-is2.net |
 | beta.adkernel.com | 1.aui.ak-is2.net |
 | cpm.152media.cloud | 1.cpm.ak-is2.net |
-| cpm.adapace.com | 1.cpm.ak-is2.net |
 | cpm.adapace.com | 1.cpm.ak-is2.net |
 | cpm.adbite.com | 1.cpm.ak-is2.net |
 | cpm.adbite.com | 1.cpm.ak-is2.net |
@@ -2444,6 +2581,7 @@
 | cpm.didna.io | 1.cpm.ak-is2.net |
 | cpm.didna.io | 1.cpm.ak-is2.net |
 | cpm.digiadglobal.com | 1.cpm.ak-is2.net |
+| cpm.displayio.cloud | 1.cpm.ak-is2.net |
 | cpm.displayio.cloud | 1.cpm.ak-is2.net |
 | cpm.entravision.com | 1.cpm.ak-is2.net |
 | cpm.ezmob.com | 1.cpm.ak-is2.net |
@@ -2493,7 +2631,6 @@
 | cpm.thecdn.site | 1.cpm.ak-is2.net |
 | cpm.tris.com | 1.cpm.ak-is2.net |
 | cpm.tyroo.com | 1.cpm.ak-is2.net |
-| cpm.tyroo.com | 1.cpm.ak-is2.net |
 | cpm.unibots.in | 1.cpm.ak-is2.net |
 | cpm.unibots.in | 1.cpm.ak-is2.net |
 | cpm.upremium.asia | 1.cpm.ak-is2.net |
@@ -2521,12 +2658,12 @@
 | xml-eu-v4.100conversions.com | 100conversions.xml-eu-v4.ak-is2.net |
 | xml-v4.100conversions.com | 100conversions.xml-v4.ak-is2.net |
 | xml.100conversions.com | 100conversions.xml.ak-is2.net |
-| static.100conversions.com | 100conversions.xs.ak-is2.net |
 | rtb-apac-v4.152media.cloud | 152media.rtb-apac-v4.ak-is2.net |
 | rtb-eu-v4.152media.cloud | 152media.rtb-eu-v4.ak-is2.net |
 | rtb-eu.152media.cloud | 152media.rtb-eu.ak-is2.net |
 | rtb-eu.152media.com | 152media.rtb-eu.ak-is2.net |
 | rtb-useast-v4.152media.cloud | 152media.rtb-useast-v4.ak-is2.net |
+| rtb-useast.152media.com | 152media.rtb-useast.ak-is2.net |
 | rtb-uswest-v4.152media.cloud | 152media.rtb-uswest-v4.ak-is2.net |
 | rtb-uswest.152media.com | 152media.rtb-uswest.ak-is2.net |
 | login.152media.com | 152media.ui.ak-is2.net |
@@ -2765,8 +2902,10 @@
 | static.downtherivera.com | a550.dscg2.akamai.net |
 | static.dynatondata.com | a550.dscg2.akamai.net |
 | static.e-volution.ai | a550.dscg2.akamai.net |
+| static.ekn.solutions | a550.dscg2.akamai.net |
 | static.epeex.com | a550.dscg2.akamai.net |
 | static.epikads.com | a550.dscg2.akamai.net |
+| static.ergadx.com | a550.dscg2.akamai.net |
 | static.eximdigital.com | a550.dscg2.akamai.net |
 | static.expialidosius.com | a550.dscg2.akamai.net |
 | static.extvlabs.com | a550.dscg2.akamai.net |
@@ -2816,6 +2955,7 @@
 | static.joytech.us | a550.dscg2.akamai.net |
 | static.junplatdirect.com | a550.dscg2.akamai.net |
 | static.kellartv.com | a550.dscg2.akamai.net |
+| static.kerntix.com | a550.dscg2.akamai.net |
 | static.kigoras.com | a550.dscg2.akamai.net |
 | static.kilo-bid.com | a550.dscg2.akamai.net |
 | static.know-bid.com | a550.dscg2.akamai.net |
@@ -2852,6 +2992,7 @@
 | static.omanyrelurl.org | a550.dscg2.akamai.net |
 | static.onelyandbegan.org | a550.dscg2.akamai.net |
 | static.openrtb.in | a550.dscg2.akamai.net |
+| static.otireofhislady.org | a550.dscg2.akamai.net |
 | static.ovewiththem.com | a550.dscg2.akamai.net |
 | static.paddlewaver.com | a550.dscg2.akamai.net |
 | static.panel-bid.com | a550.dscg2.akamai.net |
@@ -2896,6 +3037,7 @@
 | static.rtbwire.com | a550.dscg2.akamai.net |
 | static.rtheyhadgone.org | a550.dscg2.akamai.net |
 | static.rtxfeed.com | a550.dscg2.akamai.net |
+| static.rtxplatform.com | a550.dscg2.akamai.net |
 | static.runs-bid.com | a550.dscg2.akamai.net |
 | static.saidndamafrai.org | a550.dscg2.akamai.net |
 | static.santaads.com | a550.dscg2.akamai.net |
@@ -2914,6 +3056,7 @@
 | static.smartadexchange.xyz | a550.dscg2.akamai.net |
 | static.smoads.com | a550.dscg2.akamai.net |
 | static.solarad.net | a550.dscg2.akamai.net |
+| static.srvglc.com | a550.dscg2.akamai.net |
 | static.srvqk.com | a550.dscg2.akamai.net |
 | static.srvqk2.com | a550.dscg2.akamai.net |
 | static.strongkeyword.com | a550.dscg2.akamai.net |
@@ -2945,6 +3088,7 @@
 | static.uzlifat.com | a550.dscg2.akamai.net |
 | static.vapa.co.in | a550.dscg2.akamai.net |
 | static.vashoot.com | a550.dscg2.akamai.net |
+| static.verrippleshiswa.com | a550.dscg2.akamai.net |
 | static.vewith-bid.com | a550.dscg2.akamai.net |
 | static.vexa-bid.com | a550.dscg2.akamai.net |
 | static.vistarsagency.com | a550.dscg2.akamai.net |
@@ -3008,14 +3152,16 @@
 | xml.realtime-bid.com | ad-maven.xml.ak-is2.net |
 | xml.servsserverz.com | ad-maven.xml.ak-is2.net |
 | xml.vewith-bid.com | ad-maven.xml.ak-is2.net |
+| static.ad-maven.com | ad-maven.xs.ak-is2.net |
+| static.bid-emostbe.com | ad-maven.xs.ak-is2.net |
+| static.hewasinlo-bid.com | ad-maven.xs.ak-is2.net |
+| static.indforh-serving.com | ad-maven.xs.ak-is2.net |
+| static.servsserverz.com | ad-maven.xs.ak-is2.net |
 | static.vewith-bid.com | ad-maven.xs.ak-is2.net |
-| static.ad.iadxchange.com | ad.iadxchange.xs.ak-is2.net |
-| cpm.adapace.com | adapace.cpm.ak-is2.net |
 | rtb-apac.adapace.com | adapace.rtb-apac.ak-is2.net |
 | rtb-eu.adapace.com | adapace.rtb-eu.ak-is2.net |
 | rtb-useast.adapace.com | adapace.rtb-useast.ak-is2.net |
 | xml.adapace.com | adapace.xml.ak-is2.net |
-| static.adapace.com | adapace.xs.ak-is2.net |
 | rtb-apac.adbidglobal.com | adbidglobal.rtb-apac.ak-is2.net |
 | rtb-eu.adbidglobal.com | adbidglobal.rtb-eu.ak-is2.net |
 | rtb-useast.adbidglobal.com | adbidglobal.rtb-useast.ak-is2.net |
@@ -3043,8 +3189,10 @@
 | xml-v4.adcannyxml.com | adcanny.xml-v4.ak-is2.net |
 | xml.adcannyxml.com | adcanny.xml.ak-is2.net |
 | console.adcannyxml.com | adcannyxml.aui.ak-is2.net |
+| filter-eu.adconclave.com | adconclave.fs-eu.ak-is2.net |
 | filter.adconclave.com | adconclave.fs.ak-is2.net |
 | rtb-eu-v4.adconclave.com | adconclave.rtb-eu-v4.ak-is2.net |
+| xml-eu-v4.adconclave.com | adconclave.xml-eu-v4.ak-is2.net |
 | xml-v4.adconclave.com | adconclave.xml-v4.ak-is2.net |
 | xml.adconclave.com | adconclave.xml.ak-is2.net |
 | rtb-apac-v4.adconflux.com | adconflux.rtb-apac-v4.ak-is2.net |
@@ -3090,6 +3238,7 @@
 | rtb-uswest.adflores.com | adflores.rtb-uswest.ak-is2.net |
 | login.adflores.com | adflores.ui.ak-is2.net |
 | xml.adflores.com | adflores.xml.ak-is2.net |
+| static.adflores.com | adflores.xs.ak-is2.net |
 | filter-eu.adflyer.media | adflyer.fs-eu.ak-is2.net |
 | filter.adflyer.media | adflyer.fs.ak-is2.net |
 | login.adflyer.media | adflyer.ui.ak-is2.net |
@@ -3101,10 +3250,10 @@
 | filter.adfootmedia.com | adfootmedia.fs.ak-is2.net |
 | login.adfootmedia.com | adfootmedia.ui.ak-is2.net |
 | xml.adfootmedia.com | adfootmedia.xml.ak-is2.net |
+| cpm.adgebra.co | adgebra.cpm.ak-is2.net |
 | rtb-apac-v4.adgebra.co | adgebra.rtb-apac-v4.ak-is2.net |
 | rtb-apac.adgebra.co | adgebra.rtb-apac.ak-is2.net |
 | rtb.adgebra.co | adgebra.ui.ak-is2.net |
-| static.adgebra.co | adgebra.xs.ak-is2.net |
 | filter-eu.adglister.com | adglister.fs-eu.ak-is2.net |
 | filter.adglister.com | adglister.fs.ak-is2.net |
 | xml-eu-v4.adglister.com | adglister.xml-eu-v4.ak-is2.net |
@@ -3190,6 +3339,7 @@
 | rtb-eu.adora.network | adora.rtb-eu.ak-is2.net |
 | rtb-useast-v4.adora.network | adora.rtb-useast-v4.ak-is2.net |
 | rtb-useast.adora.network | adora.rtb-useast.ak-is2.net |
+| rtb-uswest.adora.network | adora.rtb-uswest.ak-is2.net |
 | xml-eu-v4.adora.network | adora.xml-eu-v4.ak-is2.net |
 | xml-eu.adora.network | adora.xml-eu.ak-is2.net |
 | xml-v4.adora.network | adora.xml-v4.ak-is2.net |
@@ -3200,6 +3350,7 @@
 | xml.adpalladium.com | adpalladium.xml.ak-is2.net |
 | xmlads.adpalladium.com | adpalladium.xml.ak-is2.net |
 | rtb2-useast.adpix.online | adpix.rtb-as-useast.ak-is2.net |
+| static-rtb2.adpix.online | adpix.rtb-xs.ak-is2.net |
 | cpm.adpluto.com | adpluto.cpm.ak-is2.net |
 | rtb-apac-v4.adpluto.com | adpluto.rtb-apac-v4.ak-is2.net |
 | rtb-eu-v4.adpluto.com | adpluto.rtb-eu-v4.ak-is2.net |
@@ -3266,12 +3417,13 @@
 | xml.srvqk4.com | adright.xml.ak-is2.net |
 | static.adright.co | adright.xs.ak-is2.net |
 | static.fstsrv9.com | adright.xs.ak-is2.net |
+| static.srqck1.com | adright.xs.ak-is2.net |
 | static.srvqk.com | adright.xs.ak-is2.net |
+| static.srvqk2.com | adright.xs.ak-is2.net |
 | xml-v4.glcsrv.com | adrightglc.xml-v4.ak-is2.net |
 | xml-v4.srvglc.com | adrightglc.xml-v4.ak-is2.net |
 | xml.glcsrv.com | adrightglc.xml.ak-is2.net |
 | xml.srvglc.com | adrightglc.xml.ak-is2.net |
-| static.glcsrv.com | adrightglc.xs.ak-is2.net |
 | static.srvglc.com | adrightglc.xs.ak-is2.net |
 | filter-eu.adsaay.com | adsaay.fs-eu.ak-is2.net |
 | filter.adsaay.com | adsaay.fs.ak-is2.net |
@@ -3288,6 +3440,7 @@
 | xml-eu.adsailor.com | adsailor.xml-eu.ak-is2.net |
 | xml.adsailor.com | adsailor.xml.ak-is2.net |
 | xml.xml-brain.com | adsbrain.xml.ak-is2.net |
+| static.xml-brain.com | adsbrain.xs.ak-is2.net |
 | filter-eu.adscholars.com | adscholars.fs-eu.ak-is2.net |
 | filter.adscholars.com | adscholars.fs.ak-is2.net |
 | rtb-apac-v4.adscholars.com | adscholars.rtb-apac-v4.ak-is2.net |
@@ -3299,7 +3452,9 @@
 | xml-eu.adscholars.com | adscholars.xml-eu.ak-is2.net |
 | xml-v4.adscholars.com | adscholars.xml-v4.ak-is2.net |
 | xml.adscholars.com | adscholars.xml.ak-is2.net |
+| filter.adselect.co | adselect.fs.ak-is2.net |
 | rtb-useast-v4.adselect.co | adselect.rtb-useast-v4.ak-is2.net |
+| rtb-useast.adselect.co | adselect.rtb-useast.ak-is2.net |
 | xml-v4.adselect.co | adselect.xml-v4.ak-is2.net |
 | filter-eu.adsfloow.net | adsfloow.fs-eu.ak-is2.net |
 | filter.adsfloow.net | adsfloow.fs.ak-is2.net |
@@ -3320,7 +3475,6 @@
 | login.adsimilate.com | adsimilate.ui.ak-is2.net |
 | xml1-v4.adsimilate.com | adsimilate.xml-v4.ak-is2.net |
 | xml1.adsimilate.com | adsimilate.xml.ak-is2.net |
-| static.adsimilate.com | adsimilate.xs.ak-is2.net |
 | cpm.adsolut.in | adsolut.cpm.ak-is2.net |
 | rtb-apac.adsolut.in | adsolut.rtb-apac.ak-is2.net |
 | rtb-eu.adsolut.in | adsolut.rtb-eu.ak-is2.net |
@@ -3332,10 +3486,6 @@
 | filter.adsupplyexchange.com | adsupplyexchange.fs.ak-is2.net |
 | xml-eu-v4.adsupplyexchange.com | adsupplyexchange.xml-eu-v4.ak-is2.net |
 | xml-v4.adsupplyexchange.com | adsupplyexchange.xml-v4.ak-is2.net |
-| static.adsupplyexchange.com | adsupplyexchange.xs.ak-is2.net |
-| click-rtb2-useast.adsync.global | adsyncglobal.click-useast.ak-is2.net |
-| rtb2-useast.adsync.global | adsyncglobal.rtb-as-useast.ak-is2.net |
-| win-rtb2-useast.adsync.global | adsyncglobal.win-useast.ak-is2.net |
 | filter-eu.adtapmedia.com | adtapmedia.fs-eu.ak-is2.net |
 | filter.adtapmedia.com | adtapmedia.fs.ak-is2.net |
 | rtb-apac-v4.adtapmedia.com | adtapmedia.rtb-apac-v4.ak-is2.net |
@@ -3356,6 +3506,7 @@
 | xml-eu.adtube.media | adtube.xml-eu.ak-is2.net |
 | xml-v4.adtube.media | adtube.xml-v4.ak-is2.net |
 | xml.adtube.media | adtube.xml.ak-is2.net |
+| static-rtb2.advantagedsp.com | advantagedsp.rtb-xs.ak-is2.net |
 | tq-eu.aasedformed-b.online | adventurefeeds.fs-eu.ak-is2.net |
 | tq-eu.aasedformed-c.online | adventurefeeds.fs-eu.ak-is2.net |
 | tq-eu.aasedformed-d.online | adventurefeeds.fs-eu.ak-is2.net |
@@ -3373,8 +3524,6 @@
 | tq-eu.cnsiap.online | adventurefeeds.fs-eu.ak-is2.net |
 | tq-eu.coinlionstar.info | adventurefeeds.fs-eu.ak-is2.net |
 | tq-eu.corespin-lab.online | adventurefeeds.fs-eu.ak-is2.net |
-| tq-eu.dmnlks-c.online | adventurefeeds.fs-eu.ak-is2.net |
-| tq-eu.dmnlks-d.online | adventurefeeds.fs-eu.ak-is2.net |
 | tq-eu.dorsedformed-a.online | adventurefeeds.fs-eu.ak-is2.net |
 | tq-eu.dorsedformed-b.online | adventurefeeds.fs-eu.ak-is2.net |
 | tq-eu.dorsedformed-c.online | adventurefeeds.fs-eu.ak-is2.net |
@@ -3476,8 +3625,6 @@
 | tq.cornfirdge.online | adventurefeeds.fs.ak-is2.net |
 | tq.cosmoshash-base.online | adventurefeeds.fs.ak-is2.net |
 | tq.cyberpull-place.online | adventurefeeds.fs.ak-is2.net |
-| tq.dmnlks-c.online | adventurefeeds.fs.ak-is2.net |
-| tq.dmnlks-d.online | adventurefeeds.fs.ak-is2.net |
 | tq.dorsedformed-a.online | adventurefeeds.fs.ak-is2.net |
 | tq.dorsedformed-b.online | adventurefeeds.fs.ak-is2.net |
 | tq.dorsedformed-c.online | adventurefeeds.fs.ak-is2.net |
@@ -3615,8 +3762,6 @@
 | xml-eu-v4.cornfirdge.online | adventurefeeds.xml-eu-v4.ak-is2.net |
 | xml-eu-v4.cosmoshash-base.online | adventurefeeds.xml-eu-v4.ak-is2.net |
 | xml-eu-v4.cyberpull-place.online | adventurefeeds.xml-eu-v4.ak-is2.net |
-| xml-eu-v4.dmnlks-c.online | adventurefeeds.xml-eu-v4.ak-is2.net |
-| xml-eu-v4.dmnlks-d.online | adventurefeeds.xml-eu-v4.ak-is2.net |
 | xml-eu-v4.dorsedformed-a.online | adventurefeeds.xml-eu-v4.ak-is2.net |
 | xml-eu-v4.dorsedformed-b.online | adventurefeeds.xml-eu-v4.ak-is2.net |
 | xml-eu-v4.dorsedformed-c.online | adventurefeeds.xml-eu-v4.ak-is2.net |
@@ -3876,8 +4021,6 @@
 | xml-v4.cornfirdge.online | adventurefeeds.xml-v4.ak-is2.net |
 | xml-v4.cosmoshash-base.online | adventurefeeds.xml-v4.ak-is2.net |
 | xml-v4.cyberpull-place.online | adventurefeeds.xml-v4.ak-is2.net |
-| xml-v4.dmnlks-c.online | adventurefeeds.xml-v4.ak-is2.net |
-| xml-v4.dmnlks-d.online | adventurefeeds.xml-v4.ak-is2.net |
 | xml-v4.dorsedformed-a.online | adventurefeeds.xml-v4.ak-is2.net |
 | xml-v4.dorsedformed-b.online | adventurefeeds.xml-v4.ak-is2.net |
 | xml-v4.dorsedformed-c.online | adventurefeeds.xml-v4.ak-is2.net |
@@ -4027,8 +4170,6 @@
 | xml.cnsiap.online | adventurefeeds.xml.ak-is2.net |
 | xml.corespin-lab.online | adventurefeeds.xml.ak-is2.net |
 | xml.cyberpull-place.online | adventurefeeds.xml.ak-is2.net |
-| xml.dmnlks-c.online | adventurefeeds.xml.ak-is2.net |
-| xml.dmnlks-d.online | adventurefeeds.xml.ak-is2.net |
 | xml.dorsedformed-a.online | adventurefeeds.xml.ak-is2.net |
 | xml.dorsedformed-d.online | adventurefeeds.xml.ak-is2.net |
 | xml.dorsedformed-e.online | adventurefeeds.xml.ak-is2.net |
@@ -4150,6 +4291,7 @@
 | xml-eu.advlistings.com | advlistings.xml-eu.ak-is2.net |
 | xml-v4.advlistings.com | advlistings.xml-v4.ak-is2.net |
 | xml.advlistings.com | advlistings.xml.ak-is2.net |
+| static.advolt.in | advolt.xs.ak-is2.net |
 | filter-eu.adxcircle.com | adxcircle.fs-eu.ak-is2.net |
 | filter.adxcircle.com | adxcircle.fs.ak-is2.net |
 | xml-eu-v4.adxcircle.com | adxcircle.xml-eu-v4.ak-is2.net |
@@ -4166,6 +4308,7 @@
 | xmlsearch.adxfactory.com | adxfactory.ui.ak-is2.net |
 | xml-eu.adxfactory.com | adxfactory.xml-eu.ak-is2.net |
 | xml.adxfactory.com | adxfactory.xml.ak-is2.net |
+| filter-eu.adxmetric.com | adxmetric.fs-eu.ak-is2.net |
 | filter.adxmetric.com | adxmetric.fs.ak-is2.net |
 | xml-eu-v4.adxmetric.com | adxmetric.xml-eu-v4.ak-is2.net |
 | xml-eu.adxmetric.com | adxmetric.xml-eu.ak-is2.net |
@@ -4180,6 +4323,7 @@
 | xml-eu.adxpoint.com | adxpoint.xml-eu.ak-is2.net |
 | xml-v4.adxpoint.com | adxpoint.xml-v4.ak-is2.net |
 | xml.adxpoint.com | adxpoint.xml.ak-is2.net |
+| static.adxpoint.com | adxpoint.xs.ak-is2.net |
 | rtb-apac-v4.adxpoint-ad.com | adxpointad.rtb-apac-v4.ak-is2.net |
 | rtb-eu-v4.adxpoint-ad.com | adxpointad.rtb-eu-v4.ak-is2.net |
 | rtb-eu.adxpoint-ad.com | adxpointad.rtb-eu.ak-is2.net |
@@ -4265,8 +4409,6 @@
 | xml.amplifai.it.com | amplifai.xml.ak-is2.net |
 | rtb2-useast.ampx.io | ampx.rtb-as-useast.ak-is2.net |
 | static-rtb2.ampx.io | ampx.rtb-xs.ak-is2.net |
-| login.amtechads.com | amtechads.ui.ak-is2.net |
-| xml-v4.amtechads.com | amtechads.xml-v4.ak-is2.net |
 | cpm.andbeyond.media | andbeyond.cpm.ak-is2.net |
 | rtb-apac.andbeyond.media | andbeyond.rtb-apac.ak-is2.net |
 | rtb-eu.andbeyond.media | andbeyond.rtb-eu.ak-is2.net |
@@ -4280,12 +4422,12 @@
 | xml-eu.anytheengmedia.com | anytheengmedia.xml-eu.ak-is2.net |
 | xml-v4.anytheengmedia.com | anytheengmedia.xml-v4.ak-is2.net |
 | xml.anytheengmedia.com | anytheengmedia.xml.ak-is2.net |
-| static.apexnative.com | apexnative.xs.ak-is2.net |
 | advertisers.app-shake.com | app-shake.aui.ak-is2.net |
 | login.app-shake.com | app-shake.ui.ak-is2.net |
 | xml-eu.app-shake.com | app-shake.xml-eu.ak-is2.net |
 | ak-tracker.com | app-shake.xml.ak-is2.net |
 | xml.ak-tracker.com | app-shake.xml.ak-is2.net |
+| static.app-shake.com | app-shake.xs.ak-is2.net |
 | rtb-useast-v4.appbroda.com | appbroda.rtb-useast-v4.ak-is2.net |
 | rtb-useast.appbroda.com | appbroda.rtb-useast.ak-is2.net |
 | login.appbroda.com | appbroda.ui.ak-is2.net |
@@ -4313,6 +4455,7 @@
 | dsp.appmonsta.ai | appmonsta.rtb-ui.ak-is2.net |
 | rtb-useast-v4.appmonsta.ai | appmonsta.rtb-useast-v4.ak-is2.net |
 | rtb-useast.appmonsta.ai | appmonsta.rtb-useast.ak-is2.net |
+| static-rtb2.appmonsta.ai | appmonsta.rtb-xs.ak-is2.net |
 | login.applockr.com | appmonsta.ui.ak-is2.net |
 | login.appmonsta.ai | appmonsta.ui.ak-is2.net |
 | win-rtb2-apac.appmonsta.ai | appmonsta.win-apac.ak-is2.net |
@@ -4332,7 +4475,9 @@
 | static.appocean.media | appocean.xs.ak-is2.net |
 | login.apptimus.media | apptimus.ui.ak-is2.net |
 | rtb-useast.arbigo.com | arbigo.rtb-useast.ak-is2.net |
+| static-rtb2.arteabee.com | arteabee.rtb-xs.ak-is2.net |
 | login.arteabee.com | arteabee.ui.ak-is2.net |
+| static-rtb2.artilleryads.com | artilleryads.rtb-xs.ak-is2.net |
 | cpm.aserve1.net | aserve1.cpm.ak-is2.net |
 | rtb-apac-v4.aserve1.net | aserve1.rtb-apac-v4.ak-is2.net |
 | rtb-apac.aserve1.net | aserve1.rtb-apac.ak-is2.net |
@@ -4348,7 +4493,6 @@
 | rtb2-useast.assemblyexchange.com | assemblyexchange.rtb-as-useast.ak-is2.net |
 | win-rtb2-useast.assemblyexchange.com | assemblyexchange.win-useast.ak-is2.net |
 | login.atunwadigital.com | atunwadigital.ui.ak-is2.net |
-| static.audience.media | audience.xs.ak-is2.net |
 | rtb2-useast.audienceads.io | audiencelab.rtb-as-useast.ak-is2.net |
 | login.audiencesignal.com | audiencesignal.ui.ak-is2.net |
 | filter-eu.audienceye.com | audienceye.fs-eu.ak-is2.net |
@@ -4358,6 +4502,7 @@
 | xml-eu.audienceye.com | audienceye.xml-eu.ak-is2.net |
 | xml-v4.audienceye.com | audienceye.xml-v4.ak-is2.net |
 | xml.audienceye.com | audienceye.xml.ak-is2.net |
+| static.auspertv.com.au | auspertv.xs.ak-is2.net |
 | filter-eu.axiombid.com | axiombid.fs-eu.ak-is2.net |
 | filter.axiombid.com | axiombid.fs.ak-is2.net |
 | rtb-apac-v4.axiombid.com | axiombid.rtb-apac-v4.ak-is2.net |
@@ -4380,20 +4525,19 @@
 | login.bappaads.com | bappaads.ui.ak-is2.net |
 | xml-eu.bappaads.com | bappaads.xml-eu.ak-is2.net |
 | xml.bappaads.com | bappaads.xml.ak-is2.net |
+| static.bappaads.com | bappaads.xs.ak-is2.net |
 | xml-v4.barcelona-backlinks.es | barcelona-backlinks.xml-v4.ak-is2.net |
 | xml.barcelona-backlinks.es | barcelona-backlinks.xml.ak-is2.net |
-| static.barcelona-backlinks.es | barcelona-backlinks.xs.ak-is2.net |
 | rtb-uswest.bat-ads.com | bat-ads.rtb-uswest.ak-is2.net |
 | login.bat-ads.com | bat-ads.ui.ak-is2.net |
 | serve.datacygnal.io | bcm.cpm.ak-is2.net |
 | apac.datacygnal.io | bcm.rtb-apac.ak-is2.net |
 | eu.datacygnal.io | bcm.rtb-eu.ak-is2.net |
 | uswest.datacygnal.io | bcm.rtb-uswest.ak-is2.net |
-| static.datacygnal.io | bcm.xs.ak-is2.net |
 | panel.bcnmonetize.com | bcnmonetize.aui.ak-is2.net |
 | filter.bcnmonetize.com | bcnmonetize.fs.ak-is2.net |
 | xml.bcnmonetize.com | bcnmonetize.xml.ak-is2.net |
-| static.bedroom-bid.com | bedroombid.xs.ak-is2.net |
+| static.been-bid.com | beenbid.xs.ak-is2.net |
 | filter-eu.benrif-solutions.com | benrif-solutions.fs-eu.ak-is2.net |
 | filter.benrif-solutions.com | benrif-solutions.fs.ak-is2.net |
 | login.benrif-solutions.com | benrif-solutions.ui.ak-is2.net |
@@ -4413,6 +4557,7 @@
 | filter-eu.bidargo.com | bidargo.fs-eu.ak-is2.net |
 | filter.bidargo.com | bidargo.fs.ak-is2.net |
 | rtb-eu-v4.bidargo.com | bidargo.rtb-eu-v4.ak-is2.net |
+| rtb-eu.bidargo.com | bidargo.rtb-eu.ak-is2.net |
 | rtb-useast-v4.bidargo.com | bidargo.rtb-useast-v4.ak-is2.net |
 | rtb-useast.bidargo.com | bidargo.rtb-useast.ak-is2.net |
 | xml-eu-v4.bidargo.com | bidargo.xml-eu-v4.ak-is2.net |
@@ -4428,11 +4573,11 @@
 | xml-eu-v4.bidderads.com | bidderads.xml-eu-v4.ak-is2.net |
 | xml-v4.bidderads.com | bidderads.xml-v4.ak-is2.net |
 | xml.bidderads.com | bidderads.xml.ak-is2.net |
-| static-display.bidderads.com | bidderads.xs.ak-is2.net |
 | rtb2-useast.bidmetrix.ai | bidmetrix.rtb-as-useast.ak-is2.net |
 | xml.bidmonetize.com | bidmonetize.xml.ak-is2.net |
 | rtb-useast-v4.bidqon.com | bidqon.rtb-useast-v4.ak-is2.net |
 | rtb-useast.bidqon.com | bidqon.rtb-useast.ak-is2.net |
+| static.bidqon.com | bidqon.xs.ak-is2.net |
 | filter.billyrtb.com | billyrtb.fs.ak-is2.net |
 | login.billyrtb.com | billyrtb.ui.ak-is2.net |
 | filter-eu.blasti.click | blastmedia.fs-eu.ak-is2.net |
@@ -4444,6 +4589,7 @@
 | filter.blastmedia.site | blastmedia.fs.ak-is2.net |
 | filter.creziamedia.com | blastmedia.fs.ak-is2.net |
 | rtb-apac-v4.blastmedia.site | blastmedia.rtb-apac-v4.ak-is2.net |
+| rtb-apac.blastmedia.site | blastmedia.rtb-apac.ak-is2.net |
 | rtb-eu-v4.blastmedia.site | blastmedia.rtb-eu-v4.ak-is2.net |
 | rtb-eu.blastmedia.site | blastmedia.rtb-eu.ak-is2.net |
 | rtb-useast-v4.blastmedia.site | blastmedia.rtb-useast-v4.ak-is2.net |
@@ -4485,6 +4631,7 @@
 | xml.blueparrot.media | blueparrot.xml.ak-is2.net |
 | cpm.blutonic.net | blutonic.cpm.ak-is2.net |
 | rtb-apac-v4.blutonic.net | blutonic.rtb-apac-v4.ak-is2.net |
+| rtb-eu-v4.blutonic.net | blutonic.rtb-eu-v4.ak-is2.net |
 | rtb-useast-v4.blutonic.net | blutonic.rtb-useast-v4.ak-is2.net |
 | rtb-uswest-v4.blutonic.net | blutonic.rtb-uswest-v4.ak-is2.net |
 | static.blutonic.net | blutonic.xs.ak-is2.net |
@@ -4508,6 +4655,7 @@
 | xml-eu.boldthrives.com | boldthrives.xml-eu.ak-is2.net |
 | xml-v4.boldthrives.com | boldthrives.xml-v4.ak-is2.net |
 | xml.boldthrives.com | boldthrives.xml.ak-is2.net |
+| static-rtb2.ak.bonanza.com | bonanza.rtb-xs.ak-is2.net |
 | rtb-apac-v4-cosmos.branchdiscovery.io | branchdiscovery.rtb-apac-v4.ak-is2.net |
 | rtb-apac-cosmos.branchdiscovery.io | branchdiscovery.rtb-apac.ak-is2.net |
 | rtb-eu-v4-cosmos.branchdiscovery.io | branchdiscovery.rtb-eu-v4.ak-is2.net |
@@ -4525,6 +4673,7 @@
 | win-rtb2-useast.branchdsp.io | branchdsp.win-useast.ak-is2.net |
 | win-rtb2-uswest.branchdsp.io | branchdsp.win-uswest.ak-is2.net |
 | rtb-eu.brightmountainads.com | brightmountainads.rtb-eu.ak-is2.net |
+| static-rtb2.buhomedia.com | buhomedia.rtb-xs.ak-is2.net |
 | login.busyads.com | busyads.ui.ak-is2.net |
 | push.bvsrv.com | bvsrv.wp.ak-is2.net |
 | serv.bvsrv.com | bvsrv.xml.ak-is2.net |
@@ -4560,8 +4709,8 @@
 | push.cerineas.com | cerineas.wp.ak-is2.net |
 | xml-eu.cerineas.com | cerineas.xml-eu.ak-is2.net |
 | xml.cerineas.com | cerineas.xml.ak-is2.net |
+| static.cerineas.com | cerineas.xs.ak-is2.net |
 | login.chaching.me | chaching.ui.ak-is2.net |
-| static.chaoticinteractions.com | chaoticinteractions.xs.ak-is2.net |
 | cpm.chocolateplatform.com | chocolateplatform.cpm.ak-is2.net |
 | rtb-apac-v4.chocolateplatform.com | chocolateplatform.rtb-apac-v4.ak-is2.net |
 | rtb-apac.chocolateplatform.com | chocolateplatform.rtb-apac.ak-is2.net |
@@ -4579,7 +4728,6 @@
 | xml-eu.clearbidtechnologies.com | clearbidtechnologies.xml-eu.ak-is2.net |
 | xml-v4.clearbidtechnologies.com | clearbidtechnologies.xml-v4.ak-is2.net |
 | xml.clearbidtechnologies.com | clearbidtechnologies.xml.ak-is2.net |
-| static.clears-bid.com | clearsbid.xs.ak-is2.net |
 | filter.clickmenia.com | clickmenia.fs.ak-is2.net |
 | login.clickmenia.com | clickmenia.ui.ak-is2.net |
 | feed.clickmenia.com | clickmenia.xml.ak-is2.net |
@@ -4598,13 +4746,14 @@
 | xml-eu.clickmi.net | clickmi.xml-eu.ak-is2.net |
 | xml-v4.clickmi.net | clickmi.xml-v4.ak-is2.net |
 | xml.clickmi.net | clickmi.xml.ak-is2.net |
-| static.clickmi.net | clickmi.xs.ak-is2.net |
+| static-rtb2.clickout.app | clickoutmedia.rtb-xs.ak-is2.net |
 | filter.clicktoring.com | clicktoring.fs.ak-is2.net |
 | login.clicktoring.com | clicktoring.ui.ak-is2.net |
 | xml.clicktoring.com | clicktoring.xml.ak-is2.net |
 | filter-eu.clickvoraads.com | clickvoraads.fs-eu.ak-is2.net |
 | filter.clickvoraads.com | clickvoraads.fs.ak-is2.net |
 | xml-eu-v4.clickvoraads.com | clickvoraads.xml-eu-v4.ak-is2.net |
+| xml-eu.clickvoraads.com | clickvoraads.xml-eu.ak-is2.net |
 | xml-v4.clickvoraads.com | clickvoraads.xml-v4.ak-is2.net |
 | xml.clickvoraads.com | clickvoraads.xml.ak-is2.net |
 | filter-eu.clixcrafts.com | clixcrafts.fs-eu.ak-is2.net |
@@ -4629,9 +4778,11 @@
 | rtb.clixwells.com | clixwells.rtb.ak-is2.net |
 | login.clixwells.com | clixwells.ui.ak-is2.net |
 | xml.clixwells.com | clixwells.xml.ak-is2.net |
+| static.come-bid.com | comebid.xs.ak-is2.net |
 | filter.contentsrch.com | contentsrch.fs.ak-is2.net |
 | push.contentsrch.com | contentsrch.wp.ak-is2.net |
 | xml-v4.contentsrch.com | contentsrch.xml-v4.ak-is2.net |
+| static.contentsrch.com | contentsrch.xs.ak-is2.net |
 | click-rtb2-eu.convergeselect.com | convergeselect.click-eu.ak-is2.net |
 | click-rtb2-eu.convergeselect.net | convergeselect.click-eu.ak-is2.net |
 | click-rtb2-uswest.convergeselect.net | convergeselect.click-uswest.ak-is2.net |
@@ -4658,6 +4809,7 @@
 | rtb-useast.convertap.com | convertap.rtb-useast.ak-is2.net |
 | xml-v4.convertap.com | convertap.xml-v4.ak-is2.net |
 | xml.conxstream.com | conxstream.xml.ak-is2.net |
+| static.conxstream.com | conxstream.xs.ak-is2.net |
 | login.cookies.digital | cookies.rtb-ui.ak-is2.net |
 | filter-eu.cortexbid.com | cortexbid.fs-eu.ak-is2.net |
 | filter.cortexbid.com | cortexbid.fs.ak-is2.net |
@@ -4703,6 +4855,7 @@
 | rtb-useast-v4.afkwa.com | crakrevenue.rtb-useast-v4.ak-is2.net |
 | rtb-uswest-v4.afkwa.com | crakrevenue.rtb-uswest-v4.ak-is2.net |
 | static-rtb2.afkwa.com | crakrevenue.rtb-xs.ak-is2.net |
+| static-rtb2.aghhs.com | crakrevenue.rtb-xs.ak-is2.net |
 | win-rtb2-apac.afkwa.com | crakrevenue.win-apac.ak-is2.net |
 | win-rtb2-eu.afkwa.com | crakrevenue.win-eu.ak-is2.net |
 | win-rtb2-useast.afkwa.com | crakrevenue.win-useast.ak-is2.net |
@@ -4711,8 +4864,8 @@
 | xml.afkwa.com | crakrevenue.xml.ak-is2.net |
 | static.afkwa.com | crakrevenue.xs.ak-is2.net |
 | rtb-useast-v4.cranberryads.com | cranberryads.rtb-useast-v4.ak-is2.net |
+| static.cranberryads.com | cranberryads.xs.ak-is2.net |
 | login.critic.media | critic.ui.ak-is2.net |
-| static.critic.media | critic.xs.ak-is2.net |
 | rtb-eu.crowdegic.com | crowdegic.rtb-eu.ak-is2.net |
 | rtb-useast.crowdegic.com | crowdegic.rtb-useast.ak-is2.net |
 | login.crowdegic.com | crowdegic.ui.ak-is2.net |
@@ -4724,7 +4877,6 @@
 | xml-eu.ctrtraffic.com | ctrtraffic.xml-eu.ak-is2.net |
 | xml-v4.ctrtraffic.com | ctrtraffic.xml-v4.ak-is2.net |
 | xml.ctrtraffic.com | ctrtraffic.xml.ak-is2.net |
-| static.cue7ven.com | cue7ven.xs.ak-is2.net |
 | click.datafilteringsite.com | danarimedia.fs.ak-is2.net |
 | filter3.danarimedia.com | danarimedia.fs.ak-is2.net |
 | admin3.danarimedia.com | danarimedia.ui.ak-is2.net |
@@ -4737,14 +4889,18 @@
 | xml-eu.dataverixa.com | dataverixa.xml-eu.ak-is2.net |
 | xml-v4.dataverixa.com | dataverixa.xml-v4.ak-is2.net |
 | xml.dataverixa.com | dataverixa.xml.ak-is2.net |
+| static.dataverixa.com | dataverixa.xs.ak-is2.net |
 | rtb-useast-v4.datawrkz.com | datawrkz.rtb-useast-v4.ak-is2.net |
 | login.datawrkz.com | datawrkz.ui.ak-is2.net |
 | xml.dbegantotireo.org | dbegantotireo.xml.ak-is2.net |
 | rtb-useast.degpeg.com | degpeg.rtb-useast.ak-is2.net |
+| static.degpeg.com | degpeg.xs.ak-is2.net |
 | click-rtb2-useast.delivrdsp.ai | delivrdsp.click-useast.ak-is2.net |
 | rtb2-useast.delivrdsp.ai | delivrdsp.rtb-as-useast.ak-is2.net |
 | static-rtb2.delivrdsp.ai | delivrdsp.rtb-xs.ak-is2.net |
+| static-rtb2.kwca.io | delivrdsp.rtb-xs.ak-is2.net |
 | win-rtb2-useast.delivrdsp.ai | delivrdsp.win-useast.ak-is2.net |
+| static.delivrdsp.ai | delivrdsp.xs.ak-is2.net |
 | click-rtb2-useast.demandzoo.com | demandzoo.click-useast.ak-is2.net |
 | rtb2-apac.demandzoo.com | demandzoo.rtb-as-apac.ak-is2.net |
 | rtb2-eu.demandzoo.com | demandzoo.rtb-as-eu.ak-is2.net |
@@ -4765,6 +4921,9 @@
 | login.didna.io | didna.ui.ak-is2.net |
 | rtb-useast-v4.digiadglobal.com | digidayin.rtb-useast-v4.ak-is2.net |
 | login.digidayin.com | digidayin.ui.ak-is2.net |
+| static.digiadglobal.com | digidayin.xs.ak-is2.net |
+| static-rtb2.digimodo.io | digimodo.rtb-xs.ak-is2.net |
+| cpm.displayio.cloud | displayio.cpm.ak-is2.net |
 | rtb-apac.displayio.cloud | displayio.rtb-apac.ak-is2.net |
 | rtb-eu.displayio.cloud | displayio.rtb-eu.ak-is2.net |
 | rtb-useast.displayio.cloud | displayio.rtb-useast.ak-is2.net |
@@ -4792,8 +4951,8 @@
 | xml-v4.domclkitize.com | domitize.xml-v4.ak-is2.net |
 | xml.domclkitize.com | domitize.xml.ak-is2.net |
 | xml.domxexitize.com | domitize.xml.ak-is2.net |
-| static.domitize.com | domitize.xs.ak-is2.net |
 | xml.droundhertou.com | droundhertou.xml.ak-is2.net |
+| static.dynatondata.com | dynatondata.xs.ak-is2.net |
 | click-rtb2-apac.e-volution.ai | e-volution.click-apac.ak-is2.net |
 | click-rtb2-eu.e-volution.ai | e-volution.click-eu.ak-is2.net |
 | click-rtb2-useast.e-volution.ai | e-volution.click-useast.ak-is2.net |
@@ -4806,6 +4965,7 @@
 | login.e-volution.ai | e-volution.ui.ak-is2.net |
 | win-rtb2-eu.e-volution.ai | e-volution.win-eu.ak-is2.net |
 | win-rtb2-uswest.e-volution.ai | e-volution.win-uswest.ak-is2.net |
+| static.e-volution.ai | e-volution.xs.ak-is2.net |
 | filter-eu.edgexml.com | edgexml.fs-eu.ak-is2.net |
 | filter.edgexml.com | edgexml.fs.ak-is2.net |
 | login.edgexml.com | edgexml.ui.ak-is2.net |
@@ -4819,6 +4979,7 @@
 | rtb2-useast.engagesimply.com | engagesimply.rtb-as-useast.ak-is2.net |
 | signin.entravision.com | entravision.ui.ak-is2.net |
 | xml.epeex.com | epeex.xml.ak-is2.net |
+| static.epeex.com | epeex.xs.ak-is2.net |
 | filter-eu.epikads.com | epikads.fs-eu.ak-is2.net |
 | filter.epikads.com | epikads.fs.ak-is2.net |
 | rtb-apac-v4.epikads.com | epikads.rtb-apac-v4.ak-is2.net |
@@ -4832,12 +4993,13 @@
 | xml-eu.epikads.com | epikads.xml-eu.ak-is2.net |
 | xml-v4.epikads.com | epikads.xml-v4.ak-is2.net |
 | xml.epikads.com | epikads.xml.ak-is2.net |
+| static.epikads.com | epikads.xs.ak-is2.net |
 | rtb-apac.ergadx.com | ergadx.rtb-apac.ak-is2.net |
 | rtb-eu.ergadx.com | ergadx.rtb-eu.ak-is2.net |
 | rtb-useast.ergadx.com | ergadx.rtb-useast.ak-is2.net |
 | rtb-uswest.ergadx.com | ergadx.rtb-uswest.ak-is2.net |
-| static.ergadx.com | ergadx.xs.ak-is2.net |
 | xml.ertisaridiculouta.org | ertisaridiculouta.xml.ak-is2.net |
+| static.ertisaridiculouta.org | ertisaridiculouta.xs.ak-is2.net |
 | rtb2-useast.evidnt.co | evidnt.rtb-as-useast.ak-is2.net |
 | filter-eu.eximdigital.com | eximdigital.fs-eu.ak-is2.net |
 | filter.eximdigital.com | eximdigital.fs.ak-is2.net |
@@ -4859,6 +5021,7 @@
 | filter.eclk.club | explorads.fs.ak-is2.net |
 | filter.expialidosius.com | explorads.fs.ak-is2.net |
 | filter.explorads.com | explorads.fs.ak-is2.net |
+| rtb.explorads.com | explorads.rtb.ak-is2.net |
 | login.expialidosius.com | explorads.ui.ak-is2.net |
 | login.explorads.com | explorads.ui.ak-is2.net |
 | login.exploradsteam.com | explorads.ui.ak-is2.net |
@@ -4951,8 +5114,9 @@
 | xml.expplatdirect.com | explorads.xml.ak-is2.net |
 | xml.yolkdirxl.com | explorads.xml.ak-is2.net |
 | dsp.extvlabs.com | extvlabs.rtb-ui.ak-is2.net |
-| static.extvlabs.com | extvlabs.xs.ak-is2.net |
+| static-rtb2.extvlabs.com | extvlabs.rtb-xs.ak-is2.net |
 | xml.eyandfarto.org | eyandfarto.xml.ak-is2.net |
+| static.eyandfarto.org | eyandfarto.xs.ak-is2.net |
 | dash.ezmob.com | ezmob.aui.ak-is2.net |
 | cpm.ezmob.com | ezmob.cpm.ak-is2.net |
 | filter-eu.ezmob.com | ezmob.fs-eu.ak-is2.net |
@@ -4976,6 +5140,7 @@
 | static.ezmob.com | ezmob.xs.ak-is2.net |
 | static.qualiclicks.com | ezmob.xs.ak-is2.net |
 | xml.fast-bid.com | fastbid.xml.ak-is2.net |
+| static.fast-bid.com | fastbid.xs.ak-is2.net |
 | rtb2-eu.dsp.feedad.com | feedad.rtb-as-eu.ak-is2.net |
 | dsp.feedad.com | feedad.rtb-ui.ak-is2.net |
 | filter-eu.felixads.com | felixads.fs-eu.ak-is2.net |
@@ -4984,7 +5149,10 @@
 | rtb-useast.felixads.com | felixads.rtb-useast.ak-is2.net |
 | login.felixads.com | felixads.ui.ak-is2.net |
 | xml-v4.felixads.com | felixads.xml-v4.ak-is2.net |
+| static.felixads.com | felixads.xs.ak-is2.net |
 | click.clckgiantback.com | fidgiant.xml.ak-is2.net |
+| static.fidgiant.com | fidgiant.xs.ak-is2.net |
+| static.fidgiantback.com | fidgiant.xs.ak-is2.net |
 | click-v4.mkrclkdos.com | fidmakr.xml-v4.ak-is2.net |
 | click-v4.mkrclkuno.com | fidmakr.xml-v4.ak-is2.net |
 | click-v4.rpdmkrclk.com | fidmakr.xml-v4.ak-is2.net |
@@ -5025,9 +5193,11 @@
 | dsp.foremedia.net | foremedia.rtb-ui.ak-is2.net |
 | rtb-useast.foremedia.net | foremedia.rtb-useast.ak-is2.net |
 | rtb-uswest.foremedia.net | foremedia.rtb-uswest.ak-is2.net |
+| static-rtb2.foremedia.net | foremedia.rtb-xs.ak-is2.net |
 | login.foremedia.net | foremedia.ui.ak-is2.net |
 | xml-eu.foremedia.net | foremedia.xml-eu.ak-is2.net |
 | xml.foremedia.net | foremedia.xml.ak-is2.net |
+| static.foremedia.net | foremedia.xs.ak-is2.net |
 | rtb-apac-v4.freevpnplanet.com | freevpnplanet.rtb-apac-v4.ak-is2.net |
 | rtb-apac.freevpnplanet.com | freevpnplanet.rtb-apac.ak-is2.net |
 | rtb-eu-v4.freevpnplanet.com | freevpnplanet.rtb-eu-v4.ak-is2.net |
@@ -5039,6 +5209,7 @@
 | login.freevpnplanet.com | freevpnplanet.ui.ak-is2.net |
 | xml-v4.freevpnplanet.com | freevpnplanet.xml-v4.ak-is2.net |
 | xml.freevpnplanet.com | freevpnplanet.xml.ak-is2.net |
+| static.freevpnplanet.com | freevpnplanet.xs.ak-is2.net |
 | filter-eu.frequency33media.com | frequency.fs-eu.ak-is2.net |
 | filter.frequency33media.com | frequency.fs.ak-is2.net |
 | rtb-apac-v4.frequency33media.com | frequency.rtb-apac-v4.ak-is2.net |
@@ -5051,6 +5222,7 @@
 | xml-eu.frequency33media.com | frequency.xml-eu.ak-is2.net |
 | xml-v4.frequency33media.com | frequency.xml-v4.ak-is2.net |
 | xml.frequency33media.com | frequency.xml.ak-is2.net |
+| static.fusionforcex.com | fusionforcex.xs.ak-is2.net |
 | login.fw.tv | fw.ui.ak-is2.net |
 | rtb2-useast.gammae.com | gammae.rtb-as-useast.ak-is2.net |
 | www.geoadserver.com | geoadserver.ui.ak-is2.net |
@@ -5077,6 +5249,7 @@
 | xml.trackrelaypoint.com | giantpanda.xml.ak-is2.net |
 | cpm.globalsun.io | globalsun.cpm.ak-is2.net |
 | login.globalsun.io | globalsun.ui.ak-is2.net |
+| static.globalsun.io | globalsun.xs.ak-is2.net |
 | filter-eu.globlemath.com | globlemath.fs-eu.ak-is2.net |
 | filter.globlemath.com | globlemath.fs.ak-is2.net |
 | rtb-apac-v4.globlemath.com | globlemath.rtb-apac-v4.ak-is2.net |
@@ -5093,14 +5266,18 @@
 | click.globlemath.com | globlemath.xml.ak-is2.net |
 | login.go-rilla.mobi | go-rilla.ui.ak-is2.net |
 | login.goclickz.com | goclickz.ui.ak-is2.net |
+| static-rtb2.goleftmedia.com | goleftmedia.rtb-xs.ak-is2.net |
 | static.good-bid.com | goodbid.xs.ak-is2.net |
+| static-rtb2.goodgamer.gg | goodgamer.rtb-xs.ak-is2.net |
 | login.goodgamer.gg | goodgamer.ui.ak-is2.net |
+| static.goodgamer.gg | goodgamer.xs.ak-is2.net |
 | rtb2-apac.gravityadnetwork.io | gravityadnetwork.rtb-as-apac.ak-is2.net |
 | rtb2-useast.gravityadnetwork.io | gravityadnetwork.rtb-as-useast.ak-is2.net |
 | static-rtb2.gravityadnetwork.io | gravityadnetwork.rtb-xs.ak-is2.net |
 | rtb-useast-v4.greedygame.com | greedygame.rtb-useast-v4.ak-is2.net |
 | rtb-useast.greedygame.com | greedygame.rtb-useast.ak-is2.net |
 | login.greedygame.com | greedygame.ui.ak-is2.net |
+| static.greedygame.com | greedygame.xs.ak-is2.net |
 | filter-eu.clixforads.com | greenlightclix.fs-eu.ak-is2.net |
 | filter.clixforads.com | greenlightclix.fs.ak-is2.net |
 | rtb-uswest.clixforads.com | greenlightclix.rtb-uswest.ak-is2.net |
@@ -5111,9 +5288,10 @@
 | xml.clixforads.com | greenlightclix.xml.ak-is2.net |
 | xml.heautumncam.org | heautumncam.xml.ak-is2.net |
 | xml.hefeltlonelya.org | hefeltlonelya.xml.ak-is2.net |
-| static.hefeltlonelya.org | hefeltlonelya.xs.ak-is2.net |
 | xml.hehasnoconv.org | hehasnoconv.xml.ak-is2.net |
+| static.hehasnoconv.org | hehasnoconv.xs.ak-is2.net |
 | xml.hewasinlovewit.com | hewasinlovewit.xml.ak-is2.net |
+| static.hewasinlovewit.com | hewasinlovewit.xs.ak-is2.net |
 | xml.hewaterwith.com | hewaterwith.xml.ak-is2.net |
 | filter-eu.high-on-ads.com | highonads.fs-eu.ak-is2.net |
 | filter.high-on-ads.com | highonads.fs.ak-is2.net |
@@ -5123,7 +5301,9 @@
 | xml-v4.high-on-ads.com | highonads.xml-v4.ak-is2.net |
 | xml.high-on-ads.com | highonads.xml.ak-is2.net |
 | xml.hiswashiscourts.com | hiswashiscourts.xml.ak-is2.net |
+| static.hiswashiscourts.com | hiswashiscourts.xs.ak-is2.net |
 | xml.hoomeeyesmanbest.org | hoomeeyesmanbest.xml.ak-is2.net |
+| static.hoomeeyesmanbest.org | hoomeeyesmanbest.xs.ak-is2.net |
 | rtb-apac.houseofpubs.com | houseofpubs.rtb-apac.ak-is2.net |
 | rtb-eu.houseofpubs.com | houseofpubs.rtb-eu.ak-is2.net |
 | rtb-useast.houseofpubs.com | houseofpubs.rtb-useast.ak-is2.net |
@@ -5140,16 +5320,21 @@
 | filter-eu.hueadsxml.com | hueadsxml.fs-eu.ak-is2.net |
 | xml-eu.hueadsxml.com | hueadsxml.xml-eu.ak-is2.net |
 | rtb-useast-v4.hb.hyperbrainz.com | hyperbrainz.rtb-useast-v4.ak-is2.net |
+| static.hb.hyperbrainz.com | hyperbrainz.xs.ak-is2.net |
 | filter.icyads.com | icyads.fs.ak-is2.net |
 | login.icyads.com | icyads.ui.ak-is2.net |
 | push.icyads.com | icyads.wp.ak-is2.net |
 | xml.icyads.com | icyads.xml.ak-is2.net |
 | rtb2-useast.idcactivate.com | idcactivate.rtb-as-useast.ak-is2.net |
+| static-rtb2.impchkdsp.com | impchkdsp.rtb-xs.ak-is2.net |
 | rtb-useast.imprexis.biz | imprexis.rtb-useast.ak-is2.net |
 | rtb-uswest.imprexis.biz | imprexis.rtb-uswest.ak-is2.net |
+| static.imprexis.biz | imprexis.xs.ak-is2.net |
 | xml.indeedtheriverw.org | indeedtheriverw.xml.ak-is2.net |
+| static.indeedtheriverw.org | indeedtheriverw.xs.ak-is2.net |
 | cpm.infinety.hu | infinety.cpm.ak-is2.net |
 | login.infinety.hu | infinety.ui.ak-is2.net |
+| static.infinety.hu | infinety.xs.ak-is2.net |
 | filter-eu.infinity-info.com | infinity-info.fs-eu.ak-is2.net |
 | filter.infinity-info.com | infinity-info.fs.ak-is2.net |
 | rtb-eu-bid.infinity-info.com | infinity-info.rtb-eu-bid.ak-is2.net |
@@ -5171,7 +5356,6 @@
 | rtb-useast.infinityexplorers.com | infinityexplorers.rtb-useast.ak-is2.net |
 | rtb-uswest-v4.infinityexplorers.com | infinityexplorers.rtb-uswest-v4.ak-is2.net |
 | login.infinityexplorers.com | infinityexplorers.ui.ak-is2.net |
-| static.infinityexplorers.com | infinityexplorers.xs.ak-is2.net |
 | xml.ingdowntheriv.com | ingdowntheriv.xml.ak-is2.net |
 | static.ingdowntheriv.com | ingdowntheriv.xs.ak-is2.net |
 | filter-eu.insightadz.com | insightadz.fs-eu.ak-is2.net |
@@ -5189,6 +5373,7 @@
 | xml-eu-v4.intellectscoop.com | intellectscoop.xml-eu-v4.ak-is2.net |
 | xml-v4.intellectscoop.com | intellectscoop.xml-v4.ak-is2.net |
 | xml.intellectscoop.com | intellectscoop.xml.ak-is2.net |
+| static.intellectscoop.com | intellectscoop.xs.ak-is2.net |
 | xml.ionsandinde.org | ionsandinde.xml.ak-is2.net |
 | static.ionsandinde.org | ionsandinde.xs.ak-is2.net |
 | filter-eu.iplexad.com | iplexad.fs-eu.ak-is2.net |
@@ -5196,6 +5381,8 @@
 | xml-eu.iplexad.com | iplexad.xml-eu.ak-is2.net |
 | xml.iplexad.com | iplexad.xml.ak-is2.net |
 | xml.itersatedtheo.org | itersatedtheo.xml.ak-is2.net |
+| static.itersatedtheo.org | itersatedtheo.xs.ak-is2.net |
+| static.ityhereshallpu.com | ityhereshallpu.xs.ak-is2.net |
 | click-rtb2-apac.jambojar.com | jambojar.click-apac.ak-is2.net |
 | click-rtb2-eu.jambojar.com | jambojar.click-eu.ak-is2.net |
 | click-rtb2-useast.jambojar.com | jambojar.click-useast.ak-is2.net |
@@ -5210,7 +5397,6 @@
 | rtb-eu-v4.jambojar.com | jambojar.rtb-eu-v4.ak-is2.net |
 | rtb-useast-v4.jambojar.com | jambojar.rtb-useast-v4.ak-is2.net |
 | rtb-uswest-v4.jambojar.com | jambojar.rtb-uswest-v4.ak-is2.net |
-| static-rtb2.jambojar.com | jambojar.rtb-xs.ak-is2.net |
 | win-rtb2-apac.jambojar.com | jambojar.win-apac.ak-is2.net |
 | win-rtb2-useast.jambojar.com | jambojar.win-useast.ak-is2.net |
 | win-rtb2-uswest.jambojar.com | jambojar.win-uswest.ak-is2.net |
@@ -5218,10 +5404,13 @@
 | traffic.jotterads.com | jotterads.aui.ak-is2.net |
 | filter.jotterads.com | jotterads.fs.ak-is2.net |
 | login.jotterads.com | jotterads.ui.ak-is2.net |
+| static.jotterads.com | jotterads.xs.ak-is2.net |
+| static.joytech.us | joytech.xs.ak-is2.net |
 | rtb-uswest.keenkale.com | keenkale.rtb-uswest.ak-is2.net |
 | login.keenkale.com | keenkale.ui.ak-is2.net |
 | static.kellartv.com | kellartv.xs.ak-is2.net |
 | filter.kerntix.com | kerntix.fs.ak-is2.net |
+| rtb-useast-v4.kerntix.com | kerntix.rtb-useast-v4.ak-is2.net |
 | xml-v4.kerntix.com | kerntix.xml-v4.ak-is2.net |
 | static.kerntix.com | kerntix.xs.ak-is2.net |
 | rtb-apac-v4.kigoras.com | kigoras.rtb-apac-v4.ak-is2.net |
@@ -5229,14 +5418,19 @@
 | rtb-eu.kigoras.com | kigoras.rtb-eu.ak-is2.net |
 | rtb-useast-v4.kigoras.com | kigoras.rtb-useast-v4.ak-is2.net |
 | rtb-uswest-v4.kigoras.com | kigoras.rtb-uswest-v4.ak-is2.net |
+| static.kigoras.com | kigoras.xs.ak-is2.net |
 | xml.kilo-bid.com | kilobid.xml.ak-is2.net |
+| static.kilo-bid.com | kilobid.xs.ak-is2.net |
+| static.know-bid.com | knowbid.xs.ak-is2.net |
 | login.konnectads.com | konnectads.ui.ak-is2.net |
+| static.konnectads.com | konnectads.xs.ak-is2.net |
 | filter-eu.kraftads.com | kraftads.fs-eu.ak-is2.net |
 | filter.kraftads.com | kraftads.fs.ak-is2.net |
 | login.kraftads.com | kraftads.ui.ak-is2.net |
 | xml-eu-v4.kraftads.com | kraftads.xml-eu-v4.ak-is2.net |
 | xml-v4.kraftads.com | kraftads.xml-v4.ak-is2.net |
 | xml.kraftads.com | kraftads.xml.ak-is2.net |
+| static.kraftads.com | kraftads.xs.ak-is2.net |
 | filter-eu.kraftiworks.com | kraftiworks.fs-eu.ak-is2.net |
 | filter.kraftiworks.com | kraftiworks.fs.ak-is2.net |
 | xml-eu-v4.kraftiworks.com | kraftiworks.xml-eu-v4.ak-is2.net |
@@ -5245,6 +5439,7 @@
 | rtb2-uswest.kremsondigital.com | kremsondigital.rtb-as-uswest.ak-is2.net |
 | rtb-uswest.kremsondigital.com | kremsondigital.rtb-uswest.ak-is2.net |
 | win-rtb2-useast.kremsondigital.com | kremsondigital.win-useast.ak-is2.net |
+| static.kremsondigital.com | kremsondigital.xs.ak-is2.net |
 | filter-eu.kunvertads.com | kunvertads.fs-eu.ak-is2.net |
 | filter.kunvertads.com | kunvertads.fs.ak-is2.net |
 | rtb-apac-v4.kunvertads.com | kunvertads.rtb-apac-v4.ak-is2.net |
@@ -5256,7 +5451,9 @@
 | xml-eu.kunvertads.com | kunvertads.xml-eu.ak-is2.net |
 | xml-v4.kunvertads.com | kunvertads.xml-v4.ak-is2.net |
 | xml.kunvertads.com | kunvertads.xml.ak-is2.net |
+| static.kuratedigital.com | kuratedigital.xs.ak-is2.net |
 | xml.landingpaged.com | landingpaged.xml.ak-is2.net |
+| static.landingpaged.com | landingpaged.xs.ak-is2.net |
 | login.junnifytech.com | leoyard.aui.ak-is2.net |
 | filter.leoback.com | leoyard.fs.ak-is2.net |
 | filter.leoyard.com | leoyard.fs.ak-is2.net |
@@ -5302,6 +5499,7 @@
 | xml-eu.liftmyads.com | liftmyads.xml-eu.ak-is2.net |
 | xml-v4.liftmyads.com | liftmyads.xml-v4.ak-is2.net |
 | xml.liftmyads.com | liftmyads.xml.ak-is2.net |
+| static.liftmyads.com | liftmyads.xs.ak-is2.net |
 | filter.livinads.com | livinads.fs.ak-is2.net |
 | xml-v4.livinads.com | livinads.xml-v4.ak-is2.net |
 | filter-eu.logicalmind.online | logicalmind.fs-eu.ak-is2.net |
@@ -5326,13 +5524,18 @@
 | vsv-val.looksmart.com | looksmartppc.xml.ak-is2.net |
 | xml.looksmartppc.com | looksmartppc.xml.ak-is2.net |
 | xml.lowsshehasnom.org | lowsshehasnom.xml.ak-is2.net |
+| static.lowsshehasnom.org | lowsshehasnom.xs.ak-is2.net |
 | xml.lthroughthesum.org | lthroughthesum.xml.ak-is2.net |
 | static.lthroughthesum.org | lthroughthesum.xs.ak-is2.net |
 | xml.lumo-bid.com | lumobid.xml.ak-is2.net |
+| static.made-bid.com | madebid.xs.ak-is2.net |
 | rtb-useast.mybiddertop.xyz | madopi.rtb-useast.ak-is2.net |
+| static-rtb2.madopi.com | madopi.rtb-xs.ak-is2.net |
+| static-rtb2.magixengage.com | magixengage.rtb-xs.ak-is2.net |
 | static.marketjar.ca | marketjar.xs.ak-is2.net |
 | rtb-useast.mars.video | mars.rtb-useast.ak-is2.net |
 | login.marsnative.com | marsnative.rtb-ui.ak-is2.net |
+| static.marsnative.com | marsnative.xs.ak-is2.net |
 | filter-eu.mediacpc.com | mediacpc.fs-eu.ak-is2.net |
 | filter.mediacpc.com | mediacpc.fs.ak-is2.net |
 | login.mediacpc.com | mediacpc.ui.ak-is2.net |
@@ -5343,9 +5546,10 @@
 | xml-v4.mediacpc.com | mediacpc.xml-v4.ak-is2.net |
 | click.mediacpc.com | mediacpc.xml.ak-is2.net |
 | xml.mediacpc.com | mediacpc.xml.ak-is2.net |
-| static.mediacpc.com | mediacpc.xs.ak-is2.net |
 | static.mediadobrasil.com | mediadobrasil.xs.ak-is2.net |
 | rtb-useast.mediahubserver.com | mediahubserver.rtb-useast.ak-is2.net |
+| static.mediahubserver.com | mediahubserver.xs.ak-is2.net |
+| static-rtb2.mediakart.co.in | mediakart.rtb-xs.ak-is2.net |
 | click-rtb2-eu.mediarise.io | mediarise.click-eu.ak-is2.net |
 | click-rtb2-useast.mediarise.io | mediarise.click-useast.ak-is2.net |
 | click-rtb2-uswest.mediarise.io | mediarise.click-uswest.ak-is2.net |
@@ -5353,12 +5557,15 @@
 | rtb2-useast.mediarise.io | mediarise.rtb-as-useast.ak-is2.net |
 | rtb2-uswest.mediarise.io | mediarise.rtb-as-uswest.ak-is2.net |
 | rtb-useast-v4.mediarise.io | mediarise.rtb-useast-v4.ak-is2.net |
+| static-rtb2.mediarise.io | mediarise.rtb-xs.ak-is2.net |
 | filter.mediastinct.com | mediastinct.fs.ak-is2.net |
+| static.mediastinct.com | mediastinct.xs.ak-is2.net |
 | filter-eu.mediataggus.com | mediataggus.fs-eu.ak-is2.net |
 | filter.mediataggus.com | mediataggus.fs.ak-is2.net |
 | login.mediataggus.com | mediataggus.ui.ak-is2.net |
 | xml-v4.mediataggus.com | mediataggus.xml-v4.ak-is2.net |
 | xml.mediataggus.com | mediataggus.xml.ak-is2.net |
+| static.mediataggus.com | mediataggus.xs.ak-is2.net |
 | filter-eu.mediaxchange.co | mediaxchange.fs-eu.ak-is2.net |
 | filter.mediaxchange.co | mediaxchange.fs.ak-is2.net |
 | rtb-apac.mediaxchange.co | mediaxchange.rtb-apac.ak-is2.net |
@@ -5377,9 +5584,12 @@
 | rtb-eu.milkywase.com | milkywase.rtb-eu.ak-is2.net |
 | rtb-useast.milkywase.com | milkywase.rtb-useast.ak-is2.net |
 | rtb-uswest.milkywase.com | milkywase.rtb-uswest.ak-is2.net |
+| static.milkywase.com | milkywase.xs.ak-is2.net |
+| static.mncametheya.org | mncametheya.xs.ak-is2.net |
 | filter.mobagent.com | mobagent.fs.ak-is2.net |
 | xmlserving.mobagent.com | mobagent.xml.ak-is2.net |
 | login.mobavenue.com | mobavenue.ui.ak-is2.net |
+| static.mobavenue.com | mobavenue.xs.ak-is2.net |
 | rtb-uswest.mobclixs.com | mobclixs.rtb-uswest.ak-is2.net |
 | rtb-useast.mobcomedia.com | mobcomedia.rtb-useast.ak-is2.net |
 | login.mobcomedia.com | mobcomedia.ui.ak-is2.net |
@@ -5442,6 +5652,7 @@
 | xml.webmedxml.com | mobuppsrtb.xml.ak-is2.net |
 | rtb-eu-v4.moola.network | moola.rtb-eu-v4.ak-is2.net |
 | rtb-eu.moola.network | moola.rtb-eu.ak-is2.net |
+| static.moola.network | moola.xs.ak-is2.net |
 | xml.mostbeautifule.com | mostbeautifule.xml.ak-is2.net |
 | rtb-apac.motionspots.com | motionspots.rtb-apac.ak-is2.net |
 | rtb-eu.motionspots.com | motionspots.rtb-eu.ak-is2.net |
@@ -5453,6 +5664,7 @@
 | win-rtb-uswest.musiciansaudience.com | musiciansaudience.win-uswest.ak-is2.net |
 | filter.myadcampaigns.com | myadcampaigns.fs.ak-is2.net |
 | xml.myadcampaigns.com | myadcampaigns.xml.ak-is2.net |
+| static.myadcampaigns.com | myadcampaigns.xs.ak-is2.net |
 | adkfilter.mybestclick.net | mybestclick.fs.ak-is2.net |
 | filter.adkmbc.com | mybestclick.fs.ak-is2.net |
 | adklogin.mybestclick.net | mybestclick.ui.ak-is2.net |
@@ -5462,6 +5674,8 @@
 | filter.mymedia.club | mymedia.fs.ak-is2.net |
 | login.mymedia.club | mymedia.ui.ak-is2.net |
 | xml.mymedia.club | mymedia.xml.ak-is2.net |
+| static.mymedia.club | mymedia.xs.ak-is2.net |
+| static-rtb2.mytrendingstories.com | mytrendingstories.rtb-xs.ak-is2.net |
 | filter-eu.mywaymedia.co | mywaymedia.fs-eu.ak-is2.net |
 | filter.mywaymedia.co | mywaymedia.fs.ak-is2.net |
 | login.mywaymedia.co | mywaymedia.ui.ak-is2.net |
@@ -5480,8 +5694,10 @@
 | rtb-useast-v4.nasrev.com | nasrev.rtb-useast-v4.ak-is2.net |
 | rtb-useast.nasrev.com | nasrev.rtb-useast.ak-is2.net |
 | login.nasrev.com | nasrev.ui.ak-is2.net |
+| static.nasrev.com | nasrev.xs.ak-is2.net |
 | pushpop.nativeads.com | nativeads.aui.ak-is2.net |
 | click-dsp-east.nativeads.com | nativeads.click-useast.ak-is2.net |
+| click-dsp-west.nativeads.com | nativeads.click-uswest.ak-is2.net |
 | dsp-eu.nativeads.com | nativeads.rtb-as-eu.ak-is2.net |
 | dsp-east.nativeads.com | nativeads.rtb-as-useast.ak-is2.net |
 | dsp-west.nativeads.com | nativeads.rtb-as-uswest.ak-is2.net |
@@ -5495,8 +5711,6 @@
 | filter.nativeadsfeed.com | nativeadsfeed.fs.ak-is2.net |
 | rtb.nativeads.com | nativeadsfeed.rtb.ak-is2.net |
 | akxml.nativeadsfeed.com | nativeadsfeed.xml.ak-is2.net |
-| akcdn.nativeadsfeed.com | nativeadsfeed.xs.ak-is2.net |
-| static-analytics.nativeads.com | nativeadsfeed.xs.ak-is2.net |
 | click-rtb2-apac.newchallenges-dsp.com | newchallenges-dsp.click-apac.ak-is2.net |
 | click-rtb2-useast.newchallenges-dsp.com | newchallenges-dsp.click-useast.ak-is2.net |
 | rtb2-apac.newchallenges-dsp.com | newchallenges-dsp.rtb-as-apac.ak-is2.net |
@@ -5507,6 +5721,7 @@
 | static-rtb2.newchallenges-dsp.com | newchallenges-dsp.rtb-xs.ak-is2.net |
 | win-rtb2-apac.newchallenges-dsp.com | newchallenges-dsp.win-apac.ak-is2.net |
 | login.newchallenges-rtb.com | newchallenges-rtb.ui.ak-is2.net |
+| static.newchallenges-rtb.com | newchallenges-rtb.xs.ak-is2.net |
 | xml.nexo-bid.com | nexobid.xml.ak-is2.net |
 | filter-eu.nexrtb.com | nexrtb.fs-eu.ak-is2.net |
 | filter.nexrtb.com | nexrtb.fs.ak-is2.net |
@@ -5518,17 +5733,24 @@
 | xml.nexrtb.com | nexrtb.xml.ak-is2.net |
 | static.nexrtb.com | nexrtb.xs.ak-is2.net |
 | rtb2-useast.nexsouk.com | nexsouk.rtb-as-useast.ak-is2.net |
+| static-rtb2.nexsouk.com | nexsouk.rtb-xs.ak-is2.net |
+| static.nexsouk.com | nexsouk.xs.ak-is2.net |
+| static.nexts-bid.com | nextsbid.xs.ak-is2.net |
+| static-rtb2.dsp-nexus.com | nexusclouds.rtb-xs.ak-is2.net |
+| static.night-bid.com | nightbid.xs.ak-is2.net |
 | xml.nova-bid.com | novabid.xml.ak-is2.net |
 | static-rtb2.oak.flux.jp | oakflux.rtb-xs.ak-is2.net |
+| static.oak.flux.jp | oakflux.xs.ak-is2.net |
 | xml.omanyrelurl.org | omanyrelurl.xml.ak-is2.net |
 | static.omanyrelurl.org | omanyrelurl.xs.ak-is2.net |
 | rtb-uswest.omnijay.com | omnijay.rtb-uswest.ak-is2.net |
 | login.omnijay.com | omnijay.ui.ak-is2.net |
 | xml.onelyandbegan.org | onelyandbegan.xml.ak-is2.net |
+| static.onelyandbegan.org | onelyandbegan.xs.ak-is2.net |
 | click-rtb2-apac.onenativeads.com | onenativeads.click-apac.ak-is2.net |
 | rtb2-apac.onenativeads.com | onenativeads.rtb-as-apac.ak-is2.net |
+| static-rtb2.onenativeads.com | onenativeads.rtb-xs.ak-is2.net |
 | login.onenativeads.com | onenativeads.ui.ak-is2.net |
-| display.online-adnetwork.com | online-adnetwork.cpm.ak-is2.net |
 | filter.online-adnetwork.com | online-adnetwork.fs.ak-is2.net |
 | www.online-adnetwork.com | online-adnetwork.ui.ak-is2.net |
 | xml.online-adnetwork.com | online-adnetwork.xml.ak-is2.net |
@@ -5551,9 +5773,12 @@
 | static.ovewiththem.com | ovewiththem.xs.ak-is2.net |
 | login.paddlewaver.com | paddlewaver.ui.ak-is2.net |
 | xml-v4.paddlewaver.com | paddlewaver.xml-v4.ak-is2.net |
+| static.paddlewaver.com | paddlewaver.xs.ak-is2.net |
 | xml.panel-bid.com | panelbid.xml.ak-is2.net |
+| static.panel-bid.com | panelbid.xs.ak-is2.net |
 | rtb-useast.pareto21.com | pareto21.rtb-useast.ak-is2.net |
 | rtb-uswest.pareto21.com | pareto21.rtb-uswest.ak-is2.net |
+| static.pareto21.com | pareto21.xs.ak-is2.net |
 | xml.pathfather.com | pathfather.xml.ak-is2.net |
 | static.pdn-1.com | pdn-1.xs.ak-is2.net |
 | cpm.pixelpluses.com | pixelpluses.cpm.ak-is2.net |
@@ -5565,7 +5790,7 @@
 | rtb-useast.pixelpluses.com | pixelpluses.rtb-useast.ak-is2.net |
 | rtb-uswest-v4.pixelpluses.com | pixelpluses.rtb-uswest-v4.ak-is2.net |
 | rtb-uswest.pixelpluses.com | pixelpluses.rtb-uswest.ak-is2.net |
-| static.pixelpluses.com | pixelpluses.xs.ak-is2.net |
+| static-rtb2.pixobid.com | pixobid.rtb-xs.ak-is2.net |
 | xml-eu.pixobid.com | pixobid.xml-eu.ak-is2.net |
 | filter-eu.plarimoplus.com | plarimo.fs-eu.ak-is2.net |
 | filter.plarimoplus.com | plarimo.fs.ak-is2.net |
@@ -5597,6 +5822,7 @@
 | xml.plarimoplus.com | plarimo.xml.ak-is2.net |
 | xml.yoplxl.com | plarimo.xml.ak-is2.net |
 | static.plariplus.com | plarimo.xs.ak-is2.net |
+| static-rtb2.pocndsp.com | pocndsp.rtb-xs.ak-is2.net |
 | filter.popmonetizer.com | popmonetizer.fs.ak-is2.net |
 | filter.popmonetizer.net | popmonetizer.fs.ak-is2.net |
 | login.popmonetizer.com | popmonetizer.ui.ak-is2.net |
@@ -5615,6 +5841,7 @@
 | xml-eu.pops.gg | popsgg.xml-eu.ak-is2.net |
 | xml-v4.pops.gg | popsgg.xml-v4.ak-is2.net |
 | xml.pops.gg | popsgg.xml.ak-is2.net |
+| static.pops.gg | popsgg.xs.ak-is2.net |
 | filter-eu.popviking.com | popviking.fs-eu.ak-is2.net |
 | filter.popviking.com | popviking.fs.ak-is2.net |
 | login.popviking.com | popviking.ui.ak-is2.net |
@@ -5624,7 +5851,9 @@
 | xml.popviking.com | popviking.xml.ak-is2.net |
 | jfilter.popxml.com | popxml.fs.ak-is2.net |
 | cpv.popxml.com | popxml.xml.ak-is2.net |
+| static.popxml.com | popxml.xs.ak-is2.net |
 | xml.position-bid.com | positionbid.xml.ak-is2.net |
+| static.position-bid.com | positionbid.xs.ak-is2.net |
 | self.pressize.com | pressize.aui.ak-is2.net |
 | cpm.pressize.com | pressize.cpm.ak-is2.net |
 | filter-eu.pressize.com | pressize.fs-eu.ak-is2.net |
@@ -5666,22 +5895,28 @@
 | xml.expresfee.com | pressize.xml.ak-is2.net |
 | xml.pressize.com | pressize.xml.ak-is2.net |
 | static.pressize.com | pressize.xs.ak-is2.net |
+| static.pressizeteam.com | pressize.xs.ak-is2.net |
 | xml.prime-bid.com | primebid.xml.ak-is2.net |
+| static.prime-bid.com | primebid.xs.ak-is2.net |
 | filter-eu.programmaticnexus.com | programmaticnexus.fs-eu.ak-is2.net |
 | filter.programmaticnexus.com | programmaticnexus.fs.ak-is2.net |
+| login.programmaticnexus.com | programmaticnexus.ui.ak-is2.net |
 | xml-eu-v4.programmaticnexus.com | programmaticnexus.xml-eu-v4.ak-is2.net |
 | xml-eu.programmaticnexus.com | programmaticnexus.xml-eu.ak-is2.net |
 | xml-v4.programmaticnexus.com | programmaticnexus.xml-v4.ak-is2.net |
 | xml.programmaticnexus.com | programmaticnexus.xml.ak-is2.net |
+| static.programmaticnexus.com | programmaticnexus.xs.ak-is2.net |
 | rtb2-eu.programmatics.net | programmatics.rtb-as-eu.ak-is2.net |
 | rtb2-uswest.programmatics.net | programmatics.rtb-as-uswest.ak-is2.net |
 | dsp.programmatics.net | programmatics.rtb-ui.ak-is2.net |
+| static-rtb2.programmatics.net | programmatics.rtb-xs.ak-is2.net |
 | win-rtb2-apac.programmatics.net | programmatics.win-apac.ak-is2.net |
 | win-rtb2-eu.programmatics.net | programmatics.win-eu.ak-is2.net |
 | win-rtb2-uswest.programmatics.net | programmatics.win-uswest.ak-is2.net |
 | rtb-useast-v4.pronivydigital.com | pronivydigital.rtb-useast-v4.ak-is2.net |
 | rtb-useast.pronivydigital.com | pronivydigital.rtb-useast.ak-is2.net |
 | rtb-uswest.pronivydigital.com | pronivydigital.rtb-uswest.ak-is2.net |
+| static.pronivydigital.com | pronivydigital.xs.ak-is2.net |
 | xmlv6.aimkweb.com | proxyunlimited.xml-v6.ak-is2.net |
 | xml.aimkweb.com | proxyunlimited.xml.ak-is2.net |
 | static.ptsixweejksbe.com | ptsixweejksbe.xs.ak-is2.net |
@@ -5696,10 +5931,11 @@
 | xml-eu-v4.pubsfusion.com | pubsfusion.xml-eu-v4.ak-is2.net |
 | xml-v4.pubsfusion.com | pubsfusion.xml-v4.ak-is2.net |
 | xml.pubsfusion.com | pubsfusion.xml.ak-is2.net |
-| xmlstatic.pubsfusion.com | pubsfusion.xs.ak-is2.net |
-| cpm.pulsefintech.net | pulsefintech.cpm.ak-is2.net |
+| static.pubsfusion.com | pubsfusion.xs.ak-is2.net |
 | rtb-as-uswest.pulsefintech.net | pulsefintech.rtb-as-uswest.ak-is2.net |
+| static-rtb.pulsefintech.net | pulsefintech.rtb-xs.ak-is2.net |
 | xml.pulsefintech.net | pulsefintech.xml.ak-is2.net |
+| static.pulsefintech.net | pulsefintech.xs.ak-is2.net |
 | filter-eu.xmladsystem.com | pureadsltd.fs-eu.ak-is2.net |
 | filter.xmladsystem.com | pureadsltd.fs.ak-is2.net |
 | rtb-eu.pureadsltd.com | pureadsltd.rtb-eu.ak-is2.net |
@@ -5774,11 +6010,16 @@
 | xml-v4.pushub.net | pushub.xml-v4.ak-is2.net |
 | xml.pshb.me | pushub.xml.ak-is2.net |
 | xml.pushub.net | pushub.xml.ak-is2.net |
+| static.pshb.me | pushub.xs.ak-is2.net |
 | static.pushub.net | pushub.xs.ak-is2.net |
+| static-rtb2.qohere.in | qohere.rtb-xs.ak-is2.net |
+| static.qohere.in | qohere.xs.ak-is2.net |
 | filter-eu.adgr1.com | qovolta.fs-eu.ak-is2.net |
 | xml-eu-v4.adgr1.com | qovolta.xml-eu-v4.ak-is2.net |
 | xml-eu.adgr1.com | qovolta.xml-eu.ak-is2.net |
 | xml-v4.adgr1.com | qovolta.xml-v4.ak-is2.net |
+| xml.adgr1.com | qovolta.xml.ak-is2.net |
+| static.quite-bid.com | quitebid.xs.ak-is2.net |
 | cpm.rankortbdirect.com | rankorate.cpm.ak-is2.net |
 | filter-eu.rankcldirect.com | rankorate.fs-eu.ak-is2.net |
 | filter.directrankcl.com | rankorate.fs.ak-is2.net |
@@ -5810,6 +6051,7 @@
 | xml-eu.re-media.info | re-media.xml-eu.ak-is2.net |
 | xml-v4.re-media.info | re-media.xml-v4.ak-is2.net |
 | xml.re-media.info | re-media.xml.ak-is2.net |
+| static.re-media.info | re-media.xs.ak-is2.net |
 | cpm.reachableads.com | reachableads.cpm.ak-is2.net |
 | rtb2-useast.reachableads.com | reachableads.rtb-as-useast.ak-is2.net |
 | static-rtb2.reachableads.com | reachableads.rtb-xs.ak-is2.net |
@@ -5819,6 +6061,7 @@
 | rtb-useast.readywind.media | readywind.rtb-useast.ak-is2.net |
 | www.readywind.media | readywind.ui.ak-is2.net |
 | xml.readywind.media | readywind.xml.ak-is2.net |
+| static.zqwmedia.com | readywind.xs.ak-is2.net |
 | filter-eu.regalrisemedia.com | regalrisemedia.fs-eu.ak-is2.net |
 | filter.regalrisemedia.com | regalrisemedia.fs.ak-is2.net |
 | login.regalrisemedia.com | regalrisemedia.ui.ak-is2.net |
@@ -5826,9 +6069,11 @@
 | xml-eu.regalrisemedia.com | regalrisemedia.xml-eu.ak-is2.net |
 | xml-v4.regalrisemedia.com | regalrisemedia.xml-v4.ak-is2.net |
 | xml.regalrisemedia.com | regalrisemedia.xml.ak-is2.net |
+| static.regalrisemedia.com | regalrisemedia.xs.ak-is2.net |
 | login.reklama.network | reklama.ui.ak-is2.net |
 | xmlv4.reklama.network | reklama.xml-v4.ak-is2.net |
 | xml.reklama.network | reklama.xml.ak-is2.net |
+| static.reklama.network | reklama.xs.ak-is2.net |
 | filter.rklmstr.com | reklamstore.fs.ak-is2.net |
 | feed.reklamstore.com | reklamstore.ui.ak-is2.net |
 | filter-eu.relevanceads.com | relevanceads.fs-eu.ak-is2.net |
@@ -5846,6 +6091,7 @@
 | xml.relevanceads.com | relevanceads.xml.ak-is2.net |
 | cpm.reload.ad | reload.cpm.ak-is2.net |
 | rtb-eu-v4.reload.ad | reload.rtb-eu-v4.ak-is2.net |
+| rtb-uswest-v4.reload.ad | reload.rtb-uswest-v4.ak-is2.net |
 | static.reload.ad | reload.xs.ak-is2.net |
 | filter.resultsmedia.com | resultsmedia.fs.ak-is2.net |
 | webpush.resultsmedia.com | resultsmedia.wp-ui.ak-is2.net |
@@ -5853,11 +6099,13 @@
 | filter.revantagex.com | revantagex.fs.ak-is2.net |
 | xml-eu-v4.revantagex.com | revantagex.xml-eu-v4.ak-is2.net |
 | xml-v4.revantagex.com | revantagex.xml-v4.ak-is2.net |
+| static.revantagex.com | revantagex.xs.ak-is2.net |
 | rtb-apac-v4.revbid.net | revbid.rtb-apac-v4.ak-is2.net |
 | rtb-eu-v4.revbid.net | revbid.rtb-eu-v4.ak-is2.net |
 | rtb-useast-v4.revbid.net | revbid.rtb-useast-v4.ak-is2.net |
 | rtb-uswest-v4.revbid.net | revbid.rtb-uswest-v4.ak-is2.net |
 | login.revbid.net | revbid.ui.ak-is2.net |
+| static.revbid.net | revbid.xs.ak-is2.net |
 | filter.revenuehits.com | revenuehits.fs.ak-is2.net |
 | advertisers.revenuehits.com | revenuehits.ui.ak-is2.net |
 | xml.revenuehits.com | revenuehits.xml.ak-is2.net |
@@ -5869,6 +6117,7 @@
 | push.revrtb.com | revrtb.wp.ak-is2.net |
 | xml.revrtb.com | revrtb.xml.ak-is2.net |
 | xml.revrtb.net | revrtb.xml.ak-is2.net |
+| static.revrtb.com | revrtb.xs.ak-is2.net |
 | filter-eu.ripamatic.com | ripamatic.fs-eu.ak-is2.net |
 | filter.ripamatic.com | ripamatic.fs.ak-is2.net |
 | login.ripamatic.com | ripamatic.ui.ak-is2.net |
@@ -5881,7 +6130,6 @@
 | xml-eu-v4.rocoads.com | rocoads.xml-eu-v4.ak-is2.net |
 | xml-v4.rocoads.com | rocoads.xml-v4.ak-is2.net |
 | xml-v4.rocotraff.xyz | rocoads.xml-v4.ak-is2.net |
-| static.rocoads.com | rocoads.xs.ak-is2.net |
 | filter.routead.com | routead.fs.ak-is2.net |
 | xml-eu-v4.routead.com | routead.xml-eu-v4.ak-is2.net |
 | xml-v4.routead.com | routead.xml-v4.ak-is2.net |
@@ -5895,7 +6143,6 @@
 | rtb-eu.rtbadzesto.com | rtbadzesto.rtb-eu.ak-is2.net |
 | rtb-useast.rtbadzesto.com | rtbadzesto.rtb-useast.ak-is2.net |
 | rtb-uswest.rtbadzesto.com | rtbadzesto.rtb-uswest.ak-is2.net |
-| cpm.rtbanalytica.com | rtbanalytica.cpm.ak-is2.net |
 | inventory-useast.rtbanalytica.com | rtbanalytica.rtb-useast.ak-is2.net |
 | login.rtbanalytica.com | rtbanalytica.ui.ak-is2.net |
 | filter.rtbdemand.com | rtbdemand.fs.ak-is2.net |
@@ -5911,8 +6158,10 @@
 | login.rtbfactory.com | rtbfactory.ui.ak-is2.net |
 | xml-eu.rtbfactory.com | rtbfactory.xml-eu.ak-is2.net |
 | xml.rtbfactory.com | rtbfactory.xml.ak-is2.net |
+| static.rtbflairads.com | rtbflairads.xs.ak-is2.net |
 | filter.rtbnext.com | rtbnext.fs.ak-is2.net |
 | xml.rtbnext.com | rtbnext.xml.ak-is2.net |
+| static.rtbnext.com | rtbnext.xs.ak-is2.net |
 | rtb-apac.rtbplatform.net | rtbplatform.rtb-apac.ak-is2.net |
 | rtb-useast.rtbplatform.net | rtbplatform.rtb-east.ak-is2.net |
 | rtb-eu.rtbplatform.net | rtbplatform.rtb-eu.ak-is2.net |
@@ -5922,6 +6171,7 @@
 | rtb-eu-v4.smartadexchange.net | rtbsmartadexchange.rtb-eu-v4.ak-is2.net |
 | rtb-useast-v4.smartadexchange.net | rtbsmartadexchange.rtb-useast-v4.ak-is2.net |
 | rtb-useast.smartadexchange.net | rtbsmartadexchange.rtb-useast.ak-is2.net |
+| static.smartadexchange.net | rtbsmartadexchange.xs.ak-is2.net |
 | rtb-eu-v4.thebidex.com | rtbthebidex.rtb-eu-v4.ak-is2.net |
 | rtb-useast-v4.thebidex.com | rtbthebidex.rtb-useast-v4.ak-is2.net |
 | www.thebidex.com | rtbthebidex.ui.ak-is2.net |
@@ -5931,6 +6181,7 @@
 | rtb-useast-v4.themediapoint.net | rtbthemediapoint.rtb-useast-v4.ak-is2.net |
 | rtb-useast.themediapoint.net | rtbthemediapoint.rtb-useast.ak-is2.net |
 | www.themediapoint.net | rtbthemediapoint.ui.ak-is2.net |
+| static.themediapoint.net | rtbthemediapoint.xs.ak-is2.net |
 | login.rtbwire.com | rtbwire.ui.ak-is2.net |
 | static.rtbwire.com | rtbwire.xs.ak-is2.net |
 | filter.rtbyield.com | rtbyield.fs.ak-is2.net |
@@ -5941,6 +6192,7 @@
 | rtb-useast.rtbyield.com | rtbyield.rtb-useast.ak-is2.net |
 | xml-v4.rtbyield.com | rtbyield.xml-v4.ak-is2.net |
 | xml.rtheyhadgone.org | rtheyhadgone.xml.ak-is2.net |
+| static.rtheyhadgone.org | rtheyhadgone.xs.ak-is2.net |
 | filter-eu.rtxfeed.com | rtxfeed.fs-eu.ak-is2.net |
 | filter.rtxfeed.com | rtxfeed.fs.ak-is2.net |
 | login.rtxplatform.com | rtxfeed.ui.ak-is2.net |
@@ -5952,12 +6204,13 @@
 | cpvfeed.50onred.com | rtxfeed.xml.ak-is2.net |
 | xml.rtxfeed.com | rtxfeed.xml.ak-is2.net |
 | xml.rtxplatform.com | rtxfeed.xml.ak-is2.net |
-| static.rtxfeed.com | rtxfeed.xs.ak-is2.net |
 | static.rtxplatform.com | rtxfeed.xs.ak-is2.net |
+| static.runs-bid.com | runsbid.xs.ak-is2.net |
 | filter.safesearchguard.com | safesearchguard.fs.ak-is2.net |
 | xml-v4.safesearchguard.com | safesearchguard.xml-v4.ak-is2.net |
 | xml.safesearchguard.com | safesearchguard.xml.ak-is2.net |
 | xml.saidndamafrai.org | saidndamafrai.xml.ak-is2.net |
+| static.saidndamafrai.org | saidndamafrai.xs.ak-is2.net |
 | filter.santaads.com | santaads.fs.ak-is2.net |
 | rtb-eu-v4.santaads.com | santaads.rtb-eu-v4.ak-is2.net |
 | rtb-eu.santaads.com | santaads.rtb-eu.ak-is2.net |
@@ -5966,6 +6219,7 @@
 | rtb-uswest-v4.santaads.com | santaads.rtb-uswest-v4.ak-is2.net |
 | xml-v4.santaads.com | santaads.xml-v4.ak-is2.net |
 | xml.santaads.com | santaads.xml.ak-is2.net |
+| static.santaads.com | santaads.xs.ak-is2.net |
 | cpm.saroadexchange.com | saroadexchange.cpm.ak-is2.net |
 | filter-eu.saroadexchange.com | saroadexchange.fs-eu.ak-is2.net |
 | filter.saroadexchange.com | saroadexchange.fs.ak-is2.net |
@@ -5983,19 +6237,25 @@
 | rtb-eu-v4.search-house.co | search-house.rtb-eu-v4.ak-is2.net |
 | xml-v4.search-house.co | search-house.xml-v4.ak-is2.net |
 | xml.search-house.co | search-house.xml.ak-is2.net |
+| static.search-house.co | search-house.xs.ak-is2.net |
 | filter.sedodna.com | sedodna.fs.ak-is2.net |
 | login.sedodna.com | sedodna.rtb-ui.ak-is2.net |
 | xml.sedodna.com | sedodna.xml.ak-is2.net |
 | search.semp.net | semp.xml.ak-is2.net |
 | xml.sflyingdownthe.com | sflyingdownthe.xml.ak-is2.net |
+| static.sflyingdownthe.com | sflyingdownthe.xs.ak-is2.net |
+| static.shall-bid.com | shallbid.xs.ak-is2.net |
+| static.shenwhentheau.org | shenwhentheau.xs.ak-is2.net |
+| static.shook-bid.com | shookbid.xs.ak-is2.net |
 | platform.showcasead.com | showcasead.aui.ak-is2.net |
-| cpm.showcasead.com | showcasead.cpm.ak-is2.net |
 | filter.showcasead.com | showcasead.fs.ak-is2.net |
 | rtb-eu.showcasead.com | showcasead.rtb-eu.ak-is2.net |
 | rtb-uswest.showcasead.com | showcasead.rtb-uswest.ak-is2.net |
 | login.showcasead.com | showcasead.ui.ak-is2.net |
 | xml.showcasead.com | showcasead.xml.ak-is2.net |
+| static.showcasead.com | showcasead.xs.ak-is2.net |
 | static.sky-bid.com | skybid.xs.ak-is2.net |
+| static.sleep-bid.com | sleepbid.xs.ak-is2.net |
 | cpm.smoads.com | smoads.cpm.ak-is2.net |
 | static.smoads.com | smoads.xs.ak-is2.net |
 | rtb-uswest-ak.solomath.com | solomath.rtb-uswest.ak-is2.net |
@@ -6010,12 +6270,16 @@
 | rtb-useast.strongmetrics.io | strongmetrics.rtb-useast.ak-is2.net |
 | login.strongmetrics.io | strongmetrics.ui.ak-is2.net |
 | xml-v4.strongmetrics.io | strongmetrics.xml-v4.ak-is2.net |
+| static.strongmetrics.io | strongmetrics.xs.ak-is2.net |
 | login.supernova.inc | supernova.ui.ak-is2.net |
+| static.supernova.inc | supernova.xs.ak-is2.net |
 | login.surfboardinteractive.com | surfboardinteractive.ui.ak-is2.net |
 | xml-v4.surfboardinteractive.com | surfboardinteractive.xml-v4.ak-is2.net |
 | xml-v4.swelltomedia.com | swelltomedia.xml-v4.ak-is2.net |
 | xml.swelltomedia.com | swelltomedia.xml.ak-is2.net |
 | rtb2-useast.t3dsp.com | t3dsp.rtb-as-useast.ak-is2.net |
+| static-rtb2.t3dsp.com | t3dsp.rtb-xs.ak-is2.net |
+| static-rtb2.talkdonttext.com | talkdonttext.rtb-xs.ak-is2.net |
 | filter-eu.tat-adz.com | tatadz.fs-eu.ak-is2.net |
 | filter.tat-adz.com | tatadz.fs.ak-is2.net |
 | login.tat-adz.com | tatadz.ui.ak-is2.net |
@@ -6031,6 +6295,7 @@
 | xml-eu.techdoor.com | techdoor.xml-eu.ak-is2.net |
 | xml-v4.techdoor.com | techdoor.xml-v4.ak-is2.net |
 | xml.techdoor.com | techdoor.xml.ak-is2.net |
+| static.techdoor.com | techdoor.xs.ak-is2.net |
 | filter-eu.tenxads.com | tenxads.fs-eu.ak-is2.net |
 | filter.tenxads.com | tenxads.fs.ak-is2.net |
 | rtb-eu-v4.tenxads.com | tenxads.rtb-eu-v4.ak-is2.net |
@@ -6066,6 +6331,7 @@
 | xml-v4.thenetwork18.com | thenetwork18.xml-v4.ak-is2.net |
 | xml.thenetwork18.com | thenetwork18.xml.ak-is2.net |
 | xml.theotherwallows.org | theotherwallows.xml.ak-is2.net |
+| static.theotherwallows.org | theotherwallows.xs.ak-is2.net |
 | filter.thetrafficbid.com | thetrafficbid.fs.ak-is2.net |
 | login.thetrafficbid.com | thetrafficbid.ui.ak-is2.net |
 | xml.thetrafficbid.com | thetrafficbid.xml.ak-is2.net |
@@ -6076,10 +6342,14 @@
 | static-rtb2.thetrafficboss.com | thetrafficboss.rtb-xs.ak-is2.net |
 | login.thetrafficboss.com | thetrafficboss.ui.ak-is2.net |
 | xml.thetrafficboss.com | thetrafficboss.xml.ak-is2.net |
+| static.thetrafficboss.com | thetrafficboss.xs.ak-is2.net |
 | filter.thing02.com | thing02.fs.ak-is2.net |
 | rtb-useast.thing02.com | thing02.rtb-useast.ak-is2.net |
 | login.thing02.com | thing02.ui.ak-is2.net |
 | xml.thing02.com | thing02.xml.ak-is2.net |
+| static.thing02.com | thing02.xs.ak-is2.net |
+| static.tionhesaidnd.org | tionhesaidnd.xs.ak-is2.net |
+| static.tonceandthereed.com | tonceandthereed.xs.ak-is2.net |
 | xml.topclickpick.com | topclickpick.xml.ak-is2.net |
 | filter-eu.solarad.net | topdealad.fs-eu.ak-is2.net |
 | filter-eu.topdealad.com | topdealad.fs-eu.ak-is2.net |
@@ -6092,6 +6362,7 @@
 | xml.solarad.net | topdealad.xml.ak-is2.net |
 | xml.topdealad.com | topdealad.xml.ak-is2.net |
 | rtb2-useast.topshelfaudience.app | topshelfaudienceads.rtb-as-useast.ak-is2.net |
+| static-rtb2.topshelfaudience.app | topshelfaudienceads.rtb-xs.ak-is2.net |
 | filter-eu.topsolutionsmedia.com | topsolutionsmedia.fs-eu.ak-is2.net |
 | filter.topsolutionsmedia.com | topsolutionsmedia.fs.ak-is2.net |
 | rtb-eu-v4.topsolutionsmedia.com | topsolutionsmedia.rtb-eu-v4.ak-is2.net |
@@ -6103,7 +6374,6 @@
 | xml-eu.topsolutionsmedia.com | topsolutionsmedia.xml-eu.ak-is2.net |
 | xml-v4.topsolutionsmedia.com | topsolutionsmedia.xml-v4.ak-is2.net |
 | xml.topsolutionsmedia.com | topsolutionsmedia.xml.ak-is2.net |
-| static.topsolutionsmedia.com | topsolutionsmedia.xs.ak-is2.net |
 | xml.toro-bid.com | torobid.xml.ak-is2.net |
 | filter-eu.trackifyy.com | trackifyy.fs-eu.ak-is2.net |
 | filter.trackifyy.com | trackifyy.fs.ak-is2.net |
@@ -6118,6 +6388,7 @@
 | xml-eu.trackifyy.com | trackifyy.xml-eu.ak-is2.net |
 | xml-v4.trackifyy.com | trackifyy.xml-v4.ak-is2.net |
 | xml.trackifyy.com | trackifyy.xml.ak-is2.net |
+| staticrtb.trackifyy.com | trackifyy.xs.ak-is2.net |
 | platform.artilleryads.com | trafficmoose.aui.ak-is2.net |
 | platform.trafficmoose.com | trafficmoose.aui.ak-is2.net |
 | filter-eu.trafficmoose.com | trafficmoose.fs-eu.ak-is2.net |
@@ -6156,11 +6427,12 @@
 | xml-v4.tri.media | trimedia.xml-v4.ak-is2.net |
 | xml.tri.media | trimedia.xml.ak-is2.net |
 | login.trinytymedia.com | trinytymedia.ui.ak-is2.net |
+| static.trinytymedia.com | trinytymedia.xs.ak-is2.net |
 | filter.tropintech.com | tropintech.fs.ak-is2.net |
 | rtb-useast-v4.tropintech.com | tropintech.rtb-useast-v4.ak-is2.net |
 | xml-v4.tropintech.com | tropintech.xml-v4.ak-is2.net |
 | static.tshipanditlasted.org | tshipanditlasted.xs.ak-is2.net |
-| cpm.tyroo.com | tyroo.cpm.ak-is2.net |
+| static-rtb2.tungtungcdwt.com | tungtungcdwt.rtb-xs.ak-is2.net |
 | login.tyroo.com | tyroo.ui.ak-is2.net |
 | xml-eu-v4.clkfst.com | ultrads.xml-eu-v4.ak-is2.net |
 | xml-eu.clkfst.com | ultrads.xml-eu.ak-is2.net |
@@ -6174,6 +6446,7 @@
 | rtb-useast.unibots.in | unibots.rtb-useast.ak-is2.net |
 | rtb-uswest.unibots.in | unibots.rtb-uswest.ak-is2.net |
 | login.unibots.in | unibots.ui.ak-is2.net |
+| static.unibots.in | unibots.xs.ak-is2.net |
 | rtb-eu-v4.upremium.asia | upremium.rtb-eu-v4.ak-is2.net |
 | rtb-useast-v4.upremium.asia | upremium.rtb-useast-v4.ak-is2.net |
 | login.upremium.asia | upremium.ui.ak-is2.net |
@@ -6194,7 +6467,6 @@
 | filter.vashoot.com | vashoot.fs.ak-is2.net |
 | rtb2.vashoot.com | vashoot.rtb.ak-is2.net |
 | xml.vashoot.com | vashoot.xml.ak-is2.net |
-| static.vashoot.com | vashoot.xs.ak-is2.net |
 | xml.verafterabigyel.com | verafterabigyel.xml.ak-is2.net |
 | xml.verrippleshiswa.com | verrippleshiswa.xml.ak-is2.net |
 | static.verrippleshiswa.com | verrippleshiswa.xs.ak-is2.net |
@@ -6222,7 +6494,6 @@
 | login.vespymedia.com | vespymedia.ui.ak-is2.net |
 | xml-eu.vespymedia.com | vespymedia.xml-eu.ak-is2.net |
 | xml.vespymedia.com | vespymedia.xml.ak-is2.net |
-| static-xml.vespymedia.com | vespymedia.xs.ak-is2.net |
 | xml.vexa-bid.com | vexabid.xml.ak-is2.net |
 | xml-eu-v4.veyloramedia.com | veyloramedia.xml-eu-v4.ak-is2.net |
 | xml-v4.veyloramedia.com | veyloramedia.xml-v4.ak-is2.net |
@@ -6256,6 +6527,7 @@
 | rtb-uswest-v4.voisetech.com | voisetech.rtb-uswest-v4.ak-is2.net |
 | rtb-uswest.voisetech.com | voisetech.rtb-uswest.ak-is2.net |
 | static-rtb2.voisetech.com | voisetech.rtb-xs.ak-is2.net |
+| static.voisetech.com | voisetech.xs.ak-is2.net |
 | filter-eu.adokutcontextual.com | vokut.fs-eu.ak-is2.net |
 | filter.adokutcontextual.com | vokut.fs.ak-is2.net |
 | filter.vokut.com | vokut.fs.ak-is2.net |
@@ -6264,7 +6536,6 @@
 | xml-eu.adokutcontextual.com | vokut.xml-eu.ak-is2.net |
 | xml.adokutcontextual.com | vokut.xml.ak-is2.net |
 | xml.vokut.com | vokut.xml.ak-is2.net |
-| static.vokutads.com | vokutads.xs.ak-is2.net |
 | cpm.vuukle.net | vuukle.cpm.ak-is2.net |
 | rtb-apac-v4.vuukle.net | vuukle.rtb-apac-v4.ak-is2.net |
 | rtb-eu-v4.vuukle.net | vuukle.rtb-eu-v4.ak-is2.net |
@@ -6298,21 +6569,26 @@
 | rtb-uswest.creativedot.net | waardex.rtb-uswest.ak-is2.net |
 | rtb-uswest.waardex.com | waardex.rtb-uswest.ak-is2.net |
 | rtb-uswest.wxadserve.xyz | waardex.rtb-uswest.ak-is2.net |
+| static-rtb.waardex.com | waardex.rtb-xs.ak-is2.net |
 | login.waardex.com | waardex.ui.ak-is2.net |
 | win-rtb2-eu.webtradingspot.com | waardex.win-eu.ak-is2.net |
 | win-rtb2-uswest.webtradingspot.com | waardex.win-uswest.ak-is2.net |
 | static.creativedot.net | waardex.xs.ak-is2.net |
+| static.wxadserve.xyz | waardex.xs.ak-is2.net |
 | xml.wawayftertheyh.org | wawayftertheyh.xml.ak-is2.net |
 | static.wawayftertheyh.org | wawayftertheyh.xs.ak-is2.net |
+| static-rtb2.wearethepoint.com | wearethepoint.rtb-xs.ak-is2.net |
 | xml-v4.webfindi.com | webfindi.xml-v4.ak-is2.net |
+| static.webfindi.com | webfindi.xs.ak-is2.net |
 | rtb2-uswest.webithr.com | webithr.rtb-as-uswest.ak-is2.net |
 | win-rtb2-useast.webithr.com | webithr.win-useast.ak-is2.net |
 | xml.webithr.com | webithr.xml.ak-is2.net |
-| static-rtb.webtradingspot.com | webtradingspot.rtb-xs.ak-is2.net |
 | rtb-eu-v4.wecall-server.com | wecall-server.rtb-eu-v4.ak-is2.net |
 | rtb-eu.wecall-server.com | wecall-server.rtb-eu.ak-is2.net |
 | rtb-useast-v4.wecall-server.com | wecall-server.rtb-useast-v4.ak-is2.net |
+| static-rtb2.wecall-server.com | wecall-server.rtb-xs.ak-is2.net |
 | xml.wecall-server.com | wecall-server.xml.ak-is2.net |
+| static.wecall-server.com | wecall-server.xs.ak-is2.net |
 | rtb-useast.westcom.tv | westcom.rtb-useast.ak-is2.net |
 | static.westcom.tv | westcom.xs.ak-is2.net |
 | filter-eu.winkleads.com | winkleads.fs-eu.ak-is2.net |
@@ -6360,7 +6636,6 @@
 | xml1.xmlfusion.com | xmlfusion.fs.ak-is2.net |
 | login.xmlfusion.com | xmlfusion.ui.ak-is2.net |
 | xml.xmlfusion.com | xmlfusion.xml.ak-is2.net |
-| static.xmlfusion.com | xmlfusion.xs.ak-is2.net |
 | filter.xmlking.com | xmlking.fs.ak-is2.net |
 | xml.xmlking.com | xmlking.xml.ak-is2.net |
 | login.xmlmonetize.com | xmlmonetize.ui.ak-is2.net |
@@ -6397,7 +6672,6 @@
 | www.themediapoint.xyz | xmlthemediapoint.ui.ak-is2.net |
 | xml-v4.themediapoint.xyz | xmlthemediapoint.xml-v4.ak-is2.net |
 | xml.themediapoint.xyz | xmlthemediapoint.xml.ak-is2.net |
-| static.themediapoint.xyz | xmlthemediapoint.xs.ak-is2.net |
 | filter.xmlwiz.com | xmlwiz.fs.ak-is2.net |
 | xml.xmlwiz.com | xmlwiz.xml.ak-is2.net |
 | filter-eu.xmlwolf.com | xmlwolf.fs-eu.ak-is2.net |
@@ -6411,6 +6685,7 @@
 | xml-eu.xtendad.com | xtendad.xml-eu.ak-is2.net |
 | xml.xtendad.com | xtendad.xml.ak-is2.net |
 | xml.xyconversation.org | xyconversation.xml.ak-is2.net |
+| static.xyconversation.org | xyconversation.xs.ak-is2.net |
 | dsp.yeesshh.com | yeesshh.aui.ak-is2.net |
 | my.yeesshh.com | yeesshh.aui.ak-is2.net |
 | filter.highsea.fun | yeesshh.fs.ak-is2.net |
@@ -6455,6 +6730,7 @@
 | xml.sweetides.xyz | yeesshh.xml.ak-is2.net |
 | xml.yeesshh.com | yeesshh.xml.ak-is2.net |
 | static.hotmaracas.fun | yeesshh.xs.ak-is2.net |
+| static.yes-bid.com | yesbid.xs.ak-is2.net |
 | xml.yhisladyloveheh.org | yhisladyloveheh.xml.ak-is2.net |
 | filter-eu.yieldoz.com | yieldoz.fs-eu.ak-is2.net |
 | filter.yieldoz.com | yieldoz.fs.ak-is2.net |
@@ -6467,13 +6743,19 @@
 | xml-eu-v4.yieldoz.com | yieldoz.xml-eu-v4.ak-is2.net |
 | xml-v4.yieldoz.com | yieldoz.xml-v4.ak-is2.net |
 | xml.yieldoz.com | yieldoz.xml.ak-is2.net |
+| static.yieldoz.com | yieldoz.xs.ak-is2.net |
 | filter-eu.yieldradius.io | yieldradius.fs-eu.ak-is2.net |
 | filter.yieldradius.io | yieldradius.fs.ak-is2.net |
+| static-rtb2.yieldradius.io | yieldradius.rtb-xs.ak-is2.net |
 | push.yieldradius.io | yieldradius.wp.ak-is2.net |
 | xml-eu-v4.yieldradius.io | yieldradius.xml-eu-v4.ak-is2.net |
 | xml-v4.yieldradius.io | yieldradius.xml-v4.ak-is2.net |
 | xml.yieldradius.io | yieldradius.xml.ak-is2.net |
+| static.yieldradius.io | yieldradius.xs.ak-is2.net |
+| static.yinthespringas.com | yinthespringas.xs.ak-is2.net |
 | xml.yrelationsan.org | yrelationsan.xml.ak-is2.net |
+| static-rtb2.yumunmedia.com | yumunmedia.rtb-xs.ak-is2.net |
+| static-rtb2.z2adigital.ai | z2adigital.rtb-xs.ak-is2.net |
 | filter-eu.zaimads.com | zaimads.fs-eu.ak-is2.net |
 | filter.zaimads.com | zaimads.fs.ak-is2.net |
 | rtb-apac.zaimads.com | zaimads.rtb-apac.ak-is2.net |
@@ -6482,7 +6764,6 @@
 | rtb-uswest.zaimads.com | zaimads.rtb-uswest.ak-is2.net |
 | xml-eu.zaimads.com | zaimads.xml-eu.ak-is2.net |
 | xml.zaimads.com | zaimads.xml.ak-is2.net |
-| static.zaimads.com | zaimads.xs.ak-is2.net |
 | filter-eu.zentrixads.com | zentrixads.fs-eu.ak-is2.net |
 | filter.zentrixads.com | zentrixads.fs.ak-is2.net |
 | login.zentrixads.com | zentrixads.ui.ak-is2.net |
@@ -6507,6 +6788,7 @@
 | xml-eu-v4.zng.com | zng.xml-eu-v4.ak-is2.net |
 | xml-v4.zng.com | zng.xml-v4.ak-is2.net |
 | xml.zng.com | zng.xml.ak-is2.net |
+| static.zng.com | zng.xs.ak-is2.net |
 | filter-eu.zorbitads.com | zorbitads.fs-eu.ak-is2.net |
 | filter.zorbitads.com | zorbitads.fs.ak-is2.net |
 | rtb-useast.zorbitads.com | zorbitads.rtb-useast.ak-is2.net |

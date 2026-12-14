@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1796646860601        ; Serial
+           1797251141277        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -12,6 +12,7 @@ $TTL 300
 @    IN   NS    localhost.
 
 a.rb-ya.ru CNAME .
+a.resr.ru CNAME .
 ad.choicy.org CNAME .
 any.realbig.media CNAME .
 elpushnot.com CNAME .

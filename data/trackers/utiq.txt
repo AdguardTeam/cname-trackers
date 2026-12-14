@@ -2,6 +2,7 @@
 ! Company name: Utiq
 ||a1at.mno.link^
 ||bgtfr-test.mno.link^
+||bgtfr6.mno.link^
 ||bob-a1at.mno.link^
 ||dtde-test.mno.link^
 ||dtpen-test.mno.link^
@@ -93,7 +94,6 @@
 ||utiq.cesoirtv.com^
 ||utiq.charentelibre.fr^
 ||utiq.chartsinfrance.net^
-||utiq.chefkoch.de^
 ||utiq.cheriefm.fr^
 ||utiq.chip.de^
 ||utiq.clara.es^
@@ -136,6 +136,7 @@
 ||utiq.dnn.de^
 ||utiq.doctissimo.fr^
 ||utiq.donaukurier.de^
+||utiq.donna-magazin.de^
 ||utiq.donnemagazine.it^
 ||utiq.dordognelibre.fr^
 ||utiq.duden.de^
@@ -265,6 +266,7 @@
 ||utiq.jeuxvideo.com^
 ||utiq.journaldesfemmes.fr^
 ||utiq.journaldunet.com^
+||utiq.joyn.de^
 ||utiq.jux.news^
 ||utiq.kino.de^
 ||utiq.kn-online.de^
@@ -459,6 +461,7 @@
 ||utiq.radio.pl^
 ||utiq.radio.pt^
 ||utiq.radio.se^
+||utiq.rakuten.tv^
 ||utiq.regio7.cat^
 ||utiq.reisefrage.net^
 ||utiq.reisereporter.de^
@@ -468,6 +471,7 @@
 ||utiq.remszeitung.de^
 ||utiq.renault.fr^
 ||utiq.renew.auto^
+||utiq.reviersport.de^
 ||utiq.rga.de^
 ||utiq.rireetchansons.fr^
 ||utiq.rmcbfmplay.com^
@@ -528,6 +532,8 @@
 ||utiq.thenewretail.es^
 ||utiq.thescottishsun.co.uk^
 ||utiq.thestar.com^
+||utiq.thesun.co.uk^
+||utiq.thesun.ie^
 ||utiq.thewatmag.com^
 ||utiq.thueringen24.de^
 ||utiq.thueringer-allgemeine.de^
@@ -542,6 +548,7 @@
 ||utiq.travelbook.de^
 ||utiq.trendencias.com^
 ||utiq.tuobenessere.it^
+||utiq.tvdigital.de^
 ||utiq.tvspielfilm.de^
 ||utiq.tvtoday.de^
 ||utiq.tvzap.it^
@@ -570,6 +577,7 @@
 ||utiq.welt-ctv.com^
 ||utiq.welt.de^
 ||utiq.werra-rundschau.de^
+||utiq.werstreamt.es^
 ||utiq.wetterauer-zeitung.de^
 ||utiq.wieistmeineip.de^
 ||utiq.wiesn.bayern^

@@ -8,7 +8,6 @@ adconsole.i-bidder.com
 adconsole.kozoom.com
 adconsole.lot-tissimo.com
 adconsole.proxibid.com
-adconsole.sniffies.com
 adconsole.the-saleroom.com
 addurance-delivery.reviveservers.com
 adimages.associationheadquarters.com
@@ -52,6 +51,7 @@ api.ads.qapla.it
 api.aqua-adserver.com
 api.metrike.com
 api.revive-adserver.net
+as.thoroughbreddailynews.com
 banners.atlantamagazine.com
 banners.cincinnatimagazine.com
 banners.geminipub.com
@@ -60,6 +60,7 @@ banners.leightonbroadcasting.com
 brandmovers-delivery.reviveservers.com
 brandmovers-images.reviveservers.com
 by.addrecipes.com
+by.informingnews.com
 cdn-adv.unionesarda.it
 cdn-thinkresult.revive-adserver.net
 cdn.conservativestar.com
@@ -166,7 +167,6 @@ images.proxena-adserver.com
 images.sacommunications.com
 images.swiss-equestrian.ch
 images.worldofshowjumping.com
-images.xtraa.org
 informatm-static.reviveservers.com
 infotorg-delivery.reviveservers.com
 jacilla-static.reviveservers.com
@@ -248,7 +248,6 @@ servedby.tahoe.com
 servedby.thinkresult.in
 servedby.trackandfieldnews.com
 servedby.walaplusadserver.com
-servedby.xtraa.org
 server.ad.logic-prod.viasat.io
 server.ad.logic-test.viasat.io
 server.ad.logic.viasat.io
