@@ -349,13 +349,6 @@
         ]
     },
     {
-        "company_name": "Mailgun",
-        "type": "mail_tracker",
-        "domains": [
-            "mailgun.org"
-        ]
-    },
-    {
         "company_name": "midnightlotusgrove.com",
         "type": "ad",
         "domains": [
