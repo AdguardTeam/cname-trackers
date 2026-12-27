@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797251141277        ; Serial
+           1798410040528        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -226,7 +226,6 @@ tr.cifa02d.espmp-aufr.net CNAME .
 tr.cifa02h.espmp-aufr.net CNAME .
 tr.cifa02k.espmp-aufr.net CNAME .
 tr.cifa02l.espmp-nifr.net CNAME .
-tr.citiesforlifeparis.latribune.fr CNAME .
 tr.cj.bordeaux-metropole.fr CNAME .
 tr.client.emailing.bnpparibas CNAME .
 tr.clientes.younited-credit.com CNAME .
@@ -656,6 +655,7 @@ tr.leyravaud.devisdirect.com CNAME .
 tr.liberation.espmp-aufr.net CNAME .
 tr.livrephoto.espmp-aufr.net CNAME .
 tr.louisvuittonmalletier.com CNAME .
+tr.lr003.net CNAME .
 tr.ltbu.espmp-nifr.net CNAME .
 tr.ltbu02o.espmp-agfr.net CNAME .
 tr.lvmhappening.lvmh.fr CNAME .
@@ -713,6 +713,7 @@ tr.mhch.moet.hennessy.com CNAME .
 tr.mhchinainsights.moethennessy.com CNAME .
 tr.mhdconnect.mhdfrance.fr CNAME .
 tr.mhic.moethennessy.com CNAME .
+tr.mhisdataai.moethennessy.com CNAME .
 tr.mhist.moethennessy.com CNAME .
 tr.mhlab78.moethennessy.com CNAME .
 tr.mhusa-trade-engagement.moethennessy.com CNAME .
@@ -771,6 +772,7 @@ tr.news-dfc.sciences-po.fr CNAME .
 tr.news-fr.perfectstay.com CNAME .
 tr.news-ingerop.com CNAME .
 tr.news-longchamp.com CNAME .
+tr.news-professionnels.fr CNAME .
 tr.news.a-t.fr CNAME .
 tr.news.a2micile.com CNAME .
 tr.news.ailleurs.com CNAME .
@@ -847,8 +849,6 @@ tr.news.interforum.fr CNAME .
 tr.news.invinoradio.tv CNAME .
 tr.news.itancia.com CNAME .
 tr.news.kaptainmusic.fr CNAME .
-tr.news.kpmg-avocats.fr CNAME .
-tr.news.kpmg.fr CNAME .
 tr.news.kpmgacademy.fr CNAME .
 tr.news.kuhn.com CNAME .
 tr.news.la-collectionairfrance.fr CNAME .

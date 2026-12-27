@@ -19,7 +19,6 @@ affil.audioteka.cz
 affil.avenatura.sk
 affil.bavleg.cz
 affil.bitdef.cz
-affil.blaire.cz
 affil.bruderland.cz
 affil.cbdmedicals.com
 affil.chlap20.sk
@@ -149,7 +148,6 @@ affiliate.esensino.cz
 affiliate.esensino.sk
 affiliate.eshop-naturhouse.cz
 affiliate.eshop-rychle.cz
-affiliate.espressoenglish.cz
 affiliate.expertnapredaj.sk
 affiliate.f-p-g.cz
 affiliate.faceyogainstitute.eu
@@ -219,7 +217,6 @@ affiliate.pravopropodnikatele.cz
 affiliate.prikryvky-obchod.cz
 affiliate.prodietix.cz
 affiliate.pt-shop.cz
-affiliate.rajkratomu.cz
 affiliate.reduccia.cz
 affiliate.reponio.cz
 affiliate.richardstepan.cz
@@ -549,7 +546,6 @@ partner.happy-power.cz
 partner.hizeromop.com
 partner.hodinarstvi.cz
 partner.hoska-tour.cz
-partner.hunter.games
 partner.hurom.cz
 partner.idealninajemce.cz
 partner.idoklad.cz
@@ -756,7 +752,6 @@ partner.virulent.cz
 partner.vivabeauty.cz
 partner.vladimirekart.cz
 partner.volne-reality.cz
-partner.vunnie.cz
 partner.vyprodejskladu.com
 partner.webareal.cz
 partner.webareal.sk
@@ -811,7 +806,6 @@ partneri.edibles.eu
 partneri.eduway.cz
 partneri.eshop.freli.cz
 partneri.eshop.jarkamatuskova.cz
-partneri.espressoenglish.cz
 partneri.evolveo.com
 partneri.evolveo.cz
 partneri.fitstore.cz

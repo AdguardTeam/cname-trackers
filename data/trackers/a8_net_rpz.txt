@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797252725485        ; Serial
+           1798410788235        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -116,7 +116,6 @@ a8.evertrust-inc.com CNAME .
 a8.exam-katekyo.com CNAME .
 a8.exetime.jp CNAME .
 a8.exwimax.jp CNAME .
-a8.final-seo.jp CNAME .
 a8.fishing-v.jp CNAME .
 a8.fit-theme.com CNAME .
 a8.foods.petokoto.com CNAME .
@@ -226,7 +225,6 @@ a8.neur.jp CNAME .
 a8.next-hikari.jp CNAME .
 a8.next-mobile.jp CNAME .
 a8.nezumi-kanzentaiji.com CNAME .
-a8.nosh.jp CNAME .
 a8.novicetokyo.com CNAME .
 a8.o-tayori.com CNAME .
 a8.ocnk.net CNAME .
@@ -496,7 +494,6 @@ a8clk.grirose.jp CNAME .
 a8clk.gurutas.jp CNAME .
 a8clk.hags-ec.com CNAME .
 a8clk.hikakaku.com CNAME .
-a8clk.hoiku-hiroba.com CNAME .
 a8clk.hoiku.fine.me CNAME .
 a8clk.hoken-minaoshi-lab.jp CNAME .
 a8clk.hokennews.jp CNAME .
@@ -560,7 +557,6 @@ a8clk.mynavi-cr.jp CNAME .
 a8clk.mynavi-creator.jp CNAME .
 a8clk.mynavi-job20s.jp CNAME .
 a8clk.mypage.awesome-wash.com CNAME .
-a8clk.nandemo-kimono.com CNAME .
 a8clk.naturesway.jp CNAME .
 a8clk.nenga-kazoku.com CNAME .
 a8clk.nenga.fumiiro.jp CNAME .
@@ -873,6 +869,7 @@ a8cv.egmkt.co.jp CNAME .
 a8cv.eikajapan.com CNAME .
 a8cv.ekamo.com CNAME .
 a8cv.elabo-shop.jp CNAME .
+a8cv.emifull.net CNAME .
 a8cv.emma-sleep-japan.com CNAME .
 a8cv.encounter2017.jp CNAME .
 a8cv.english-bootcamp.com CNAME .
@@ -1029,6 +1026,7 @@ a8cv.maenomery.jp CNAME .
 a8cv.magniflexk.com CNAME .
 a8cv.mai.dk-lab.jp CNAME .
 a8cv.mamarket.co.jp CNAME .
+a8cv.manabeeno.com CNAME .
 a8cv.marc.college CNAME .
 a8cv.mbb-inc.com CNAME .
 a8cv.mcc-lazer-hr.com CNAME .
@@ -1099,7 +1097,6 @@ a8cv.physiqueframe.com CNAME .
 a8cv.pigeon-fw.com CNAME .
 a8cv.pilates-k.jp CNAME .
 a8cv.pocket-sommelier.com CNAME .
-a8cv.postcoffee.co CNAME .
 a8cv.postprime.com CNAME .
 a8cv.presence.jp CNAME .
 a8cv.print-gakufu.com CNAME .
@@ -1155,7 +1152,6 @@ a8cv.sharing-tech.co.jp CNAME .
 a8cv.sharing-tech.jp CNAME .
 a8cv.shi-rel.com CNAME .
 a8cv.shibarinashi-wifi.jp CNAME .
-a8cv.shibuya-scramble-figure.com CNAME .
 a8cv.shimomoto-cl.co.jp CNAME .
 a8cv.shokubun.ec-design.co.jp CNAME .
 a8cv.shokubun2.ec-design.co.jp CNAME .
@@ -1242,7 +1238,6 @@ a8cv.web-planners.net CNAME .
 a8cv.wedding.mynavi.jp CNAME .
 a8cv.will-agaclinic.com CNAME .
 a8cv.will-gocon.net CNAME .
-a8cv.withcode.tech CNAME .
 a8cv.womanmoney.net CNAME .
 a8cv.wordman.jp CNAME .
 a8cv.worker.sukimaworks.app CNAME .
@@ -1277,6 +1272,7 @@ a8cv.yokoyamakaban.com CNAME .
 a8cv.yoriso.com CNAME .
 a8cv.you-shoku.net CNAME .
 a8cv.yui.gift CNAME .
+a8cv.yumepirika.com CNAME .
 a8cv.yuyu-tei.jp CNAME .
 a8cv.zacc.jp CNAME .
 a8cv.zeal-agent.com CNAME .
@@ -1314,7 +1310,6 @@ a8onlineshop.trendmicro.co.jp CNAME .
 a8redirect.cart.ec-sites.jp CNAME .
 a8shop.nihon-trim.co.jp CNAME .
 a8sup.chapup.jp CNAME .
-a8tag.emprorm.com CNAME .
 a8tag.suplinx.com CNAME .
 a8tatoo.ike-sunshine.co.jp CNAME .
 a8tra.altana-design.com CNAME .

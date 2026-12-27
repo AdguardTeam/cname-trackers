@@ -3,6 +3,7 @@
 0186141170.apps.iocnt.de
 39db8b138f.apps.iocnt.de
 5bf0fdacd2.apps.iocnt.de
+acksrc.chip.de
 acsam-script.ivwonline.org
 at_w_atexxpressdata-c3a3188a23.exxpress.at
 boa.apps.iocnt.de
@@ -57,7 +58,6 @@ data-043610b415.wuppertaler-rundschau.de
 data-047bac5814.wissenschaft.de
 data-048d215ebe.haustec.de
 data-04c5cc96a0.apps.iocnt.de
-data-051302072f.gabler.de
 data-057c6f44b1.womenshealth.de
 data-05bc1a27ba.apps.iocnt.de
 data-05c346d0b0.gea.de
@@ -131,6 +131,7 @@ data-11c63b1cbc.volksstimme.de
 data-12025f91cc.uibk.ac.at
 data-1203b7acd3.mopo.de
 data-125f69cccb.eppelheim.de
+data-1261bd4848.logistik-heute.de
 data-12b92dc35b.wetter.de
 data-12c31c7daf.das-onlinespiel.de
 data-12cf56a65f.apps.iocnt.de
@@ -168,9 +169,11 @@ data-16d7ec9a30.flohmarkt.ms
 data-16d7ec9a30.grevenerzeitung.de
 data-16d7ec9a30.gruss.ms
 data-16d7ec9a30.immomarkt.ms
+data-16d7ec9a30.karriere.ms
 data-16d7ec9a30.muensterschezeitung.de
 data-16d7ec9a30.reiseauktion.ms
 data-16d7ec9a30.trauer.ms
+data-16d7ec9a30.westfaelische-nachrichten.de
 data-16d7ec9a30.westfaelischenachrichten.de
 data-16d7ec9a30.wn-azubi.de
 data-16d7ec9a30.wn-gruesse.de
@@ -283,6 +286,7 @@ data-209f9bb45a.mopo.de
 data-20ab42efbf.apps.iocnt.de
 data-214f5a88c7.apps.iocnt.de
 data-216ed3a415.apps.iocnt.de
+data-21760f32f9.apps.iocnt.de
 data-21f7fa6716.wiwo.de
 data-226a0f54a7.azonline.de
 data-22eed81d92.hanser-fachverlag.de
@@ -479,7 +483,6 @@ data-44a005f23c.bergfex.de
 data-44a005f23c.bergfex.es
 data-44a005f23c.bergfex.it
 data-44a005f23c.bergfex.pl
-data-44a005f23c.bergfex.si
 data-45798f2697.nils-nager.de
 data-45798f2697.rheinpfalz.de
 data-4591916fcd.hanser-automotive.de
@@ -830,7 +833,6 @@ data-62e93c650b.visit-niedersachsen.de
 data-63015eaef7.apps.iocnt.de
 data-631fe157dc.gesund.at
 data-63224ea7ba.apps.iocnt.de
-data-6345746ba5.nwz-glueckwunsch.de
 data-6345746ba5.nwzonline.de
 data-6357c1903a.k-aktuell.de
 data-6357c1903a.plasteurope.com
@@ -912,6 +914,7 @@ data-6dde45f576.waz-online.de
 data-6e2baaf3b9.garten.de
 data-6e2baaf3b9.mein-schoener-garten.de
 data-6e2d34ec1f.heimatsport.de
+data-6e2d34ec1f.heimatzeitung.de
 data-6e2d34ec1f.pnp.de
 data-6e57cba6aa.focus.de
 data-6e57cba6aa.netmoms.de
@@ -968,7 +971,6 @@ data-767a8be759.berliner-kurier.de
 data-7723a9baa7.internetworld.de
 data-774647f329.facility-management.de
 data-775b08ba9a.events.at
-data-779b9f41fc.business-live.at
 data-783123c24a.bib-selm.de
 data-783123c24a.stadtselm.de
 data-7860983f88.wohintipp.at
@@ -1128,6 +1130,7 @@ data-919542b810.kma-online.de
 data-91a00d98ad.apps.iocnt.de
 data-91d77b307e.apps.iocnt.de
 data-91f69542bd.radiolippe.de
+data-91f69542bd.radiolippehilft.de
 data-924def9ef0.apps.iocnt.de
 data-9265b7c6dd.computer-automation.de
 data-927768f668.pharmastellen.jobs
@@ -1158,6 +1161,7 @@ data-960dda2233.jam.fm
 data-960dda2233.jamfm.de
 data-962cccd9c4.erneuerbareenergien.de
 data-964f7f3f43.boerse-online.de
+data-964f7f3f43.xinfinit.com
 data-96981b4ea8.apps.iocnt.de
 data-96d64cb150.badische-zeitung.de
 data-96d64cb150.bz-ticket.de
@@ -1185,8 +1189,10 @@ data-997fc825f1.bkz.de
 data-997fc825f1.fupa.net
 data-997fc825f1.murrhardter-zeitung.de
 data-9a1b3ebe02.apps.iocnt.de
+data-9a1ff0f093.apps.iocnt.de
 data-9a326ab638.connect.de
 data-9a84c04ecb.meintophotel.de
+data-9aa5e80b66.super-illu.de
 data-9aa5e80b66.superillu.de
 data-9ab6c5063f.sat1gold.at
 data-9ab8a13cda.it-business.de
@@ -1984,6 +1990,7 @@ data-fa59f9f6b5.lichtspiele-grosshabersdorf.de
 data-fa59f9f6b5.liliservicekino.de
 data-fa59f9f6b5.lindenkino-wusterhausen.de
 data-fa59f9f6b5.movieplexx.de
+data-fa59f9f6b5.movietown.eu
 data-fa59f9f6b5.neue-filmbuehne.de
 data-fa59f9f6b5.ostseekino-kuehlungsborn.de
 data-fa59f9f6b5.saarfilm.net
@@ -2075,7 +2082,6 @@ pool2.ioam.de
 pool4.ioam.de
 pool5.ioam.de
 report.oewa.at
-source-66584305d5.mainpost.de
 source-ed91a21bf0.dastelefonbuch.de
 stage2.apps.iocnt.de
 storefront-api-gateway-market-dev.apps.iocnt.de
@@ -2086,4 +2092,4 @@ wp-test.infonline.de
 www.apps.iocnt.de
 www2.dk-online.de
 xnasldata-63224ea7ba.apps.iocnt.de
-acksrc.chip.de
+source-66584305d5.mainpost.de

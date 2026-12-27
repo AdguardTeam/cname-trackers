@@ -72,6 +72,7 @@
     * im-delivery.aquaplatform.com
     * im-static.aquaplatform.com
     * khn-console.aquaplatform.com
+    * lawbulletin-console.aquaplatform.com
     * lawbulletin-delivery.aquaplatform.com
     * lawbulletin-static.aquaplatform.com
     * lb-console.aquaplatform.com
@@ -81,6 +82,7 @@
     * livingmag-console.aquaplatform.com
     * livingmag-delivery.aquaplatform.com
     * livingmag-static.aquaplatform.com
+    * localmatchmaker-console.aquaplatform.com
     * localmatchmaker-delivery.aquaplatform.com
     * localmatchmaker-static.aquaplatform.com
     * mannix-api.aquaplatform.com
@@ -118,7 +120,6 @@
     * ptp-console.aquaplatform.com
     * ptp-delivery.aquaplatform.com
     * ptp-static.aquaplatform.com
-    * qapla-api.aquaplatform.com
     * reservoir.aquaplatform.com
     * revivehosted-console.aquaplatform.com
     * revivehosted-delivery.aquaplatform.com
@@ -162,6 +163,7 @@
 | console.informingnews.com | adaptigo-console.aquaplatform.com |
 | console.thedailyhorn.com | adaptigo-console.aquaplatform.com |
 | by.addrecipes.com | adaptigo-delivery.aquaplatform.com |
+| by.headlinesmart.com | adaptigo-delivery.aquaplatform.com |
 | by.informingnews.com | adaptigo-delivery.aquaplatform.com |
 | www.by.headlinesmart.com | adaptigo-delivery.aquaplatform.com |
 | www.by.informingnews.com | adaptigo-delivery.aquaplatform.com |
@@ -315,6 +317,7 @@
 | static.insideradverts.com | im-static.aquaplatform.com |
 | www.static.insideradverts.com | im-static.aquaplatform.com |
 | console.khn.nl | khn-console.aquaplatform.com |
+| console.lawbulletin.com | lawbulletin-console.aquaplatform.com |
 | display.lawbulletin.com | lawbulletin-delivery.aquaplatform.com |
 | www.display.lawbulletin.com | lawbulletin-delivery.aquaplatform.com |
 | static.lawbulletin.com | lawbulletin-static.aquaplatform.com |
@@ -331,6 +334,7 @@
 | www.servedby.livingmagonline.com | livingmag-delivery.aquaplatform.com |
 | static.livingmagonline.com | livingmag-static.aquaplatform.com |
 | www.static.livingmagonline.com | livingmag-static.aquaplatform.com |
+| console.rlnads.net | localmatchmaker-console.aquaplatform.com |
 | servedby.rlnads.net | localmatchmaker-delivery.aquaplatform.com |
 | cdn.rlnads.net | localmatchmaker-static.aquaplatform.com |
 | ad-api.mannixmarketing.com | mannix-api.aquaplatform.com |
@@ -453,7 +457,6 @@
 | servedby.pinktriangle.ca | ptp-delivery.aquaplatform.com |
 | www.servedby.pinktriangle.ca | ptp-delivery.aquaplatform.com |
 | cdn.pinktriangle.ca | ptp-static.aquaplatform.com |
-| api.ads.qapla.it | qapla-api.aquaplatform.com |
 | adstatic.kozoom.com | reservoir.aquaplatform.com |
 | media.revive-adserver.com | reservoir.aquaplatform.com |
 | media.revive-adserver.net | reservoir.aquaplatform.com |
@@ -496,6 +499,7 @@
 | servedby.sacommunications.com | sacomm-delivery.aquaplatform.com |
 | www.servedby.sacommunications.com | sacomm-delivery.aquaplatform.com |
 | images.sacommunications.com | sacomm-static.aquaplatform.com |
+| console.sonicplug.com | sonicplug-console.aquaplatform.com |
 | www.console.sonicplug.com | sonicplug-console.aquaplatform.com |
 | adserver.sonicplug.com | sonicplug-delivery.aquaplatform.com |
 | www.adserver.sonicplug.com | sonicplug-delivery.aquaplatform.com |

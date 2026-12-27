@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797251141277        ; Serial
+           1798407174284        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -86,7 +86,6 @@ adebis.invest-online.jp CNAME .
 adebis.jp.iface.com CNAME .
 adebis.juku.st CNAME .
 adebis.kamada.co.jp CNAME .
-adebis.kaonavi.jp CNAME .
 adebis.kirei-journal.jp CNAME .
 adebis.kirin.co.jp CNAME .
 adebis.kodomohamigaki.com CNAME .
@@ -145,7 +144,6 @@ adebiscname.auone.jp CNAME .
 adebiscname.sumirin-ht.co.jp CNAME .
 adebisu.wowow.co.jp CNAME .
 adex.kintetsu-re.co.jp CNAME .
-adex.predear.com CNAME .
 admeasure.hh-online.jp CNAME .
 adnl.bk.mufg.jp CNAME .
 adpromo.peppynet.com CNAME .
@@ -312,7 +310,6 @@ ebis.yumeyakata.com CNAME .
 ebis01.vernal.co.jp CNAME .
 ebis01.zkai.co.jp CNAME .
 ebis2020.hoiku-job.net CNAME .
-ebis202001.joyfit.jp CNAME .
 ebisanalysis.mouse-jp.co.jp CNAME .
 ebiscname.english-native.net CNAME .
 ebiscname.infofactory.jp CNAME .

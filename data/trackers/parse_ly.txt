@@ -62,6 +62,7 @@
 ||fpa-cdn.rollingstone.com^
 ||fpa-cdn.slate.com^
 ||fpa-cdn.spectator.com.au^
+||fpa-cdn.spoonuniversity.com^
 ||fpa-cdn.sportstravelmagazine.com^
 ||fpa-cdn.successfulmeetings.com^
 ||fpa-cdn.tampabay28.com^
@@ -90,6 +91,7 @@
 ||fpa-events.dailymemphian.com^
 ||fpa-events.decrypt.co^
 ||fpa-events.dpreview.com^
+||fpa-events.fashionista.com^
 ||fpa-events.golfdigest.com^
 ||fpa-events.healthbeat.org^
 ||fpa-events.heyalma.com^

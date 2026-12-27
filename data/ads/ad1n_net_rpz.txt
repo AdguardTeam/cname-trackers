@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797251141277        ; Serial
+           1798410788235        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -39,6 +39,7 @@ s.ctgxakoxvb.com CNAME .
 s.ctlsmzvtfq.com CNAME .
 s.cvivxd.com CNAME .
 s.cwhxsz.com CNAME .
+s.cwpkqvqgjp.click CNAME .
 s.cxvfadnsc.com CNAME .
 s.czjsxim.com CNAME .
 s.cznbqd.com CNAME .
@@ -50,9 +51,11 @@ s.dndbptdfzg.com CNAME .
 s.dohpmggs.com CNAME .
 s.dsaaxf.com CNAME .
 s.dsabva.com CNAME .
+s.dsafom.click CNAME .
 s.dsagsl.com CNAME .
 s.dsahuo.com CNAME .
 s.dsajrx.com CNAME .
+s.dsakfn.click CNAME .
 s.dsamfe.com CNAME .
 s.dsapgq.com CNAME .
 s.dsarmt.com CNAME .
@@ -100,6 +103,7 @@ s.dsdpnx.com CNAME .
 s.dsdpwl.com CNAME .
 s.dsdria.com CNAME .
 s.dsdwlk.com CNAME .
+s.dsdwvy.click CNAME .
 s.dsdxyk.com CNAME .
 s.dsdxyl.com CNAME .
 s.dseedc.com CNAME .
@@ -111,6 +115,7 @@ s.dseivh.com CNAME .
 s.dsejos.com CNAME .
 s.dsekhf.com CNAME .
 s.dsekhn.com CNAME .
+s.dselzm.click CNAME .
 s.dseohc.com CNAME .
 s.dseqwz.com CNAME .
 s.dserdo.com CNAME .
@@ -174,7 +179,9 @@ s.dsjmjv.com CNAME .
 s.dsjofl.com CNAME .
 s.dsjotm.click CNAME .
 s.dsjpcc.com CNAME .
+s.dsjqcr.click CNAME .
 s.dsjtel.com CNAME .
+s.dsjvjv.com CNAME .
 s.dsjxkh.com CNAME .
 s.dskanj.com CNAME .
 s.dskbzo.com CNAME .
@@ -224,6 +231,7 @@ s.dsnucs.com CNAME .
 s.dsnytm.com CNAME .
 s.dsnyzy.com CNAME .
 s.dsnzhe.click CNAME .
+s.dsofhw.com CNAME .
 s.dsogdr.com CNAME .
 s.dsojyi.com CNAME .
 s.dsomii.com CNAME .
@@ -270,6 +278,7 @@ s.dssmyq.com CNAME .
 s.dsspbw.com CNAME .
 s.dssrbe.com CNAME .
 s.dssryd.com CNAME .
+s.dssujo.click CNAME .
 s.dsswdz.com CNAME .
 s.dssyoq.com CNAME .
 s.dstaca.com CNAME .
@@ -409,6 +418,7 @@ s.hnotcyv.com CNAME .
 s.hnuvcp.com CNAME .
 s.hohxhoennu.com CNAME .
 s.hoyonx.com CNAME .
+s.hstxei.click CNAME .
 s.hvshjieaj.com CNAME .
 s.hwkwmwyz.com CNAME .
 s.hxdswx.com CNAME .
@@ -489,13 +499,16 @@ s.qmapdnf.com CNAME .
 s.qsiwng.com CNAME .
 s.qtgzrg.com CNAME .
 s.qwpgaahuwo.com CNAME .
+s.qxgrdzrvxn.click CNAME .
 s.qzdqta.com CNAME .
 s.rgbtwyoh.com CNAME .
 s.rmveddje.com CNAME .
 s.rordunpewz.com CNAME .
 s.rpyplk.com CNAME .
 s.rypjpineo.com CNAME .
+s.sajrxymu.click CNAME .
 s.sanllvixm.com CNAME .
+s.sbzoqaf.click CNAME .
 s.scmfdhzvvw.com CNAME .
 s.seskutp.com CNAME .
 s.sflryh.com CNAME .
@@ -513,6 +526,7 @@ s.tltsbsp.com CNAME .
 s.tqabqqej.com CNAME .
 s.tzgjzzhj.com CNAME .
 s.udgzgdb.com CNAME .
+s.ufhdvhr.click CNAME .
 s.ugdkfgcxs.com CNAME .
 s.ukgfsqh.com CNAME .
 s.urzcdepq.com CNAME .
@@ -531,10 +545,13 @@ s.vslqxd.com CNAME .
 s.vubmzx.com CNAME .
 s.vxxjhaug.com CNAME .
 s.wdymemj.com CNAME .
+s.wgoeahf.com CNAME .
 s.whvmiov.com CNAME .
 s.wihwzfypz.com CNAME .
 s.wintqcf.com CNAME .
 s.wnhdrgxqh.com CNAME .
+s.wpjgxw.click CNAME .
+s.wpzdhvhw.click CNAME .
 s.wweakefn.com CNAME .
 s.wzzsehjozo.com CNAME .
 s.xdxmaz.com CNAME .

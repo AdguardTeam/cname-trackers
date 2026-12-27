@@ -1,6 +1,7 @@
 !
 ! Company name: TrueData
 ||td.deepsync.com^
+||td.milkjamcreamery.com^
 ||td.bestproducts.com^
 ||td.bicycling.com^
 ||td.caranddriver.com^
@@ -15,7 +16,6 @@
 ||td.harpersbazaar.com^
 ||td.housebeautiful.com^
 ||td.menshealth.com^
-||td.milkjamcreamery.com^
 ||td.myrthada.com^
 ||td.oprahdaily.com^
 ||td.popularmechanics.com^

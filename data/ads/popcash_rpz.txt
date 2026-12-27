@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797247610129        ; Serial
+           1798410788235        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -138,7 +138,6 @@ aardvark.revolana.rs CNAME .
 aardvark.steadybit.com CNAME .
 aardvark.tonicaudio.com CNAME .
 aardvark.tracking.ovh CNAME .
-aardwolf.keygen.sh CNAME .
 aardwolf.relaycorp.tech CNAME .
 albatros.teamground.fr CNAME .
 albatross.creacoon.com CNAME .
@@ -255,7 +254,6 @@ carp.spotonevent.no CNAME .
 cat.beunitedinchrist.com CNAME .
 cat.gfx.io CNAME .
 cat.laravel-news.com CNAME .
-cat.mattr.global CNAME .
 catfish.phuclh.com CNAME .
 catfish.pressure.cooking CNAME .
 catfish.sofatido.ch CNAME .
@@ -285,7 +283,6 @@ chicken.alpla.info CNAME .
 chicken.clerklabs.com CNAME .
 chicken.couleur.io CNAME .
 chimpanzee.designerdailyreport.com CNAME .
-chinchilla.68keys.io CNAME .
 chipmunk.sqltoapi.com CNAME .
 cicada.getgust.com CNAME .
 clam.mglaman.dev CNAME .
@@ -375,7 +372,6 @@ fancyrat.flatuicolors.com CNAME .
 fancyrat.keurslager-goeminne.be CNAME .
 felidae.mmm.page CNAME .
 felidae.mysuperportal.com CNAME .
-felidae.theforeignarchitect.com CNAME .
 ferret.3tech.no CNAME .
 ferret.ecvan.io CNAME .
 ferret.emilkowal.ski CNAME .
@@ -416,7 +412,6 @@ goldfish.shingle.fi CNAME .
 goldfish.untitledspreadsheet.com CNAME .
 goose.accountsjs.com CNAME .
 goose.markerchase.com CNAME .
-goose.surfboardpayments.com CNAME .
 gopher.mina.ca CNAME .
 gorilla.celcyon.com CNAME .
 gorilla.physio-soft.com CNAME .
@@ -961,6 +956,7 @@ support-v2.sweetwaternow.com CNAME .
 supporters.redbankgreen.com CNAME .
 tourism.cowboystatedaily.com CNAME .
 yourarlington.streetinteractive.com CNAME .
+ads.downloader.bot CNAME .
 adserve.bongocdn.com CNAME .
 analytics.amnesty.no CNAME .
 matomo.ramsalt.com CNAME .
@@ -1018,6 +1014,7 @@ icon.eu.qumnd.com CNAME .
 icon.eu.rfxmnd.com CNAME .
 icon.eu.sbxmnd.com CNAME .
 icon.eu.twrmnd.com CNAME .
+img.spicy-box.net CNAME .
 live-tag.creatopy.net CNAME .
 load.sstrk.green-acres.ae CNAME .
 load.sstrk.green-acres.co.il CNAME .
@@ -1037,6 +1034,8 @@ n2w6h8.k3rv9.com CNAME .
 ompe2.7u6h8.xyz CNAME .
 p.vanderplanki.com CNAME .
 pa.firefox.com CNAME .
+pbs-bunny.receptivity.io CNAME .
+pbs.receptivity.io CNAME .
 qa-metrics.aspose.com CNAME .
 sp.lenspk.com CNAME .
 sp.theladyshop.pk CNAME .

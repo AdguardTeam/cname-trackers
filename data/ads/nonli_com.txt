@@ -9,6 +9,7 @@
 ||at.h24.news^
 ||au.h24.news^
 ||barracuda.h24.news^
+||be-fr.h24.news^
 ||bo.h24.news^
 ||br.h24.news^
 ||buy.h24.news^
@@ -187,7 +188,6 @@
 ||l.ici.fr^
 ||l.ideat.fr^
 ||l.information-dentaire.fr^
-||l.intelekto.fr^
 ||l.intelligenceonline.com^
 ||l.intelligenceonline.fr^
 ||l.jeuneafrique.com^
@@ -236,6 +236,7 @@
 ||l.lejournaldici.com^
 ||l.lejournaldumedoc.fr^
 ||l.lemagauquotidien.com^
+||l.lemessager.fr^
 ||l.lemoniteurdespharmacies.fr^
 ||l.lensois.com^
 ||l.leparisien.fr^
@@ -329,6 +330,7 @@
 ||l.purepeople.com.br^
 ||l.quinzemondial.com^
 ||l.radiofrance.fr^
+||l.raids.fr^
 ||l.renaissancelochoise.com^
 ||l.reporterre.net^
 ||l.revue21.fr^
@@ -405,6 +407,7 @@
 ||panel.h24.news^
 ||partners.h24.news^
 ||pe.h24.news^
+||ph.h24.news^
 ||poc.warnerbros.fr^
 ||pop.h24.news^
 ||portal.h24.news^

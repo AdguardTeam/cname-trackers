@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797252725485        ; Serial
+           1798408527108        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -220,6 +220,7 @@ dc.volkswagen.ie CNAME .
 dc.volkswagen.nl CNAME .
 dc.volkswagen.no CNAME .
 dc.volkswagen.pl CNAME .
+dc.vw.ca CNAME .
 dc.vw.co.za CNAME .
 dc.vw.com CNAME .
 dc.vw.com.mx CNAME .

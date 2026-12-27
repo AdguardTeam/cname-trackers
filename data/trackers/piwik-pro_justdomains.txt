@@ -6,6 +6,7 @@ analysis-test.sozialversicherung.at
 analysis.sozialversicherung.at
 analytics.akvo.org
 analytics.arz.at
+analytics.brunel.net
 analytics.digiplace.site
 analytics.dx.ohio.gov
 analytics.effectory.com

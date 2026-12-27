@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797251141277        ; Serial
+           1798410040528        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -23,6 +23,7 @@ al.andgo-pj.com CNAME .
 al.andmel.jp CNAME .
 al.andyell2.com CNAME .
 al.apros.co.jp CNAME .
+al.arkfarm.net CNAME .
 al.aromafrance.co.jp CNAME .
 al.atelierofsleep.com CNAME .
 al.babyrenta.com CNAME .
@@ -63,6 +64,7 @@ al.gold-japan.jp CNAME .
 al.hamari-health.jp CNAME .
 al.happysun-hinode.com CNAME .
 al.hempking-online.com CNAME .
+al.higashisakura.tokai-tv.com CNAME .
 al.hinna-official.jp CNAME .
 al.ibizabeauty.net CNAME .
 al.ichikawa-sk.shop CNAME .
@@ -110,6 +112,7 @@ al.rinenna.jp CNAME .
 al.route-2.net CNAME .
 al.ruban-de-chouchou.jp CNAME .
 al.saifuku-knit.jp CNAME .
+al.sake-kagiya.com CNAME .
 al.sakyou.co.jp CNAME .
 al.santelabo.jp CNAME .
 al.sanwaweb.com CNAME .
@@ -127,6 +130,7 @@ al.stamps-co.com CNAME .
 al.store.fretsite.com CNAME .
 al.store.kyokotsu.jp CNAME .
 al.t-east.jp CNAME .
+al.takigen.shop CNAME .
 al.talex.co.jp CNAME .
 al.tanabesports.com CNAME .
 al.tenhoru.jp CNAME .

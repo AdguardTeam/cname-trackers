@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797246540485        ; Serial
+           1798410040528        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -20,6 +20,7 @@ apps.h24.news CNAME .
 at.h24.news CNAME .
 au.h24.news CNAME .
 barracuda.h24.news CNAME .
+be-fr.h24.news CNAME .
 bo.h24.news CNAME .
 br.h24.news CNAME .
 buy.h24.news CNAME .
@@ -198,7 +199,6 @@ l.iatechauquotidien.com CNAME .
 l.ici.fr CNAME .
 l.ideat.fr CNAME .
 l.information-dentaire.fr CNAME .
-l.intelekto.fr CNAME .
 l.intelligenceonline.com CNAME .
 l.intelligenceonline.fr CNAME .
 l.jeuneafrique.com CNAME .
@@ -247,6 +247,7 @@ l.lejournaldelamaison.fr CNAME .
 l.lejournaldici.com CNAME .
 l.lejournaldumedoc.fr CNAME .
 l.lemagauquotidien.com CNAME .
+l.lemessager.fr CNAME .
 l.lemoniteurdespharmacies.fr CNAME .
 l.lensois.com CNAME .
 l.leparisien.fr CNAME .
@@ -340,6 +341,7 @@ l.purepeople.com CNAME .
 l.purepeople.com.br CNAME .
 l.quinzemondial.com CNAME .
 l.radiofrance.fr CNAME .
+l.raids.fr CNAME .
 l.renaissancelochoise.com CNAME .
 l.reporterre.net CNAME .
 l.revue21.fr CNAME .
@@ -416,6 +418,7 @@ on.qobuz.com CNAME .
 panel.h24.news CNAME .
 partners.h24.news CNAME .
 pe.h24.news CNAME .
+ph.h24.news CNAME .
 poc.warnerbros.fr CNAME .
 pop.h24.news CNAME .
 portal.h24.news CNAME .

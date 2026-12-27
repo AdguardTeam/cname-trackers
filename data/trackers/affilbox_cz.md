@@ -47,7 +47,6 @@
 | affil.avenatura.sk | cz.affilbox.cz |
 | affil.bavleg.cz | cz.affilbox.cz |
 | affil.bitdef.cz | cz.affilbox.cz |
-| affil.blaire.cz | cz.affilbox.cz |
 | affil.bruderland.cz | cz.affilbox.cz |
 | affil.cbdmedicals.com | cz.affilbox.cz |
 | affil.chlap20.sk | cz.affilbox.cz |
@@ -177,7 +176,6 @@
 | affiliate.esensino.sk | cz.affilbox.cz |
 | affiliate.eshop-naturhouse.cz | cz.affilbox.cz |
 | affiliate.eshop-rychle.cz | cz.affilbox.cz |
-| affiliate.espressoenglish.cz | cz.affilbox.cz |
 | affiliate.expertnapredaj.sk | cz.affilbox.cz |
 | affiliate.f-p-g.cz | cz.affilbox.cz |
 | affiliate.faceyogainstitute.eu | cz.affilbox.cz |
@@ -247,7 +245,6 @@
 | affiliate.prikryvky-obchod.cz | cz.affilbox.cz |
 | affiliate.prodietix.cz | cz.affilbox.cz |
 | affiliate.pt-shop.cz | cz.affilbox.cz |
-| affiliate.rajkratomu.cz | cz.affilbox.cz |
 | affiliate.reduccia.cz | cz.affilbox.cz |
 | affiliate.reponio.cz | cz.affilbox.cz |
 | affiliate.richardstepan.cz | cz.affilbox.cz |
@@ -577,7 +574,6 @@
 | partner.hizeromop.com | cz.affilbox.cz |
 | partner.hodinarstvi.cz | cz.affilbox.cz |
 | partner.hoska-tour.cz | cz.affilbox.cz |
-| partner.hunter.games | cz.affilbox.cz |
 | partner.hurom.cz | cz.affilbox.cz |
 | partner.idealninajemce.cz | cz.affilbox.cz |
 | partner.idoklad.cz | cz.affilbox.cz |
@@ -784,7 +780,6 @@
 | partner.vivabeauty.cz | cz.affilbox.cz |
 | partner.vladimirekart.cz | cz.affilbox.cz |
 | partner.volne-reality.cz | cz.affilbox.cz |
-| partner.vunnie.cz | cz.affilbox.cz |
 | partner.vyprodejskladu.com | cz.affilbox.cz |
 | partner.webareal.cz | cz.affilbox.cz |
 | partner.webareal.sk | cz.affilbox.cz |
@@ -839,7 +834,6 @@
 | partneri.eduway.cz | cz.affilbox.cz |
 | partneri.eshop.freli.cz | cz.affilbox.cz |
 | partneri.eshop.jarkamatuskova.cz | cz.affilbox.cz |
-| partneri.espressoenglish.cz | cz.affilbox.cz |
 | partneri.evolveo.com | cz.affilbox.cz |
 | partneri.evolveo.cz | cz.affilbox.cz |
 | partneri.fitstore.cz | cz.affilbox.cz |

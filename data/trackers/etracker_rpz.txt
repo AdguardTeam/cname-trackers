@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797246540485        ; Serial
+           1798405723046        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -16,6 +16,7 @@ $TTL 300
 a.trowow.de CNAME .
 ads.onofficeom.com CNAME .
 analyse.hs-furtwangen.de CNAME .
+analyse.ideeundlie.be CNAME .
 analyse.united-cloud.com CNAME .
 analyse.united-hoster.de CNAME .
 analytics.coachy.net CNAME .
@@ -41,7 +42,6 @@ click.easycosmetic.de CNAME .
 click.easycosmetic.nl CNAME .
 cloud.help-ev.de CNAME .
 community.onofficeom.com CNAME .
-connect.exportarts.io CNAME .
 connect.glowtox.de CNAME .
 connect.peter-bringts.de CNAME .
 content01.genius.tv CNAME .
@@ -165,6 +165,7 @@ etracker.riess-gruppe.de CNAME .
 etracker.seoversiert.de CNAME .
 ets.verivox.com CNAME .
 ett26.ostkueste.com CNAME .
+ettcc.kiepe-industry.com CNAME .
 ettcc.steute-controltec.com CNAME .
 ettcc.steute-leantec.com CNAME .
 ettcc.steute-meditec.com CNAME .
@@ -198,6 +199,7 @@ kkanalytics.crystalyx.de CNAME .
 kkanalytics.desintec.de CNAME .
 kkanalytics.fria-immobilien.de CNAME .
 kkanalytics.rfox.de CNAME .
+kkanalytics.rpellets.de CNAME .
 kkanalytics.silierung.de CNAME .
 kkanalytics.terravis-biogas.de CNAME .
 kkanalytics.veravis.de CNAME .
@@ -241,6 +243,7 @@ metrics.ibis-budget-bremen.com CNAME .
 metrics.ibis-styles-nagold.com CNAME .
 metrics.iqcheck24.de CNAME .
 metrics.it-planungsbuero.de CNAME .
+metrics.kmh-gmbh.com CNAME .
 metrics.konapp.de CNAME .
 metrics.leimer.de CNAME .
 metrics.maiss.de CNAME .
@@ -277,6 +280,7 @@ node.juve.de CNAME .
 numbers.andqfive.com CNAME .
 plugin.gartivo-living.de CNAME .
 pse.gabor.com CNAME .
+resources.dela-test.de CNAME .
 ric.arrive-im-herzogpark.de CNAME .
 ric.riedel-immobilien.de CNAME .
 ric.riedel-than.de CNAME .
@@ -418,6 +422,7 @@ wbtr.chgmeridian.com CNAME .
 wcon.eppi.cz CNAME .
 wcon.eppi.de CNAME .
 wcon.sperky-a-diamanty.sk CNAME .
+wcon.tiskprozlatniky.cz CNAME .
 wctr.aures.ag CNAME .
 wctr.bodenverkauf.de CNAME .
 wctr.hoeping.de CNAME .
@@ -480,7 +485,6 @@ webcontr.domondo.pl CNAME .
 webcontr.dr-kuerten.de CNAME .
 webcontr.edit.neoletter.com CNAME .
 webcontr.emperordivers.com CNAME .
-webcontr.epig-media.de CNAME .
 webcontr.fsj-digital-bw.de CNAME .
 webcontr.garp.de CNAME .
 webcontr.garten-von-ehren.de CNAME .
@@ -544,6 +548,7 @@ webcontr.synvia.de CNAME .
 webcontr.taxando.de CNAME .
 webcontr.techtwice.de CNAME .
 webcontr.thechefsstories.de CNAME .
+webcontr.thecoastshoes.com CNAME .
 webcontr.tuul.zone CNAME .
 webcontr.tuulzone.ch CNAME .
 webcontr.vbkraichgau-heimatverbunden.de CNAME .
@@ -579,6 +584,7 @@ webstt0009.onofficeom.com CNAME .
 webstt0010.onofficeom.com CNAME .
 webstt0011.onofficeom.com CNAME .
 webstt0012.onofficeom.com CNAME .
+webstt0013.onofficeom.com CNAME .
 webstt0014.onofficeom.com CNAME .
 webstt0015.onofficeom.com CNAME .
 webstt0016.onofficeom.com CNAME .
@@ -618,6 +624,7 @@ webstt0057.onofficeom.com CNAME .
 webstt0059.onofficeom.com CNAME .
 webstt0060.onofficeom.com CNAME .
 webstt0061.onofficeom.com CNAME .
+webstt0062.onofficeom.com CNAME .
 webstt0063.onofficeom.com CNAME .
 webstt0064.onofficeom.com CNAME .
 webstt0066.onofficeom.com CNAME .
@@ -626,6 +633,7 @@ webstt0068.onofficeom.com CNAME .
 webstt0069.onofficeom.com CNAME .
 webstt0070.onofficeom.com CNAME .
 webstt0071.onofficeom.com CNAME .
+webstt0072.onofficeom.com CNAME .
 webstt0073.onofficeom.com CNAME .
 webstt0074.onofficeom.com CNAME .
 webstt0075.onofficeom.com CNAME .
@@ -654,10 +662,14 @@ webstt0109.onofficeom.com CNAME .
 webstt0111.onofficeom.com CNAME .
 webstt0113.onofficeom.com CNAME .
 webstt0114.onofficeom.com CNAME .
+webstt0115.onofficeom.com CNAME .
 webstt0116.onofficeom.com CNAME .
 webstt0117.onofficeom.com CNAME .
 webstt0127.onofficeom.com CNAME .
+webstt0130.onofficeom.com CNAME .
+webstt0133.onofficeom.com CNAME .
 websy.skillyofficial.com CNAME .
+webtr.adkomm.de CNAME .
 webtr.cc-egov.de CNAME .
 webtr.codearchitekten.de CNAME .
 webtr.dachser.com CNAME .
@@ -672,6 +684,9 @@ wt.leitz.org CNAME .
 wurst.hausschlachtebedarf.de CNAME .
 wurst.leffis.de CNAME .
 www.statistik.as-handmade.de CNAME .
+www.webstt0024.onofficeom.com CNAME .
+www.webstt0029.onofficeom.com CNAME .
+www.webstt0060.onofficeom.com CNAME .
 www2.faxverteiler.com CNAME .
 www3.faxsuite.de CNAME .
 www3.faxverteiler.com CNAME .

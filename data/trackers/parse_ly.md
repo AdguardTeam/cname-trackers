@@ -65,6 +65,7 @@
     * fpa-cdn-rollingstone-com.parsely.com
     * fpa-cdn-slate-com.parsely.com
     * fpa-cdn-spectator-com-au.parsely.com
+    * fpa-cdn-spoonuniversity-com.parsely.com
     * fpa-cdn-sportstravelmagazine-com.parsely.com
     * fpa-cdn-successfulmeetings-com.parsely.com
     * fpa-cdn-tampabay28-com.parsely.com
@@ -93,6 +94,7 @@
     * fpa-events-dailymemphian-com.parsely.com
     * fpa-events-decrypt-co.parsely.com
     * fpa-events-dpreview-com.parsely.com
+    * fpa-events-fashionista-com.parsely.com
     * fpa-events-golfdigest-com.parsely.com
     * fpa-events-healthbeat-org.parsely.com
     * fpa-events-heyalma-com.parsely.com
@@ -202,6 +204,7 @@
 | fpa-cdn.rollingstone.com | fpa-cdn-rollingstone-com.parsely.com |
 | fpa-cdn.slate.com | fpa-cdn-slate-com.parsely.com |
 | fpa-cdn.spectator.com.au | fpa-cdn-spectator-com-au.parsely.com |
+| fpa-cdn.spoonuniversity.com | fpa-cdn-spoonuniversity-com.parsely.com |
 | fpa-cdn.sportstravelmagazine.com | fpa-cdn-sportstravelmagazine-com.parsely.com |
 | fpa-cdn.successfulmeetings.com | fpa-cdn-successfulmeetings-com.parsely.com |
 | fpa-cdn.tampabay28.com | fpa-cdn-tampabay28-com.parsely.com |
@@ -230,6 +233,7 @@
 | fpa-events.dailymemphian.com | fpa-events-dailymemphian-com.parsely.com |
 | fpa-events.decrypt.co | fpa-events-decrypt-co.parsely.com |
 | fpa-events.dpreview.com | fpa-events-dpreview-com.parsely.com |
+| fpa-events.fashionista.com | fpa-events-fashionista-com.parsely.com |
 | fpa-events.golfdigest.com | fpa-events-golfdigest-com.parsely.com |
 | fpa-events.healthbeat.org | fpa-events-healthbeat-org.parsely.com |
 | fpa-events.heyalma.com | fpa-events-heyalma-com.parsely.com |

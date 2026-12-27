@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797246540485        ; Serial
+           1798408527108        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -17,6 +17,7 @@ analysis-test.sozialversicherung.at CNAME .
 analysis.sozialversicherung.at CNAME .
 analytics.akvo.org CNAME .
 analytics.arz.at CNAME .
+analytics.brunel.net CNAME .
 analytics.digiplace.site CNAME .
 analytics.dx.ohio.gov CNAME .
 analytics.effectory.com CNAME .

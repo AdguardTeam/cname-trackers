@@ -61,7 +61,6 @@
     * myplant.extole.com
     * nautilus.extole.com
     * nvidia-ssl.extole.com
-    * offset.extole.com
     * ooma-ssl.extole.com
     * ozforex-au.extole.com
     * ozforex-ca.extole.com
@@ -239,6 +238,7 @@
     * discountschoolsupply.extole.io
     * discover-digital-servicing.extole.io
     * discover-student-loan.extole.io
+    * discover-student-loans-em.extole.io
     * dolls-kill.extole.io
     * drunkelephant.extole.io
     * ds-laboratories.extole.io
@@ -410,6 +410,7 @@
     * nextlinkinternet.extole.io
     * nfhs-network.extole.io
     * ngfcu.extole.io
+    * notifications.acorns.em.extole.io
     * nutribullet.extole.io
     * nuts.extole.io
     * nymcu.extole.io
@@ -467,6 +468,7 @@
     * quickstart.extole.io
     * qustodio.extole.io
     * qvc.extole.io
+    * redcanoecu.extole.io
     * reebok-raf.extole.io
     * refer-demo.extole.io
     * refer-maccosmetics-ca.extole.io
@@ -482,6 +484,7 @@
     * riley-rose.extole.io
     * rio-grande-credit-union.extole.io
     * robertmondaviwinery.extole.io
+    * rocket-internet.extole.io
     * rockport.extole.io
     * roots.extole.io
     * ross-simons.extole.io
@@ -522,6 +525,7 @@
     * spothero.extole.io
     * spspoolcare.extole.io
     * sstack.extole.io
+    * starbucks.em.extole.io
     * starbucks.extole.io
     * starfurniture.extole.io
     * starone.extole.io
@@ -577,6 +581,7 @@
     * twisthair.extole.io
     * txu.extole.io
     * unchartedsociety.extole.io
+    * unclecu.extole.io
     * under-armour-1.extole.io
     * under-armour-2.extole.io
     * under-armour-3.extole.io
@@ -824,6 +829,7 @@
 | acq.discovercard.com | discover-digital-servicing.extole.io |
 | friend.discover.com | discover-student-loan.extole.io |
 | friend.discoverstudentloans.com | discover-student-loan.extole.io |
+| em4367.raf-studentloans.discover.com | discover-student-loans-em.extole.io |
 | refer.discover.com | discover.extole.com |
 | refer.discovercard.com | discover.extole.com |
 | refer.divvybikes.com | divvybikes.extole.com |
@@ -913,6 +919,7 @@
 | share.courier-journal.com | gannett.extole.io |
 | share.courierpostonline.com | gannett.extole.io |
 | share.courierpress.com | gannett.extole.io |
+| share.dailyamerican.com | gannett.extole.io |
 | share.delawareonline.com | gannett.extole.io |
 | share.democratandchronicle.com | gannett.extole.io |
 | share.desertsun.com | gannett.extole.io |
@@ -930,6 +937,7 @@
 | share.greatfallstribune.com | gannett.extole.io |
 | share.greenbaypressgazette.com | gannett.extole.io |
 | share.greenvilleonline.com | gannett.extole.io |
+| share.heraldtribune.com | gannett.extole.io |
 | share.hollandsentinel.com | gannett.extole.io |
 | share.htrnews.com | gannett.extole.io |
 | share.hutchnews.com | gannett.extole.io |
@@ -1168,11 +1176,11 @@
 | refer.nextlinkinternet.com | nextlinkinternet.extole.io |
 | refer.nfhsnetwork.com | nfhs-network.extole.io |
 | share.ngfcu.us | ngfcu.extole.io |
+| em8642.notifications.acorns.com | notifications.acorns.em.extole.io |
 | share.nutribullet.com | nutribullet.extole.io |
 | share.nuts.com | nuts.extole.io |
 | refer.nvidia.com | nvidia-ssl.extole.com |
 | share.nymcu.org | nymcu.extole.io |
-| refer.offset.com | offset.extole.com |
 | share.oklahomacentral.org | oklahomacentral.extole.io |
 | refer.olehenriksen.com | olehenriksen.extole.io |
 | share.olivegarden.com | olivegarden.extole.io |
@@ -1252,6 +1260,7 @@
 | refer.quickstart.com | quickstart.extole.io |
 | share.qustodio.com | qustodio.extole.io |
 | q.share.qvcemail.com | qvc.extole.io |
+| refer.redcanoecu.com | redcanoecu.extole.io |
 | refer.reebok.com | reebok-raf.extole.io |
 | demo.extole.com | refer-demo.extole.io |
 | share.refer-maccosmetics.ca | refer-maccosmetics-ca.extole.io |
@@ -1271,6 +1280,7 @@
 | share.riograndecu.org | rio-grande-credit-union.extole.io |
 | refer.roadrunnersports.com | roadrunnersports-ssl.extole.com |
 | share.robertmondaviwinery.com | robertmondaviwinery.extole.io |
+| refer.getrocketinternet.com | rocket-internet.extole.io |
 | refer.rockport.com | rockport.extole.io |
 | share.roots.com | roots.extole.io |
 | share.ross-simons.com | ross-simons.extole.io |
@@ -1326,6 +1336,7 @@
 | refer.spspoolcare.com | spspoolcare.extole.io |
 | share.sstack.com | sstack.extole.io |
 | refer.staples.com | staples.extole.com |
+| em924.refer.starbucks.com | starbucks.em.extole.io |
 | share.starbucks.com | starbucks.extole.io |
 | refer.starfurniture.com | starfurniture.extole.io |
 | share.starone.org | starone.extole.io |
@@ -1425,6 +1436,7 @@
 | emxxxx.rent.app | u82658.wl159.sendgrid.net |
 | refer.ulta.com | ulta.extole.com |
 | share.unchartedsociety.com | unchartedsociety.extole.io |
+| refer.unclecu.org | unclecu.extole.io |
 | refer.underarmour.co.uk | under-armour-1.extole.io |
 | refer.underarmour.nl | under-armour-2.extole.io |
 | refer.underarmour.de | under-armour-3.extole.io |

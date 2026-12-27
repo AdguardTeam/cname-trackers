@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797247610129        ; Serial
+           1798405723046        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -30,16 +30,13 @@ bch.brandnewapp.pro CNAME .
 c.teenseks.com CNAME .
 c0n.tubestash.com CNAME .
 c4n.85xvideo.com CNAME .
-c4n.allporncomics.co CNAME .
 c4n.anonimayzer.site CNAME .
 c4n.asianpinay.com CNAME .
-c4n.camgirlprivates.net CNAME .
 c4n.giaythethaonuhcm.com CNAME .
 c4n.javfinder.stream CNAME .
 c4n.javhdpro.stream CNAME .
 c4n.myteentgp.com CNAME .
 c4n.shudhdesiporn.com CNAME .
-c4n.suavecitoo.org CNAME .
 c4n.swift4claim.com CNAME .
 c4n.worldnewsguru.us CNAME .
 c4n.xxx8.me CNAME .
@@ -71,9 +68,8 @@ daws4-3.brandnewapp.pro CNAME .
 ddd.contoseroticoscnn.com CNAME .
 ddd.sexstories69.com CNAME .
 drt.cliomovies.com CNAME .
-ejjjkil2121.gimmeporn.xyz CNAME .
 en.rtnews.pro CNAME .
-excavajo72.gimmeporn.xyz CNAME .
+excavajo73.gimmeporn.xyz CNAME .
 faq.brandnewapp.pro CNAME .
 flw.camcaps.ac CNAME .
 fotos.brandnewapp.pro CNAME .
@@ -109,6 +105,7 @@ s3.rtnews.pro CNAME .
 s4.rtnews.pro CNAME .
 s5.rtnews.pro CNAME .
 station54k.brandnewapp.pro CNAME .
+telford.brandnewapp.pro CNAME .
 v040419.badjojo.com CNAME .
 v2.brandnewapp.pro CNAME .
 web5603.brandnewapp.pro CNAME .
@@ -136,6 +133,7 @@ www.telford.brandnewapp.pro CNAME .
 www.web5603.brandnewapp.pro CNAME .
 www.wp.brandnewapp.pro CNAME .
 xd3r.javgg.eu CNAME .
+xn--www-hn0a.rtnews.pro CNAME .
 z37.web.core.brandnewapp.pro CNAME .
 zheng.brandnewapp.pro CNAME .
 zone1.bestbdsm24.com CNAME .

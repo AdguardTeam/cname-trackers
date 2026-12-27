@@ -29,6 +29,7 @@
     * auspexai.goatcounter.com
     * bazaarfi.goatcounter.com
     * beadhive.goatcounter.com
+    * becomeinsignificant.goatcounter.com
     * benjaminmorris.goatcounter.com
     * bestasciitable.goatcounter.com
     * beyondthesprawl.goatcounter.com
@@ -118,7 +119,6 @@
     * guillegos-sites.goatcounter.com
     * gumarapus.goatcounter.com
     * gwyers.goatcounter.com
-    * hadejkde.goatcounter.com
     * hanji.goatcounter.com
     * haseebmajid.goatcounter.com
     * heimstaette.goatcounter.com
@@ -132,10 +132,12 @@
     * ifknow.goatcounter.com
     * ignatuque.goatcounter.com
     * iloveuobgold.goatcounter.com
+    * innonate.goatcounter.com
     * interactiveprimer.goatcounter.com
     * invisibledragon.goatcounter.com
     * irishbornchinese.goatcounter.com
     * isaacfreund.goatcounter.com
+    * isbonora.goatcounter.com
     * jakebailey.goatcounter.com
     * janmr.goatcounter.com
     * jasmineamalia.goatcounter.com
@@ -150,6 +152,7 @@
     * kadykov.goatcounter.com
     * kai.goatcounter.com
     * kakarikoherald.goatcounter.com
+    * karimn.goatcounter.com
     * kc-ie.goatcounter.com
     * kealper.goatcounter.com
     * kevbar.goatcounter.com
@@ -214,6 +217,7 @@
     * nullbit5.goatcounter.com
     * nyan.goatcounter.com
     * oidc-provider.goatcounter.com
+    * ominini.goatcounter.com
     * ooo.goatcounter.com
     * open-law.goatcounter.com
     * opensurge.goatcounter.com
@@ -260,6 +264,7 @@
     * slade.goatcounter.com
     * snowman.goatcounter.com
     * sockpuppet.goatcounter.com
+    * sonar-wiki.goatcounter.com
     * ssnet.goatcounter.com
     * stegzero.goatcounter.com
     * storydragon.goatcounter.com
@@ -293,7 +298,6 @@
     * trailassociation.goatcounter.com
     * trainsley69.goatcounter.com
     * transactionalblog.goatcounter.com
-    * tristanblog.goatcounter.com
     * trool.goatcounter.com
     * tungjung.goatcounter.com
     * twoistoomany.goatcounter.com
@@ -320,6 +324,7 @@
     * wts.goatcounter.com
     * wy3di4xcbj.goatcounter.com
     * xr-com.goatcounter.com
+    * yacudzer.goatcounter.com
     * ybbond.goatcounter.com
     * ygoprint.goatcounter.com
     * yolandakeiser.goatcounter.com
@@ -358,6 +363,7 @@
 | metrics.auspexai.network | auspexai.goatcounter.com |
 | stats.bazaar.finance | bazaarfi.goatcounter.com |
 | stats.beadhive.ai | beadhive.goatcounter.com |
+| info.becomeinsignificant.com | becomeinsignificant.goatcounter.com |
 | stats.benjaminmorris.com | benjaminmorris.goatcounter.com |
 | stats.bestasciitable.com | bestasciitable.goatcounter.com |
 | stats.beyondthesprawl.com | beyondthesprawl.goatcounter.com |
@@ -443,6 +449,7 @@
 | analytics.code.dccouncil.gov | goatcounter.com |
 | analytics.codes.baltimorecity.gov | goatcounter.com |
 | analytics.law.cityofsanmateo.org | goatcounter.com |
+| analytics.law.menominee-nsn.gov | goatcounter.com |
 | analytics.law.sanipueblo.org | goatcounter.com |
 | analytics.law.umitribe.org | goatcounter.com |
 | analytics.openlawlib.org | goatcounter.com |
@@ -454,7 +461,6 @@
 | stats.guillego.com | guillegos-sites.goatcounter.com |
 | goatcounter.gumarapus.com | gumarapus.goatcounter.com |
 | stats.gwyer.net | gwyers.goatcounter.com |
-| stats.hadejkde.cz | hadejkde.goatcounter.com |
 | stats.hanji.sxzz.moe | hanji.goatcounter.com |
 | stats.haseebmajid.dev | haseebmajid.goatcounter.com |
 | report.heimstaette-zug.ch | heimstaette.goatcounter.com |
@@ -468,10 +474,12 @@
 | stats.ifknow.ru | ifknow.goatcounter.com |
 | stats.ignatuque.xyz | ignatuque.goatcounter.com |
 | visits.iloveuobgold.com | iloveuobgold.goatcounter.com |
+| ping.innonate.com | innonate.goatcounter.com |
 | stats.interactiveprimer.com | interactiveprimer.goatcounter.com |
 | goat.invisibledragonltd.com | invisibledragon.goatcounter.com |
 | goatcounter.irishbornchinese.com | irishbornchinese.goatcounter.com |
 | stats.isaacfreund.com | isaacfreund.goatcounter.com |
+| dont-be-a-stranger.isbonora.com | isbonora.goatcounter.com |
 | stats.jakebailey.dev | jakebailey.goatcounter.com |
 | stats.janmr.com | janmr.goatcounter.com |
 | stats.jasm1nii.xyz | jasmineamalia.goatcounter.com |
@@ -486,6 +494,7 @@
 | goatcounter.kadykov.com | kadykov.goatcounter.com |
 | analytics.kubasta.net | kai.goatcounter.com |
 | kakariko.stats.rogueportmedia.com | kakarikoherald.goatcounter.com |
+| stats.karimn.co | karimn.goatcounter.com |
 | stats.kc.ie | kc-ie.goatcounter.com |
 | count.kealper.com | kealper.goatcounter.com |
 | stats.kev.bar | kevbar.goatcounter.com |
@@ -542,6 +551,7 @@
 | stats.raycordlegends.com | mine.goatcounter.com |
 | stats.seds.nl | mine.goatcounter.com |
 | stats.soundboardio.com | mine.goatcounter.com |
+| stats.teamegger.ch | mine.goatcounter.com |
 | stats.lockhart.me | mireiawen.goatcounter.com |
 | gc.miluchacontraeltabaco.com | mlcet.goatcounter.com |
 | stats.mmn.ca | mmn.goatcounter.com |
@@ -563,6 +573,7 @@
 | stats.azeroths-most-wanted.eu.org | nullbit5.goatcounter.com |
 | nyan.astericy.com | nyan.goatcounter.com |
 | stats.oidc-provider.dev | oidc-provider.goatcounter.com |
+| stats.ominini.com | ominini.goatcounter.com |
 | goat.dabric.xyz | ooo.goatcounter.com |
 | analytics.open.law | open-law.goatcounter.com |
 | stats.opensurge2d.org | opensurge.goatcounter.com |
@@ -610,6 +621,7 @@
 | website-stats.sladew.org | slade.goatcounter.com |
 | stats.snowman.carlomega.it | snowman.goatcounter.com |
 | g.sockpuppet.band | sockpuppet.goatcounter.com |
+| stats.notactuallyready.wiki | sonar-wiki.goatcounter.com |
 | gc.sapienzastudents.net | ssnet.goatcounter.com |
 | stats.stegzero.com | stegzero.goatcounter.com |
 | counter.storydragon.nl | storydragon.goatcounter.com |
@@ -643,7 +655,6 @@
 | stats.trailassociation.uk | trailassociation.goatcounter.com |
 | stats.trainsley69.me | trainsley69.goatcounter.com |
 | stats.transactional.blog | transactionalblog.goatcounter.com |
-| stats.mijntool.nl | tristanblog.goatcounter.com |
 | moo.geopogs.party | trool.goatcounter.com |
 | stats.tungjung.nz | tungjung.goatcounter.com |
 | goat.twoistoomany.com | twoistoomany.goatcounter.com |
@@ -670,6 +681,7 @@
 | stats.waytosmile.fr | wts.goatcounter.com |
 | stats.webmeasurements.org | wy3di4xcbj.goatcounter.com |
 | stats.xavierroy.com | xr-com.goatcounter.com |
+| stats.qupata.ge | yacudzer.goatcounter.com |
 | stats.ybbond.id | ybbond.goatcounter.com |
 | science.ygoprint.org | ygoprint.goatcounter.com |
 | stats.yolandakeiser.ch | yolandakeiser.goatcounter.com |

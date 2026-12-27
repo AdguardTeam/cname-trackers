@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797257396388        ; Serial
+           1798407174284        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -73,6 +73,7 @@ fpa-cdn.propublica.org CNAME .
 fpa-cdn.rollingstone.com CNAME .
 fpa-cdn.slate.com CNAME .
 fpa-cdn.spectator.com.au CNAME .
+fpa-cdn.spoonuniversity.com CNAME .
 fpa-cdn.sportstravelmagazine.com CNAME .
 fpa-cdn.successfulmeetings.com CNAME .
 fpa-cdn.tampabay28.com CNAME .
@@ -101,6 +102,7 @@ fpa-events.chronicle.com CNAME .
 fpa-events.dailymemphian.com CNAME .
 fpa-events.decrypt.co CNAME .
 fpa-events.dpreview.com CNAME .
+fpa-events.fashionista.com CNAME .
 fpa-events.golfdigest.com CNAME .
 fpa-events.healthbeat.org CNAME .
 fpa-events.heyalma.com CNAME .

@@ -204,6 +204,7 @@
 ||cdn2.online.gatehousebanksavings.com^
 ||cdn2.services.fordmoney.co.uk^
 ||cdn2.services.newcastle.co.uk^
+||cdn2.swedbank.se^
 ||cdn3.littlecaesars.com^
 ||cdn3.moneycorp.com^
 ||cdna-paymentncb.cofidis.be^
@@ -230,10 +231,6 @@
 ||cdna.tst-paiement.cofidis.fr^
 ||cdna.zopa.com^
 ||cdnb.cashcentral.com^
-||cdncy.bgasc.com^
-||cdncy.jmbullion.com^
-||cdncy.providentmetals.com^
-||cdncy.silver.com^
 ||cdnfp.accurint.com^
 ||cdnfp.lexisnexisrisk.com^
 ||cdnfp.lexisnexisrisk.eu^
@@ -359,6 +356,7 @@
 ||content.billdomain.com^
 ||content.billsupport.com^
 ||content.bnl.it^
+||content.bnpparibas.lu^
 ||content.byabcd.com^
 ||content.canadiantire.ca^
 ||content.certifid.com^
@@ -411,6 +409,7 @@
 ||content.gofundme-services.com^
 ||content.goodsamrvinsurance.com^
 ||content.govidentityportal.lexisnexisrisk.com^
+||content.hapic.com^
 ||content.happen.com^
 ||content.happybank.com^
 ||content.heidipay.com^
@@ -506,6 +505,7 @@
 ||content.smart-glocal.com^
 ||content.solutions-corporate.com^
 ||content.spincasino.ca^
+||content.spincasinoonline.ca^
 ||content.sportchek.ca^
 ||content.sportscheck.ch^
 ||content.sportsexperts.ca^
@@ -754,10 +754,8 @@
 ||id.latitudefinancial.com^
 ||id.solidgate.com^
 ||identidaddigital.credicomer.com.sv^
-||identity.blueprintportal.com^
 ||identity.hcu.coop^
 ||identity.myblueprint.arkansasbluecross.com^
-||idhtm.bb.com.br^
 ||idstatus.sky.com^
 ||idstatus.sky.it^
 ||im2.prod.amount.com^
@@ -836,6 +834,7 @@
 ||ivaacontent.ers.ga.gov^
 ||jj203.equitablebank.ca^
 ||jplspr.jackpot.com^
+||jplspr.jackpotarena.com^
 ||jpubs.zodia.io^
 ||jytrnq.cm-cic.com^
 ||kyc.usend.com^
@@ -1158,8 +1157,6 @@
 ||scontent.uat-marbles.com^
 ||scuicss.dew.sc.gov^
 ||sec.hikaritv.net^
-||sec.lin101.mail.goo.ne.jp^
-||sec.login.mail.goo.ne.jp^
 ||sec.login.ocn.ne.jp^
 ||sec.login.sdnp.ntt.ocn.ne.jp^
 ||sec.mypage.ocn.ne.jp^
@@ -1318,6 +1315,7 @@
 ||tm.bdc-cdn.com^
 ||tm.beachbody.com^
 ||tm.benevity.org^
+||tm.betanno.com^
 ||tm.betano.ar^
 ||tm.betano.be^
 ||tm.betano.bet.ar^
@@ -1330,9 +1328,12 @@
 ||tm.betano.cz^
 ||tm.betano.de^
 ||tm.betano.dk^
+||tm.betano.es^
 ||tm.betano.ng^
 ||tm.betano.pe^
 ||tm.betano.ph^
+||tm.betano.pt^
+||tm.betanosports.com^
 ||tm.cbd.ae^
 ||tm.clearcover.com^
 ||tm.computeruniverse.net^

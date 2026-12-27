@@ -2,6 +2,7 @@
 ! Company name: Utiq
 ||a1at.mno.link^
 ||bgtfr-test.mno.link^
+||bgtfr46.mno.link^
 ||bgtfr6.mno.link^
 ||bob-a1at.mno.link^
 ||dtde-test.mno.link^
@@ -338,6 +339,7 @@
 ||utiq.listisima.com^
 ||utiq.ln-online.de^
 ||utiq.lne.es^
+||utiq.ludwigshafen24.de^
 ||utiq.lunion.fr^
 ||utiq.lvz.de^
 ||utiq.lyonne.fr^
@@ -389,6 +391,7 @@
 ||utiq.mowmag.com^
 ||utiq.mundoxiaomi.com^
 ||utiq.myhomebook.de^
+||utiq.myself.de^
 ||utiq.n-tv.de^
 ||utiq.nationalgeographic.com.es^
 ||utiq.ndz.de^
@@ -433,6 +436,7 @@
 ||utiq.paroledemamans.com^
 ||utiq.paruvendu.fr^
 ||utiq.paz-online.de^
+||utiq.pbimetrics.com^
 ||utiq.pcgames.de^
 ||utiq.pcgameshardware.de^
 ||utiq.petbook-magazine.com^
@@ -549,6 +553,7 @@
 ||utiq.trendencias.com^
 ||utiq.tuobenessere.it^
 ||utiq.tvdigital.de^
+||utiq.tvdirekt.de^
 ||utiq.tvspielfilm.de^
 ||utiq.tvtoday.de^
 ||utiq.tvzap.it^
@@ -603,5 +608,6 @@
 ||vfesmsp.mno.link^
 ||vfuk-test.mno.link^
 ||vfuk.mno.link^
+||vmo2uk-test.mno.link^
 ||vmo2uk.mno.link^
 ||yesss-a1at.mno.link^

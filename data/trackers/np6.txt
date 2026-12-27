@@ -215,7 +215,6 @@
 ||tr.cifa02h.espmp-aufr.net^
 ||tr.cifa02k.espmp-aufr.net^
 ||tr.cifa02l.espmp-nifr.net^
-||tr.citiesforlifeparis.latribune.fr^
 ||tr.cj.bordeaux-metropole.fr^
 ||tr.client.emailing.bnpparibas^
 ||tr.clientes.younited-credit.com^
@@ -645,6 +644,7 @@
 ||tr.liberation.espmp-aufr.net^
 ||tr.livrephoto.espmp-aufr.net^
 ||tr.louisvuittonmalletier.com^
+||tr.lr003.net^
 ||tr.ltbu.espmp-nifr.net^
 ||tr.ltbu02o.espmp-agfr.net^
 ||tr.lvmhappening.lvmh.fr^
@@ -702,6 +702,7 @@
 ||tr.mhchinainsights.moethennessy.com^
 ||tr.mhdconnect.mhdfrance.fr^
 ||tr.mhic.moethennessy.com^
+||tr.mhisdataai.moethennessy.com^
 ||tr.mhist.moethennessy.com^
 ||tr.mhlab78.moethennessy.com^
 ||tr.mhusa-trade-engagement.moethennessy.com^
@@ -760,6 +761,7 @@
 ||tr.news-fr.perfectstay.com^
 ||tr.news-ingerop.com^
 ||tr.news-longchamp.com^
+||tr.news-professionnels.fr^
 ||tr.news.a-t.fr^
 ||tr.news.a2micile.com^
 ||tr.news.ailleurs.com^
@@ -836,8 +838,6 @@
 ||tr.news.invinoradio.tv^
 ||tr.news.itancia.com^
 ||tr.news.kaptainmusic.fr^
-||tr.news.kpmg-avocats.fr^
-||tr.news.kpmg.fr^
 ||tr.news.kpmgacademy.fr^
 ||tr.news.kuhn.com^
 ||tr.news.la-collectionairfrance.fr^

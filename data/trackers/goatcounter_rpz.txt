@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797252725485        ; Serial
+           1798405723046        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -26,6 +26,7 @@ analytics.law.badriver-nsn.gov CNAME .
 analytics.law.cityofsanmateo.org CNAME .
 analytics.law.kiowatribe.org CNAME .
 analytics.law.lco-nsn.gov CNAME .
+analytics.law.menominee-nsn.gov CNAME .
 analytics.law.mohican.com CNAME .
 analytics.law.sanipueblo.org CNAME .
 analytics.law.tmchippewa.com CNAME .
@@ -61,6 +62,7 @@ counter.shens.world CNAME .
 counter.storydragon.nl CNAME .
 da-stats.sladewatkins.net CNAME .
 dcss.dc.paulonet.eu CNAME .
+dont-be-a-stranger.isbonora.com CNAME .
 dot-com-stats.sladewatkins.net CNAME .
 g.beesbuzz.biz CNAME .
 g.sockpuppet.band CNAME .
@@ -105,6 +107,7 @@ goatcounter.thedave.photos CNAME .
 goats.stoutlabs.com CNAME .
 goatstats.fiesta.plus CNAME .
 gtcntr.enamya.me CNAME .
+info.becomeinsignificant.com CNAME .
 kakariko.stats.rogueportmedia.com CNAME .
 metrics.auspexai.network CNAME .
 metrixstats.meter.wiki CNAME .
@@ -112,6 +115,7 @@ moo.geopogs.party CNAME .
 novi.webnovi.eu CNAME .
 nyan.astericy.com CNAME .
 pageviews.unbegames.com CNAME .
+ping.innonate.com CNAME .
 report.heimstaette-zug.ch CNAME .
 report.khionesnowboards.ch CNAME .
 s.mpanel.biz CNAME .
@@ -192,7 +196,6 @@ stats.gopikrishna.dev CNAME .
 stats.grimpixels.com CNAME .
 stats.guillego.com CNAME .
 stats.gwyer.net CNAME .
-stats.hadejkde.cz CNAME .
 stats.hanji.sxzz.moe CNAME .
 stats.haseebmajid.dev CNAME .
 stats.hdyar.com CNAME .
@@ -218,6 +221,7 @@ stats.jmmr.dev CNAME .
 stats.johanneswienke.de CNAME .
 stats.jonaslieb.de CNAME .
 stats.k94.ch CNAME .
+stats.karimn.co CNAME .
 stats.kc.ie CNAME .
 stats.kelly4frostburg.com CNAME .
 stats.kev.bar CNAME .
@@ -245,7 +249,6 @@ stats.matteocroce.it CNAME .
 stats.mausoleum.me CNAME .
 stats.mele.dev CNAME .
 stats.merrell.dev CNAME .
-stats.mijntool.nl CNAME .
 stats.mmn.ca CNAME .
 stats.monoid.free CNAME .
 stats.mrzool.cc CNAME .
@@ -254,8 +257,10 @@ stats.msol.io CNAME .
 stats.mykiwi.blog CNAME .
 stats.ngdangtu.com CNAME .
 stats.niravraval.com CNAME .
+stats.notactuallyready.wiki CNAME .
 stats.nullzwo.dev CNAME .
 stats.oidc-provider.dev CNAME .
+stats.ominini.com CNAME .
 stats.opensurge2d.org CNAME .
 stats.otbivnoe.ru CNAME .
 stats.pamcarter.net CNAME .
@@ -270,6 +275,7 @@ stats.programmershideaway.dev CNAME .
 stats.pttrn.io CNAME .
 stats.pverte.me CNAME .
 stats.pvme.omg.lol CNAME .
+stats.qupata.ge CNAME .
 stats.r18.dev CNAME .
 stats.rama.nz CNAME .
 stats.raycordlegends.com CNAME .
@@ -302,6 +308,7 @@ stats.swimblueprint.com CNAME .
 stats.szittai.cloud CNAME .
 stats.szorty.space CNAME .
 stats.tdurand.com CNAME .
+stats.teamegger.ch CNAME .
 stats.textstat.org CNAME .
 stats.theadnyeusarchive.app CNAME .
 stats.thepalettehive.com CNAME .

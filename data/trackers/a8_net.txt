@@ -105,7 +105,6 @@
 ||a8.exam-katekyo.com^
 ||a8.exetime.jp^
 ||a8.exwimax.jp^
-||a8.final-seo.jp^
 ||a8.fishing-v.jp^
 ||a8.fit-theme.com^
 ||a8.foods.petokoto.com^
@@ -215,7 +214,6 @@
 ||a8.next-hikari.jp^
 ||a8.next-mobile.jp^
 ||a8.nezumi-kanzentaiji.com^
-||a8.nosh.jp^
 ||a8.novicetokyo.com^
 ||a8.o-tayori.com^
 ||a8.ocnk.net^
@@ -485,7 +483,6 @@
 ||a8clk.gurutas.jp^
 ||a8clk.hags-ec.com^
 ||a8clk.hikakaku.com^
-||a8clk.hoiku-hiroba.com^
 ||a8clk.hoiku.fine.me^
 ||a8clk.hoken-minaoshi-lab.jp^
 ||a8clk.hokennews.jp^
@@ -549,7 +546,6 @@
 ||a8clk.mynavi-creator.jp^
 ||a8clk.mynavi-job20s.jp^
 ||a8clk.mypage.awesome-wash.com^
-||a8clk.nandemo-kimono.com^
 ||a8clk.naturesway.jp^
 ||a8clk.nenga-kazoku.com^
 ||a8clk.nenga.fumiiro.jp^
@@ -862,6 +858,7 @@
 ||a8cv.eikajapan.com^
 ||a8cv.ekamo.com^
 ||a8cv.elabo-shop.jp^
+||a8cv.emifull.net^
 ||a8cv.emma-sleep-japan.com^
 ||a8cv.encounter2017.jp^
 ||a8cv.english-bootcamp.com^
@@ -1018,6 +1015,7 @@
 ||a8cv.magniflexk.com^
 ||a8cv.mai.dk-lab.jp^
 ||a8cv.mamarket.co.jp^
+||a8cv.manabeeno.com^
 ||a8cv.marc.college^
 ||a8cv.mbb-inc.com^
 ||a8cv.mcc-lazer-hr.com^
@@ -1088,7 +1086,6 @@
 ||a8cv.pigeon-fw.com^
 ||a8cv.pilates-k.jp^
 ||a8cv.pocket-sommelier.com^
-||a8cv.postcoffee.co^
 ||a8cv.postprime.com^
 ||a8cv.presence.jp^
 ||a8cv.print-gakufu.com^
@@ -1144,7 +1141,6 @@
 ||a8cv.sharing-tech.jp^
 ||a8cv.shi-rel.com^
 ||a8cv.shibarinashi-wifi.jp^
-||a8cv.shibuya-scramble-figure.com^
 ||a8cv.shimomoto-cl.co.jp^
 ||a8cv.shokubun.ec-design.co.jp^
 ||a8cv.shokubun2.ec-design.co.jp^
@@ -1231,7 +1227,6 @@
 ||a8cv.wedding.mynavi.jp^
 ||a8cv.will-agaclinic.com^
 ||a8cv.will-gocon.net^
-||a8cv.withcode.tech^
 ||a8cv.womanmoney.net^
 ||a8cv.wordman.jp^
 ||a8cv.worker.sukimaworks.app^
@@ -1266,6 +1261,7 @@
 ||a8cv.yoriso.com^
 ||a8cv.you-shoku.net^
 ||a8cv.yui.gift^
+||a8cv.yumepirika.com^
 ||a8cv.yuyu-tei.jp^
 ||a8cv.zacc.jp^
 ||a8cv.zeal-agent.com^
@@ -1303,7 +1299,6 @@
 ||a8redirect.cart.ec-sites.jp^
 ||a8shop.nihon-trim.co.jp^
 ||a8sup.chapup.jp^
-||a8tag.emprorm.com^
 ||a8tag.suplinx.com^
 ||a8tatoo.ike-sunshine.co.jp^
 ||a8tra.altana-design.com^

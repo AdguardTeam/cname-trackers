@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797252725485        ; Serial
+           1798410040528        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -26,8 +26,10 @@ r.spttrck.com CNAME .
 r.tracklume1.space CNAME .
 r.veltrix1.space CNAME .
 r.wholehall.com CNAME .
+t.aibestiehub.com CNAME .
 t.asiantrk.name CNAME .
 t.boldtrck.fun CNAME .
+t.ciphertrck.fun CNAME .
 t.clickscope.fun CNAME .
 t.coretrck.uno CNAME .
 t.drifttrck.store CNAME .
@@ -45,7 +47,6 @@ t.maxtrck.shop CNAME .
 t.metrivo.website CNAME .
 t.nettrck.store CNAME .
 t.nexustrck.site CNAME .
-t.pathtrck.website CNAME .
 t.peaktrck.uno CNAME .
 t.plantrck.space CNAME .
 t.primtrck.fun CNAME .
@@ -53,7 +54,6 @@ t.quanttrck.space CNAME .
 t.rallytrck.website CNAME .
 t.ranktrck.uno CNAME .
 t.risetrck.website CNAME .
-t.snaptrckr.fun CNAME .
 t.sptrck.com CNAME .
 t.steptrck.site CNAME .
 t.tracknexa.space CNAME .

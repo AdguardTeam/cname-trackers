@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797247610129        ; Serial
+           1798407174284        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -299,7 +299,6 @@ stats.bruskowski.design CNAME .
 stats.buddiy.net CNAME .
 stats.bungeefit.co.uk CNAME .
 stats.byma.com.br CNAME .
-stats.byterocket.dev CNAME .
 stats.cassidyjames.com CNAME .
 stats.catholicluv.com CNAME .
 stats.centralswindonnorth-pc.gov.uk CNAME .
@@ -533,7 +532,6 @@ stats.perpetual.pizza CNAME .
 stats.petanode.com CNAME .
 stats.petr.codes CNAME .
 stats.phili.pe CNAME .
-stats.photographer.com.au CNAME .
 stats.pinoymusicstation.com CNAME .
 stats.pitstone.co.uk CNAME .
 stats.planxti.com CNAME .

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797257396388        ; Serial
+           1798410788235        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -78,12 +78,14 @@ images.kika.de CNAME .
 insights.biallo.de CNAME .
 insights.sport1.de CNAME .
 iris.reparstores.com CNAME .
+jbbwckw.pileje.it CNAME .
 johannes.voith.com CNAME .
 kiki.rireetchansons.fr CNAME .
 kvfqewz.pileje.fr CNAME .
 lem.nouvelobs.com CNAME .
 leo.goplay.be CNAME .
 leo.play.tv CNAME .
+magenta.touteleurope.eu CNAME .
 mefo1.zdf.de CNAME .
 mkt.usz.ch CNAME .
 montpalatin.handicap.fr CNAME .
@@ -172,6 +174,7 @@ tja-expiration.pa-cd-dev.com CNAME .
 tm.urssaf.fr CNAME .
 tm.urssaf.org CNAME .
 tse.telerama.fr CNAME .
+tvhmrsu.pileje.es CNAME .
 waati.quechoisir.org CNAME .
 wareneingang.edeka.de CNAME .
 wvvw.zoa.media CNAME .

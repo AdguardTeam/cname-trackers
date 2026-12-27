@@ -17,6 +17,7 @@
 ||te.helline.fr^
 ||te.imwalking.de^
 ||te.jelmoli-shop.ch^
+||te.lascana.at^
 ||te.lascana.ch^
 ||te.limango.de^
 ||te.myhermes.de^
@@ -30,9 +31,11 @@
 ||te.sieh-an.de^
 ||te.universal.at^
 ||te.witt-international.cz^
+||te.witt-international.nl^
 ||te.witt-international.sk^
 ||te.witt-weiden.ch^
 ||te.witt-weiden.de^
+||te.yomonda.de^
 ||te.your-look-for-less.nl^
 ||te.your-look-for-less.se^
 ||test-extern.nitrosniffer.ottogroup.io^

@@ -209,6 +209,7 @@ dc.volkswagen.ie
 dc.volkswagen.nl
 dc.volkswagen.no
 dc.volkswagen.pl
+dc.vw.ca
 dc.vw.co.za
 dc.vw.com
 dc.vw.com.mx

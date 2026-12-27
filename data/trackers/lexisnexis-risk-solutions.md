@@ -64,6 +64,7 @@
     * h-2gssvh01.online-metrix.net
     * h-2hr2ixbz.online-metrix.net
     * h-2i27mb7r.online-metrix.net
+    * h-2igbhn41.online-metrix.net
     * h-2ivmoc9o-1.online-metrix.net
     * h-2j7qo8vb.online-metrix.net
     * h-2lg00mry.online-metrix.net
@@ -186,6 +187,7 @@
     * h-6hpsl0li-4.online-metrix.net
     * h-6hpsl0li.online-metrix.net
     * h-6i24djkv.online-metrix.net
+    * h-6j4yafqw.online-metrix.net
     * h-6jfhwoo3.online-metrix.net
     * h-6mlhprq2-1.online-metrix.net
     * h-6mlhprq2-a.online-metrix.net
@@ -387,7 +389,6 @@
     * h-banquecasino-cb4x.online-metrix.net
     * h-banquecasino.online-metrix.net
     * h-barstoolsportsbook.online-metrix.net
-    * h-bcbsak.online-metrix.net
     * h-bczdnqy9.online-metrix.net
     * h-beachbody.online-metrix.net
     * h-benevity.online-metrix.net
@@ -401,6 +402,7 @@
     * h-bfcgurq6.online-metrix.net
     * h-bfcsa.online-metrix.net
     * h-bfiiada3-a.online-metrix.net
+    * h-bfiiada3.online-metrix.net
     * h-bh34215h.online-metrix.net
     * h-bhs5fatf-2.online-metrix.net
     * h-biggerbooks.online-metrix.net
@@ -422,6 +424,7 @@
     * h-bpsgameserver.online-metrix.net
     * h-braviant.online-metrix.net
     * h-brightlending.online-metrix.net
+    * h-brou1nk1.online-metrix.net
     * h-bscelhtc.online-metrix.net
     * h-bsdbdv1g-1.online-metrix.net
     * h-bsdbdv1g.online-metrix.net
@@ -495,7 +498,6 @@
     * h-citizensbankonline.online-metrix.net
     * h-citizenscommercial.online-metrix.net
     * h-cj4icedd.online-metrix.net
-    * h-cjwi5pjh.online-metrix.net
     * h-clearcover.online-metrix.net
     * h-clubpremier.online-metrix.net
     * h-cm1yqrkq3.online-metrix.net
@@ -662,21 +664,17 @@
     * h-k8vif92e-2.online-metrix.net
     * h-k8vif92e-au.online-metrix.net
     * h-k8vif92e-av.online-metrix.net
-    * h-k8vif92e-bgasc.online-metrix.net
     * h-k8vif92e-cdn3.online-metrix.net
     * h-k8vif92e-cogno.online-metrix.net
     * h-k8vif92e-egy.online-metrix.net
     * h-k8vif92e-gr4vy.online-metrix.net
     * h-k8vif92e-helz.online-metrix.net
-    * h-k8vif92e-jm.online-metrix.net
     * h-k8vif92e-jpmc.online-metrix.net
     * h-k8vif92e-lulu.online-metrix.net
     * h-k8vif92e-m2pfintech.online-metrix.net
     * h-k8vif92e-mo.online-metrix.net
     * h-k8vif92e-pa.online-metrix.net
     * h-k8vif92e-pay.online-metrix.net
-    * h-k8vif92e-pr.online-metrix.net
-    * h-k8vif92e-si.online-metrix.net
     * h-k8vif92e-visapay.online-metrix.net
     * h-k8vif92e-wingie.online-metrix.net
     * h-k8vif92e-worldline.online-metrix.net
@@ -764,8 +762,6 @@
     * h-nttdocomo.online-metrix.net
     * h-ntthikaritv.online-metrix.net
     * h-nttplala.online-metrix.net
-    * h-nttresonant.online-metrix.net
-    * h-nttresonantstg.online-metrix.net
     * h-nubank.online-metrix.net
     * h-nypti.online-metrix.net
     * h-o5k4f14q.online-metrix.net
@@ -1109,6 +1105,7 @@
 | h.santanderconsumer.pl | h-2gssvh01.online-metrix.net |
 | img4.cargurus.com | h-2hr2ixbz.online-metrix.net |
 | meox.allianceonline.com.my | h-2i27mb7r.online-metrix.net |
+| content.hapic.com | h-2igbhn41.online-metrix.net |
 | eaf.mille-services.pl | h-2ivmoc9o-1.online-metrix.net |
 | ersriln.hroffice.com | h-2j7qo8vb.online-metrix.net |
 | ln.jackpotgo.club | h-2lg00mry.online-metrix.net |
@@ -1285,6 +1282,7 @@
 | tmboi.businessonline-boi.com | h-6hpsl0li-4.online-metrix.net |
 | tmboi.bol-na.bankofirelanddigital.com | h-6hpsl0li.online-metrix.net |
 | cdle-prof.clouduim.cdle.state.co.us | h-6i24djkv.online-metrix.net |
+| cdn2.swedbank.se | h-6j4yafqw.online-metrix.net |
 | lnthxsvc.tsp.gov | h-6jfhwoo3.online-metrix.net |
 | tblsdp.tonybetalberta.ca | h-6mlhprq2-1.online-metrix.net |
 | tblsdp.staging.tonybet.ca | h-6mlhprq2-a.online-metrix.net |
@@ -1335,6 +1333,7 @@
 | content.rubyfortune.ca | h-7ij9mii1-a.online-metrix.net |
 | content.rubyfortunecasino.ca | h-7ij9mii1-a.online-metrix.net |
 | content.spincasino.ca | h-7ij9mii1-a.online-metrix.net |
+| content.spincasinoonline.ca | h-7ij9mii1-a.online-metrix.net |
 | de9c635aa0404558bd527220ef4e6b4b.betway.ca | h-7ij9mii1.online-metrix.net |
 | h.costco.com | h-7ioidzao.online-metrix.net |
 | img2.adelantos.com.ar | h-7iw7j7aw.online-metrix.net |
@@ -1690,7 +1689,6 @@
 | banque.banque-casino.fr | h-banquecasino.online-metrix.net |
 | content.floa.com | h-banquecasino.online-metrix.net |
 | tm.barstoolsportsbook.com | h-barstoolsportsbook.online-metrix.net |
-| identity.blueprintportal.com | h-bcbsak.online-metrix.net |
 | edge.privacy.com.br | h-bczdnqy9.online-metrix.net |
 | tm.beachbody.com | h-beachbody.online-metrix.net |
 | tm.shakeology.com | h-beachbody.online-metrix.net |
@@ -1711,6 +1709,7 @@
 | ln.bellring.twinspires.com | h-bfcgurq6.online-metrix.net |
 | gateway.bcfsa.ca | h-bfcsa.online-metrix.net |
 | jplspr.jackpot.com | h-bfiiada3-a.online-metrix.net |
+| jplspr.jackpotarena.com | h-bfiiada3.online-metrix.net |
 | secure-hub.procreditbank.md | h-bh34215h.online-metrix.net |
 | content.byabcd.com | h-bhs5fatf-2.online-metrix.net |
 | content.biggerbooks.com | h-biggerbooks.online-metrix.net |
@@ -1735,6 +1734,7 @@
 | fpcn.bpsgameserver.com | h-bpsgameserver.online-metrix.net |
 | 4652415544.balancecredit.com | h-braviant.online-metrix.net |
 | contentservices.brightlending.com | h-brightlending.online-metrix.net |
+| content.bnpparibas.lu | h-brou1nk1.online-metrix.net |
 | verification.ndtco.com | h-bscelhtc.online-metrix.net |
 | tm.computeruniverse.net | h-bsdbdv1g-1.online-metrix.net |
 | tm.cyberport.de | h-bsdbdv1g.online-metrix.net |
@@ -1869,7 +1869,6 @@
 | content.citizensbankonline.com | h-citizensbankonline.online-metrix.net |
 | cdn17.citizensbank.com | h-citizenscommercial.online-metrix.net |
 | xerap.dhs.dc.gov | h-cj4icedd.online-metrix.net |
-| idhtm.bb.com.br | h-cjwi5pjh.online-metrix.net |
 | tm.clearcover.com | h-clearcover.online-metrix.net |
 | content.clubpremier.com | h-clubpremier.online-metrix.net |
 | cdn2.services.fordmoney.co.uk | h-cm1yqrkq3.online-metrix.net |
@@ -2040,6 +2039,7 @@
 | ww3.fundingstream.com | h-fundingstream.online-metrix.net |
 | ww3.marlincapitalsolutions.com | h-fundingstream.online-metrix.net |
 | ww3.peacsolutions.com | h-fundingstream.online-metrix.net |
+| tm.betanno.com | h-gambling-malta.online-metrix.net |
 | tm.betano.ar | h-gambling-malta.online-metrix.net |
 | tm.betano.be | h-gambling-malta.online-metrix.net |
 | tm.betano.bet.ar | h-gambling-malta.online-metrix.net |
@@ -2052,9 +2052,12 @@
 | tm.betano.cz | h-gambling-malta.online-metrix.net |
 | tm.betano.de | h-gambling-malta.online-metrix.net |
 | tm.betano.dk | h-gambling-malta.online-metrix.net |
+| tm.betano.es | h-gambling-malta.online-metrix.net |
 | tm.betano.ng | h-gambling-malta.online-metrix.net |
 | tm.betano.pe | h-gambling-malta.online-metrix.net |
 | tm.betano.ph | h-gambling-malta.online-metrix.net |
+| tm.betano.pt | h-gambling-malta.online-metrix.net |
+| tm.betanosports.com | h-gambling-malta.online-metrix.net |
 | tm.stoiximan.com.cy | h-gambling-malta.online-metrix.net |
 | tm.stoiximan.gr | h-gambling-malta.online-metrix.net |
 | dfp.garmin.com | h-garmin.online-metrix.net |
@@ -2149,21 +2152,17 @@
 | img3.avis.com | h-k8vif92e-av.online-metrix.net |
 | img3.budget.com | h-k8vif92e-av.online-metrix.net |
 | img3.paylesscar.com | h-k8vif92e-av.online-metrix.net |
-| cdncy.bgasc.com | h-k8vif92e-bgasc.online-metrix.net |
 | cdn3.littlecaesars.com | h-k8vif92e-cdn3.online-metrix.net |
 | sg-payment.cydf.hoyoverse.com | h-k8vif92e-cogno.online-metrix.net |
 | content.egyptair.com | h-k8vif92e-egy.online-metrix.net |
 | cdn-f.gr4vy.com | h-k8vif92e-gr4vy.online-metrix.net |
 | payments.helzberg.com | h-k8vif92e-helz.online-metrix.net |
-| cdncy.jmbullion.com | h-k8vif92e-jm.online-metrix.net |
 | biometrics-dm.chase.com | h-k8vif92e-jpmc.online-metrix.net |
 | checkout-df.lululemon.com | h-k8vif92e-lulu.online-metrix.net |
 | dm-visapay.m2pfintech.com | h-k8vif92e-m2pfintech.online-metrix.net |
 | mobile.du.ae | h-k8vif92e-mo.online-metrix.net |
 | verify.philippineairlines.com | h-k8vif92e-pa.online-metrix.net |
 | rs.pay.com | h-k8vif92e-pay.online-metrix.net |
-| cdncy.providentmetals.com | h-k8vif92e-pr.online-metrix.net |
-| cdncy.silver.com | h-k8vif92e-si.online-metrix.net |
 | dm-prod-visapay.m2pfintech.com | h-k8vif92e-visapay.online-metrix.net |
 | fingate.wingie.com | h-k8vif92e-wingie.online-metrix.net |
 | device-fingerprint.pay1.checkout.worldline-solutions.com | h-k8vif92e-worldline.online-metrix.net |
@@ -2258,8 +2257,6 @@
 | rba.cfg.smt.docomo.ne.jp | h-nttdocomo.online-metrix.net |
 | sec.hikaritv.net | h-ntthikaritv.online-metrix.net |
 | sec.plala.or.jp | h-nttplala.online-metrix.net |
-| sec.login.mail.goo.ne.jp | h-nttresonant.online-metrix.net |
-| sec.lin101.mail.goo.ne.jp | h-nttresonantstg.online-metrix.net |
 | content.nubank.com.br | h-nubank.online-metrix.net |
 | fp.nypti.org | h-nypti.online-metrix.net |
 | tx.n11.com | h-o5k4f14q.online-metrix.net |

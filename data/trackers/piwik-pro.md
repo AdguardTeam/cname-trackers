@@ -8,8 +8,12 @@
     * amrest.piwik.pro
     * amsterdam.piwik.pro
     * aumago.piwik.pro
+    * betus.piwik.pro
+    * brunel.piwik.pro
     * ch-equans.piwik.pro
+    * com-on.piwik.pro
     * czgroep.piwik.pro
+    * dorier-group.piwik.pro
     * ec-prod-infra.piwik.pro
     * ec-prod.piwik.pro
     * ec-test-infra.piwik.pro
@@ -18,12 +22,15 @@
     * ferreroanalytics.piwik.pro
     * fitchconnect.piwik.pro
     * helen.piwik.pro
+    * hogeschool.piwik.pro
     * ind.piwik.pro
     * klett.piwik.pro
     * kuka.piwik.pro
     * manz.piwik.pro
     * masterworks.piwik.pro
     * multipharma.piwik.pro
+    * netdriven.piwik.pro
+    * nouvellesoffres.piwik.pro
     * ns-epublisher.piwik.pro
     * old.piwik.pro
     * opanalytics.piwik.pro
@@ -40,9 +47,9 @@
     * sozialversicherung.piwik.pro
     * stateofohio.piwik.pro
     * storck.piwik.pro
-    * svc-test.piwik.pro
     * tigital.piwik.pro
     * triodos.piwik.pro
+    * tweedekamer.piwik.pro
     * twyzle-prod.piwik.pro
     * uninstalled.piwik.pro
     * uwhealth.piwik.pro
@@ -60,9 +67,12 @@
 | piwikpro.amrest.eu | amrest.piwik.pro |
 | dap.amsterdam.nl | amsterdam.piwik.pro |
 | tag.aumago.com | aumago.piwik.pro |
-| tagadmin.aumago.com | aumago.piwik.pro |
+| piwik.vegasaces.com | betus.piwik.pro |
+| analytics.brunel.net | brunel.piwik.pro |
 | metrics.equans.ch | ch-equans.piwik.pro |
+| piwik.com-online.com | com-on.piwik.pro |
 | inzicht.cz.nl | czgroep.piwik.pro |
+| analytics.digiplace.site | dorier-group.piwik.pro |
 | www.webanalytics.europa.eu | ec-prod-infra.piwik.pro |
 | www.webanalytics.europa.eu | ec-prod.piwik.pro |
 | www.webanalytics-az.acc.fpfis.tech.ec.europa.eu | ec-test-infra.piwik.pro |
@@ -72,6 +82,7 @@
 | analytics.ferrero.com | ferreroanalytics.piwik.pro |
 | purple.fitchconnect.com | fitchconnect.piwik.pro |
 | webanalytics.helen.fi | helen.piwik.pro |
+| analytics.hr.nl | hogeschool.piwik.pro |
 | statistics.ind.nl | ind.piwik.pro |
 | p.klett.de | klett.piwik.pro |
 | p-k.kuka.com | kuka.piwik.pro |
@@ -79,6 +90,8 @@
 | epiphany.masterworks.digital | masterworks.piwik.pro |
 | gmn.gloo.com | masterworks.piwik.pro |
 | mphdd.multipharma.be | multipharma.piwik.pro |
+| stats.netdriven.com | netdriven.piwik.pro |
+| dgm.imaway.fr | nouvellesoffres.piwik.pro |
 | statistieken.ns-epublisher.com | ns-epublisher.piwik.pro |
 | old.piwikpro.fr | old.piwik.pro |
 | old.piwikpro.se | old.piwik.pro |
@@ -89,6 +102,7 @@
 | analytics.wavelz.com | pp-public-p-aea.piwik.pro |
 | analytics.effectory.com | pp-public-p-euw.piwik.pro |
 | analytics.effectory.com | pp-public-p-euw.piwik.pro |
+| analytics.hr.nl | pp-public-p-euw.piwik.pro |
 | analytics.hr.nl | pp-public-p-euw.piwik.pro |
 | analytics.hro.nl | pp-public-p-euw.piwik.pro |
 | analytics.kuka.com | pp-public-p-euw.piwik.pro |
@@ -105,6 +119,7 @@
 | piwik.eif.org | pp-public-p-euw.piwik.pro |
 | piwik.eif.org | pp-public-p-euw.piwik.pro |
 | piwik.slotsparadise.com | pp-public-p-euw.piwik.pro |
+| piwik.vegasaces.com | pp-public-p-euw.piwik.pro |
 | piwik.vegasaces.com | pp-public-p-euw.piwik.pro |
 | piwikpro.amrest.eu | pp-public-p-euw.piwik.pro |
 | piwikpro.amrest.eu | pp-public-p-euw.piwik.pro |
@@ -146,6 +161,7 @@
 | tagadmin.aumago.com | pp-public-p-gwc.piwik.pro |
 | tracking.we-online.com | pp-public-p-gwc.piwik.pro |
 | tracking.we-online.com | pp-public-p-gwc.piwik.pro |
+| analytics.brunel.net | pp-public-p-sweb.piwik.pro |
 | mphdd.multipharma.be | pp-public-p-sweb.piwik.pro |
 | mphdd.multipharma.be | pp-public-p-sweb.piwik.pro |
 | stats.manz.at | pp-public-p-sweb.piwik.pro |
@@ -159,6 +175,7 @@
 | gmn.gloo.com | pp-public-p-use.piwik.pro |
 | site-analytics.iop.ohio.gov | pp-public-p-use.piwik.pro |
 | analytics.digiplace.site | public-p-swe.piwik.pro |
+| analytics.digiplace.site | public-p-swe.piwik.pro |
 | intranetstats.tennet.eu | public-p-swe.piwik.pro |
 | metrics.equans.ch | public-p-swe.piwik.pro |
 | mwt-nhpgrcdu.kajtek.pro | public-p-swe.piwik.pro |
@@ -170,11 +187,11 @@
 | analytics.dx.ohio.gov | stateofohio.piwik.pro |
 | site-analytics.iop.ohio.gov | stateofohio.piwik.pro |
 | logfiles.storck.com | storck.piwik.pro |
-| analysis-test.sozialversicherung.at | svc-test.piwik.pro |
 | analytics.arz.at | tigital.piwik.pro |
 | d.hypovbg.at | tigital.piwik.pro |
 | p-pan.triodos.com | triodos.piwik.pro |
 | t-pan.triodos.com | triodos.piwik.pro |
+| pwk.tweedekamer.nl | tweedekamer.piwik.pro |
 | piwik.twyzle.com | twyzle-prod.piwik.pro |
 | alice.piwiksandbox.com | uninstalled.piwik.pro |
 | analytics.akvo.org | uninstalled.piwik.pro |

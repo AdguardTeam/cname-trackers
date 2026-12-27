@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797257396388        ; Serial
+           1798407174284        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -490,6 +490,7 @@ $TTL 300
 3653677.notifysrv.com CNAME .
 3654845.notify6.com CNAME .
 3661193.notify6.com CNAME .
+3662591.notifysrv.com CNAME .
 3662593.notifysrv.com CNAME .
 3662839.notify6.com CNAME .
 3662845.notify6.com CNAME .
@@ -631,6 +632,7 @@ $TTL 300
 3961146.notify6.com CNAME .
 3961386.notify6.com CNAME .
 3961406.notify6.com CNAME .
+3962414.notify6.com CNAME .
 3968040.notify6.com CNAME .
 3973252.notify6.com CNAME .
 3975710.notify6.com CNAME .
@@ -838,24 +840,39 @@ $TTL 300
 8.notify.bizonads-ssp.com CNAME .
 _sips._tcp.3323174.notifysrv.com CNAME .
 a.18ramp.com CNAME .
+a.6hd49jng.com CNAME .
 a.adreload.net CNAME .
+a.adsession.com CNAME .
 a.advantageclicks.net CNAME .
+a.advertrek.com CNAME .
+a.allureanews.com CNAME .
 a.am7srv.com CNAME .
+a.asvsm.com CNAME .
 a.b2bstars.com CNAME .
 a.b7q9v8z.com CNAME .
+a.bizonads-ssp.com CNAME .
 a.cant3am.com CNAME .
 a.chmsrv.com CNAME .
 a.crme7srv.com CNAME .
+a.etology.com CNAME .
 a.eunow4u.com CNAME .
+a.flirtads.net CNAME .
 a.gentlefieldpattern.com CNAME .
 a.happyleafmotion.com CNAME .
+a.humnert.com CNAME .
 a.klico.biz CNAME .
+a.klico.link CNAME .
 a.ma3ion.com CNAME .
 a.mx.notifysrv.com CNAME .
+a.n4m5x60.com CNAME .
 a.ns.notifysrv.com CNAME .
 a.pinkads.org CNAME .
 a.playa.to CNAME .
+a.q88z1s3.com CNAME .
+a.r8lnet.com CNAME .
+a.rocoads.net CNAME .
 a.rw10srv.com CNAME .
+a.santabrowser.com CNAME .
 a.smartfloralab.com CNAME .
 a.t5z3w0p.com CNAME .
 a.tf4srv.com CNAME .
@@ -896,6 +913,7 @@ api.cm9srv.com CNAME .
 api.eunow4u.com CNAME .
 api.jetsetz.com CNAME .
 api.klico.co CNAME .
+api.paradoxgroup.co CNAME .
 api.t5z3w0p.com CNAME .
 api.tf4srv.com CNAME .
 api.trafficfactory.com CNAME .
@@ -1156,6 +1174,7 @@ s.q88z1s3.com CNAME .
 s.r8lnet.com CNAME .
 s.recoilnetwork.com CNAME .
 s.rocoads.net CNAME .
+s.rw10srv.com CNAME .
 s.rw360x.com CNAME .
 s.simpletonearrival.com CNAME .
 s.smartfloralab.com CNAME .
@@ -1238,6 +1257,7 @@ syndication.elink66.com CNAME .
 syndication.elinkgo2.com CNAME .
 syndication.epcmh.com CNAME .
 syndication.epcmk.com CNAME .
+syndication.epcmr.com CNAME .
 syndication.exdynsrv.com CNAME .
 syndication.exoclick.com CNAME .
 syndication.exosrv.com CNAME .
@@ -1416,18 +1436,3 @@ xv.seeds.bitcoin.com4144426.notify6.com CNAME .
 zooplus.it3440403.notify6.com CNAME .
 zooplus.it3524339.notify6.com CNAME .
 zooplus.it4060008.notify6.com CNAME .
-a.6hd49jng.com CNAME .
-a.adsession.com CNAME .
-a.advertrek.com CNAME .
-a.allureanews.com CNAME .
-a.asvsm.com CNAME .
-a.bizonads-ssp.com CNAME .
-a.etology.com CNAME .
-a.flirtads.net CNAME .
-a.humnert.com CNAME .
-a.klico.link CNAME .
-a.n4m5x60.com CNAME .
-a.q88z1s3.com CNAME .
-a.r8lnet.com CNAME .
-a.rocoads.net CNAME .
-a.santabrowser.com CNAME .

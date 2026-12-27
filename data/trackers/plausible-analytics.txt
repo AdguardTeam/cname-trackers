@@ -288,7 +288,6 @@
 ||stats.buddiy.net^
 ||stats.bungeefit.co.uk^
 ||stats.byma.com.br^
-||stats.byterocket.dev^
 ||stats.cassidyjames.com^
 ||stats.catholicluv.com^
 ||stats.centralswindonnorth-pc.gov.uk^
@@ -522,7 +521,6 @@
 ||stats.petanode.com^
 ||stats.petr.codes^
 ||stats.phili.pe^
-||stats.photographer.com.au^
 ||stats.pinoymusicstation.com^
 ||stats.pitstone.co.uk^
 ||stats.planxti.com^

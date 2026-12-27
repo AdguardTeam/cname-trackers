@@ -75,7 +75,6 @@
 ||adebis.jp.iface.com^
 ||adebis.juku.st^
 ||adebis.kamada.co.jp^
-||adebis.kaonavi.jp^
 ||adebis.kirei-journal.jp^
 ||adebis.kirin.co.jp^
 ||adebis.kodomohamigaki.com^
@@ -134,7 +133,6 @@
 ||adebiscname.sumirin-ht.co.jp^
 ||adebisu.wowow.co.jp^
 ||adex.kintetsu-re.co.jp^
-||adex.predear.com^
 ||admeasure.hh-online.jp^
 ||adnl.bk.mufg.jp^
 ||adpromo.peppynet.com^
@@ -301,7 +299,6 @@
 ||ebis01.vernal.co.jp^
 ||ebis01.zkai.co.jp^
 ||ebis2020.hoiku-job.net^
-||ebis202001.joyfit.jp^
 ||ebisanalysis.mouse-jp.co.jp^
 ||ebiscname.english-native.net^
 ||ebiscname.infofactory.jp^

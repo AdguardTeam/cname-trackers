@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797252725485        ; Serial
+           1798407174284        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -30,7 +30,6 @@ affil.audioteka.cz CNAME .
 affil.avenatura.sk CNAME .
 affil.bavleg.cz CNAME .
 affil.bitdef.cz CNAME .
-affil.blaire.cz CNAME .
 affil.bruderland.cz CNAME .
 affil.cbdmedicals.com CNAME .
 affil.chlap20.sk CNAME .
@@ -160,7 +159,6 @@ affiliate.esensino.cz CNAME .
 affiliate.esensino.sk CNAME .
 affiliate.eshop-naturhouse.cz CNAME .
 affiliate.eshop-rychle.cz CNAME .
-affiliate.espressoenglish.cz CNAME .
 affiliate.expertnapredaj.sk CNAME .
 affiliate.f-p-g.cz CNAME .
 affiliate.faceyogainstitute.eu CNAME .
@@ -230,7 +228,6 @@ affiliate.pravopropodnikatele.cz CNAME .
 affiliate.prikryvky-obchod.cz CNAME .
 affiliate.prodietix.cz CNAME .
 affiliate.pt-shop.cz CNAME .
-affiliate.rajkratomu.cz CNAME .
 affiliate.reduccia.cz CNAME .
 affiliate.reponio.cz CNAME .
 affiliate.richardstepan.cz CNAME .
@@ -560,7 +557,6 @@ partner.happy-power.cz CNAME .
 partner.hizeromop.com CNAME .
 partner.hodinarstvi.cz CNAME .
 partner.hoska-tour.cz CNAME .
-partner.hunter.games CNAME .
 partner.hurom.cz CNAME .
 partner.idealninajemce.cz CNAME .
 partner.idoklad.cz CNAME .
@@ -767,7 +763,6 @@ partner.virulent.cz CNAME .
 partner.vivabeauty.cz CNAME .
 partner.vladimirekart.cz CNAME .
 partner.volne-reality.cz CNAME .
-partner.vunnie.cz CNAME .
 partner.vyprodejskladu.com CNAME .
 partner.webareal.cz CNAME .
 partner.webareal.sk CNAME .
@@ -822,7 +817,6 @@ partneri.edibles.eu CNAME .
 partneri.eduway.cz CNAME .
 partneri.eshop.freli.cz CNAME .
 partneri.eshop.jarkamatuskova.cz CNAME .
-partneri.espressoenglish.cz CNAME .
 partneri.evolveo.com CNAME .
 partneri.evolveo.cz CNAME .
 partneri.fitstore.cz CNAME .

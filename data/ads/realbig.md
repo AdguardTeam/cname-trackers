@@ -22,7 +22,6 @@
 | park.realbig.media | park.realbig.online |
 | rb.umspecrek.ru | park.realbig.online |
 | rbfour.bid | park.realbig.online |
-| rbig.pcyk.ru | park.realbig.online |
 | rbm.tbmods.ru | park.realbig.online |
 | rbthre.work | park.realbig.online |
 | rdv.naruto-base.tv | park.realbig.online |
@@ -30,7 +29,6 @@
 | servw.bid | park.realbig.online |
 | spush.olmiweb.com | park.realbig.online |
 | workerhome.click | park.realbig.online |
-| www.fasder12.ru | park.realbig.online |
 | www.iskustvenny-intellekt.ru | park.realbig.online |
 | www.mojwprb.ru | park.realbig.online |
 | www.prbcdn.ru | park.realbig.online |

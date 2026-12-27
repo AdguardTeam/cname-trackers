@@ -127,7 +127,6 @@
 ||aardvark.steadybit.com^
 ||aardvark.tonicaudio.com^
 ||aardvark.tracking.ovh^
-||aardwolf.keygen.sh^
 ||aardwolf.relaycorp.tech^
 ||albatros.teamground.fr^
 ||albatross.creacoon.com^
@@ -244,7 +243,6 @@
 ||cat.beunitedinchrist.com^
 ||cat.gfx.io^
 ||cat.laravel-news.com^
-||cat.mattr.global^
 ||catfish.phuclh.com^
 ||catfish.pressure.cooking^
 ||catfish.sofatido.ch^
@@ -274,7 +272,6 @@
 ||chicken.clerklabs.com^
 ||chicken.couleur.io^
 ||chimpanzee.designerdailyreport.com^
-||chinchilla.68keys.io^
 ||chipmunk.sqltoapi.com^
 ||cicada.getgust.com^
 ||clam.mglaman.dev^
@@ -364,7 +361,6 @@
 ||fancyrat.keurslager-goeminne.be^
 ||felidae.mmm.page^
 ||felidae.mysuperportal.com^
-||felidae.theforeignarchitect.com^
 ||ferret.3tech.no^
 ||ferret.ecvan.io^
 ||ferret.emilkowal.ski^
@@ -405,7 +401,6 @@
 ||goldfish.untitledspreadsheet.com^
 ||goose.accountsjs.com^
 ||goose.markerchase.com^
-||goose.surfboardpayments.com^
 ||gopher.mina.ca^
 ||gorilla.celcyon.com^
 ||gorilla.physio-soft.com^
@@ -950,6 +945,7 @@
 ||supporters.redbankgreen.com^
 ||tourism.cowboystatedaily.com^
 ||yourarlington.streetinteractive.com^
+||ads.downloader.bot^
 ||adserve.bongocdn.com^
 ||analytics.amnesty.no^
 ||matomo.ramsalt.com^
@@ -1007,6 +1003,7 @@
 ||icon.eu.rfxmnd.com^
 ||icon.eu.sbxmnd.com^
 ||icon.eu.twrmnd.com^
+||img.spicy-box.net^
 ||live-tag.creatopy.net^
 ||load.sstrk.green-acres.ae^
 ||load.sstrk.green-acres.co.il^
@@ -1026,6 +1023,8 @@
 ||ompe2.7u6h8.xyz^
 ||p.vanderplanki.com^
 ||pa.firefox.com^
+||pbs-bunny.receptivity.io^
+||pbs.receptivity.io^
 ||qa-metrics.aspose.com^
 ||sp.lenspk.com^
 ||sp.theladyshop.pk^

@@ -12,6 +12,7 @@
 * adss.b-cdn.net
 * ads-bndlapi.b-cdn.net
 * bs-adserver.b-cdn.net
+* ttdl-ads.b-cdn.net
 * video-ad.b-cdn.net
 * matomo-k8s.b-cdn.net
 * bannieres.b-cdn.net
@@ -134,7 +135,6 @@
 | aardvark.steadybit.com | deprecated-custom-domains.b-cdn.net |
 | aardvark.tonicaudio.com | deprecated-custom-domains.b-cdn.net |
 | aardvark.tracking.ovh | deprecated-custom-domains.b-cdn.net |
-| aardwolf.keygen.sh | deprecated-custom-domains.b-cdn.net |
 | aardwolf.relaycorp.tech | deprecated-custom-domains.b-cdn.net |
 | albatros.teamground.fr | deprecated-custom-domains.b-cdn.net |
 | albatross.creacoon.com | deprecated-custom-domains.b-cdn.net |
@@ -251,7 +251,6 @@
 | cat.beunitedinchrist.com | deprecated-custom-domains.b-cdn.net |
 | cat.gfx.io | deprecated-custom-domains.b-cdn.net |
 | cat.laravel-news.com | deprecated-custom-domains.b-cdn.net |
-| cat.mattr.global | deprecated-custom-domains.b-cdn.net |
 | catfish.phuclh.com | deprecated-custom-domains.b-cdn.net |
 | catfish.pressure.cooking | deprecated-custom-domains.b-cdn.net |
 | catfish.sofatido.ch | deprecated-custom-domains.b-cdn.net |
@@ -281,7 +280,6 @@
 | chicken.clerklabs.com | deprecated-custom-domains.b-cdn.net |
 | chicken.couleur.io | deprecated-custom-domains.b-cdn.net |
 | chimpanzee.designerdailyreport.com | deprecated-custom-domains.b-cdn.net |
-| chinchilla.68keys.io | deprecated-custom-domains.b-cdn.net |
 | chipmunk.sqltoapi.com | deprecated-custom-domains.b-cdn.net |
 | cicada.getgust.com | deprecated-custom-domains.b-cdn.net |
 | clam.mglaman.dev | deprecated-custom-domains.b-cdn.net |
@@ -371,7 +369,6 @@
 | fancyrat.keurslager-goeminne.be | deprecated-custom-domains.b-cdn.net |
 | felidae.mmm.page | deprecated-custom-domains.b-cdn.net |
 | felidae.mysuperportal.com | deprecated-custom-domains.b-cdn.net |
-| felidae.theforeignarchitect.com | deprecated-custom-domains.b-cdn.net |
 | ferret.3tech.no | deprecated-custom-domains.b-cdn.net |
 | ferret.ecvan.io | deprecated-custom-domains.b-cdn.net |
 | ferret.emilkowal.ski | deprecated-custom-domains.b-cdn.net |
@@ -412,7 +409,6 @@
 | goldfish.untitledspreadsheet.com | deprecated-custom-domains.b-cdn.net |
 | goose.accountsjs.com | deprecated-custom-domains.b-cdn.net |
 | goose.markerchase.com | deprecated-custom-domains.b-cdn.net |
-| goose.surfboardpayments.com | deprecated-custom-domains.b-cdn.net |
 | gopher.mina.ca | deprecated-custom-domains.b-cdn.net |
 | gorilla.celcyon.com | deprecated-custom-domains.b-cdn.net |
 | gorilla.physio-soft.com | deprecated-custom-domains.b-cdn.net |
@@ -923,6 +919,8 @@
 | matomo.ramsalt.com | matomo-k8s.b-cdn.net |
 | a.nanoq.org | matomo.b-cdn.net |
 | matomo-cdn-bunny.ramsalt.com | matomo.b-cdn.net |
+| pbs-bunny.receptivity.io | mc-0otl1hfajk.b-cdn.net |
+| pbs.receptivity.io | mc-0otl1hfajk.b-cdn.net |
 | metrics.aspose.com | metrics-aspose-com.b-cdn.net |
 | qa-metrics.aspose.com | metrics-aspose-com.b-cdn.net |
 | metrics.groupdocs.com | metrics-groupdocs-com.b-cdn.net |
@@ -1055,6 +1053,7 @@
 | cdn.videoplayerbabel.media | prebid.b-cdn.net |
 | cdn.tracking.prepr.io | prepr-tracking.b-cdn.net |
 | dntcl.qualaroo.com | qualdnt.b-cdn.net |
+| img.spicy-box.net | spicybox-generations.b-cdn.net |
 | sp.lenspk.com | spixel.b-cdn.net |
 | sp.theladyshop.pk | spixel.b-cdn.net |
 | msrvt.net | ss-mndsrv.b-cdn.net |
@@ -1069,6 +1068,7 @@
 | sudoku34.rumbleapp.gg | sudoku-ads2.b-cdn.net |
 | sudoku35.rumbleapp.gg | sudoku-ads2.b-cdn.net |
 | a.th.gl | thgl-analytics.b-cdn.net |
+| ads.downloader.bot | ttdl-ads.b-cdn.net |
 | matomo.turkifsahub.com | turkifsahub-matomo.b-cdn.net |
 | cdn.responsiq.com | unibotscdn.b-cdn.net |
 | cdn.stoic-media.com | unibotscdn.b-cdn.net |

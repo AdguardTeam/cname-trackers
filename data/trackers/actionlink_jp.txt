@@ -12,6 +12,7 @@
 ||al.andmel.jp^
 ||al.andyell2.com^
 ||al.apros.co.jp^
+||al.arkfarm.net^
 ||al.aromafrance.co.jp^
 ||al.atelierofsleep.com^
 ||al.babyrenta.com^
@@ -52,6 +53,7 @@
 ||al.hamari-health.jp^
 ||al.happysun-hinode.com^
 ||al.hempking-online.com^
+||al.higashisakura.tokai-tv.com^
 ||al.hinna-official.jp^
 ||al.ibizabeauty.net^
 ||al.ichikawa-sk.shop^
@@ -99,6 +101,7 @@
 ||al.route-2.net^
 ||al.ruban-de-chouchou.jp^
 ||al.saifuku-knit.jp^
+||al.sake-kagiya.com^
 ||al.sakyou.co.jp^
 ||al.santelabo.jp^
 ||al.sanwaweb.com^
@@ -116,6 +119,7 @@
 ||al.store.fretsite.com^
 ||al.store.kyokotsu.jp^
 ||al.t-east.jp^
+||al.takigen.shop^
 ||al.talex.co.jp^
 ||al.tanabesports.com^
 ||al.tenhoru.jp^

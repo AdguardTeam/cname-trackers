@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797255599381        ; Serial
+           1798405723046        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -28,6 +28,7 @@ te.heine.de CNAME .
 te.helline.fr CNAME .
 te.imwalking.de CNAME .
 te.jelmoli-shop.ch CNAME .
+te.lascana.at CNAME .
 te.lascana.ch CNAME .
 te.limango.de CNAME .
 te.myhermes.de CNAME .
@@ -41,9 +42,11 @@ te.sieh-an.at CNAME .
 te.sieh-an.de CNAME .
 te.universal.at CNAME .
 te.witt-international.cz CNAME .
+te.witt-international.nl CNAME .
 te.witt-international.sk CNAME .
 te.witt-weiden.ch CNAME .
 te.witt-weiden.de CNAME .
+te.yomonda.de CNAME .
 te.your-look-for-less.nl CNAME .
 te.your-look-for-less.se CNAME .
 test-extern.nitrosniffer.ottogroup.io CNAME .

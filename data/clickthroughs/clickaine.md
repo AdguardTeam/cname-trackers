@@ -27,16 +27,13 @@
 | c.teenseks.com | api.clickaine.com |
 | c0n.tubestash.com | api.clickaine.com |
 | c4n.85xvideo.com | api.clickaine.com |
-| c4n.allporncomics.co | api.clickaine.com |
 | c4n.anonimayzer.site | api.clickaine.com |
 | c4n.asianpinay.com | api.clickaine.com |
-| c4n.camgirlprivates.net | api.clickaine.com |
 | c4n.giaythethaonuhcm.com | api.clickaine.com |
 | c4n.javfinder.stream | api.clickaine.com |
 | c4n.javhdpro.stream | api.clickaine.com |
 | c4n.myteentgp.com | api.clickaine.com |
 | c4n.shudhdesiporn.com | api.clickaine.com |
-| c4n.suavecitoo.org | api.clickaine.com |
 | c4n.swift4claim.com | api.clickaine.com |
 | c4n.worldnewsguru.us | api.clickaine.com |
 | c4n.xxx8.me | api.clickaine.com |
@@ -68,9 +65,8 @@
 | ddd.contoseroticoscnn.com | api.clickaine.com |
 | ddd.sexstories69.com | api.clickaine.com |
 | drt.cliomovies.com | api.clickaine.com |
-| ejjjkil2121.gimmeporn.xyz | api.clickaine.com |
 | en.rtnews.pro | api.clickaine.com |
-| excavajo72.gimmeporn.xyz | api.clickaine.com |
+| excavajo73.gimmeporn.xyz | api.clickaine.com |
 | faq.brandnewapp.pro | api.clickaine.com |
 | flw.camcaps.ac | api.clickaine.com |
 | fotos.brandnewapp.pro | api.clickaine.com |
@@ -106,6 +102,7 @@
 | s4.rtnews.pro | api.clickaine.com |
 | s5.rtnews.pro | api.clickaine.com |
 | station54k.brandnewapp.pro | api.clickaine.com |
+| telford.brandnewapp.pro | api.clickaine.com |
 | v040419.badjojo.com | api.clickaine.com |
 | v2.brandnewapp.pro | api.clickaine.com |
 | web5603.brandnewapp.pro | api.clickaine.com |
@@ -133,6 +130,7 @@
 | www.web5603.brandnewapp.pro | api.clickaine.com |
 | www.wp.brandnewapp.pro | api.clickaine.com |
 | xd3r.javgg.eu | api.clickaine.com |
+| xn--www-hn0a.rtnews.pro | api.clickaine.com |
 | z37.web.core.brandnewapp.pro | api.clickaine.com |
 | zheng.brandnewapp.pro | api.clickaine.com |
 | zone1.bestbdsm24.com | api.clickaine.com |

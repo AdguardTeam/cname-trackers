@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797257396388        ; Serial
+           1798410788235        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -58,7 +58,6 @@ adztech-images.reviveservers.com CNAME .
 api.ad.logic-prod.viasat.io CNAME .
 api.ad.logic-test.viasat.io CNAME .
 api.ad.logic.viasat.io CNAME .
-api.ads.qapla.it CNAME .
 api.aqua-adserver.com CNAME .
 api.metrike.com CNAME .
 api.revive-adserver.net CNAME .
@@ -71,6 +70,7 @@ banners.leightonbroadcasting.com CNAME .
 brandmovers-delivery.reviveservers.com CNAME .
 brandmovers-images.reviveservers.com CNAME .
 by.addrecipes.com CNAME .
+by.headlinesmart.com CNAME .
 by.informingnews.com CNAME .
 cdn-adv.unionesarda.it CNAME .
 cdn-thinkresult.revive-adserver.net CNAME .
@@ -123,6 +123,7 @@ console.informingnews.com CNAME .
 console.insideradverts.com CNAME .
 console.isn.nl CNAME .
 console.khn.nl CNAME .
+console.lawbulletin.com CNAME .
 console.leightonbroadcasting.com CNAME .
 console.livingmagonline.com CNAME .
 console.mannixmarketing.com CNAME .
@@ -140,6 +141,7 @@ console.revive-adserver.net CNAME .
 console.rlnads.net CNAME .
 console.sacommunications.com CNAME .
 console.schrotundkorn.de CNAME .
+console.sonicplug.com CNAME .
 console.swiss-equestrian.ch CNAME .
 console.tahoe.com CNAME .
 console.thedailyhorn.com CNAME .

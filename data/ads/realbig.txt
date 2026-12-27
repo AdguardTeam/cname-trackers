@@ -14,7 +14,6 @@
 ||park.realbig.media^
 ||rb.umspecrek.ru^
 ||rbfour.bid^
-||rbig.pcyk.ru^
 ||rbm.tbmods.ru^
 ||rbthre.work^
 ||rdv.naruto-base.tv^
@@ -22,7 +21,6 @@
 ||servw.bid^
 ||spush.olmiweb.com^
 ||workerhome.click^
-||www.fasder12.ru^
 ||www.iskustvenny-intellekt.ru^
 ||www.mojwprb.ru^
 ||www.prbcdn.ru^

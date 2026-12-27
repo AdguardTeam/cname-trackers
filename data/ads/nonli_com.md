@@ -3,6 +3,7 @@
 ## Disguised trackers list
 
 * non.li
+    * l.non.li
     * tls-lp-cm.non.li
     * tls-rfi.non.li
     * tls.non.li
@@ -11,6 +12,8 @@
 
 | Disguise | Tracker |
 | ---- | ---- |
+| c.leparisien.fr | l.non.li |
+| poc.warnerbros.fr | l.non.li |
 | c.leparisien.fr | non.li |
 | l.aufeminin.com | non.li |
 | l.blissim.fr | non.li |
@@ -50,6 +53,7 @@
 | at.h24.news | tls.non.li |
 | au.h24.news | tls.non.li |
 | barracuda.h24.news | tls.non.li |
+| be-fr.h24.news | tls.non.li |
 | bo.h24.news | tls.non.li |
 | br.h24.news | tls.non.li |
 | buy.h24.news | tls.non.li |
@@ -221,7 +225,6 @@
 | l.ici.fr | tls.non.li |
 | l.ideat.fr | tls.non.li |
 | l.information-dentaire.fr | tls.non.li |
-| l.intelekto.fr | tls.non.li |
 | l.intelligenceonline.com | tls.non.li |
 | l.intelligenceonline.fr | tls.non.li |
 | l.jeuneafrique.com | tls.non.li |
@@ -269,6 +272,7 @@
 | l.lejournaldici.com | tls.non.li |
 | l.lejournaldumedoc.fr | tls.non.li |
 | l.lemagauquotidien.com | tls.non.li |
+| l.lemessager.fr | tls.non.li |
 | l.lemoniteurdespharmacies.fr | tls.non.li |
 | l.lensois.com | tls.non.li |
 | l.leparisien.fr | tls.non.li |
@@ -355,6 +359,7 @@
 | l.purepeople.com.br | tls.non.li |
 | l.quinzemondial.com | tls.non.li |
 | l.radiofrance.fr | tls.non.li |
+| l.raids.fr | tls.non.li |
 | l.renaissancelochoise.com | tls.non.li |
 | l.reporterre.net | tls.non.li |
 | l.revue21.fr | tls.non.li |
@@ -426,6 +431,7 @@
 | panel.h24.news | tls.non.li |
 | partners.h24.news | tls.non.li |
 | pe.h24.news | tls.non.li |
+| ph.h24.news | tls.non.li |
 | pop.h24.news | tls.non.li |
 | portal.h24.news | tls.non.li |
 | prod-0.moarty.com | tls.non.li |

@@ -5,8 +5,10 @@
 * utiq-aws.net
     * frontend.prod.utiq-aws.net
     * frontend.test.utiq-aws.net
+    * frontend46.prod.utiq-aws.net
     * frontend6.prod.utiq-aws.net
     * vmo2uk.frontend.prod.utiq-aws.net
+    * vmo2uk.frontend.test.utiq-aws.net
 
 ## Cloaking domains
 
@@ -337,6 +339,7 @@
 | utiq.listisima.com | frontend.prod.utiq-aws.net |
 | utiq.ln-online.de | frontend.prod.utiq-aws.net |
 | utiq.lne.es | frontend.prod.utiq-aws.net |
+| utiq.ludwigshafen24.de | frontend.prod.utiq-aws.net |
 | utiq.lunion.fr | frontend.prod.utiq-aws.net |
 | utiq.lvz.de | frontend.prod.utiq-aws.net |
 | utiq.lyonne.fr | frontend.prod.utiq-aws.net |
@@ -388,6 +391,7 @@
 | utiq.mowmag.com | frontend.prod.utiq-aws.net |
 | utiq.mundoxiaomi.com | frontend.prod.utiq-aws.net |
 | utiq.myhomebook.de | frontend.prod.utiq-aws.net |
+| utiq.myself.de | frontend.prod.utiq-aws.net |
 | utiq.n-tv.de | frontend.prod.utiq-aws.net |
 | utiq.nationalgeographic.com.es | frontend.prod.utiq-aws.net |
 | utiq.ndz.de | frontend.prod.utiq-aws.net |
@@ -431,6 +435,7 @@
 | utiq.paroledemamans.com | frontend.prod.utiq-aws.net |
 | utiq.paruvendu.fr | frontend.prod.utiq-aws.net |
 | utiq.paz-online.de | frontend.prod.utiq-aws.net |
+| utiq.pbimetrics.com | frontend.prod.utiq-aws.net |
 | utiq.pcgames.de | frontend.prod.utiq-aws.net |
 | utiq.pcgameshardware.de | frontend.prod.utiq-aws.net |
 | utiq.petbook-magazine.com | frontend.prod.utiq-aws.net |
@@ -547,6 +552,7 @@
 | utiq.trendencias.com | frontend.prod.utiq-aws.net |
 | utiq.tuobenessere.it | frontend.prod.utiq-aws.net |
 | utiq.tvdigital.de | frontend.prod.utiq-aws.net |
+| utiq.tvdirekt.de | frontend.prod.utiq-aws.net |
 | utiq.tvspielfilm.de | frontend.prod.utiq-aws.net |
 | utiq.tvtoday.de | frontend.prod.utiq-aws.net |
 | utiq.tvzap.it | frontend.prod.utiq-aws.net |
@@ -614,6 +620,8 @@
 | vfdemsp.mno.link | frontend.test.utiq-aws.net |
 | vfesmsp.mno.link | frontend.test.utiq-aws.net |
 | vfuk-test.mno.link | frontend.test.utiq-aws.net |
+| bgtfr46.mno.link | frontend46.prod.utiq-aws.net |
 | bgtfr6.mno.link | frontend6.prod.utiq-aws.net |
 | vfde-fixed6.mno.link | frontend6.prod.utiq-aws.net |
 | vmo2uk.mno.link | vmo2uk.frontend.prod.utiq-aws.net |
+| vmo2uk-test.mno.link | vmo2uk.frontend.test.utiq-aws.net |

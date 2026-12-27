@@ -248,6 +248,7 @@ b21.itravel.southwest.com
 b22.ifly.southwest.com
 b23.ifly.southwest.com
 b24.ifly.southwest.com
+b24.itravel.southwest.com
 b30.prodrt.southwest.com
 b30.stagert.southwest.com
 bdtestsendpulse.branch.rocks
@@ -444,6 +445,7 @@ data.em.dcsg.com
 data.em.golfgalaxy.com
 data.em.vrst.com
 data.info.dcsg.com
+data.info.golfgalaxy.com
 data.marketing.email.nordstrom.com
 data.marketing.email.nordstromrack.com
 data.service.email.nordstrom.com
@@ -646,6 +648,7 @@ info.gyg.com.au
 inform.liilix.com
 iterable.convoy.com
 kartik.devishetty.net
+kfctt-bncprd.kfc.tt
 kfctt-bncuat.kfc.tt
 kingnews.burgerking.co.za
 l.comms.binge.com.au
@@ -988,7 +991,6 @@ track-mail.homage.co
 track-test.workframe.com
 track.cafu.com
 track.gleeph.net
-track.listings.flyhomes.com
 track.newsletter.azafashions.com
 track.newsplug.com
 track.roomster.com
@@ -1228,6 +1230,7 @@ app-test.mogo.ca
 app-test.mywaggle.com
 app-test.nala.money
 app-test.plantd.life
+app-test.rusticgram.com
 app-test.servotrack.com.au
 app-test.thestaxapp.com
 app-test.thewishlist.com
@@ -1334,6 +1337,7 @@ app.chekin.io
 app.chestr.com
 app.choosecapstone.com
 app.christian360.com
+app.churchplan.com
 app.citibikenyc.com
 app.clientbook.com
 app.coconuts.co
@@ -1367,7 +1371,7 @@ app.drev.ai
 app.driveford.com
 app.drsous.ca
 app.dubd.link
-app.dutchrosemedia.com
+app.duvmessenger.com
 app.dwellspring.io
 app.easya.io
 app.echo.co.uk
@@ -1379,7 +1383,6 @@ app.ejaypee.com
 app.eland.kr
 app.elly.com
 app.emci.vn
-app.endomondo.com
 app.endtime.church
 app.entourageai.com
 app.entwickler.de
@@ -1452,7 +1455,6 @@ app.guillotineleagues.com
 app.gustave-et-rosalie.com
 app.gyg.com.sg
 app.gyrosexpress.nl
-app.gyrosproject.nl
 app.hapicolibri.fr
 app.happyar.world
 app.hauskey.com
@@ -1529,6 +1531,7 @@ app.latrobehealth.com.au
 app.lawnlove.com
 app.learnz.hu
 app.lerbee.com
+app.letswandr.com
 app.letterly.app
 app.levi.com
 app.libre.org
@@ -1694,6 +1697,7 @@ app.rene.care
 app.resq.club
 app.restaurantoceancity.nl
 app.reuters.com
+app.rewardlens.app
 app.rewardtrain.net
 app.ridealert.co
 app.ritual.io
@@ -1803,6 +1807,7 @@ app.urunn.com
 app.usim.me
 app.vahak.in
 app.valoaneducator.tv
+app.verastudio.io
 app.virginradio.co.uk
 app.vita.com.br
 app.vitruvian.me
@@ -1860,7 +1865,6 @@ applink.designengineapp.com
 applink.dethleffs.de
 applink.dev.tarjetabumeran.com
 applink.discuss.com.hk
-applink.edvoy.com
 applink.eriba.app
 applink.flightbridge.com
 applink.flipboard.com
@@ -1959,6 +1963,7 @@ apps.weekendgowhere.sg
 appsbc.abphotos.link
 appt.blua.au
 apptest.jow.fr
+apptest.mybliss.ai
 apptest.sweeps.fyi
 apptopshop.abphotos.link
 apptracker.torob.com
@@ -1984,6 +1989,7 @@ atiteasexam.quantresear.ch
 ativecharge.tupimob.com
 au.cost.co
 au.richeslot.com
+auth.drd.chat
 awsexam.quantresear.ch
 b.arenum.games
 b.check-ins.com.my
@@ -2163,7 +2169,6 @@ branch.step.com
 branch.supportgenie.io
 branch.suprf.one
 branch.sureway.ca
-branch.swup.my
 branch.t.slac.com
 branch.tantawy.app
 branch.tbal.io
@@ -2302,7 +2307,6 @@ comptiaexam.quantresear.ch
 congdoanvsip.abphotos.link
 congnhankhu.abphotos.link
 connect.flic.me
-connect.goziohealth.com
 connect.huru.ai
 connect.jamfamilycalendar.com
 connect.pamo.app
@@ -2312,9 +2316,6 @@ connect.rechat.com
 connect.surflocalx.com
 connectio.kisan.in
 connections.medrodome.com
-connectmychart.goziohealth.com
-connectnetwork.goziohealth.com
-connectrelease.goziohealth.com
 consul.openapp.link
 consultnow.askpinkypromise.com
 content.booksplusapp.com
@@ -2377,6 +2378,7 @@ cz-tattoomania.m-shop.me
 cz-topalkohol.m-shop.me
 cz-topgal.m-shop.me
 cz-velkykosik.m-shop.me
+cz-victus.m-shop.me
 d-app.progressive.com
 d-safetravelsapp.progressive.com
 d-snapshotapp.progressive.com
@@ -2397,6 +2399,7 @@ dealfastfood.openapp.link
 debug-r.rover.com
 deep-link-cisp.kanttum.com
 deep.app.itboxhub.co.uk
+deep.dev.itboxhub.co.uk
 deep.myfitapp.de
 deep.souk.com.br
 deep.zvga.me
@@ -2439,6 +2442,7 @@ deeplinks.everyday.dynamify.com
 deeplinks.mindtickle.com
 deeplinks.myyogateacher.com
 deeplinks.pebblebee.com
+deeplinks.refuel.dynamify.com
 deeplinks.saiaratcom.com
 deeplinktest.yooture.info
 dekatokalo.openapp.link
@@ -2488,7 +2492,6 @@ dev.healthbankone.app
 dev.links.cryb.com
 dev.me.thequad.com
 dev.punk.wagr.us
-dev.share.frontstage.link
 dev.train.upliftlabs.io
 dev.view.repro.stream
 dev.wawinners.com
@@ -2497,6 +2500,7 @@ development-dash.loanzify.app
 development.me.thequad.com
 devgmfiles.freeaxez.com
 devlink.goag.app
+devlink.sagenverse.com
 devlink.sprive.com
 devlink.sunlifehealth.pillway.com
 devlink.thebpr.com
@@ -2608,6 +2612,7 @@ download.cupio.app
 download.dack.operto.com
 download.dackinc.com
 download.damdoum.app
+download.dealizen.com
 download.fifoclock.com
 download.frndsoffrnds.com
 download.frolit.io
@@ -2708,6 +2713,7 @@ familydoctor-app.hotdoc.com.au
 familypractice-app.hotdoc.com.au
 fast.icars.cc
 faston.tupimob.com
+faykerealestate3990.myre.io
 faykerealestate6816-test.myre.io
 faykerealestate6816.myre.io
 fb.echovisuals.com
@@ -2718,7 +2724,6 @@ fight.offtherecord.com
 files.loanzify.app
 firefighterexam.quantresear.ch
 fireup.kaypora.com
-fischerenergyapp.boxharryservices.com
 fluid-app.pickyourtrail.com
 fluxohub.tupimob.com
 foodland.birdzi.com
@@ -2839,6 +2844,7 @@ get.loanzify.com
 get.lookout.com
 get.loopmobility.co
 get.lu.gg
+get.meet.com
 get.megastarfinancial.com
 get.mistplay.com
 get.mndbdy.ly
@@ -3014,6 +3020,7 @@ go.divorced.ignite.technology
 go.dngn.kr
 go.dominicancupid.date
 go.dorii.app
+go.drivekeeler.com
 go.drivemyfreedom.com
 go.drivencarsallaccess.ca
 go.dubbi.com.br
@@ -3047,6 +3054,7 @@ go.frescofridge.app
 go.frescofrigo.app
 go.frip.kr
 go.futupilot.com
+go.gamersvalhalla.com
 go.gartner.com
 go.gather.video
 go.gaydate.ignite.technology
@@ -3112,6 +3120,7 @@ go.leaf.fm
 go.learn.xyz
 go.lejour.com.br
 go.letspepapp.com
+go.lety.co
 go.lety.fun
 go.lexuscompletesubscription.com
 go.lezsingles.ignite.technology
@@ -3161,6 +3170,7 @@ go.orbiapp.io
 go.ortholive.com
 go.ozzi.app
 go.pace.group
+go.palatanauke.com
 go.palpita.net
 go.panda.sa
 go.parents.mingle.com
@@ -3178,7 +3188,6 @@ go.postedapp.com
 go.postmystyle.ai
 go.power.trade
 go.powunity.com
-go.prealpha.avant.com
 go.prodapp.sharekey.com
 go.promocut.com
 go.pubu.tw
@@ -3233,6 +3242,7 @@ go.toot.cab
 go.topicit.net
 go.trevo.my
 go.trkwll.com
+go.trlyfree.co
 go.trucker-app.nl
 go.turkey.innovatedating.com
 go.twi.sm
@@ -3256,7 +3266,6 @@ go.voypost.com
 go.vsee.me
 go.vyllahome.com
 go.wanna.com
-go.washland.ae
 go.wayhaven.com
 go.webtoons.com
 go.weecare.co
@@ -3292,6 +3301,7 @@ goto.mycouturier.app
 goto.nearlist.com
 gpplus-app.hotdoc.com.au
 gr.a23.in
+gradeviewreferral.kihtrak.com
 grc.openapp.link
 green.futurescore.app
 greenon.tupimob.com
@@ -3335,6 +3345,7 @@ hmglending.loanzify.app
 hoeptner.app.mobilapp.io
 hol.dir.tvsmiles.tv
 home.mayberryapp.net
+home.mayberrychatter.com
 home.mayberryneighbors.com
 home.mayberryupdates.com
 home.neighborupdates.com
@@ -3462,6 +3473,7 @@ invite.lowkeyremix.com
 invite.lowkeysong.com
 invite.maiapp.se
 invite.mairesale.com
+invite.mentoolschallenges.co
 invite.mintkarma.io
 invite.mobyscreener.com
 invite.openhouse.study
@@ -3521,7 +3533,6 @@ join.codehub.ninja
 join.fitgrid.com
 join.gemapp.io
 join.gerak.asia
-join.getbent.app
 join.getstarsapp.com
 join.holdstation.com
 join.homeyapp.net
@@ -3548,7 +3559,6 @@ join.slickapp.co
 join.stack.trade
 join.step.com
 join.stuypend.com
-join.takein.sa
 join.talker.network
 join.theblankapp.com
 join.thecaretrackerapp.net
@@ -3559,6 +3569,7 @@ join.tribefy.com
 join.vibely.io
 join.whiz.id
 join.wizcart.com
+join.worldclock.pro
 join.yapeal.ch
 join.ziva.chat
 joinmygroup.hollarhype.com
@@ -3572,6 +3583,7 @@ k.itribe.in
 k50.rtl2.de
 k5app.byjus.com
 kafka.loanzify.app
+kalam.3eyal.com
 kalamia.openapp.link
 kalopsimeno.openapp.link
 kamchatka-io.traveler.today
@@ -3590,7 +3602,6 @@ krasas.openapp.link
 kremakanela.openapp.link
 krj.aeat.us
 kyraristos.openapp.link
-l-dev.twigtrade.in
 l-staging.getpyfl.com
 l-t.topya.com
 l.apna.co
@@ -3601,7 +3612,6 @@ l.claphere.com
 l.coachos.app
 l.coastapp.com
 l.cultgear.com
-l.du.coach
 l.elfie.co
 l.fusionos.ai
 l.getpyfl.com
@@ -3610,7 +3620,6 @@ l.gpay.to
 l.guesthug.com
 l.ialoc.app
 l.iamfy.co
-l.iaspireapp.com
 l.imax.com
 l.inrovo.co
 l.itribe.in
@@ -3642,7 +3651,6 @@ l.staplesconnect.com
 l.supremapoker.net
 l.topya.com
 l.tvsmiles.tv
-l.twigtrade.in
 l.unfy.ai
 l.uon.earth
 l.voalearningenglish.in
@@ -3679,6 +3687,7 @@ link-app-staging.agvisorpro.com
 link-app.agvisorpro.com
 link-ccontact.focuscura.com
 link-debug.killi.io
+link-dev.effectwerkt.nl
 link-dev.englishscore.com
 link-dev.gather.life
 link-dev.gem.co
@@ -3708,6 +3717,7 @@ link-test.baliapp.com
 link-test.beet.live
 link-test.cardavantaj.ro
 link-test.cogswellsprockets.com
+link-test.connectbn.com
 link-test.daryse.com
 link-test.external.wealth-park.com
 link-test.glide.com
@@ -3804,6 +3814,7 @@ link.besupermind.com
 link.bible.is
 link.bibleinayear.com
 link.binx.hu
+link.bitdca.dev
 link.bizcrush.ai
 link.bizcrush.app
 link.blipay.com.br
@@ -3830,6 +3841,7 @@ link.bupahealthycities.com
 link.busuu.app
 link.californiapsychics.com
 link.camio.app
+link.camppilot.com
 link.canview.com.au
 link.capital-wellness.icanbwell.com
 link.captainbooking.com
@@ -3999,7 +4011,6 @@ link.getmoova.app
 link.getmyecard.app
 link.getonstage.app
 link.getoutpatient.com
-link.getpayjack.com
 link.getpulse.xyz
 link.getregular.com
 link.getsaturday.com
@@ -4014,6 +4025,7 @@ link.gizmo.party
 link.glicrx.com
 link.glide.com
 link.global.id
+link.go-supernova.com
 link.gohappyclub.in
 link.goldies.com.br
 link.goliaths.io
@@ -4022,6 +4034,7 @@ link.goodfika.com
 link.gradeproof.com
 link.gradeviewapp.com
 link.granderota.riadeaveiro.pt
+link.granitere.com
 link.gravio.com
 link.grievy.de
 link.groovetime.com
@@ -4101,7 +4114,6 @@ link.jittawealth.co
 link.jobble.com
 link.jogga.app
 link.joinaura.now
-link.joincitro.co.nz
 link.joincitro.com.au
 link.joinly.live
 link.joinsesh.ai
@@ -4116,6 +4128,7 @@ link.kidzapp.com
 link.killi.io
 link.kindred.co
 link.kitchnrock.com
+link.knackcity.com
 link.knotnow.co
 link.koinz.app
 link.kokengenieten.nl
@@ -4138,6 +4151,7 @@ link.linco.market
 link.list-it.ai
 link.litnet.com
 link.litte.ru
+link.liveoon.com
 link.livingoak.org
 link.livoon.com
 link.localapp.app
@@ -4148,6 +4162,7 @@ link.loopedlive.com
 link.loopslive.com
 link.loxclubapp.com
 link.lumihome.dev
+link.lumihome.io
 link.lvc.answeringlegal.com
 link.maartenonline.nl
 link.made.com
@@ -4203,6 +4218,7 @@ link.mon-cocon.com
 link.moov.land
 link.morty.app
 link.mortyapp.com
+link.movepayment.eu
 link.movespring.com
 link.moviemate.io
 link.mpg.football
@@ -4237,6 +4253,7 @@ link.newsbeast.gr
 link.newscientist.nl
 link.nextaveapp.com
 link.nextlevelsports.com
+link.nextrepplatform.com
 link.nextzy.tech
 link.nicelist.app
 link.nilclub.com
@@ -4272,6 +4289,7 @@ link.patient.com
 link.patinaproject.com
 link.pavilhaodaagua.pt
 link.payulatam.com
+link.pbc-center.com
 link.pbrry.com
 link.pebble.us
 link.perzzle.com
@@ -4306,10 +4324,12 @@ link.protomedi.com.br
 link.pulsz.com
 link.pylon.nl
 link.qanva.st
+link.qcareplus.com
 link.qonto.eu
 link.qr-fit.nl
 link.qtimeweb.com
 link.qube-platform.com
+link.queenslandcountrylife.com.au
 link.queroanimo.com
 link.quicktakes.io
 link.qumata.com
@@ -4339,7 +4359,6 @@ link.rippling.com
 link.riva-app.com
 link.rokkerapp.com
 link.roomstogo.app
-link.roveworld.xyz
 link.royalecheese.com
 link.rsvp.com.au
 link.rsvphost.com.au
@@ -4369,7 +4388,6 @@ link.sendoutpost.com
 link.sensemetrics.com
 link.setyawan.dev
 link.sevencooks.com
-link.sharaththegeek.com
 link.share.contato.app
 link.shengcekeji.com
 link.shilladfs.com
@@ -4422,6 +4440,7 @@ link.stabilitas.io
 link.staffme.fr
 link.stage.easy.me
 link.stage.global.id
+link.stage.medloghealth.com
 link.staging.ameyahealth.com
 link.staging.augmentedreality.jlg.com
 link.staging.blacktulip.life
@@ -4486,6 +4505,7 @@ link.thefans.io
 link.theframery.com
 link.thehealthwallet.com
 link.thejetjournal.com
+link.theland.com.au
 link.themeshcode.com
 link.theplot.world
 link.thestarseedoracle.com
@@ -4493,7 +4513,6 @@ link.thinkwater.com
 link.tigerhall.isdemo.se
 link.tiggiekids.com
 link.tmi.nl
-link.tmr.cathaybkdev.com.tw
 link.togaapp.com
 link.tomoloyalty.com
 link.tomoloyaltysg.com
@@ -4592,10 +4611,12 @@ link.yga.app
 link.yoodo.com.my
 link.youcrew.com.au
 link.youpickit.de
+link.yourroll.app
 link.yral.com
 link.yuu.sg
 link.zenbil.io
 link.zennya.com
+link.zenzmoney.com
 link.zestcalorie.com
 link.zikto.com
 link.zipsit.com
@@ -4626,6 +4647,7 @@ links.ahctv.com
 links.airmilesme.com
 links.albaraka.site
 links.almosaferoon.com
+links.alomoves.com
 links.amazingdiscoveries.org
 links.animalplanet.com
 links.api.snapsaver.co.uk
@@ -4641,6 +4663,7 @@ links.chatmap.app
 links.claimangel.com
 links.claphere.com
 links.climategames.com
+links.cliquesocial.app
 links.coles.com.au
 links.comxo.com
 links.contentoffice.app
@@ -4668,6 +4691,7 @@ links.eyeball.club
 links.fashiontiy.com
 links.feltapp.com
 links.foodnetwork.com
+links.foretee.com
 links.gamersafer.com
 links.gardyn.io
 links.gemspace.com
@@ -4754,6 +4778,7 @@ links.sleep.com
 links.sleepscore.com
 links.sliceit.com
 links.slicepay.in
+links.smallrobot.app
 links.sportyeah.com
 links.stage.atlobha.com
 links.staging-lifestepsapp.com
@@ -4780,7 +4805,6 @@ links.theassemblyapp.com
 links.thehelloapp.com
 links.theinfatuation.com
 links.thepassapp.com.au
-links.thephoenix.org
 links.thrive-community.com
 links.thriveglobal.com
 links.tlc.com
@@ -4845,6 +4869,7 @@ localgreen.openapp.link
 location.imsmetals.com
 log.abphotos.link
 login.e-ticket.co.jp
+login.pandamessage.com
 london.masterofcity.com
 losan.gruvi.link
 loyalty.abaha.vn
@@ -4919,6 +4944,7 @@ m.shopprecouriers.com
 m.shoppreparcels.com
 m.showaddict.com
 m.spaceplus.my
+m.staging.plateiq.com
 m.suda.io
 m.topya.com
 m.turnsignl.com
@@ -5056,11 +5082,15 @@ mymix.mixdevelopment.com
 mymix.mixtel.com
 mymix.mixtelematics.com
 mynissan-us.nissanusa.com
+mynissan-us.test.nissanusa.com
 mypowur.eyecue.io
 myprideapp.pridemobility.com
 mystaging.blueprint.ai
+mytimepartner-link-dev.timepartner.com
+mytimepartner-link-uat.timepartner.com
 mywav-link.jazz.hoverstate.io
 n.homepass.com
+nairapp.malayogamonline.com
 naplexexam.quantresear.ch
 nasscom.epoise.com
 nasscomtest.epoise.com
@@ -5150,6 +5180,7 @@ openshop.m-shop.me
 oplug.tupimob.com
 orcamento.abphotos.link
 order.openapp.link
+orgs.kindbase.com
 osn-link.shares.social
 othanasis.openapp.link
 our.cauze.com
@@ -5211,7 +5242,9 @@ play.haz77.co
 play.jogga.app
 play.journey8.com
 play.jt-market01.site
+play.jt-market02.site
 play.oncasino-707.com
+play.orbet4.site
 play.pixellot.link
 play.rheo.tv
 play.roam.gg
@@ -5257,6 +5290,7 @@ pro.pokerup.net
 prod-freedom.branchcustom.xyz
 prod.bcfi.us
 production-link-ccontact.focuscura.com
+profile-dev.joinroll.com
 promo.animocabrands.com
 promo.everme.ai
 promo.gogo.org.ua
@@ -5297,7 +5331,6 @@ qr.disneyaulani.com
 qr.disneyland.com
 qr.disneyworld.com
 qr.juuice.com
-qr.selaheltelmeez.com
 qtls.qataloog.com
 qualitas-app.hotdoc.com.au
 quantum5-invite.ander.ai
@@ -5331,9 +5364,7 @@ redirect.goliaths.io
 redirect.indacar.io
 redirect.mytruckboss.com
 redirect.onjuno.com
-redirectdemoqpay.2c2p.com
 ref-devs.getroamify.com
-ref.bakai24.app
 ref.elitehrv.com
 ref.getroamify.com
 ref.gokarsa.com
@@ -5382,6 +5413,7 @@ referrals.ridealto.com
 referrals.swapp.digital
 referrals.tradeapp.me
 referrals.zunify.me
+register.cobbmedicalclinic.com
 rel-link.californiapsychics.com
 relimor.loanzify.app
 remaxhv.myre.io
@@ -5427,6 +5459,7 @@ s1000056.shoppingappsg.com
 s100007.shoppingappsg.com
 s100010.shoppingappsg.com
 s100011.shoppingappsg.com
+s100014.shoppingappsg.com
 s100016.shoppingappsg.com
 s100017.shoppingappsg.com
 s100018.shoppingappsg.com
@@ -5443,6 +5476,7 @@ s100066.shoppingappsg.com
 s100073.shoppingappsg.com
 s100076.shoppingappsg.com
 s100081.shoppingappsg.com
+s100085.shoppingappsg.com
 s100087.shoppingappsg.com
 s100092.shoppingappsg.com
 s100094.shoppingappsg.com
@@ -5472,7 +5506,6 @@ savvikos.openapp.link
 say-staging.thnks.com
 say.thnks.com
 sbc-app-links.specialized.com
-scan.playsight.com
 scanner-link.covve.com
 scheduling.qualifi.hr
 schemaq.client.otimizadordeforcadevendas.com
@@ -5545,6 +5578,7 @@ share.dailyrounds.in
 share.dev.astor.money
 share.dev.smash-media.jp
 share.drinki.com
+share.droplet.co
 share.dusk.app
 share.edenos.com
 share.elevatejet.com
@@ -5553,7 +5587,6 @@ share.endlessromance.net
 share.entertainment.com
 share.eu.arcules.com
 share.finage.sk
-share.frontstage.link
 share.getthatlemonade.com
 share.gleeph.net
 share.glorify-app.com
@@ -5582,6 +5615,7 @@ share.letsmeet.today
 share.letsweebl.com
 share.lit.it
 share.liv.rent
+share.livyvoice.com
 share.lootbase.com
 share.luupli.com
 share.luupli.dev
@@ -5604,7 +5638,6 @@ share.parsnip.ai
 share.partytiles.app
 share.pbrry.com
 share.perchwell.com
-share.pet2.com
 share.platoonline.com
 share.qualifi.hr
 share.quin.cl
@@ -5634,6 +5667,7 @@ share.titanvest.com
 share.tops.co.th
 share.tornado.com
 share.tradeapp.me
+share.travelhersapp.com
 share.travelloapp.com
 share.tunespotter.com
 share.us.arcules.com
@@ -5692,7 +5726,6 @@ sl.trycircle.com
 slotabrosdev.zharev.com
 slotabrosuat.zharev.com
 sm.sylectus.com
-smap.lflapp.org
 smap.littlefreelibrary.org
 smartcharge.tupimob.com
 smpyrakis.openapp.link
@@ -5857,6 +5890,7 @@ test.swa.info
 test.thei.co
 test2.app.mobilapp.io
 test2.majelan.com
+testapp.csewhy.com
 testapp.panorama.id
 testapp.puneeatouts.in
 testapplink.flightbridge.com
@@ -5877,7 +5911,6 @@ testme1.haker101.com
 testreferral.upay.lk
 testsocial.eduthrill.com
 testsocial.talenttitan.com
-testurl.wind.app
 thaizab.openapp.link
 the.foodium.app
 the.hhapp.org
@@ -5957,6 +5990,7 @@ uatrewards-sg.greateasternlife.com
 uatshare.entertainment.com
 uk.cost.co
 uk.omaze.app
+ungdung.copbeo.com
 uni.okane-reco-plus.com
 universal.okane-reco-plus.com
 universal.shakaguide.com
@@ -5966,10 +6000,10 @@ uptvmovies.uptv.com
 upzz.tupimob.com
 ur.b.inhaabit.com
 urbanburger.openapp.link
+urbancharge.tupimob.com
 url.doctime.com.bd
 url.fin.com
 url.kounsel.link
-url.wind.app
 url6382.generationenvironment.com
 us.app.puma.com
 use.curbngo.com
@@ -6060,6 +6094,7 @@ wsfc-t.topya.com
 wsfc.topya.com
 www.agrafa.openapp.link
 www.bfg.loanzify.app
+www.chicktok.openapp.link
 www.devishetty.com
 www.fundsola.com
 www.gawayez.e-postserv.com
@@ -6069,7 +6104,6 @@ www.khazna.online
 www.link.amprewards.com.au
 www.loanzify.app
 www.nikitas.openapp.link
-www.smpgn.co
 www.vidco.eu.org
 www.yourapplink.com
 x.beast.gives
@@ -6112,7 +6146,6 @@ app.exercisetimer.net
 app.streaktrivia.com
 applink.banggood.com
 b.discotech.me
-b.fancred.com
 b.vidmob.com
 branchtest.tantawy.app
 email-bronto-stage.branch.rocks

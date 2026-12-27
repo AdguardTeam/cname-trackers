@@ -13,6 +13,7 @@
 * bnc.lt
 * tlq-775nrhhwlhtndb31k9ddgf64.click-sap.sfmc-marketing.com
 * mailgun.org
+* cloudflare.canva.com
 * trk-e.customer.io
 
 ## Cloaking domains
@@ -24,7 +25,6 @@
 | app.streaktrivia.com | bnc.lt |
 | applink.banggood.com | bnc.lt |
 | b.discotech.me | bnc.lt |
-| b.fancred.com | bnc.lt |
 | b.vidmob.com | bnc.lt |
 | get.tvsmiles.tv | bnc.lt |
 | getapp.keepy.me | bnc.lt |
@@ -37,6 +37,7 @@
 | txt.appcity.com.au | bnc.lt |
 | welcome.peek.com | bnc.lt |
 | www.branch.rocks | bnc.lt |
+| l.engage.canva.com | cloudflare.canva.com |
 | app.bovra.se | cname.vercel-dns.com |
 | activ8.branchcustom.xyz | custom-staging.bnc.lt |
 | dashboardbntest.branchcustom.xyz | custom-staging.bnc.lt |
@@ -189,6 +190,7 @@
 | app-test.mywaggle.com | custom.bnc.lt |
 | app-test.nala.money | custom.bnc.lt |
 | app-test.plantd.life | custom.bnc.lt |
+| app-test.rusticgram.com | custom.bnc.lt |
 | app-test.servotrack.com.au | custom.bnc.lt |
 | app-test.thestaxapp.com | custom.bnc.lt |
 | app-test.thewishlist.com | custom.bnc.lt |
@@ -295,6 +297,7 @@
 | app.chestr.com | custom.bnc.lt |
 | app.choosecapstone.com | custom.bnc.lt |
 | app.christian360.com | custom.bnc.lt |
+| app.churchplan.com | custom.bnc.lt |
 | app.citibikenyc.com | custom.bnc.lt |
 | app.clientbook.com | custom.bnc.lt |
 | app.coconuts.co | custom.bnc.lt |
@@ -328,7 +331,7 @@
 | app.driveford.com | custom.bnc.lt |
 | app.drsous.ca | custom.bnc.lt |
 | app.dubd.link | custom.bnc.lt |
-| app.dutchrosemedia.com | custom.bnc.lt |
+| app.duvmessenger.com | custom.bnc.lt |
 | app.dwellspring.io | custom.bnc.lt |
 | app.easya.io | custom.bnc.lt |
 | app.echo.co.uk | custom.bnc.lt |
@@ -340,7 +343,6 @@
 | app.eland.kr | custom.bnc.lt |
 | app.elly.com | custom.bnc.lt |
 | app.emci.vn | custom.bnc.lt |
-| app.endomondo.com | custom.bnc.lt |
 | app.endtime.church | custom.bnc.lt |
 | app.entourageai.com | custom.bnc.lt |
 | app.entwickler.de | custom.bnc.lt |
@@ -413,7 +415,6 @@
 | app.gustave-et-rosalie.com | custom.bnc.lt |
 | app.gyg.com.sg | custom.bnc.lt |
 | app.gyrosexpress.nl | custom.bnc.lt |
-| app.gyrosproject.nl | custom.bnc.lt |
 | app.hapicolibri.fr | custom.bnc.lt |
 | app.happyar.world | custom.bnc.lt |
 | app.hauskey.com | custom.bnc.lt |
@@ -490,6 +491,7 @@
 | app.lawnlove.com | custom.bnc.lt |
 | app.learnz.hu | custom.bnc.lt |
 | app.lerbee.com | custom.bnc.lt |
+| app.letswandr.com | custom.bnc.lt |
 | app.letterly.app | custom.bnc.lt |
 | app.levi.com | custom.bnc.lt |
 | app.libre.org | custom.bnc.lt |
@@ -655,6 +657,7 @@
 | app.resq.club | custom.bnc.lt |
 | app.restaurantoceancity.nl | custom.bnc.lt |
 | app.reuters.com | custom.bnc.lt |
+| app.rewardlens.app | custom.bnc.lt |
 | app.rewardtrain.net | custom.bnc.lt |
 | app.ridealert.co | custom.bnc.lt |
 | app.ritual.io | custom.bnc.lt |
@@ -764,6 +767,7 @@
 | app.usim.me | custom.bnc.lt |
 | app.vahak.in | custom.bnc.lt |
 | app.valoaneducator.tv | custom.bnc.lt |
+| app.verastudio.io | custom.bnc.lt |
 | app.virginradio.co.uk | custom.bnc.lt |
 | app.vita.com.br | custom.bnc.lt |
 | app.vitruvian.me | custom.bnc.lt |
@@ -821,7 +825,6 @@
 | applink.dethleffs.de | custom.bnc.lt |
 | applink.dev.tarjetabumeran.com | custom.bnc.lt |
 | applink.discuss.com.hk | custom.bnc.lt |
-| applink.edvoy.com | custom.bnc.lt |
 | applink.eriba.app | custom.bnc.lt |
 | applink.flightbridge.com | custom.bnc.lt |
 | applink.flipboard.com | custom.bnc.lt |
@@ -920,6 +923,7 @@
 | appsbc.abphotos.link | custom.bnc.lt |
 | appt.blua.au | custom.bnc.lt |
 | apptest.jow.fr | custom.bnc.lt |
+| apptest.mybliss.ai | custom.bnc.lt |
 | apptest.sweeps.fyi | custom.bnc.lt |
 | apptopshop.abphotos.link | custom.bnc.lt |
 | apptracker.torob.com | custom.bnc.lt |
@@ -945,6 +949,7 @@
 | ativecharge.tupimob.com | custom.bnc.lt |
 | au.cost.co | custom.bnc.lt |
 | au.richeslot.com | custom.bnc.lt |
+| auth.drd.chat | custom.bnc.lt |
 | awsexam.quantresear.ch | custom.bnc.lt |
 | b.arenum.games | custom.bnc.lt |
 | b.check-ins.com.my | custom.bnc.lt |
@@ -1124,7 +1129,6 @@
 | branch.supportgenie.io | custom.bnc.lt |
 | branch.suprf.one | custom.bnc.lt |
 | branch.sureway.ca | custom.bnc.lt |
-| branch.swup.my | custom.bnc.lt |
 | branch.t.slac.com | custom.bnc.lt |
 | branch.tantawy.app | custom.bnc.lt |
 | branch.tbal.io | custom.bnc.lt |
@@ -1263,7 +1267,6 @@
 | congdoanvsip.abphotos.link | custom.bnc.lt |
 | congnhankhu.abphotos.link | custom.bnc.lt |
 | connect.flic.me | custom.bnc.lt |
-| connect.goziohealth.com | custom.bnc.lt |
 | connect.huru.ai | custom.bnc.lt |
 | connect.jamfamilycalendar.com | custom.bnc.lt |
 | connect.pamo.app | custom.bnc.lt |
@@ -1273,9 +1276,6 @@
 | connect.surflocalx.com | custom.bnc.lt |
 | connectio.kisan.in | custom.bnc.lt |
 | connections.medrodome.com | custom.bnc.lt |
-| connectmychart.goziohealth.com | custom.bnc.lt |
-| connectnetwork.goziohealth.com | custom.bnc.lt |
-| connectrelease.goziohealth.com | custom.bnc.lt |
 | consul.openapp.link | custom.bnc.lt |
 | consultnow.askpinkypromise.com | custom.bnc.lt |
 | content.booksplusapp.com | custom.bnc.lt |
@@ -1338,6 +1338,7 @@
 | cz-topalkohol.m-shop.me | custom.bnc.lt |
 | cz-topgal.m-shop.me | custom.bnc.lt |
 | cz-velkykosik.m-shop.me | custom.bnc.lt |
+| cz-victus.m-shop.me | custom.bnc.lt |
 | d-app.progressive.com | custom.bnc.lt |
 | d-safetravelsapp.progressive.com | custom.bnc.lt |
 | d-snapshotapp.progressive.com | custom.bnc.lt |
@@ -1358,6 +1359,7 @@
 | debug-r.rover.com | custom.bnc.lt |
 | deep-link-cisp.kanttum.com | custom.bnc.lt |
 | deep.app.itboxhub.co.uk | custom.bnc.lt |
+| deep.dev.itboxhub.co.uk | custom.bnc.lt |
 | deep.myfitapp.de | custom.bnc.lt |
 | deep.souk.com.br | custom.bnc.lt |
 | deep.zvga.me | custom.bnc.lt |
@@ -1400,6 +1402,7 @@
 | deeplinks.mindtickle.com | custom.bnc.lt |
 | deeplinks.myyogateacher.com | custom.bnc.lt |
 | deeplinks.pebblebee.com | custom.bnc.lt |
+| deeplinks.refuel.dynamify.com | custom.bnc.lt |
 | deeplinks.saiaratcom.com | custom.bnc.lt |
 | deeplinktest.yooture.info | custom.bnc.lt |
 | dekatokalo.openapp.link | custom.bnc.lt |
@@ -1449,7 +1452,6 @@
 | dev.links.cryb.com | custom.bnc.lt |
 | dev.me.thequad.com | custom.bnc.lt |
 | dev.punk.wagr.us | custom.bnc.lt |
-| dev.share.frontstage.link | custom.bnc.lt |
 | dev.train.upliftlabs.io | custom.bnc.lt |
 | dev.view.repro.stream | custom.bnc.lt |
 | dev.wawinners.com | custom.bnc.lt |
@@ -1458,6 +1460,7 @@
 | development.me.thequad.com | custom.bnc.lt |
 | devgmfiles.freeaxez.com | custom.bnc.lt |
 | devlink.goag.app | custom.bnc.lt |
+| devlink.sagenverse.com | custom.bnc.lt |
 | devlink.sprive.com | custom.bnc.lt |
 | devlink.sunlifehealth.pillway.com | custom.bnc.lt |
 | devlink.thebpr.com | custom.bnc.lt |
@@ -1569,6 +1572,7 @@
 | download.dack.operto.com | custom.bnc.lt |
 | download.dackinc.com | custom.bnc.lt |
 | download.damdoum.app | custom.bnc.lt |
+| download.dealizen.com | custom.bnc.lt |
 | download.fifoclock.com | custom.bnc.lt |
 | download.frndsoffrnds.com | custom.bnc.lt |
 | download.frolit.io | custom.bnc.lt |
@@ -1669,6 +1673,7 @@
 | familypractice-app.hotdoc.com.au | custom.bnc.lt |
 | fast.icars.cc | custom.bnc.lt |
 | faston.tupimob.com | custom.bnc.lt |
+| faykerealestate3990.myre.io | custom.bnc.lt |
 | faykerealestate6816-test.myre.io | custom.bnc.lt |
 | faykerealestate6816.myre.io | custom.bnc.lt |
 | fb.echovisuals.com | custom.bnc.lt |
@@ -1679,7 +1684,6 @@
 | files.loanzify.app | custom.bnc.lt |
 | firefighterexam.quantresear.ch | custom.bnc.lt |
 | fireup.kaypora.com | custom.bnc.lt |
-| fischerenergyapp.boxharryservices.com | custom.bnc.lt |
 | fluid-app.pickyourtrail.com | custom.bnc.lt |
 | fluxohub.tupimob.com | custom.bnc.lt |
 | foodland.birdzi.com | custom.bnc.lt |
@@ -1800,6 +1804,7 @@
 | get.lookout.com | custom.bnc.lt |
 | get.loopmobility.co | custom.bnc.lt |
 | get.lu.gg | custom.bnc.lt |
+| get.meet.com | custom.bnc.lt |
 | get.megastarfinancial.com | custom.bnc.lt |
 | get.mistplay.com | custom.bnc.lt |
 | get.mndbdy.ly | custom.bnc.lt |
@@ -1975,6 +1980,7 @@
 | go.dngn.kr | custom.bnc.lt |
 | go.dominicancupid.date | custom.bnc.lt |
 | go.dorii.app | custom.bnc.lt |
+| go.drivekeeler.com | custom.bnc.lt |
 | go.drivemyfreedom.com | custom.bnc.lt |
 | go.drivencarsallaccess.ca | custom.bnc.lt |
 | go.dubbi.com.br | custom.bnc.lt |
@@ -2008,6 +2014,7 @@
 | go.frescofrigo.app | custom.bnc.lt |
 | go.frip.kr | custom.bnc.lt |
 | go.futupilot.com | custom.bnc.lt |
+| go.gamersvalhalla.com | custom.bnc.lt |
 | go.gartner.com | custom.bnc.lt |
 | go.gather.video | custom.bnc.lt |
 | go.gaydate.ignite.technology | custom.bnc.lt |
@@ -2073,6 +2080,7 @@
 | go.learn.xyz | custom.bnc.lt |
 | go.lejour.com.br | custom.bnc.lt |
 | go.letspepapp.com | custom.bnc.lt |
+| go.lety.co | custom.bnc.lt |
 | go.lety.fun | custom.bnc.lt |
 | go.lexuscompletesubscription.com | custom.bnc.lt |
 | go.lezsingles.ignite.technology | custom.bnc.lt |
@@ -2122,6 +2130,7 @@
 | go.ortholive.com | custom.bnc.lt |
 | go.ozzi.app | custom.bnc.lt |
 | go.pace.group | custom.bnc.lt |
+| go.palatanauke.com | custom.bnc.lt |
 | go.palpita.net | custom.bnc.lt |
 | go.panda.sa | custom.bnc.lt |
 | go.parents.mingle.com | custom.bnc.lt |
@@ -2139,7 +2148,6 @@
 | go.postmystyle.ai | custom.bnc.lt |
 | go.power.trade | custom.bnc.lt |
 | go.powunity.com | custom.bnc.lt |
-| go.prealpha.avant.com | custom.bnc.lt |
 | go.prodapp.sharekey.com | custom.bnc.lt |
 | go.promocut.com | custom.bnc.lt |
 | go.pubu.tw | custom.bnc.lt |
@@ -2194,6 +2202,7 @@
 | go.topicit.net | custom.bnc.lt |
 | go.trevo.my | custom.bnc.lt |
 | go.trkwll.com | custom.bnc.lt |
+| go.trlyfree.co | custom.bnc.lt |
 | go.trucker-app.nl | custom.bnc.lt |
 | go.turkey.innovatedating.com | custom.bnc.lt |
 | go.twi.sm | custom.bnc.lt |
@@ -2217,7 +2226,6 @@
 | go.vsee.me | custom.bnc.lt |
 | go.vyllahome.com | custom.bnc.lt |
 | go.wanna.com | custom.bnc.lt |
-| go.washland.ae | custom.bnc.lt |
 | go.wayhaven.com | custom.bnc.lt |
 | go.webtoons.com | custom.bnc.lt |
 | go.weecare.co | custom.bnc.lt |
@@ -2253,6 +2261,7 @@
 | goto.nearlist.com | custom.bnc.lt |
 | gpplus-app.hotdoc.com.au | custom.bnc.lt |
 | gr.a23.in | custom.bnc.lt |
+| gradeviewreferral.kihtrak.com | custom.bnc.lt |
 | grc.openapp.link | custom.bnc.lt |
 | green.futurescore.app | custom.bnc.lt |
 | greenon.tupimob.com | custom.bnc.lt |
@@ -2296,6 +2305,7 @@
 | hoeptner.app.mobilapp.io | custom.bnc.lt |
 | hol.dir.tvsmiles.tv | custom.bnc.lt |
 | home.mayberryapp.net | custom.bnc.lt |
+| home.mayberrychatter.com | custom.bnc.lt |
 | home.mayberryneighbors.com | custom.bnc.lt |
 | home.mayberryupdates.com | custom.bnc.lt |
 | home.neighborupdates.com | custom.bnc.lt |
@@ -2423,6 +2433,7 @@
 | invite.lowkeysong.com | custom.bnc.lt |
 | invite.maiapp.se | custom.bnc.lt |
 | invite.mairesale.com | custom.bnc.lt |
+| invite.mentoolschallenges.co | custom.bnc.lt |
 | invite.mintkarma.io | custom.bnc.lt |
 | invite.mobyscreener.com | custom.bnc.lt |
 | invite.openhouse.study | custom.bnc.lt |
@@ -2482,7 +2493,6 @@
 | join.fitgrid.com | custom.bnc.lt |
 | join.gemapp.io | custom.bnc.lt |
 | join.gerak.asia | custom.bnc.lt |
-| join.getbent.app | custom.bnc.lt |
 | join.getstarsapp.com | custom.bnc.lt |
 | join.holdstation.com | custom.bnc.lt |
 | join.homeyapp.net | custom.bnc.lt |
@@ -2509,7 +2519,6 @@
 | join.stack.trade | custom.bnc.lt |
 | join.step.com | custom.bnc.lt |
 | join.stuypend.com | custom.bnc.lt |
-| join.takein.sa | custom.bnc.lt |
 | join.talker.network | custom.bnc.lt |
 | join.theblankapp.com | custom.bnc.lt |
 | join.thecaretrackerapp.net | custom.bnc.lt |
@@ -2520,6 +2529,7 @@
 | join.vibely.io | custom.bnc.lt |
 | join.whiz.id | custom.bnc.lt |
 | join.wizcart.com | custom.bnc.lt |
+| join.worldclock.pro | custom.bnc.lt |
 | join.yapeal.ch | custom.bnc.lt |
 | join.ziva.chat | custom.bnc.lt |
 | joinmygroup.hollarhype.com | custom.bnc.lt |
@@ -2533,6 +2543,7 @@
 | k50.rtl2.de | custom.bnc.lt |
 | k5app.byjus.com | custom.bnc.lt |
 | kafka.loanzify.app | custom.bnc.lt |
+| kalam.3eyal.com | custom.bnc.lt |
 | kalamia.openapp.link | custom.bnc.lt |
 | kalopsimeno.openapp.link | custom.bnc.lt |
 | kamchatka-io.traveler.today | custom.bnc.lt |
@@ -2551,7 +2562,6 @@
 | kremakanela.openapp.link | custom.bnc.lt |
 | krj.aeat.us | custom.bnc.lt |
 | kyraristos.openapp.link | custom.bnc.lt |
-| l-dev.twigtrade.in | custom.bnc.lt |
 | l-staging.getpyfl.com | custom.bnc.lt |
 | l-t.topya.com | custom.bnc.lt |
 | l.apna.co | custom.bnc.lt |
@@ -2562,7 +2572,6 @@
 | l.coachos.app | custom.bnc.lt |
 | l.coastapp.com | custom.bnc.lt |
 | l.cultgear.com | custom.bnc.lt |
-| l.du.coach | custom.bnc.lt |
 | l.elfie.co | custom.bnc.lt |
 | l.fusionos.ai | custom.bnc.lt |
 | l.getpyfl.com | custom.bnc.lt |
@@ -2571,7 +2580,6 @@
 | l.guesthug.com | custom.bnc.lt |
 | l.ialoc.app | custom.bnc.lt |
 | l.iamfy.co | custom.bnc.lt |
-| l.iaspireapp.com | custom.bnc.lt |
 | l.imax.com | custom.bnc.lt |
 | l.inrovo.co | custom.bnc.lt |
 | l.itribe.in | custom.bnc.lt |
@@ -2603,7 +2611,6 @@
 | l.supremapoker.net | custom.bnc.lt |
 | l.topya.com | custom.bnc.lt |
 | l.tvsmiles.tv | custom.bnc.lt |
-| l.twigtrade.in | custom.bnc.lt |
 | l.unfy.ai | custom.bnc.lt |
 | l.uon.earth | custom.bnc.lt |
 | l.voalearningenglish.in | custom.bnc.lt |
@@ -2640,6 +2647,7 @@
 | link-app.agvisorpro.com | custom.bnc.lt |
 | link-ccontact.focuscura.com | custom.bnc.lt |
 | link-debug.killi.io | custom.bnc.lt |
+| link-dev.effectwerkt.nl | custom.bnc.lt |
 | link-dev.englishscore.com | custom.bnc.lt |
 | link-dev.gather.life | custom.bnc.lt |
 | link-dev.gem.co | custom.bnc.lt |
@@ -2669,6 +2677,7 @@
 | link-test.beet.live | custom.bnc.lt |
 | link-test.cardavantaj.ro | custom.bnc.lt |
 | link-test.cogswellsprockets.com | custom.bnc.lt |
+| link-test.connectbn.com | custom.bnc.lt |
 | link-test.daryse.com | custom.bnc.lt |
 | link-test.external.wealth-park.com | custom.bnc.lt |
 | link-test.glide.com | custom.bnc.lt |
@@ -2765,6 +2774,7 @@
 | link.bible.is | custom.bnc.lt |
 | link.bibleinayear.com | custom.bnc.lt |
 | link.binx.hu | custom.bnc.lt |
+| link.bitdca.dev | custom.bnc.lt |
 | link.bizcrush.ai | custom.bnc.lt |
 | link.bizcrush.app | custom.bnc.lt |
 | link.blipay.com.br | custom.bnc.lt |
@@ -2791,6 +2801,7 @@
 | link.busuu.app | custom.bnc.lt |
 | link.californiapsychics.com | custom.bnc.lt |
 | link.camio.app | custom.bnc.lt |
+| link.camppilot.com | custom.bnc.lt |
 | link.canview.com.au | custom.bnc.lt |
 | link.capital-wellness.icanbwell.com | custom.bnc.lt |
 | link.captainbooking.com | custom.bnc.lt |
@@ -2960,7 +2971,6 @@
 | link.getmyecard.app | custom.bnc.lt |
 | link.getonstage.app | custom.bnc.lt |
 | link.getoutpatient.com | custom.bnc.lt |
-| link.getpayjack.com | custom.bnc.lt |
 | link.getpulse.xyz | custom.bnc.lt |
 | link.getregular.com | custom.bnc.lt |
 | link.getsaturday.com | custom.bnc.lt |
@@ -2975,6 +2985,7 @@
 | link.glicrx.com | custom.bnc.lt |
 | link.glide.com | custom.bnc.lt |
 | link.global.id | custom.bnc.lt |
+| link.go-supernova.com | custom.bnc.lt |
 | link.gohappyclub.in | custom.bnc.lt |
 | link.goldies.com.br | custom.bnc.lt |
 | link.goliaths.io | custom.bnc.lt |
@@ -2983,6 +2994,7 @@
 | link.gradeproof.com | custom.bnc.lt |
 | link.gradeviewapp.com | custom.bnc.lt |
 | link.granderota.riadeaveiro.pt | custom.bnc.lt |
+| link.granitere.com | custom.bnc.lt |
 | link.gravio.com | custom.bnc.lt |
 | link.grievy.de | custom.bnc.lt |
 | link.groovetime.com | custom.bnc.lt |
@@ -3062,7 +3074,6 @@
 | link.jobble.com | custom.bnc.lt |
 | link.jogga.app | custom.bnc.lt |
 | link.joinaura.now | custom.bnc.lt |
-| link.joincitro.co.nz | custom.bnc.lt |
 | link.joincitro.com.au | custom.bnc.lt |
 | link.joinly.live | custom.bnc.lt |
 | link.joinsesh.ai | custom.bnc.lt |
@@ -3077,6 +3088,7 @@
 | link.killi.io | custom.bnc.lt |
 | link.kindred.co | custom.bnc.lt |
 | link.kitchnrock.com | custom.bnc.lt |
+| link.knackcity.com | custom.bnc.lt |
 | link.knotnow.co | custom.bnc.lt |
 | link.koinz.app | custom.bnc.lt |
 | link.kokengenieten.nl | custom.bnc.lt |
@@ -3099,6 +3111,7 @@
 | link.list-it.ai | custom.bnc.lt |
 | link.litnet.com | custom.bnc.lt |
 | link.litte.ru | custom.bnc.lt |
+| link.liveoon.com | custom.bnc.lt |
 | link.livingoak.org | custom.bnc.lt |
 | link.livoon.com | custom.bnc.lt |
 | link.localapp.app | custom.bnc.lt |
@@ -3109,6 +3122,7 @@
 | link.loopslive.com | custom.bnc.lt |
 | link.loxclubapp.com | custom.bnc.lt |
 | link.lumihome.dev | custom.bnc.lt |
+| link.lumihome.io | custom.bnc.lt |
 | link.lvc.answeringlegal.com | custom.bnc.lt |
 | link.maartenonline.nl | custom.bnc.lt |
 | link.made.com | custom.bnc.lt |
@@ -3164,6 +3178,7 @@
 | link.moov.land | custom.bnc.lt |
 | link.morty.app | custom.bnc.lt |
 | link.mortyapp.com | custom.bnc.lt |
+| link.movepayment.eu | custom.bnc.lt |
 | link.movespring.com | custom.bnc.lt |
 | link.moviemate.io | custom.bnc.lt |
 | link.mpg.football | custom.bnc.lt |
@@ -3198,6 +3213,7 @@
 | link.newscientist.nl | custom.bnc.lt |
 | link.nextaveapp.com | custom.bnc.lt |
 | link.nextlevelsports.com | custom.bnc.lt |
+| link.nextrepplatform.com | custom.bnc.lt |
 | link.nextzy.tech | custom.bnc.lt |
 | link.nicelist.app | custom.bnc.lt |
 | link.nilclub.com | custom.bnc.lt |
@@ -3233,6 +3249,7 @@
 | link.patinaproject.com | custom.bnc.lt |
 | link.pavilhaodaagua.pt | custom.bnc.lt |
 | link.payulatam.com | custom.bnc.lt |
+| link.pbc-center.com | custom.bnc.lt |
 | link.pbrry.com | custom.bnc.lt |
 | link.pebble.us | custom.bnc.lt |
 | link.perzzle.com | custom.bnc.lt |
@@ -3267,10 +3284,12 @@
 | link.pulsz.com | custom.bnc.lt |
 | link.pylon.nl | custom.bnc.lt |
 | link.qanva.st | custom.bnc.lt |
+| link.qcareplus.com | custom.bnc.lt |
 | link.qonto.eu | custom.bnc.lt |
 | link.qr-fit.nl | custom.bnc.lt |
 | link.qtimeweb.com | custom.bnc.lt |
 | link.qube-platform.com | custom.bnc.lt |
+| link.queenslandcountrylife.com.au | custom.bnc.lt |
 | link.queroanimo.com | custom.bnc.lt |
 | link.quicktakes.io | custom.bnc.lt |
 | link.qumata.com | custom.bnc.lt |
@@ -3300,7 +3319,6 @@
 | link.riva-app.com | custom.bnc.lt |
 | link.rokkerapp.com | custom.bnc.lt |
 | link.roomstogo.app | custom.bnc.lt |
-| link.roveworld.xyz | custom.bnc.lt |
 | link.royalecheese.com | custom.bnc.lt |
 | link.rsvp.com.au | custom.bnc.lt |
 | link.rsvphost.com.au | custom.bnc.lt |
@@ -3330,7 +3348,6 @@
 | link.sensemetrics.com | custom.bnc.lt |
 | link.setyawan.dev | custom.bnc.lt |
 | link.sevencooks.com | custom.bnc.lt |
-| link.sharaththegeek.com | custom.bnc.lt |
 | link.share.contato.app | custom.bnc.lt |
 | link.shengcekeji.com | custom.bnc.lt |
 | link.shilladfs.com | custom.bnc.lt |
@@ -3383,6 +3400,7 @@
 | link.staffme.fr | custom.bnc.lt |
 | link.stage.easy.me | custom.bnc.lt |
 | link.stage.global.id | custom.bnc.lt |
+| link.stage.medloghealth.com | custom.bnc.lt |
 | link.staging.ameyahealth.com | custom.bnc.lt |
 | link.staging.augmentedreality.jlg.com | custom.bnc.lt |
 | link.staging.blacktulip.life | custom.bnc.lt |
@@ -3447,6 +3465,7 @@
 | link.theframery.com | custom.bnc.lt |
 | link.thehealthwallet.com | custom.bnc.lt |
 | link.thejetjournal.com | custom.bnc.lt |
+| link.theland.com.au | custom.bnc.lt |
 | link.themeshcode.com | custom.bnc.lt |
 | link.theplot.world | custom.bnc.lt |
 | link.thestarseedoracle.com | custom.bnc.lt |
@@ -3454,7 +3473,6 @@
 | link.tigerhall.isdemo.se | custom.bnc.lt |
 | link.tiggiekids.com | custom.bnc.lt |
 | link.tmi.nl | custom.bnc.lt |
-| link.tmr.cathaybkdev.com.tw | custom.bnc.lt |
 | link.togaapp.com | custom.bnc.lt |
 | link.tomoloyalty.com | custom.bnc.lt |
 | link.tomoloyaltysg.com | custom.bnc.lt |
@@ -3553,10 +3571,12 @@
 | link.yoodo.com.my | custom.bnc.lt |
 | link.youcrew.com.au | custom.bnc.lt |
 | link.youpickit.de | custom.bnc.lt |
+| link.yourroll.app | custom.bnc.lt |
 | link.yral.com | custom.bnc.lt |
 | link.yuu.sg | custom.bnc.lt |
 | link.zenbil.io | custom.bnc.lt |
 | link.zennya.com | custom.bnc.lt |
+| link.zenzmoney.com | custom.bnc.lt |
 | link.zestcalorie.com | custom.bnc.lt |
 | link.zikto.com | custom.bnc.lt |
 | link.zipsit.com | custom.bnc.lt |
@@ -3587,6 +3607,7 @@
 | links.airmilesme.com | custom.bnc.lt |
 | links.albaraka.site | custom.bnc.lt |
 | links.almosaferoon.com | custom.bnc.lt |
+| links.alomoves.com | custom.bnc.lt |
 | links.amazingdiscoveries.org | custom.bnc.lt |
 | links.animalplanet.com | custom.bnc.lt |
 | links.api.snapsaver.co.uk | custom.bnc.lt |
@@ -3602,6 +3623,7 @@
 | links.claimangel.com | custom.bnc.lt |
 | links.claphere.com | custom.bnc.lt |
 | links.climategames.com | custom.bnc.lt |
+| links.cliquesocial.app | custom.bnc.lt |
 | links.coles.com.au | custom.bnc.lt |
 | links.comxo.com | custom.bnc.lt |
 | links.contentoffice.app | custom.bnc.lt |
@@ -3629,6 +3651,7 @@
 | links.fashiontiy.com | custom.bnc.lt |
 | links.feltapp.com | custom.bnc.lt |
 | links.foodnetwork.com | custom.bnc.lt |
+| links.foretee.com | custom.bnc.lt |
 | links.gamersafer.com | custom.bnc.lt |
 | links.gardyn.io | custom.bnc.lt |
 | links.gemspace.com | custom.bnc.lt |
@@ -3715,6 +3738,7 @@
 | links.sleepscore.com | custom.bnc.lt |
 | links.sliceit.com | custom.bnc.lt |
 | links.slicepay.in | custom.bnc.lt |
+| links.smallrobot.app | custom.bnc.lt |
 | links.sportyeah.com | custom.bnc.lt |
 | links.stage.atlobha.com | custom.bnc.lt |
 | links.staging-lifestepsapp.com | custom.bnc.lt |
@@ -3741,7 +3765,6 @@
 | links.thehelloapp.com | custom.bnc.lt |
 | links.theinfatuation.com | custom.bnc.lt |
 | links.thepassapp.com.au | custom.bnc.lt |
-| links.thephoenix.org | custom.bnc.lt |
 | links.thrive-community.com | custom.bnc.lt |
 | links.thriveglobal.com | custom.bnc.lt |
 | links.tlc.com | custom.bnc.lt |
@@ -3806,6 +3829,7 @@
 | location.imsmetals.com | custom.bnc.lt |
 | log.abphotos.link | custom.bnc.lt |
 | login.e-ticket.co.jp | custom.bnc.lt |
+| login.pandamessage.com | custom.bnc.lt |
 | london.masterofcity.com | custom.bnc.lt |
 | losan.gruvi.link | custom.bnc.lt |
 | loyalty.abaha.vn | custom.bnc.lt |
@@ -3880,6 +3904,7 @@
 | m.shoppreparcels.com | custom.bnc.lt |
 | m.showaddict.com | custom.bnc.lt |
 | m.spaceplus.my | custom.bnc.lt |
+| m.staging.plateiq.com | custom.bnc.lt |
 | m.suda.io | custom.bnc.lt |
 | m.topya.com | custom.bnc.lt |
 | m.turnsignl.com | custom.bnc.lt |
@@ -4017,11 +4042,15 @@
 | mymix.mixtel.com | custom.bnc.lt |
 | mymix.mixtelematics.com | custom.bnc.lt |
 | mynissan-us.nissanusa.com | custom.bnc.lt |
+| mynissan-us.test.nissanusa.com | custom.bnc.lt |
 | mypowur.eyecue.io | custom.bnc.lt |
 | myprideapp.pridemobility.com | custom.bnc.lt |
 | mystaging.blueprint.ai | custom.bnc.lt |
+| mytimepartner-link-dev.timepartner.com | custom.bnc.lt |
+| mytimepartner-link-uat.timepartner.com | custom.bnc.lt |
 | mywav-link.jazz.hoverstate.io | custom.bnc.lt |
 | n.homepass.com | custom.bnc.lt |
+| nairapp.malayogamonline.com | custom.bnc.lt |
 | naplexexam.quantresear.ch | custom.bnc.lt |
 | nasscom.epoise.com | custom.bnc.lt |
 | nasscomtest.epoise.com | custom.bnc.lt |
@@ -4111,6 +4140,7 @@
 | oplug.tupimob.com | custom.bnc.lt |
 | orcamento.abphotos.link | custom.bnc.lt |
 | order.openapp.link | custom.bnc.lt |
+| orgs.kindbase.com | custom.bnc.lt |
 | osn-link.shares.social | custom.bnc.lt |
 | othanasis.openapp.link | custom.bnc.lt |
 | our.cauze.com | custom.bnc.lt |
@@ -4172,7 +4202,9 @@
 | play.jogga.app | custom.bnc.lt |
 | play.journey8.com | custom.bnc.lt |
 | play.jt-market01.site | custom.bnc.lt |
+| play.jt-market02.site | custom.bnc.lt |
 | play.oncasino-707.com | custom.bnc.lt |
+| play.orbet4.site | custom.bnc.lt |
 | play.pixellot.link | custom.bnc.lt |
 | play.rheo.tv | custom.bnc.lt |
 | play.roam.gg | custom.bnc.lt |
@@ -4218,6 +4250,7 @@
 | prod-freedom.branchcustom.xyz | custom.bnc.lt |
 | prod.bcfi.us | custom.bnc.lt |
 | production-link-ccontact.focuscura.com | custom.bnc.lt |
+| profile-dev.joinroll.com | custom.bnc.lt |
 | promo.animocabrands.com | custom.bnc.lt |
 | promo.everme.ai | custom.bnc.lt |
 | promo.gogo.org.ua | custom.bnc.lt |
@@ -4258,7 +4291,6 @@
 | qr.disneyland.com | custom.bnc.lt |
 | qr.disneyworld.com | custom.bnc.lt |
 | qr.juuice.com | custom.bnc.lt |
-| qr.selaheltelmeez.com | custom.bnc.lt |
 | qtls.qataloog.com | custom.bnc.lt |
 | qualitas-app.hotdoc.com.au | custom.bnc.lt |
 | quantum5-invite.ander.ai | custom.bnc.lt |
@@ -4292,9 +4324,7 @@
 | redirect.indacar.io | custom.bnc.lt |
 | redirect.mytruckboss.com | custom.bnc.lt |
 | redirect.onjuno.com | custom.bnc.lt |
-| redirectdemoqpay.2c2p.com | custom.bnc.lt |
 | ref-devs.getroamify.com | custom.bnc.lt |
-| ref.bakai24.app | custom.bnc.lt |
 | ref.elitehrv.com | custom.bnc.lt |
 | ref.getroamify.com | custom.bnc.lt |
 | ref.gokarsa.com | custom.bnc.lt |
@@ -4343,6 +4373,7 @@
 | referrals.swapp.digital | custom.bnc.lt |
 | referrals.tradeapp.me | custom.bnc.lt |
 | referrals.zunify.me | custom.bnc.lt |
+| register.cobbmedicalclinic.com | custom.bnc.lt |
 | rel-link.californiapsychics.com | custom.bnc.lt |
 | relimor.loanzify.app | custom.bnc.lt |
 | remaxhv.myre.io | custom.bnc.lt |
@@ -4388,6 +4419,7 @@
 | s100007.shoppingappsg.com | custom.bnc.lt |
 | s100010.shoppingappsg.com | custom.bnc.lt |
 | s100011.shoppingappsg.com | custom.bnc.lt |
+| s100014.shoppingappsg.com | custom.bnc.lt |
 | s100016.shoppingappsg.com | custom.bnc.lt |
 | s100017.shoppingappsg.com | custom.bnc.lt |
 | s100018.shoppingappsg.com | custom.bnc.lt |
@@ -4404,6 +4436,7 @@
 | s100073.shoppingappsg.com | custom.bnc.lt |
 | s100076.shoppingappsg.com | custom.bnc.lt |
 | s100081.shoppingappsg.com | custom.bnc.lt |
+| s100085.shoppingappsg.com | custom.bnc.lt |
 | s100087.shoppingappsg.com | custom.bnc.lt |
 | s100092.shoppingappsg.com | custom.bnc.lt |
 | s100094.shoppingappsg.com | custom.bnc.lt |
@@ -4433,7 +4466,6 @@
 | say-staging.thnks.com | custom.bnc.lt |
 | say.thnks.com | custom.bnc.lt |
 | sbc-app-links.specialized.com | custom.bnc.lt |
-| scan.playsight.com | custom.bnc.lt |
 | scanner-link.covve.com | custom.bnc.lt |
 | scheduling.qualifi.hr | custom.bnc.lt |
 | schemaq.client.otimizadordeforcadevendas.com | custom.bnc.lt |
@@ -4506,6 +4538,7 @@
 | share.dev.astor.money | custom.bnc.lt |
 | share.dev.smash-media.jp | custom.bnc.lt |
 | share.drinki.com | custom.bnc.lt |
+| share.droplet.co | custom.bnc.lt |
 | share.dusk.app | custom.bnc.lt |
 | share.edenos.com | custom.bnc.lt |
 | share.elevatejet.com | custom.bnc.lt |
@@ -4514,7 +4547,6 @@
 | share.entertainment.com | custom.bnc.lt |
 | share.eu.arcules.com | custom.bnc.lt |
 | share.finage.sk | custom.bnc.lt |
-| share.frontstage.link | custom.bnc.lt |
 | share.getthatlemonade.com | custom.bnc.lt |
 | share.gleeph.net | custom.bnc.lt |
 | share.glorify-app.com | custom.bnc.lt |
@@ -4543,6 +4575,7 @@
 | share.letsweebl.com | custom.bnc.lt |
 | share.lit.it | custom.bnc.lt |
 | share.liv.rent | custom.bnc.lt |
+| share.livyvoice.com | custom.bnc.lt |
 | share.lootbase.com | custom.bnc.lt |
 | share.luupli.com | custom.bnc.lt |
 | share.luupli.dev | custom.bnc.lt |
@@ -4565,7 +4598,6 @@
 | share.partytiles.app | custom.bnc.lt |
 | share.pbrry.com | custom.bnc.lt |
 | share.perchwell.com | custom.bnc.lt |
-| share.pet2.com | custom.bnc.lt |
 | share.platoonline.com | custom.bnc.lt |
 | share.qualifi.hr | custom.bnc.lt |
 | share.quin.cl | custom.bnc.lt |
@@ -4595,6 +4627,7 @@
 | share.tops.co.th | custom.bnc.lt |
 | share.tornado.com | custom.bnc.lt |
 | share.tradeapp.me | custom.bnc.lt |
+| share.travelhersapp.com | custom.bnc.lt |
 | share.travelloapp.com | custom.bnc.lt |
 | share.tunespotter.com | custom.bnc.lt |
 | share.us.arcules.com | custom.bnc.lt |
@@ -4653,7 +4686,6 @@
 | slotabrosdev.zharev.com | custom.bnc.lt |
 | slotabrosuat.zharev.com | custom.bnc.lt |
 | sm.sylectus.com | custom.bnc.lt |
-| smap.lflapp.org | custom.bnc.lt |
 | smap.littlefreelibrary.org | custom.bnc.lt |
 | smartcharge.tupimob.com | custom.bnc.lt |
 | smpyrakis.openapp.link | custom.bnc.lt |
@@ -4818,6 +4850,7 @@
 | test.thei.co | custom.bnc.lt |
 | test2.app.mobilapp.io | custom.bnc.lt |
 | test2.majelan.com | custom.bnc.lt |
+| testapp.csewhy.com | custom.bnc.lt |
 | testapp.panorama.id | custom.bnc.lt |
 | testapp.puneeatouts.in | custom.bnc.lt |
 | testapplink.flightbridge.com | custom.bnc.lt |
@@ -4838,7 +4871,6 @@
 | testreferral.upay.lk | custom.bnc.lt |
 | testsocial.eduthrill.com | custom.bnc.lt |
 | testsocial.talenttitan.com | custom.bnc.lt |
-| testurl.wind.app | custom.bnc.lt |
 | thaizab.openapp.link | custom.bnc.lt |
 | the.foodium.app | custom.bnc.lt |
 | the.hhapp.org | custom.bnc.lt |
@@ -4918,6 +4950,7 @@
 | uatshare.entertainment.com | custom.bnc.lt |
 | uk.cost.co | custom.bnc.lt |
 | uk.omaze.app | custom.bnc.lt |
+| ungdung.copbeo.com | custom.bnc.lt |
 | uni.okane-reco-plus.com | custom.bnc.lt |
 | universal.okane-reco-plus.com | custom.bnc.lt |
 | universal.shakaguide.com | custom.bnc.lt |
@@ -4927,10 +4960,10 @@
 | upzz.tupimob.com | custom.bnc.lt |
 | ur.b.inhaabit.com | custom.bnc.lt |
 | urbanburger.openapp.link | custom.bnc.lt |
+| urbancharge.tupimob.com | custom.bnc.lt |
 | url.doctime.com.bd | custom.bnc.lt |
 | url.fin.com | custom.bnc.lt |
 | url.kounsel.link | custom.bnc.lt |
-| url.wind.app | custom.bnc.lt |
 | url6382.generationenvironment.com | custom.bnc.lt |
 | us.app.puma.com | custom.bnc.lt |
 | use.curbngo.com | custom.bnc.lt |
@@ -5021,6 +5054,7 @@
 | wsfc.topya.com | custom.bnc.lt |
 | www.agrafa.openapp.link | custom.bnc.lt |
 | www.bfg.loanzify.app | custom.bnc.lt |
+| www.chicktok.openapp.link | custom.bnc.lt |
 | www.devishetty.com | custom.bnc.lt |
 | www.fundsola.com | custom.bnc.lt |
 | www.gawayez.e-postserv.com | custom.bnc.lt |
@@ -5030,7 +5064,6 @@
 | www.link.amprewards.com.au | custom.bnc.lt |
 | www.loanzify.app | custom.bnc.lt |
 | www.nikitas.openapp.link | custom.bnc.lt |
-| www.smpgn.co | custom.bnc.lt |
 | www.vidco.eu.org | custom.bnc.lt |
 | www.yourapplink.com | custom.bnc.lt |
 | x.beast.gives | custom.bnc.lt |
@@ -5319,6 +5352,7 @@
 | b22.ifly.southwest.com | thirdparty.bnc.lt |
 | b23.ifly.southwest.com | thirdparty.bnc.lt |
 | b24.ifly.southwest.com | thirdparty.bnc.lt |
+| b24.itravel.southwest.com | thirdparty.bnc.lt |
 | b30.prodrt.southwest.com | thirdparty.bnc.lt |
 | b30.stagert.southwest.com | thirdparty.bnc.lt |
 | bdtestsendpulse.branch.rocks | thirdparty.bnc.lt |
@@ -5514,6 +5548,7 @@
 | data.em.golfgalaxy.com | thirdparty.bnc.lt |
 | data.em.vrst.com | thirdparty.bnc.lt |
 | data.info.dcsg.com | thirdparty.bnc.lt |
+| data.info.golfgalaxy.com | thirdparty.bnc.lt |
 | data.marketing.email.nordstrom.com | thirdparty.bnc.lt |
 | data.marketing.email.nordstromrack.com | thirdparty.bnc.lt |
 | data.service.email.nordstrom.com | thirdparty.bnc.lt |
@@ -5714,6 +5749,7 @@
 | inform.liilix.com | thirdparty.bnc.lt |
 | iterable.convoy.com | thirdparty.bnc.lt |
 | kartik.devishetty.net | thirdparty.bnc.lt |
+| kfctt-bncprd.kfc.tt | thirdparty.bnc.lt |
 | kfctt-bncuat.kfc.tt | thirdparty.bnc.lt |
 | kingnews.burgerking.co.za | thirdparty.bnc.lt |
 | l.comms.binge.com.au | thirdparty.bnc.lt |
@@ -6055,7 +6091,6 @@
 | track-test.workframe.com | thirdparty.bnc.lt |
 | track.cafu.com | thirdparty.bnc.lt |
 | track.gleeph.net | thirdparty.bnc.lt |
-| track.listings.flyhomes.com | thirdparty.bnc.lt |
 | track.newsletter.azafashions.com | thirdparty.bnc.lt |
 | track.newsplug.com | thirdparty.bnc.lt |
 | track.roomster.com | thirdparty.bnc.lt |

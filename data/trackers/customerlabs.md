@@ -10,6 +10,7 @@
     * bewsgxy.customers.1p-data.co
     * bmdffai.customers.1p-data.co
     * bpftoyh.customers.1p-data.co
+    * bqblubg.customers.1p-data.co
     * bzljqlx.customers.1p-data.co
     * cdskjrg.customers.1p-data.co
     * cgcutav.customers.1p-data.co
@@ -63,6 +64,7 @@
 | bewsgxy.solidandstriped.com | bewsgxy.customers.1p-data.co |
 | bmdffai.zerowastestore.com | bmdffai.customers.1p-data.co |
 | bpftoyh.chamelo.com | bpftoyh.customers.1p-data.co |
+| bqblubg.trubrain.com | bqblubg.customers.1p-data.co |
 | bzljqlx.elietahari.com | bzljqlx.customers.1p-data.co |
 | cdskjrg.giliarto.com | cdskjrg.customers.1p-data.co |
 | cgcutav.kitaskin.com | cgcutav.customers.1p-data.co |

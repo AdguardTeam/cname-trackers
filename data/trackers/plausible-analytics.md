@@ -300,7 +300,6 @@
 | stats.buddiy.net | custom.plausible.io |
 | stats.bungeefit.co.uk | custom.plausible.io |
 | stats.byma.com.br | custom.plausible.io |
-| stats.byterocket.dev | custom.plausible.io |
 | stats.cassidyjames.com | custom.plausible.io |
 | stats.catholicluv.com | custom.plausible.io |
 | stats.centralswindonnorth-pc.gov.uk | custom.plausible.io |
@@ -534,7 +533,6 @@
 | stats.petanode.com | custom.plausible.io |
 | stats.petr.codes | custom.plausible.io |
 | stats.phili.pe | custom.plausible.io |
-| stats.photographer.com.au | custom.plausible.io |
 | stats.pinoymusicstation.com | custom.plausible.io |
 | stats.pitstone.co.uk | custom.plausible.io |
 | stats.planxti.com | custom.plausible.io |

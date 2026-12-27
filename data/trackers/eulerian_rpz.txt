@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797255599381        ; Serial
+           1798405723046        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -62,7 +62,6 @@ ar.i-run.fr CNAME .
 ar1.atchoumrock.com CNAME .
 avlr.pincettemtl.com CNAME .
 axb4.vivabox.it CNAME .
-b1n.carabins.umontreal.ca CNAME .
 ba6b45do.eulerian.io CNAME .
 bch8.destinia.co CNAME .
 bdj5.terrassesmontecarlosbm.com CNAME .
@@ -71,12 +70,11 @@ bft5.destinia.fr CNAME .
 bja2.destinia.cz CNAME .
 bk.brookeo.fr CNAME .
 bm22.baronmag.com CNAME .
-bn.voyage-prive.com CNAME .
 bo2.bordee.qc.ca CNAME .
-bpe2.destinia.co.il CNAME .
 brv0.bravomusique.com CNAME .
 bum7.bymycar.fr CNAME .
 bvz5.destinia.com.tr CNAME .
+c0p.cepsum.umontreal.ca CNAME .
 c45cc75f.eulerian.io CNAME .
 c4dv.copinesdevoyage.com CNAME .
 c4fyt.tremblant.ca CNAME .
@@ -108,6 +106,7 @@ ct6.chansontadoussac.com CNAME .
 ctr5.culture3r.com CNAME .
 cvi6.destinia.qa CNAME .
 cyf9.destinia.cl CNAME .
+d0f.le-dauphin.com CNAME .
 d62e9cfa.eulerian.io CNAME .
 da3.delicesdautomne.com CNAME .
 da85edd2.eulerian.io CNAME .
@@ -193,9 +192,6 @@ ea.topsante.com CNAME .
 ea.toscane-boutique.fr CNAME .
 ea.venta-del-diablo.com CNAME .
 ea.vivus.es CNAME .
-ea.voyage-prive.co.uk CNAME .
-ea.voyage-prive.es CNAME .
-ea.voyage-prive.it CNAME .
 ea.warnerbros.fr CNAME .
 ecorp.eulerian.io CNAME .
 ed2.ledq.qc.ca CNAME .
@@ -204,7 +200,6 @@ edfaba3a.eulerian.io CNAME .
 ef.futuroscope.com CNAME .
 efbdcd3b.eulerian.io CNAME .
 eit3.destinia.nl CNAME .
-ek8.voyage-prive.com CNAME .
 erdev-next.eulerian.io CNAME .
 erdev-stable.eulerian.io CNAME .
 erdev1.eulerian.io CNAME .
@@ -253,18 +248,17 @@ eulerian.tgv-europe.it CNAME .
 eulerian.tgv-europe.lu CNAME .
 eulerian.tgv-europe.nl CNAME .
 eulerian.thalasseo.com CNAME .
-eulerian.voyage-prive.com CNAME .
 eultech.fnac.com CNAME .
 exchange.eulerian.io CNAME .
 exd4.destinia.com.au CNAME .
 f0nn.oney.fr CNAME .
-f2.voyage-prive.com CNAME .
 f2f89od5.eulerian.io CNAME .
 f3o683f9.eulerian.io CNAME .
 f8c8o45a.eulerian.io CNAME .
 f925caf3.eulerian.io CNAME .
 fa9dcdaf.eulerian.io CNAME .
 fal2.carrefour-banque.fr CNAME .
+fb669a45.eulerian.io CNAME .
 fbu8.hoteldeparismontecarlo.com CNAME .
 fbu8.hotelhermitagemontecarlo.com CNAME .
 fbu8.monte-carlo-beach.com CNAME .
@@ -289,6 +283,7 @@ fvmw.maggieoakes.com CNAME .
 fzb5.laboratoire-giphar.fr CNAME .
 fze8.carrefour-banque.fr CNAME .
 g1be.swisslife-direct.fr CNAME .
+gb1.genevievebilodeau.com CNAME .
 gc72o423.eulerian.io CNAME .
 gdm1.toner.fr CNAME .
 gf7t.cheques-cadeaux-culturels.fr CNAME .
@@ -361,7 +356,6 @@ mt3.maisontheatre.com CNAME .
 mud4.destinia.com.eg CNAME .
 mva1.maeva.com CNAME .
 mwf7.montecarlowellness.com CNAME .
-ncx2.voyage-prive.it CNAME .
 ne.futuroscope.com CNAME .
 net1.netski.com CNAME .
 netc.sfr.fr CNAME .
@@ -399,7 +393,6 @@ p.pmu.fr CNAME .
 pcnphysio-com.ca-eulerian.net CNAME .
 pda7.placedesarts.com CNAME .
 pdv2.lepointdevente.com CNAME .
-pgt1.voyage-prive.es CNAME .
 phve.dila.gouv.fr CNAME .
 phve.dila.premier-ministre.gouv.fr CNAME .
 pi2.pieuvre.ca CNAME .
@@ -444,7 +437,6 @@ rnmb.legifrance.gouv.fr CNAME .
 rqnn.funjet.com CNAME .
 rup5.destinia.ru CNAME .
 rvz9.destinia.co.ro CNAME .
-rwl.tremblant.ca CNAME .
 rxzz.metcalfehotel.com CNAME .
 ry0.rythmefm.com CNAME .
 s4e8.cascades.com CNAME .
@@ -469,10 +461,10 @@ ssrlot.lotoquebec.com CNAME .
 ssy7.destinia.com.ua CNAME .
 st2.sat.qc.ca CNAME .
 st9.sorstu.ca CNAME .
-su1.les-suites.ca CNAME .
 sxbj.gasparmtl.com CNAME .
 t.pmu.fr CNAME .
 t.voyages-sncf.com CNAME .
+t0y.toyota.ca CNAME .
 t9h2.ricardocuisine.com CNAME .
 t9k3a.jeanpaulfortin.com CNAME .
 td3.teesriduniyatheatre.com CNAME .
@@ -505,14 +497,9 @@ uwy4.aegon.es CNAME .
 v.oney.es CNAME .
 v.oui.sncf CNAME .
 v.perfumesclub.com CNAME .
-vbe.voyage-prive.be CNAME .
-vch.voyage-prive.ch CNAME .
-vde1.voyage-prive.de CNAME .
-vfo.voyage-prive.co.uk CNAME .
 vfo4.carrefour-banque.fr CNAME .
 vgo.vegaoo.com CNAME .
 vgo.vegaoopro.com CNAME .
-vnl1.voyage-prive.nl CNAME .
 vp3.concertsvoxpopuli.com CNAME .
 vpl.voyage-prive.pl CNAME .
 wbfb.espacevieuxport.com CNAME .
@@ -525,11 +512,16 @@ wlp3.aegon.es CNAME .
 wnd2.destinia.cat CNAME .
 wph2.destinia.us CNAME .
 wqs4.destinia.pt CNAME .
+www.attribution-day.fr CNAME .
+www.attributionday.com CNAME .
+www.attributionday.fr CNAME .
 www.erdev1.eulerian.io CNAME .
 www.erdev5.eulerian.io CNAME .
 www.eulerian.cloud CNAME .
+www.euleriantech.fr CNAME .
 www.euleriantechnologies.fr CNAME .
 www.mastertag.fr CNAME .
+www.tag-master.fr CNAME .
 wzzn.vie-publique.fr CNAME .
 xay5o.toscane-boutique.fr CNAME .
 xgtv.atuvu.ca CNAME .
@@ -537,8 +529,6 @@ xifj.applevacations.com CNAME .
 xjq5.belambra.be CNAME .
 xya4.groupefsc.com CNAME .
 yacq.carletto-ottawa.com CNAME .
-yf5.voyage-prive.at CNAME .
-yoc.younited-credit.com CNAME .
 ysl3.destinia.ec CNAME .
 yyi7.consobaby.de CNAME .
 zdi0.destinia.cr CNAME .
@@ -547,20 +537,19 @@ zkc5.fleurancenature.fr CNAME .
 zlm2.ecetech.fr CNAME .
 znq9.destinia.mx CNAME .
 zrw1.destinia.jp CNAME .
-zs.voyage-prive.com CNAME .
 zsi7.destinia.do CNAME .
 zum7cc.oui.sncf CNAME .
 zyq2.destinia.sk CNAME .
+b1n.carabins.umontreal.ca CNAME .
 c0i.ckoi.com CNAME .
-c0p.cepsum.umontreal.ca CNAME .
-d0f.le-dauphin.com CNAME .
 d2u.dauphinquebec.com CNAME .
 eat9.thebeat925.ca CNAME .
 erb.tremblant.ca CNAME .
 hk2d.tourismemauricie.com CNAME .
 l2i.qualityinnlevis.com CNAME .
 nym5c.bonlook.com CNAME .
-t0y.toyota.ca CNAME .
+rwl.tremblant.ca CNAME .
+su1.les-suites.ca CNAME .
 www.mis.tourisme-montreal.org CNAME .
 yio.tremblant.ca CNAME .
 ea.mnt.fr CNAME .

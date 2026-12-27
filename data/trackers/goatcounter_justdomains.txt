@@ -15,6 +15,7 @@ analytics.law.badriver-nsn.gov
 analytics.law.cityofsanmateo.org
 analytics.law.kiowatribe.org
 analytics.law.lco-nsn.gov
+analytics.law.menominee-nsn.gov
 analytics.law.mohican.com
 analytics.law.sanipueblo.org
 analytics.law.tmchippewa.com
@@ -50,6 +51,7 @@ counter.shens.world
 counter.storydragon.nl
 da-stats.sladewatkins.net
 dcss.dc.paulonet.eu
+dont-be-a-stranger.isbonora.com
 dot-com-stats.sladewatkins.net
 g.beesbuzz.biz
 g.sockpuppet.band
@@ -94,6 +96,7 @@ goatcounter.thedave.photos
 goats.stoutlabs.com
 goatstats.fiesta.plus
 gtcntr.enamya.me
+info.becomeinsignificant.com
 kakariko.stats.rogueportmedia.com
 metrics.auspexai.network
 metrixstats.meter.wiki
@@ -101,6 +104,7 @@ moo.geopogs.party
 novi.webnovi.eu
 nyan.astericy.com
 pageviews.unbegames.com
+ping.innonate.com
 report.heimstaette-zug.ch
 report.khionesnowboards.ch
 s.mpanel.biz
@@ -181,7 +185,6 @@ stats.gopikrishna.dev
 stats.grimpixels.com
 stats.guillego.com
 stats.gwyer.net
-stats.hadejkde.cz
 stats.hanji.sxzz.moe
 stats.haseebmajid.dev
 stats.hdyar.com
@@ -207,6 +210,7 @@ stats.jmmr.dev
 stats.johanneswienke.de
 stats.jonaslieb.de
 stats.k94.ch
+stats.karimn.co
 stats.kc.ie
 stats.kelly4frostburg.com
 stats.kev.bar
@@ -234,7 +238,6 @@ stats.matteocroce.it
 stats.mausoleum.me
 stats.mele.dev
 stats.merrell.dev
-stats.mijntool.nl
 stats.mmn.ca
 stats.monoid.free
 stats.mrzool.cc
@@ -243,8 +246,10 @@ stats.msol.io
 stats.mykiwi.blog
 stats.ngdangtu.com
 stats.niravraval.com
+stats.notactuallyready.wiki
 stats.nullzwo.dev
 stats.oidc-provider.dev
+stats.ominini.com
 stats.opensurge2d.org
 stats.otbivnoe.ru
 stats.pamcarter.net
@@ -259,6 +264,7 @@ stats.programmershideaway.dev
 stats.pttrn.io
 stats.pverte.me
 stats.pvme.omg.lol
+stats.qupata.ge
 stats.r18.dev
 stats.rama.nz
 stats.raycordlegends.com
@@ -291,6 +297,7 @@ stats.swimblueprint.com
 stats.szittai.cloud
 stats.szorty.space
 stats.tdurand.com
+stats.teamegger.ch
 stats.textstat.org
 stats.theadnyeusarchive.app
 stats.thepalettehive.com

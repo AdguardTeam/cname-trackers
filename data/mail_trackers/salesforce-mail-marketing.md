@@ -11,6 +11,7 @@
     * 200608._domainkey.exacttarget.com
     * 50dkim1._domainkey.s50.exacttarget.com
     * 51dkim1._domainkey.s51.exacttarget.com
+    * 5dkim1._domainkey.s5.exacttarget.com
     * anonymous.s1.qa1.exacttarget.com
     * b.s11.login.ciam.exacttarget.com
     * b.s12.login.ciam.exacttarget.com
@@ -19,8 +20,6 @@
     * bounce.s4.exacttarget.com
     * bounce.s51.exacttarget.com
     * click.boa.exacttarget.com
-    * click.exacttarget.com
-    * click.s1.qa1.exacttarget.com
     * click.s12.exacttarget.com
     * click.s13.exacttarget.com
     * click.s3.qa1.exacttarget.com
@@ -203,6 +202,7 @@
 | 11dkim1._domainkey.email1.onduo.com | 11dkim1._domainkey.s11.exacttarget.com |
 | 11dkim1._domainkey.info.ambetterhealth.com | 11dkim1._domainkey.s11.exacttarget.com |
 | 11dkim1._domainkey.legacy.capitalgrowthmodel.com | 11dkim1._domainkey.s11.exacttarget.com |
+| 11dkim1._domainkey.marketing.kraken.com | 11dkim1._domainkey.s11.exacttarget.com |
 | 11dkim1._domainkey.mc.ihg.com | 11dkim1._domainkey.s11.exacttarget.com |
 | 11dkim1._domainkey.mccb.chase.com | 11dkim1._domainkey.s11.exacttarget.com |
 | 11dkim1._domainkey.mch.chase.com | 11dkim1._domainkey.s11.exacttarget.com |
@@ -219,6 +219,7 @@
 | 12dkim1._domainkey.em.disneystore.com | 12dkim1._domainkey.s12.exacttarget.com |
 | 12dkim1._domainkey.em.pokemon.com | 12dkim1._domainkey.s12.exacttarget.com |
 | 12dkim1._domainkey.email.health.amazon.com | 12dkim1._domainkey.s12.exacttarget.com |
+| 12dkim1._domainkey.email.tryhubster.com | 12dkim1._domainkey.s12.exacttarget.com |
 | 12dkim1._domainkey.emails.paypal.com | 12dkim1._domainkey.s12.exacttarget.com |
 | 12dkim1._domainkey.experiencia.carrefour.com.ar | 12dkim1._domainkey.s12.exacttarget.com |
 | 12dkim1._domainkey.fastlane-emails.paypal.com | 12dkim1._domainkey.s12.exacttarget.com |
@@ -233,6 +234,7 @@
 | 13dkim1._domainkey.comcast.com | 13dkim1._domainkey.s13.exacttarget.com |
 | 13dkim1._domainkey.homes.penfed.org | 13dkim1._domainkey.s13.exacttarget.com |
 | 13dkim1._domainkey.mail-mycredit.bankofamerica.com | 13dkim1._domainkey.s13.exacttarget.com |
+| 13dkim1._domainkey.mail.emea.weber.com | 13dkim1._domainkey.s13.exacttarget.com |
 | 13dkim1._domainkey.message.penfed.org | 13dkim1._domainkey.s13.exacttarget.com |
 | 13dkim1._domainkey.messaging.ultimateears.com | 13dkim1._domainkey.s13.exacttarget.com |
 | 13dkim1._domainkey.mycreditnavigator.penfed.org | 13dkim1._domainkey.s13.exacttarget.com |
@@ -266,6 +268,12 @@
 | 51dkim1._domainkey.mail.tipp3.at | 51dkim1._domainkey.s51.exacttarget.com |
 | 51dkim1._domainkey.mail.winwin.at | 51dkim1._domainkey.s51.exacttarget.com |
 | 51dkim1._domainkey.web.wtf.pt | 51dkim1._domainkey.s51.exacttarget.com |
+| 5dkim1._domainkey.customerassist.bankofamerica.com | 5dkim1._domainkey.s5.exacttarget.com |
+| 5dkim1._domainkey.ealerts.bankofamerica.com | 5dkim1._domainkey.s5.exacttarget.com |
+| 5dkim1._domainkey.emcom.bankofamerica.com | 5dkim1._domainkey.s5.exacttarget.com |
+| 5dkim1._domainkey.ims.bankofamerica.com | 5dkim1._domainkey.s5.exacttarget.com |
+| 5dkim1._domainkey.receipts.bankofamerica.com | 5dkim1._domainkey.s5.exacttarget.com |
+| 5dkim1._domainkey.servicing.bankofamerica.com | 5dkim1._domainkey.s5.exacttarget.com |
 | click.informa.zurich.es | 63cpm5g.ng.impervadns.net |
 | view.informa.zurich.es | 6eobr8s.ng.impervadns.net |
 | click.a.realinsurance.com.au | a1467.b.akamai.net |
@@ -362,7 +370,6 @@
 | click.e.audi.nl | a1467.b.akamai.net |
 | click.e.austin360.com | a1467.b.akamai.net |
 | click.e.avg.com | a1467.b.akamai.net |
-| click.e.bauer-media.com.au | a1467.b.akamai.net |
 | click.e.bgca.org | a1467.b.akamai.net |
 | click.e.boeingservices.com | a1467.b.akamai.net |
 | click.e.brighton.com | a1467.b.akamai.net |
@@ -370,6 +377,7 @@
 | click.e.cervejariacolorado.com.br | a1467.b.akamai.net |
 | click.e.clifbar.com | a1467.b.akamai.net |
 | click.e.daytonacollege.edu | a1467.b.akamai.net |
+| click.e.daytondailynews.com | a1467.b.akamai.net |
 | click.e.eatstreet.com | a1467.b.akamai.net |
 | click.e.f-secure.com | a1467.b.akamai.net |
 | click.e.footballfamily.com.au | a1467.b.akamai.net |
@@ -428,6 +436,7 @@
 | click.email-irusa.org | a1467.b.akamai.net |
 | click.email-iuw.org | a1467.b.akamai.net |
 | click.email-lincoln.com | a1467.b.akamai.net |
+| click.email-merckgroup.com | a1467.b.akamai.net |
 | click.email-nrinstitute.org | a1467.b.akamai.net |
 | click.email-orvis.co.uk | a1467.b.akamai.net |
 | click.email-puma.com | a1467.b.akamai.net |
@@ -540,6 +549,7 @@
 | click.email.radins.com | a1467.b.akamai.net |
 | click.email.raise.com | a1467.b.akamai.net |
 | click.email.revolutiongolf.com | a1467.b.akamai.net |
+| click.email.rio.cloud | a1467.b.akamai.net |
 | click.email.roosterteeth.com | a1467.b.akamai.net |
 | click.email.singsaver.com.sg | a1467.b.akamai.net |
 | click.email.skype.com | a1467.b.akamai.net |
@@ -600,6 +610,7 @@
 | click.et.lids.com | a1467.b.akamai.net |
 | click.et.mail.hockeytv.com | a1467.b.akamai.net |
 | click.et.orbitz.com | a1467.b.akamai.net |
+| click.et.tessco.com | a1467.b.akamai.net |
 | click.et.thelimited.com | a1467.b.akamai.net |
 | click.et.usaa.com | a1467.b.akamai.net |
 | click.et.vw.com | a1467.b.akamai.net |
@@ -633,7 +644,6 @@
 | click.h33.hendrickdlr.com | a1467.b.akamai.net |
 | click.hartfordhc.org | a1467.b.akamai.net |
 | click.hcpspaceinfo.com | a1467.b.akamai.net |
-| click.hearing-sensation.com | a1467.b.akamai.net |
 | click.helix-email.com | a1467.b.akamai.net |
 | click.hfemail.sjm.com | a1467.b.akamai.net |
 | click.homecreditus-mail.com | a1467.b.akamai.net |
@@ -672,12 +682,14 @@
 | click.list.lonelyplanet.com | a1467.b.akamai.net |
 | click.littleocmulgeelodge-email.com | a1467.b.akamai.net |
 | click.lottery.ohio.gov | a1467.b.akamai.net |
+| click.m.akamongames.com | a1467.b.akamai.net |
 | click.m.mos.jp | a1467.b.akamai.net |
 | click.m30.mileonedlr.com | a1467.b.akamai.net |
 | click.mabproperty.com | a1467.b.akamai.net |
 | click.mag.bluenote.co.jp | a1467.b.akamai.net |
 | click.magneto.motordlr.com | a1467.b.akamai.net |
 | click.mail-unitedwayhouston.org | a1467.b.akamai.net |
+| click.mail.blu.com | a1467.b.akamai.net |
 | click.mail.brands4friends.de | a1467.b.akamai.net |
 | click.mail.casper.com | a1467.b.akamai.net |
 | click.mail.cedyna.co.jp | a1467.b.akamai.net |
@@ -734,6 +746,7 @@
 | click.marellaorders.com | a1467.b.akamai.net |
 | click.marketing-sportsmansguide.com | a1467.b.akamai.net |
 | click.marketing.bubbleroom.com | a1467.b.akamai.net |
+| click.marketing.foodandwinevic.com.au | a1467.b.akamai.net |
 | click.marketing.halens.com | a1467.b.akamai.net |
 | click.marketing.ischoolinitiative.com | a1467.b.akamai.net |
 | click.marketingcloud.valuepaymentsystems.com | a1467.b.akamai.net |
@@ -919,6 +932,7 @@
 | click.uwci.online | a1467.b.akamai.net |
 | click.uwstemail.com | a1467.b.akamai.net |
 | click.uwwc-email.org | a1467.b.akamai.net |
+| click.uwwesternct-email.com | a1467.b.akamai.net |
 | click.v25.eautodlr.com | a1467.b.akamai.net |
 | click.v26.eautodlr.com | a1467.b.akamai.net |
 | click.verabradleyemail.com | a1467.b.akamai.net |
@@ -963,6 +977,7 @@
 | tlhx-r7s82jj8w-cdwj0z1w-pnmy.click-sap.sfmc-marketing.com | a1467.b.akamai.net |
 | tlm03w78z9r2y9t-h39wm2d9sh8q.click-sap.sfmc-marketing.com | a1467.b.akamai.net |
 | tlm059kf-yj606k5w13527cnghdq.click-sap.sfmc-marketing.com | a1467.b.akamai.net |
+| tlnwjdwrqdk98djmhs-437vwzb7q.click-sap.sfmc-marketing.com | a1467.b.akamai.net |
 | tlpcb0n9vb7dtj0xdpmxzwzdmvsm.click-sap.sfmc-marketing.com | a1467.b.akamai.net |
 | tlpfb4vzcm96vh5j2q0lpmk-c-vq.click-sap.sfmc-marketing.com | a1467.b.akamai.net |
 | tlpj211lbds17x16xh58l52qc9-4.click-sap.sfmc-marketing.com | a1467.b.akamai.net |
@@ -996,8 +1011,6 @@
 | click.commercialbank.bankofamerica.com | click.boa.exacttarget.com |
 | click.gwim.bankofamerica.com | click.boa.exacttarget.com |
 | click.leasing.bankofamerica.com | click.boa.exacttarget.com |
-| email.doublevpartners.com | click.exacttarget.com |
-| tlqf7cg-tbvk2b8scsndlx34-m2q.click-sap.sfmc-marketingqa.com | click.s1.qa1.exacttarget.com |
 | click-clic.stg-transactions.canadapost-postescanada.ca | click.s12.exacttarget.com |
 | click-clic.transactions.canadapost-postescanada.ca | click.s12.exacttarget.com |
 | click.act.conservativedirect.com | click.s12.exacttarget.com |
@@ -1025,10 +1038,10 @@
 | click.clientes.clinicaeverest.cl | click.s12.exacttarget.com |
 | click.cloud.opatoday.com | click.s12.exacttarget.com |
 | click.cloud.uniminuto.edu | click.s12.exacttarget.com |
+| click.coles.suppliercentral.colesgroup.com.au | click.s12.exacttarget.com |
 | click.comfort-gallery.kameyakagu.jp | click.s12.exacttarget.com |
 | click.comm.metropolisindia.net | click.s12.exacttarget.com |
 | click.comms.betr.com.au | click.s12.exacttarget.com |
-| click.comms.gocardless.com | click.s12.exacttarget.com |
 | click.comms.gocardless.com | click.s12.exacttarget.com |
 | click.comms.leukaemia.org.nz | click.s12.exacttarget.com |
 | click.comms.splservices.com.au | click.s12.exacttarget.com |
@@ -1049,7 +1062,6 @@
 | click.deliver.lasership.com | click.s12.exacttarget.com |
 | click.digio-mail.com.au | click.s12.exacttarget.com |
 | click.digital-pharlab.com | click.s12.exacttarget.com |
-| click.digital.allcare.com.br | click.s12.exacttarget.com |
 | click.digital.sientra.com | click.s12.exacttarget.com |
 | click.dio-clinic.com | click.s12.exacttarget.com |
 | click.divulga.mktsebrae.com.br | click.s12.exacttarget.com |
@@ -1076,8 +1088,8 @@
 | click.edm.nothing.tech | click.s12.exacttarget.com |
 | click.edm.nothing.tech | click.s12.exacttarget.com |
 | click.edm.sony.tw | click.s12.exacttarget.com |
-| click.edm.sony.tw | click.s12.exacttarget.com |
 | click.edu.mindhubweb.com | click.s12.exacttarget.com |
+| click.eg.expediagroup.com | click.s12.exacttarget.com |
 | click.eg.expediagroup.com | click.s12.exacttarget.com |
 | click.em-parallelwireless.com | click.s12.exacttarget.com |
 | click.em.aplazo.mx | click.s12.exacttarget.com |
@@ -1092,8 +1104,8 @@
 | click.email-capify.com | click.s12.exacttarget.com |
 | click.email-mindgames.com | click.s12.exacttarget.com |
 | click.email-optimadermatology.com | click.s12.exacttarget.com |
-| click.email-optimadermatology.com | click.s12.exacttarget.com |
 | click.email-shoestation.com | click.s12.exacttarget.com |
+| click.email-sperotherapeutics.com | click.s12.exacttarget.com |
 | click.email-sperotherapeutics.com | click.s12.exacttarget.com |
 | click.email.505games.com | click.s12.exacttarget.com |
 | click.email.academyofchiropractic.com | click.s12.exacttarget.com |
@@ -1104,7 +1116,6 @@
 | click.email.bairesit.com.ar | click.s12.exacttarget.com |
 | click.email.bclions.com | click.s12.exacttarget.com |
 | click.email.betterplaceforests.com | click.s12.exacttarget.com |
-| click.email.bountyhunterrarewine.com | click.s12.exacttarget.com |
 | click.email.bountyhunterrarewine.com | click.s12.exacttarget.com |
 | click.email.buenavistadelrincon.com | click.s12.exacttarget.com |
 | click.email.bylinebank.com | click.s12.exacttarget.com |
@@ -1125,21 +1136,23 @@
 | click.email.getsporttrade.com | click.s12.exacttarget.com |
 | click.email.gigroup.inf.br | click.s12.exacttarget.com |
 | click.email.gitlab.cn | click.s12.exacttarget.com |
-| click.email.grupoperfecta.com.py | click.s12.exacttarget.com |
 | click.email.guideline.com | click.s12.exacttarget.com |
 | click.email.hatley.com | click.s12.exacttarget.com |
 | click.email.hbpizza.com | click.s12.exacttarget.com |
 | click.email.hennionandwalsh.com | click.s12.exacttarget.com |
 | click.email.hentleyfarm.com.au | click.s12.exacttarget.com |
 | click.email.honda.cl | click.s12.exacttarget.com |
+| click.email.honda.cl | click.s12.exacttarget.com |
 | click.email.honeybirdette.com | click.s12.exacttarget.com |
 | click.email.hsfcu.com | click.s12.exacttarget.com |
 | click.email.instinctpetfood.com | click.s12.exacttarget.com |
 | click.email.jaipurliving.com | click.s12.exacttarget.com |
 | click.email.kellerpostman.com | click.s12.exacttarget.com |
+| click.email.levelcapital.com | click.s12.exacttarget.com |
 | click.email.lifetakesmuscle.com | click.s12.exacttarget.com |
 | click.email.mainstreet.com | click.s12.exacttarget.com |
 | click.email.marvinreplacement.com | click.s12.exacttarget.com |
+| click.email.medora.com | click.s12.exacttarget.com |
 | click.email.metamail.com | click.s12.exacttarget.com |
 | click.email.millenniumphysician.com | click.s12.exacttarget.com |
 | click.email.moldsoft.com.br | click.s12.exacttarget.com |
@@ -1187,6 +1200,7 @@
 | click.emails.membersccu.org | click.s12.exacttarget.com |
 | click.emails.pajamagram.com | click.s12.exacttarget.com |
 | click.emails.spectrumbusiness.spectrum.com | click.s12.exacttarget.com |
+| click.emails.spectrumbusiness.spectrum.com | click.s12.exacttarget.com |
 | click.emails.vermontteddybear.com | click.s12.exacttarget.com |
 | click.energytexas.com | click.s12.exacttarget.com |
 | click.enews.kkpfg.com | click.s12.exacttarget.com |
@@ -1197,6 +1211,7 @@
 | click.farmloyalty.com | click.s12.exacttarget.com |
 | click.finamo.com.mx | click.s12.exacttarget.com |
 | click.flikcloud.com | click.s12.exacttarget.com |
+| click.fm.firstmedia.id | click.s12.exacttarget.com |
 | click.fm.firstmedia.id | click.s12.exacttarget.com |
 | click.foliatticasino.com | click.s12.exacttarget.com |
 | click.forms.ipi-singapore.org | click.s12.exacttarget.com |
@@ -1211,6 +1226,7 @@
 | click.go2.pjpower.com | click.s12.exacttarget.com |
 | click.hcp.karyopharm.com | click.s12.exacttarget.com |
 | click.hcp.nurtec.com | click.s12.exacttarget.com |
+| click.healthhub-email.internationalsos.com | click.s12.exacttarget.com |
 | click.healthhub-email.internationalsos.com | click.s12.exacttarget.com |
 | click.heart-p-ml.com | click.s12.exacttarget.com |
 | click.hello.activata.co.nz | click.s12.exacttarget.com |
@@ -1290,7 +1306,9 @@
 | click.mail.twinhealth.com | click.s12.exacttarget.com |
 | click.mail.venturecafeglobal.org | click.s12.exacttarget.com |
 | click.mail.yandy.com | click.s12.exacttarget.com |
+| click.mail.yandy.com | click.s12.exacttarget.com |
 | click.mailer.coventry.com | click.s12.exacttarget.com |
+| click.mailer.sgcarmart.com | click.s12.exacttarget.com |
 | click.mailer.sgcarmart.com | click.s12.exacttarget.com |
 | click.mailers.aisglass.com | click.s12.exacttarget.com |
 | click.manras-tech.com | click.s12.exacttarget.com |
@@ -1299,12 +1317,12 @@
 | click.marketing.alekosupport.com | click.s12.exacttarget.com |
 | click.marketing.atcu.com | click.s12.exacttarget.com |
 | click.marketing.bakerhughes.com | click.s12.exacttarget.com |
-| click.marketing.bakerhughes.com | click.s12.exacttarget.com |
 | click.marketing.byebyehouse.com | click.s12.exacttarget.com |
 | click.marketing.ccue.ca | click.s12.exacttarget.com |
 | click.marketing.crossbreedholsters.com | click.s12.exacttarget.com |
 | click.marketing.ekmtc.com | click.s12.exacttarget.com |
 | click.marketing.farmalisto.com | click.s12.exacttarget.com |
+| click.marketing.fiskerinc.com | click.s12.exacttarget.com |
 | click.marketing.fiskerinc.com | click.s12.exacttarget.com |
 | click.marketing.gorilla.clinic | click.s12.exacttarget.com |
 | click.marketing.graniteescrow.com | click.s12.exacttarget.com |
@@ -1372,7 +1390,6 @@
 | click.relacionamento.artwalk.com.br | click.s12.exacttarget.com |
 | click.relacionamento.authenticfeet.com.br | click.s12.exacttarget.com |
 | click.rocventures-email.com | click.s12.exacttarget.com |
-| click.rocventures-email.com | click.s12.exacttarget.com |
 | click.s12.candymcnall.com | click.s12.exacttarget.com |
 | click.s12.sfmctest.com | click.s12.exacttarget.com |
 | click.safestreetssecure.com | click.s12.exacttarget.com |
@@ -1406,7 +1423,6 @@
 | click.tryalivemembers.net | click.s12.exacttarget.com |
 | click.tryaliveteam.com | click.s12.exacttarget.com |
 | click.tsvdigital.sssvida.com | click.s12.exacttarget.com |
-| click.tsvdigital.sssvida.com | click.s12.exacttarget.com |
 | click.unext-info.jp | click.s12.exacttarget.com |
 | click.unext-info.jp | click.s12.exacttarget.com |
 | click.updates.epaylater.in | click.s12.exacttarget.com |
@@ -1419,8 +1435,9 @@
 | click.vax4nev.com | click.s12.exacttarget.com |
 | click.viewstream-v.com | click.s12.exacttarget.com |
 | click.waphyto-info.com | click.s12.exacttarget.com |
-| click.waphyto-info.com | click.s12.exacttarget.com |
 | click.www.welciamembermc.welcia.co.jp | click.s12.exacttarget.com |
+| click.www.welciamembermc.welcia.co.jp | click.s12.exacttarget.com |
+| click.yulistamail.com | click.s12.exacttarget.com |
 | click.yulistamail.com | click.s12.exacttarget.com |
 | click.zurich.com | click.s12.exacttarget.com |
 | tl-0g20qnwf6scw52lb0w3mh87m8.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
@@ -1429,7 +1446,6 @@
 | tl-d2mpy89026spxjmnhnhppbqj0.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tl-rcy0fqc3kbypjb60g2s2btp-4.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tl-x3n68x6tkvc93l4nmp9ppzzv8.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
-| tl0cdgld339zhj89t939czzw8rb0.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tl0cdgld339zhj89t939czzw8rb0.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tl0pt1n55pp93mzjvjdpmy1yzr20.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tl10y91m4s3bkjwtbr99lns025t1.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
@@ -1465,7 +1481,6 @@
 | tl98kwvgcn9s87hwk5ctx39lx2k4.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tlbfvnqlxr9v8vpb52341qkgds34.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tlcqfd5jwn67g8--b18msmfr9hp1.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
-| tlcqfd5jwn67g8--b18msmfr9hp1.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tld37kd42sf8ppx90ch5k7m2-dm8.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tldly90wf-rxxb835hs7cfn5xw9m.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tldmx3bjlfdckl8g7rgd15gt8lqm.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
@@ -1480,6 +1495,7 @@
 | tlgwjrkk7wd86804rpbq015nld94.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tlh43bhwhp3h9716d4p791wbd6cy.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tlhh8l9kcx68756jwxytw6g6dl90.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
+| tlhydk4-c09ffvd29fstx1hytg84.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tlhydk4-c09ffvd29fstx1hytg84.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tljmw1tbdmf3pxvzktwzv7v741r4.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tljx09v-k5fdq9xsm0078b1y73n1.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
@@ -1504,7 +1520,6 @@
 | tlrlmt4ss2vg4mv1-wgrn2rgpm0q.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tlrvzrhpghqs19wczn8tkys9rszq.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tls68trtw5vhbh20hb5sjp7kgc34.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
-| tls7347ygfl9605k1m53gzzr5ky4.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tls7347ygfl9605k1m53gzzr5ky4.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tlsq7cl-lhj6c0jj6w0yzhxl79k4.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
 | tltcl08bg-ldwt4prhsgys-4xjy0.click-sap.sfmc-marketing.com | click.s12.exacttarget.com |
@@ -1541,6 +1556,7 @@
 | click.email.tandon.nyu.edu | click.s13.exacttarget.com |
 | click.email.wayward.com | click.s13.exacttarget.com |
 | click.email.webinarpanel.com | click.s13.exacttarget.com |
+| click.engagement.gemd.com | click.s13.exacttarget.com |
 | click.hob.net.br | click.s13.exacttarget.com |
 | click.indigoroadhospitality.com | click.s13.exacttarget.com |
 | click.info.birchwood.ca | click.s13.exacttarget.com |
@@ -1549,6 +1565,7 @@
 | click.m.lakeview.com | click.s13.exacttarget.com |
 | click.mail.shacombank.com.hk | click.s13.exacttarget.com |
 | click.mail.vctrainings.com | click.s13.exacttarget.com |
+| click.mailconcentradosdelcentro.com | click.s13.exacttarget.com |
 | click.marineatlantic.ca | click.s13.exacttarget.com |
 | click.mc.condoconta.com.br | click.s13.exacttarget.com |
 | click.mc.takakuureru.com | click.s13.exacttarget.com |
@@ -1562,10 +1579,10 @@
 | click.partner.doordash.com | click.s13.exacttarget.com |
 | click.pendleton-usa.com | click.s13.exacttarget.com |
 | click.primeair.amazon.com | click.s13.exacttarget.com |
+| click.primeair.amazon.com | click.s13.exacttarget.com |
 | click.s13.candymcnall.com | click.s13.exacttarget.com |
 | click.s13.sfmc-tlsprovisioning.com | click.s13.exacttarget.com |
 | click.s13.sfmctest.com | click.s13.exacttarget.com |
-| click.transnorte.com.br | click.s13.exacttarget.com |
 | click.webinar.grctrainingsonline.com | click.s13.exacttarget.com |
 | tl-2w5577vzhnkf5wjk85wtkq60y.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tl-77y1mhd0qv9zx3jtj1-dt5g10.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
@@ -1595,6 +1612,7 @@
 | tl75xt59f91mtmzjsnnphtxplmxq.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tl76cvk9c0t778-3lt2kbzl13x4m.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tl7kft48tpblt5nh3x2yj44bg9g1.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
+| tl7ldlvyyp75bwl5dtz-ly68pzz1.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tl7tmr1qql5d0hhx0sycn-2thd54.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tl7trpkh-5gq89454mz524gy6b3q.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tl82lgq--bc9b4h-jg438y0jytm8.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
@@ -1635,9 +1653,9 @@
 | tlm4dw5z456x8lj8yhz2kwxf5sj4.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlmggd3h6njq9fbplhc3d2p09f44.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlmjz5xn4j6z79xww4wh741zzn-4.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
+| tlmsgnb63mv6yw7jcb0t84szly84.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlmx6g191d9g9-ptbfncvz9y468q.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tln359zn24w7qp2j-k8hm6t22r70.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
-| tlnhl-xspp4wkwwcb-gvwy-j5rw0.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlnhl-xspp4wkwwcb-gvwy-j5rw0.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlnpnzyw7jpxsztztft4wblbcvly.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlpgl32x96dgwdst-06rjky494m1.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
@@ -1660,12 +1678,14 @@
 | tlv2rf7r3k2bz-r4vj01kbq549z8.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlv3mqwkpj0b1fytv-r5m6k8b0v0.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlv97fp9600ml620sqjb-7qk6p44.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
+| tlvk9dy1nq--88q8wq7b43g2kgny.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlwp44n35lhbj89-qfnlfvg9snl0.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlwr1pf2-tqcnn53x7t1nxkkfp-m.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlxnn9lrp3vdtqnyp7tg8s-fjn04.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlxs99xwt1y49kxrp4gthbdzln4y.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlxsj25p2ks13gtds9smgtd3w5h0.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tly4hvg1zzsxw0zrh74hggf7k5tq.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
+| tly5vq2qpwtpn3rv04d8q6tdbkbq.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlyk4zc4db53vwdx0dz2sxwz7br4.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlyy8js2txt9nk710n19zfdzj68q.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
 | tlz14nbxgc-x60smx10wjc9ptv1q.click-sap.sfmc-marketing.com | click.s13.exacttarget.com |
@@ -1701,7 +1721,6 @@
 | click.20250408-2.qa1s4.sfmc-tlsprovisioningqa.com | click.s4.qa1.exacttarget.com |
 | click.20250514.qa1s4.sfmc-tlsprovisioningqa.com | click.s4.qa1.exacttarget.com |
 | click.20250520.qa1s4.sfmc-tlsprovisioningqa.com | click.s4.qa1.exacttarget.com |
-| click.20260917.qa1s4.sfmc-tlsprovisioningqa.com | click.s4.qa1.exacttarget.com |
 | click.20260921-1.qa1s4.sfmc-tlsprovisioningqa.com | click.s4.qa1.exacttarget.com |
 | click.20260923-1.qa1s4.sfmc-tlsprovisioningqa.com | click.s4.qa1.exacttarget.com |
 | click.20260924-4.qa1s4.sfmc-tlsprovisioningqa.com | click.s4.qa1.exacttarget.com |
@@ -1718,6 +1737,7 @@
 | click.e.fe.training | click.s51.exacttarget.com |
 | click.e.healthxchange.com | click.s51.exacttarget.com |
 | click.e.muface.es | click.s51.exacttarget.com |
+| click.e.muface.es | click.s51.exacttarget.com |
 | click.ecom.reprocolor.fr | click.s51.exacttarget.com |
 | click.email.bibliomed.de | click.s51.exacttarget.com |
 | click.email.duab.eu | click.s51.exacttarget.com |
@@ -1731,14 +1751,13 @@
 | click.email.worldit.pt | click.s51.exacttarget.com |
 | click.emails.air-cosmos.com | click.s51.exacttarget.com |
 | click.emails.pharmacy.asda.com | click.s51.exacttarget.com |
-| click.emails.pharmacy.asda.com | click.s51.exacttarget.com |
 | click.gls-portugal.com | click.s51.exacttarget.com |
 | click.gls-portugal.com | click.s51.exacttarget.com |
 | click.hello.izilbeauty.com | click.s51.exacttarget.com |
 | click.helloaesinternational.com | click.s51.exacttarget.com |
 | click.i.aramex.com | click.s51.exacttarget.com |
 | click.i.selinafinance.co.uk | click.s51.exacttarget.com |
-| click.info.callmewine.com | click.s51.exacttarget.com |
+| click.i.selinafinance.co.uk | click.s51.exacttarget.com |
 | click.info.callmewine.com | click.s51.exacttarget.com |
 | click.info.fredmangroup.com | click.s51.exacttarget.com |
 | click.info.funmed.se | click.s51.exacttarget.com |
@@ -1761,11 +1780,12 @@
 | click.marketing.fastautotechnic.com.sa | click.s51.exacttarget.com |
 | click.marketing.fibr.com | click.s51.exacttarget.com |
 | click.marketing.hiltermann.nl | click.s51.exacttarget.com |
+| click.marketingrock.vedif.net | click.s51.exacttarget.com |
 | click.mkt.crea-energia.com | click.s51.exacttarget.com |
 | click.mkt.iotmart.com | click.s51.exacttarget.com |
 | click.news.gruppofarmacieitaliane.it | click.s51.exacttarget.com |
+| click.news.gruppofarmacieitaliane.it | click.s51.exacttarget.com |
 | click.news.student-factory.com | click.s51.exacttarget.com |
-| click.news.szigetfestival.com | click.s51.exacttarget.com |
 | click.news.szigetfestival.com | click.s51.exacttarget.com |
 | click.noticias.renault.es | click.s51.exacttarget.com |
 | click.plainte-en-ligne.masecurite.interieur.gouv.fr | click.s51.exacttarget.com |
@@ -1781,10 +1801,12 @@
 | click.test.mc.salesforce.com | click.s51.exacttarget.com |
 | click.tex.clubmedjobs.com | click.s51.exacttarget.com |
 | click.uol.ac.cy | click.s51.exacttarget.com |
+| click.uol.ac.cy | click.s51.exacttarget.com |
 | tl-1nl888twptf52khfxwmyyqrm0.click-sap.sfmc-marketing.com | click.s51.exacttarget.com |
 | tl-8jhyppy63-dkg5gdw3srmlqv4.click-sap.sfmc-marketing.com | click.s51.exacttarget.com |
 | tl-l579mlsq35nn5vdd4wx3n-9q4.click-sap.sfmc-marketing.com | click.s51.exacttarget.com |
 | tl0t4bxrjtt4lsrxl8twmy917bh4.click-sap.sfmc-marketing.com | click.s51.exacttarget.com |
+| tl2pwd30p26nvqf4mv15wdwb8xr4.click-sap.sfmc-marketing.com | click.s51.exacttarget.com |
 | tl2pwd30p26nvqf4mv15wdwb8xr4.click-sap.sfmc-marketing.com | click.s51.exacttarget.com |
 | tl3m3709-bh3v3myvvk6vqgymssy.click-sap.sfmc-marketing.com | click.s51.exacttarget.com |
 | tl6bbz98s427bx01pw-8v1zlhptm.click-sap.sfmc-marketing.com | click.s51.exacttarget.com |
@@ -1869,6 +1891,7 @@
 | click.care.comcast.com | click.virt.exacttarget.com |
 | click.careerbuilder-email.com | click.virt.exacttarget.com |
 | click.cartera-email.com | click.virt.exacttarget.com |
+| click.ccc.pandora.net | click.virt.exacttarget.com |
 | click.chairishnewsletter.com | click.virt.exacttarget.com |
 | click.chrysler-email.com | click.virt.exacttarget.com |
 | click.cirroenergy-email.com | click.virt.exacttarget.com |
@@ -1894,6 +1917,7 @@
 | click.cubcadet-email.com | click.virt.exacttarget.com |
 | click.customercare.eastlink.ca | click.virt.exacttarget.com |
 | click.customernotification.qualcomm.com | click.virt.exacttarget.com |
+| click.dc.bbt.com | click.virt.exacttarget.com |
 | click.deeplinking.sfmctest.com | click.virt.exacttarget.com |
 | click.destinationbloomingtonmn.org | click.virt.exacttarget.com |
 | click.diabetes.roche.com | click.virt.exacttarget.com |
@@ -1924,6 +1948,7 @@
 | click.e.littelfuse.com | click.virt.exacttarget.com |
 | click.e.mascocabinetry.com | click.virt.exacttarget.com |
 | click.e.nba.com | click.virt.exacttarget.com |
+| click.e.nbastore.eu | click.virt.exacttarget.com |
 | click.e.planittesting.com | click.virt.exacttarget.com |
 | click.e.plowhearth.com | click.virt.exacttarget.com |
 | click.e.pocketgeekhome.com | click.virt.exacttarget.com |
@@ -1989,7 +2014,6 @@
 | click.email-us.quadient.com | click.virt.exacttarget.com |
 | click.email.7-eleven.com | click.virt.exacttarget.com |
 | click.email.aaabanking.mi.aaa.com | click.virt.exacttarget.com |
-| click.email.agbirthdaycalendar.com | click.virt.exacttarget.com |
 | click.email.amfamconnect.com | click.virt.exacttarget.com |
 | click.email.ampcapital.com.au | click.virt.exacttarget.com |
 | click.email.anthem.com | click.virt.exacttarget.com |
@@ -2007,14 +2031,14 @@
 | click.email.britisheventing.com | click.virt.exacttarget.com |
 | click.email.callcommand.com | click.virt.exacttarget.com |
 | click.email.cardstore.com | click.virt.exacttarget.com |
-| click.email.carltoncardclub.americangreetings.com | click.virt.exacttarget.com |
-| click.email.cba.com.au | click.virt.exacttarget.com |
 | click.email.cci-ammunition.com | click.virt.exacttarget.com |
 | click.email.centrecommercial-partdieu.com | click.virt.exacttarget.com |
 | click.email.centro.de.westfield.com | click.virt.exacttarget.com |
 | click.email.cgdev.org | click.virt.exacttarget.com |
 | click.email.charteremails.com | click.virt.exacttarget.com |
+| click.email.chodov.cz.westfield.com | click.virt.exacttarget.com |
 | click.email.cignahk.com | click.virt.exacttarget.com |
+| click.email.cmellc-us.com | click.virt.exacttarget.com |
 | click.email.cmpmedica-usa.com | click.virt.exacttarget.com |
 | click.email.commercialrealestate.com.au | click.virt.exacttarget.com |
 | click.email.compusystems.com | click.virt.exacttarget.com |
@@ -2026,6 +2050,7 @@
 | click.email.discover.aaa.com | click.virt.exacttarget.com |
 | click.email.donauzentrum.at | click.virt.exacttarget.com |
 | click.email.donauzentrum.at.westfield.com | click.virt.exacttarget.com |
+| click.email.duesseldorf-arcaden.de | click.virt.exacttarget.com |
 | click.email.dunkindonuts.com | click.virt.exacttarget.com |
 | click.email.eastcentral.aaa.com | click.virt.exacttarget.com |
 | click.email.easttn.aaa.com | click.virt.exacttarget.com |
@@ -2049,6 +2074,7 @@
 | click.email.king.com | click.virt.exacttarget.com |
 | click.email.koeln-arcaden.de | click.virt.exacttarget.com |
 | click.email.lasvegas.com | click.virt.exacttarget.com |
+| click.email.lifeadvisor.com | click.virt.exacttarget.com |
 | click.email.lifeandstyle.fairfax.com.au | click.virt.exacttarget.com |
 | click.email.lifetimedigital.com | click.virt.exacttarget.com |
 | click.email.linksys.com | click.virt.exacttarget.com |
@@ -2061,7 +2087,6 @@
 | click.email.metropole.cz | click.virt.exacttarget.com |
 | click.email.microsoftrewards.com | click.virt.exacttarget.com |
 | click.email.mrinetwork.com | click.virt.exacttarget.com |
-| click.email.msn.americangreetings.com | click.virt.exacttarget.com |
 | click.email.mtw.aaa.com | click.virt.exacttarget.com |
 | click.email.myob.com | click.virt.exacttarget.com |
 | click.email.mystream.com | click.virt.exacttarget.com |
@@ -2078,10 +2103,10 @@
 | click.email.outback.com | click.virt.exacttarget.com |
 | click.email.pacers.com | click.virt.exacttarget.com |
 | click.email.packers.com | click.virt.exacttarget.com |
-| click.email.parcel2go.com | click.virt.exacttarget.com |
 | click.email.patientfusion.com | click.virt.exacttarget.com |
 | click.email.pegs.com | click.virt.exacttarget.com |
 | click.email.pemco.com | click.virt.exacttarget.com |
+| click.email.pfchangs.com | click.virt.exacttarget.com |
 | click.email.phideltatheta.org | click.virt.exacttarget.com |
 | click.email.ppgac.com | click.virt.exacttarget.com |
 | click.email.practicefusion.com | click.virt.exacttarget.com |
@@ -2105,8 +2130,11 @@
 | click.email.southdakota.aaa.com | click.virt.exacttarget.com |
 | click.email.southpa.aaa.com | click.virt.exacttarget.com |
 | click.email.stadshartamstelveen.nl | click.virt.exacttarget.com |
+| click.email.starzplayarabia.com | click.virt.exacttarget.com |
 | click.email.technology.fairfax.com.au | click.virt.exacttarget.com |
 | click.email.thesydneymagazine.com.au | click.virt.exacttarget.com |
+| click.email.tirebuyer.com | click.virt.exacttarget.com |
+| click.email.udd.cl | click.virt.exacttarget.com |
 | click.email.uk.westfield.com | click.virt.exacttarget.com |
 | click.email.unexpected-shopping.com | click.virt.exacttarget.com |
 | click.email.vans.com | click.virt.exacttarget.com |
@@ -2148,6 +2176,7 @@
 | click.eprizemail.com | click.virt.exacttarget.com |
 | click.erewards.marks.com | click.virt.exacttarget.com |
 | click.et.dickies.com | click.virt.exacttarget.com |
+| click.et.geonetric.com | click.virt.exacttarget.com |
 | click.etmailservices.com | click.virt.exacttarget.com |
 | click.eu.katespade.com | click.virt.exacttarget.com |
 | click.events.afr.com | click.virt.exacttarget.com |
@@ -2161,6 +2190,7 @@
 | click.fanshop.mlblists.com | click.virt.exacttarget.com |
 | click.fiat-email.com | click.virt.exacttarget.com |
 | click.flipkeyrentals.com | click.virt.exacttarget.com |
+| click.fmglobal.myriskmanagement.com | click.virt.exacttarget.com |
 | click.forefrontnetworks-email.com | click.virt.exacttarget.com |
 | click.ft.money-media.com | click.virt.exacttarget.com |
 | click.giorgioarmanibeauty-usa.com | click.virt.exacttarget.com |
@@ -2169,11 +2199,13 @@
 | click.gmeemail.com | click.virt.exacttarget.com |
 | click.gwaa-email.org | click.virt.exacttarget.com |
 | click.hayemails.com | click.virt.exacttarget.com |
+| click.hgtc.edu | click.virt.exacttarget.com |
 | click.homechoicestoresmarketing.com | click.virt.exacttarget.com |
 | click.homelending.chase.com | click.virt.exacttarget.com |
 | click.htlmail.com | click.virt.exacttarget.com |
 | click.hubspotemail.com | click.virt.exacttarget.com |
 | click.imemories-email.com | click.virt.exacttarget.com |
+| click.info-hinessecurities.com | click.virt.exacttarget.com |
 | click.info.ashoka.org | click.virt.exacttarget.com |
 | click.info.audi.es | click.virt.exacttarget.com |
 | click.info.copyright.com | click.virt.exacttarget.com |
@@ -2216,6 +2248,7 @@
 | click.mail-pennmutual.com | click.virt.exacttarget.com |
 | click.mail-pennsquare.com | click.virt.exacttarget.com |
 | click.mail-rushcard.com | click.virt.exacttarget.com |
+| click.mail-z8games.com | click.virt.exacttarget.com |
 | click.mail.bfwpub.com | click.virt.exacttarget.com |
 | click.mail.chaseb2b.com | click.virt.exacttarget.com |
 | click.mail.citizenslo.com | click.virt.exacttarget.com |
@@ -2244,6 +2277,7 @@
 | click.marketingbmdp.org | click.virt.exacttarget.com |
 | click.maxusaproducts.com | click.virt.exacttarget.com |
 | click.mc.apartments.com | click.virt.exacttarget.com |
+| click.mckesson-email.com | click.virt.exacttarget.com |
 | click.media.ieee.org | click.virt.exacttarget.com |
 | click.medicare.bcbsm.com | click.virt.exacttarget.com |
 | click.memberemail.com | click.virt.exacttarget.com |
@@ -2284,6 +2318,7 @@
 | click.northbaybusinessjournal-email.com | click.virt.exacttarget.com |
 | click.offers.elizabetharden.com | click.virt.exacttarget.com |
 | click.officeliveemail.com | click.virt.exacttarget.com |
+| click.oilersedge.com | click.virt.exacttarget.com |
 | click.opencourse.com | click.virt.exacttarget.com |
 | click.orders.homedepot.com | click.virt.exacttarget.com |
 | click.petaluma360-email.com | click.virt.exacttarget.com |
@@ -2303,6 +2338,7 @@
 | click.remail.macquarie.com | click.virt.exacttarget.com |
 | click.renownhealth.org | click.virt.exacttarget.com |
 | click.rentacenter-marketing.com | click.virt.exacttarget.com |
+| click.rentacenter-payments.com | click.virt.exacttarget.com |
 | click.reply.agoda-rewards.com | click.virt.exacttarget.com |
 | click.reply.dexmedia.com | click.virt.exacttarget.com |
 | click.reply.eastwestresorts.com | click.virt.exacttarget.com |
@@ -2331,6 +2367,7 @@
 | click.shop.lids.com | click.virt.exacttarget.com |
 | click.shop.mlsstore.com | click.virt.exacttarget.com |
 | click.sls.enewsaxs.com | click.virt.exacttarget.com |
+| click.socalgas.aclara.com | click.virt.exacttarget.com |
 | click.softwaresubscription2.bestbuy.com | click.virt.exacttarget.com |
 | click.songza-email.com | click.virt.exacttarget.com |
 | click.sonomanews-email.com | click.virt.exacttarget.com |
@@ -2376,6 +2413,7 @@
 | click.wspaupdates.org | click.virt.exacttarget.com |
 | click.wupay.westernunion.com | click.virt.exacttarget.com |
 | click.xcelenergy-emailnews.com | click.virt.exacttarget.com |
+| click.xpress.memberemail.com | click.virt.exacttarget.com |
 | click.yakimaherald-email.com | click.virt.exacttarget.com |
 | click.yezzprotect-email.com | click.virt.exacttarget.com |
 | click.ymcalouisville-email.org | click.virt.exacttarget.com |
@@ -2395,6 +2433,7 @@
 | tln1-kyt88czbvwz7vct3v3s9-wm.click-sap.sfmc-marketing.com | click.virt.exacttarget.com |
 | tlnmh-0d5-vzqskc198p-1x333t4.click-sap.sfmc-marketing.com | click.virt.exacttarget.com |
 | tlqd6lby2stqfn57wf7nks61lknq.click-sap.sfmc-marketing.com | click.virt.exacttarget.com |
+| tlqsfvn6t08mn0mvxqmwmhhjj-l8.click-sap.sfmc-marketing.com | click.virt.exacttarget.com |
 | tlrzhx1q9wcqs3fgy4b68f1jnnmq.click-sap.sfmc-marketing.com | click.virt.exacttarget.com |
 | tlthcg9z-9fsl6zcn91q7-mv4wr4.click-sap.sfmc-marketing.com | click.virt.exacttarget.com |
 | tltxn-5bn4875smpfqky8rp67r98.click-sap.sfmc-marketing.com | click.virt.exacttarget.com |
@@ -2646,6 +2685,7 @@
 | click.fcaindiagroup.com | click.virt.s10.exacttarget.com |
 | click.fitnesshut-email.com | click.virt.s10.exacttarget.com |
 | click.fourstargreenhouse.com | click.virt.s10.exacttarget.com |
+| click.frn-mail.com | click.virt.s10.exacttarget.com |
 | click.fzwines.com | click.virt.s10.exacttarget.com |
 | click.gabelliniautomobili.com | click.virt.s10.exacttarget.com |
 | click.get.readytohire.com | click.virt.s10.exacttarget.com |
@@ -2669,6 +2709,7 @@
 | click.info.genesis.com | click.virt.s10.exacttarget.com |
 | click.info.nnespana.es | click.virt.s10.exacttarget.com |
 | click.info.pixelbylabcorp.com | click.virt.s10.exacttarget.com |
+| click.info.rothelec.com | click.virt.s10.exacttarget.com |
 | click.info.tatacapital.co.in | click.virt.s10.exacttarget.com |
 | click.insights.business.vic.gov.au | click.virt.s10.exacttarget.com |
 | click.ism-usa-email.com | click.virt.s10.exacttarget.com |
@@ -2887,6 +2928,8 @@
 | tllv7v-7jkj3bds180k3jtn31t7y.click-sap.sfmc-marketing.com | click.virt.s10.exacttarget.com |
 | tlnw4njvmlyclj3wgv1trjq03p31.click-sap.sfmc-marketing.com | click.virt.s10.exacttarget.com |
 | tlp1mjkt4c9s60whjllj20qsj8zm.click-sap.sfmc-marketing.com | click.virt.s10.exacttarget.com |
+| tlq-cdxc4gkf4v2ltqq-dynxltsq.click-sap.sfmc-marketing.com | click.virt.s10.exacttarget.com |
+| tlqr2hzz34f28fwkq63kn4kv09g1.click-sap.sfmc-marketing.com | click.virt.s10.exacttarget.com |
 | tls6-0m1xtqrhddnp92c7q1hl031.click-sap.sfmc-marketing.com | click.virt.s10.exacttarget.com |
 | tlsc5ld1zd7rnj2hng2tvprpfzd1.click-sap.sfmc-marketing.com | click.virt.s10.exacttarget.com |
 | tlysk54v607tsfyfp0v607mfzny8.click-sap.sfmc-marketing.com | click.virt.s10.exacttarget.com |
@@ -2910,6 +2953,7 @@
 | click.agua.bebbia.com | click.virt.s11.exacttarget.com |
 | click.americanhartfordg.com | click.virt.s11.exacttarget.com |
 | click.anbtx-email.com | click.virt.s11.exacttarget.com |
+| click.apderm-email.com | click.virt.s11.exacttarget.com |
 | click.app-margo.me | click.virt.s11.exacttarget.com |
 | click.aps.att-mail.com | click.virt.s11.exacttarget.com |
 | click.artikaforliving.ca | click.virt.s11.exacttarget.com |
@@ -3019,6 +3063,7 @@
 | click.email-occfitsolutions.com | click.virt.s11.exacttarget.com |
 | click.email-publicimpact.com | click.virt.s11.exacttarget.com |
 | click.email-retireeducators.com | click.virt.s11.exacttarget.com |
+| click.email-reverie.com | click.virt.s11.exacttarget.com |
 | click.email-risepartnership.com | click.virt.s11.exacttarget.com |
 | click.email-seabags.com | click.virt.s11.exacttarget.com |
 | click.email-straine.com | click.virt.s11.exacttarget.com |
@@ -3085,6 +3130,7 @@
 | click.emailfocustreatment.com | click.virt.s11.exacttarget.com |
 | click.emailhimss.org | click.virt.s11.exacttarget.com |
 | click.emaillouisianadermatology.com | click.virt.s11.exacttarget.com |
+| click.emailmarketingsuzohapp.com | click.virt.s11.exacttarget.com |
 | click.emailmobiloans.com | click.virt.s11.exacttarget.com |
 | click.emailnetshoes.com | click.virt.s11.exacttarget.com |
 | click.emailnortheastdermatology.com | click.virt.s11.exacttarget.com |
@@ -3109,7 +3155,6 @@
 | click.flash.mylio.com | click.virt.s11.exacttarget.com |
 | click.free2move-email.com | click.virt.s11.exacttarget.com |
 | click.frl-research.facebookmail.com | click.virt.s11.exacttarget.com |
-| click.futurefemaleentrepreneurs.com.au | click.virt.s11.exacttarget.com |
 | click.gafutures-gsfc.com | click.virt.s11.exacttarget.com |
 | click.gardenforwildlife.email | click.virt.s11.exacttarget.com |
 | click.gbt-email.com | click.virt.s11.exacttarget.com |
@@ -3215,6 +3260,7 @@
 | click.marketing-gemplumbing.com | click.virt.s11.exacttarget.com |
 | click.marketing-goodyearlubricants.com | click.virt.s11.exacttarget.com |
 | click.marketing-hallerent.com | click.virt.s11.exacttarget.com |
+| click.marketing-homex.com | click.virt.s11.exacttarget.com |
 | click.marketing-mexarrend.mx | click.virt.s11.exacttarget.com |
 | click.marketing-pricesmart.com | click.virt.s11.exacttarget.com |
 | click.marketing-scheduleengine.com | click.virt.s11.exacttarget.com |
@@ -3342,6 +3388,7 @@
 | click.tallpoppy-email.co.nz | click.virt.s11.exacttarget.com |
 | click.tcr-holding.com | click.virt.s11.exacttarget.com |
 | click.team.rslc.gop | click.virt.s11.exacttarget.com |
+| click.team.wish.com | click.virt.s11.exacttarget.com |
 | click.telethonkids-email.org | click.virt.s11.exacttarget.com |
 | click.terriers.sfc.edu | click.virt.s11.exacttarget.com |
 | click.texasbaptists-email.com | click.virt.s11.exacttarget.com |
@@ -3440,6 +3487,7 @@
 | glidalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | glinteralid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | glivalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
+| gljbalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | glkvalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | glmac5alid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | glnovellbalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
@@ -3934,10 +3982,12 @@
 | glwww.streamalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | glwww.ticketsalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | glwww.wikialid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
+| glwww.wwwbalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | glyqalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | gogloszeniabalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | gprincebalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | gqid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
+| gremotebalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | greverse-proxybalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | griobalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | grype.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
@@ -4085,10 +4135,12 @@
 | www.fileserv-globalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | www.forum.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | www.gkvmbalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
+| www.gljbalid3.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | www.globalid3-controller.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | www.globalid3-subscription.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | www.globalid3orchid.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | www.globalid3retailer.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
+| www.globalid3smtpout.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | www.globalid3traffic.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | www.globalidpromotion.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | www.globalidwww.math.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
@@ -4119,71 +4171,83 @@
 | zdactzl96snkye37.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | zlxb04o25h359vtp.click.s11.sfmc-osl.com | click.virt.s11.exacttarget.com |
 | click-clic.stg-transactions.canadapost-postescanada.ca | click.virt.s12.exacttarget.com |
+| click.caixaseguradora.com.br | click.virt.s12.exacttarget.com |
 | click.campaign.simplivlearning.co | click.virt.s12.exacttarget.com |
 | click.campaign.trainhealthonline.com | click.virt.s12.exacttarget.com |
 | click.campanhas.telesenaemail.com.br | click.virt.s12.exacttarget.com |
-| click.comms.gocardless.com | click.virt.s12.exacttarget.com |
+| click.coles.suppliercentral.colesgroup.com.au | click.virt.s12.exacttarget.com |
 | click.contact.disneystore.com | click.virt.s12.exacttarget.com |
 | click.contact.shopdisney.com | click.virt.s12.exacttarget.com |
-| click.crm.sallymexico.com | click.virt.s12.exacttarget.com |
-| click.cs.alice.style | click.virt.s12.exacttarget.com |
-| click.digital.allcare.com.br | click.virt.s12.exacttarget.com |
-| click.e.rivierapartners.com | click.virt.s12.exacttarget.com |
+| click.digital-pharlab.com | click.virt.s12.exacttarget.com |
+| click.e-mail.quillbot.com | click.virt.s12.exacttarget.com |
 | click.edm.nothing.tech | click.virt.s12.exacttarget.com |
-| click.edm.sony.tw | click.virt.s12.exacttarget.com |
+| click.eg.expediagroup.com | click.virt.s12.exacttarget.com |
 | click.email-4implus.com | click.virt.s12.exacttarget.com |
 | click.email-australian-digital.com | click.virt.s12.exacttarget.com |
-| click.email-optimadermatology.com | click.virt.s12.exacttarget.com |
-| click.email.bountyhunterrarewine.com | click.virt.s12.exacttarget.com |
-| click.email.guideline.com | click.virt.s12.exacttarget.com |
+| click.email-sperotherapeutics.com | click.virt.s12.exacttarget.com |
+| click.email.honda.cl | click.virt.s12.exacttarget.com |
+| click.email.levelcapital.com | click.virt.s12.exacttarget.com |
+| click.email.medora.com | click.virt.s12.exacttarget.com |
 | click.email.neupro.com | click.virt.s12.exacttarget.com |
 | click.email.smartline.com.au | click.virt.s12.exacttarget.com |
 | click.email1.teachdoctors.com | click.virt.s12.exacttarget.com |
 | click.emails.spectrumbusiness.spectrum.com | click.virt.s12.exacttarget.com |
+| click.fm.firstmedia.id | click.virt.s12.exacttarget.com |
 | click.globalbuyer.alibaba.com | click.virt.s12.exacttarget.com |
-| click.go2.pjpower.com | click.virt.s12.exacttarget.com |
+| click.healthhub-email.internationalsos.com | click.virt.s12.exacttarget.com |
 | click.hello.teachable.com | click.virt.s12.exacttarget.com |
 | click.info.lightship.dev | click.virt.s12.exacttarget.com |
-| click.jacadi-info.com | click.virt.s12.exacttarget.com |
+| click.jumpstartmd-email.com | click.virt.s12.exacttarget.com |
+| click.mail-stackedskincare.com | click.virt.s12.exacttarget.com |
 | click.mail.avisos-lafise.com | click.virt.s12.exacttarget.com |
+| click.mail.gobicashmere.com | click.virt.s12.exacttarget.com |
+| click.mail.ovation.ca | click.virt.s12.exacttarget.com |
+| click.mail.poupex.com.br | click.virt.s12.exacttarget.com |
 | click.mail.saveamerica45.com | click.virt.s12.exacttarget.com |
-| click.mail.starvistalive.com | click.virt.s12.exacttarget.com |
 | click.mail.venturecafeglobal.org | click.virt.s12.exacttarget.com |
+| click.mail.yandy.com | click.virt.s12.exacttarget.com |
+| click.mailer.sgcarmart.com | click.virt.s12.exacttarget.com |
 | click.marketing-moshield.com | click.virt.s12.exacttarget.com |
-| click.marketing.bakerhughes.com | click.virt.s12.exacttarget.com |
+| click.marketing.fiskerinc.com | click.virt.s12.exacttarget.com |
 | click.mkt.demillus.com.br | click.virt.s12.exacttarget.com |
 | click.mktg1.paypal.com | click.virt.s12.exacttarget.com |
 | click.notifications.email.chargepoint.com | click.virt.s12.exacttarget.com |
 | click.partner.nianticlabs.com | click.virt.s12.exacttarget.com |
 | click.relacionamento-ifoodbeneficios.ifood.com.br | click.virt.s12.exacttarget.com |
-| click.rocventures-email.com | click.virt.s12.exacttarget.com |
+| click.relacionamento.authenticfeet.com.br | click.virt.s12.exacttarget.com |
 | click.salesforce.snowflake.com | click.virt.s12.exacttarget.com |
 | click.ship.vercel.com | click.virt.s12.exacttarget.com |
 | click.tryalivemembers.net | click.virt.s12.exacttarget.com |
-| click.tsvdigital.sssvida.com | click.virt.s12.exacttarget.com |
 | click.unext-info.jp | click.virt.s12.exacttarget.com |
 | click.updates.funko.com | click.virt.s12.exacttarget.com |
-| click.waphyto-info.com | click.virt.s12.exacttarget.com |
-| tl0cdgld339zhj89t939czzw8rb0.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
+| click.www.welciamembermc.welcia.co.jp | click.virt.s12.exacttarget.com |
+| click.yulistamail.com | click.virt.s12.exacttarget.com |
+| tl-rcy0fqc3kbypjb60g2s2btp-4.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
 | tl25q871nf-yf2sj11z19qnjt9fq.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
 | tl666tz9zx2w7mb-9-b9fb44syf0.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
-| tl6tkmstj6f6n3hvn9djygv2z2w4.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
-| tlbfvnqlxr9v8vpb52341qkgds34.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
-| tlcqfd5jwn67g8--b18msmfr9hp1.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
-| tlk9z1czg2jxb02s7526kbg1-pvm.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
-| tlm21lqngpvkv0lm7r6lz-0d3vmq.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
-| tls7347ygfl9605k1m53gzzr5ky4.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
-| tlzk9cp5f8hxmkcsrl4kmzfpc00m.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
+| tlhydk4-c09ffvd29fstx1hytg84.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
+| tlsq7cl-lhj6c0jj6w0yzhxl79k4.click-sap.sfmc-marketing.com | click.virt.s12.exacttarget.com |
 | click.campaign.compliancewebinars.com | click.virt.s13.exacttarget.com |
 | click.cloudninehospitals.com | click.virt.s13.exacttarget.com |
+| click.comunica.mdprecatorios.com.br | click.virt.s13.exacttarget.com |
+| click.email.abbviecare.ca | click.virt.s13.exacttarget.com |
 | click.email.tandon.nyu.edu | click.virt.s13.exacttarget.com |
+| click.engagement.gemd.com | click.virt.s13.exacttarget.com |
 | click.info.birchwood.ca | click.virt.s13.exacttarget.com |
 | click.m.lakeview.com | click.virt.s13.exacttarget.com |
 | click.mail.shacombank.com.hk | click.virt.s13.exacttarget.com |
+| click.mailconcentradosdelcentro.com | click.virt.s13.exacttarget.com |
 | click.mc.takakuureru.com | click.virt.s13.exacttarget.com |
 | click.messaging.logicool.co.jp | click.virt.s13.exacttarget.com |
 | click.partner.doordash.com | click.virt.s13.exacttarget.com |
-| tlnhl-xspp4wkwwcb-gvwy-j5rw0.click-sap.sfmc-marketing.com | click.virt.s13.exacttarget.com |
+| click.primeair.amazon.com | click.virt.s13.exacttarget.com |
+| tl0ycp96jk0qsjc7241qksdhjbr1.click-sap.sfmc-marketing.com | click.virt.s13.exacttarget.com |
+| tl3w1l888wsvnln769bcxrymz1b8.click-sap.sfmc-marketing.com | click.virt.s13.exacttarget.com |
+| tl7ldlvyyp75bwl5dtz-ly68pzz1.click-sap.sfmc-marketing.com | click.virt.s13.exacttarget.com |
+| tlmsgnb63mv6yw7jcb0t84szly84.click-sap.sfmc-marketing.com | click.virt.s13.exacttarget.com |
+| tlqx22ry05h93-qbzh6qw9d9my6q.click-sap.sfmc-marketing.com | click.virt.s13.exacttarget.com |
+| tlvk9dy1nq--88q8wq7b43g2kgny.click-sap.sfmc-marketing.com | click.virt.s13.exacttarget.com |
+| tly5vq2qpwtpn3rv04d8q6tdbkbq.click-sap.sfmc-marketing.com | click.virt.s13.exacttarget.com |
 | click.013.tmmsg.com | click.virt.s4.exacttarget.com |
 | click.1-800-tocover.com | click.virt.s4.exacttarget.com |
 | click.3arena.net | click.virt.s4.exacttarget.com |
@@ -4195,6 +4259,7 @@
 | click.alert.creditcard.acg.aaa.com | click.virt.s4.exacttarget.com |
 | click.alerts.economist.com | click.virt.s4.exacttarget.com |
 | click.alhambradunfermline.tmm.ticketmaster.co.uk | click.virt.s4.exacttarget.com |
+| click.amig-email.com | click.virt.s4.exacttarget.com |
 | click.aruba.mail.hpe.com | click.virt.s4.exacttarget.com |
 | click.assist.myaccountaccess.com | click.virt.s4.exacttarget.com |
 | click.association-network.com | click.virt.s4.exacttarget.com |
@@ -4268,6 +4333,7 @@
 | click.email.adventuresbydisney.com | click.virt.s4.exacttarget.com |
 | click.email.aetnasbc.com | click.virt.s4.exacttarget.com |
 | click.email.aig.com | click.virt.s4.exacttarget.com |
+| click.email.allclearid.com | click.virt.s4.exacttarget.com |
 | click.email.bigconcerts.co.za | click.virt.s4.exacttarget.com |
 | click.email.businessspectator.com.au | click.virt.s4.exacttarget.com |
 | click.email.capalphadc.com | click.virt.s4.exacttarget.com |
@@ -4316,6 +4382,7 @@
 | click.email.ticketmaster.it | click.virt.s4.exacttarget.com |
 | click.email.ticketmaster.nl | click.virt.s4.exacttarget.com |
 | click.email.ticketmaster.se | click.virt.s4.exacttarget.com |
+| click.email.ticketstoday.com | click.virt.s4.exacttarget.com |
 | click.email.ticketweb.com | click.virt.s4.exacttarget.com |
 | click.email.ussoccer.com | click.virt.s4.exacttarget.com |
 | click.email.yammer.com | click.virt.s4.exacttarget.com |
@@ -4325,6 +4392,7 @@
 | click.emails.disneydestinations.com | click.virt.s4.exacttarget.com |
 | click.emails.disneyworld.com | click.virt.s4.exacttarget.com |
 | click.emails.entertainmentbenefits.com | click.virt.s4.exacttarget.com |
+| click.emails.gamefly.com | click.virt.s4.exacttarget.com |
 | click.emails.plumbenefits.com | click.virt.s4.exacttarget.com |
 | click.emails.ticketmaster.com.mx | click.virt.s4.exacttarget.com |
 | click.emails.vikingcruises.com.au | click.virt.s4.exacttarget.com |
@@ -4368,11 +4436,14 @@
 | click.info.livenation.dk | click.virt.s4.exacttarget.com |
 | click.info.livenation.es | click.virt.s4.exacttarget.com |
 | click.info.livenation.fr | click.virt.s4.exacttarget.com |
+| click.info.livenation.hu | click.virt.s4.exacttarget.com |
 | click.info.livenation.it | click.virt.s4.exacttarget.com |
+| click.info.livenation.no | click.virt.s4.exacttarget.com |
 | click.info.livenation.se | click.virt.s4.exacttarget.com |
 | click.info.ticketmaster.com.br | click.virt.s4.exacttarget.com |
 | click.info.ticketmaster.com.mx | click.virt.s4.exacttarget.com |
 | click.info.ticketmaster.de | click.virt.s4.exacttarget.com |
+| click.info.ticketmaster.nl | click.virt.s4.exacttarget.com |
 | click.info4.accountonline.com | click.virt.s4.exacttarget.com |
 | click.info9.citibank.com | click.virt.s4.exacttarget.com |
 | click.inmovement-email.com | click.virt.s4.exacttarget.com |
@@ -4397,6 +4468,7 @@
 | click.mail2.fotolivro.com.br | click.virt.s4.exacttarget.com |
 | click.mailer.mojo.nl | click.virt.s4.exacttarget.com |
 | click.mailing.resale.ticketmaster.com.au | click.virt.s4.exacttarget.com |
+| click.mailing.ticketmaster.sg | click.virt.s4.exacttarget.com |
 | click.mailing.ticketmaster.tw | click.virt.s4.exacttarget.com |
 | click.mailings.ocesa.com.mx | click.virt.s4.exacttarget.com |
 | click.mailings.tickethour.com | click.virt.s4.exacttarget.com |
@@ -4429,6 +4501,7 @@
 | click.outreach.barclays.com | click.virt.s4.exacttarget.com |
 | click.panerabreadnews.com | click.virt.s4.exacttarget.com |
 | click.parrishmedical.com | click.virt.s4.exacttarget.com |
+| click.partner-offer.com | click.virt.s4.exacttarget.com |
 | click.passholder.disneyparks.com | click.virt.s4.exacttarget.com |
 | click.photoemail.walgreens.com | click.virt.s4.exacttarget.com |
 | click.playstationmail.net | click.virt.s4.exacttarget.com |
@@ -4486,6 +4559,7 @@
 | click.transactesp.gilt.com | click.virt.s4.exacttarget.com |
 | click.transamericainsurance.com | click.virt.s4.exacttarget.com |
 | click.trondelagteater.tmmsg.com | click.virt.s4.exacttarget.com |
+| click.tuneupm.com | click.virt.s4.exacttarget.com |
 | click.turku.tmmsg.com | click.virt.s4.exacttarget.com |
 | click.tvhcp.abbvie.com | click.virt.s4.exacttarget.com |
 | click.uat-alert.creditcard.acg.aaa.com | click.virt.s4.exacttarget.com |
@@ -4510,6 +4584,8 @@
 | tlcd8rnpb3w512631vtgpn9wbxwy.click-sap.sfmc-marketing.com | click.virt.s4.exacttarget.com |
 | tlhjbqj4dzk28r55lpm7g6z-jd7m.click-sap.sfmc-marketing.com | click.virt.s4.exacttarget.com |
 | tlkthtblr51hkr6j2zt-w4kdd824.click-sap.sfmc-marketing.com | click.virt.s4.exacttarget.com |
+| tlnh2f1x6v23vswv2cmx55k0b580.click-sap.sfmc-marketing.com | click.virt.s4.exacttarget.com |
+| tlns2ftshx5-2h4vn6hdxycsn1z0.click-sap.sfmc-marketing.com | click.virt.s4.exacttarget.com |
 | tlqskymjjz0c2mt9mr-vflw3bjzq.click-sap.sfmc-marketing.com | click.virt.s4.exacttarget.com |
 | click.gcsr.bankofamerica.com | click.virt.s5.exacttarget.com |
 | click.s5.deeplinking.sfmctest.com | click.virt.s5.exacttarget.com |
@@ -4522,10 +4598,12 @@
 | click.bstrong-store.com | click.virt.s50.exacttarget.com |
 | click.business.onbuy.com | click.virt.s50.exacttarget.com |
 | click.care.saudigermanhealth.com | click.virt.s50.exacttarget.com |
+| click.ceo1m.adeccogroup.com | click.virt.s50.exacttarget.com |
 | click.club.relxwithme.com | click.virt.s50.exacttarget.com |
 | click.club.total.fr | click.virt.s50.exacttarget.com |
 | click.cm3-test.sfmctest.com | click.virt.s50.exacttarget.com |
 | click.com.compare-credit.fr | click.virt.s50.exacttarget.com |
+| click.comms.airbp.com | click.virt.s50.exacttarget.com |
 | click.comms.carlett.com | click.virt.s50.exacttarget.com |
 | click.communication.gojob.com | click.virt.s50.exacttarget.com |
 | click.communication.tego.fr | click.virt.s50.exacttarget.com |
@@ -4551,6 +4629,7 @@
 | click.crm.toyota.ie | click.virt.s50.exacttarget.com |
 | click.digitalengagementsolution.com | click.virt.s50.exacttarget.com |
 | click.dm.grandoptical.cz | click.virt.s50.exacttarget.com |
+| click.dm.ofotert.hu | click.virt.s50.exacttarget.com |
 | click.dm.visionexpress.hu | click.virt.s50.exacttarget.com |
 | click.dometvie-email.com | click.virt.s50.exacttarget.com |
 | click.e-atlantisthepalm.com | click.virt.s50.exacttarget.com |
@@ -4568,6 +4647,7 @@
 | click.e.uaeproleague.ae | click.virt.s50.exacttarget.com |
 | click.e.udlogrones.com | click.virt.s50.exacttarget.com |
 | click.e.vascogroup.com | click.virt.s50.exacttarget.com |
+| click.e.viega.com | click.virt.s50.exacttarget.com |
 | click.ecole-rubika-edu.com | click.virt.s50.exacttarget.com |
 | click.email-bally.com | click.virt.s50.exacttarget.com |
 | click.email-berenice.com | click.virt.s50.exacttarget.com |
@@ -4630,7 +4710,6 @@
 | click.email.stanleytools.com.au | click.virt.s50.exacttarget.com |
 | click.email.survivalinternational.org | click.virt.s50.exacttarget.com |
 | click.email.warchild.nl | click.virt.s50.exacttarget.com |
-| click.email.widilo.fr | click.virt.s50.exacttarget.com |
 | click.email.worldpadeltour.com | click.virt.s50.exacttarget.com |
 | click.emailgo-upc.com | click.virt.s50.exacttarget.com |
 | click.emails.mancity.com | click.virt.s50.exacttarget.com |
@@ -4678,6 +4757,7 @@
 | click.info.fleurancenature.fr | click.virt.s50.exacttarget.com |
 | click.info.galliardhomes.com | click.virt.s50.exacttarget.com |
 | click.info.ggmgastro.com | click.virt.s50.exacttarget.com |
+| click.info.hs-fresenius.de | click.virt.s50.exacttarget.com |
 | click.info.misssushi.eu | click.virt.s50.exacttarget.com |
 | click.info.satellic.be | click.virt.s50.exacttarget.com |
 | click.info.ultrapremiumdirect.com | click.virt.s50.exacttarget.com |
@@ -4685,6 +4765,7 @@
 | click.infoclient.financo.fr | click.virt.s50.exacttarget.com |
 | click.jardineriepoullain-news.com | click.virt.s50.exacttarget.com |
 | click.krefel-mail.be | click.virt.s50.exacttarget.com |
+| click.leadership-feedback.sc.com | click.virt.s50.exacttarget.com |
 | click.leolandiadigital.it | click.virt.s50.exacttarget.com |
 | click.m.bk.nl | click.virt.s50.exacttarget.com |
 | click.m.wereldhave.com | click.virt.s50.exacttarget.com |
@@ -4833,14 +4914,20 @@
 | tlp-mk6q92b89ttrylkpjvj-0yw8.click-sap.sfmc-marketing.com | click.virt.s50.exacttarget.com |
 | tlxbvp0rmwpwqqtlhbj-x4hsq2t8.click-sap.sfmc-marketing.com | click.virt.s50.exacttarget.com |
 | click.1893news.vfb.de | click.virt.s51.exacttarget.com |
-| click.email.greenlandmx.com | click.virt.s51.exacttarget.com |
-| click.emails.pharmacy.asda.com | click.virt.s51.exacttarget.com |
+| click.e.muface.es | click.virt.s51.exacttarget.com |
 | click.gls-portugal.com | click.virt.s51.exacttarget.com |
-| click.info.callmewine.com | click.virt.s51.exacttarget.com |
+| click.hello.izilbeauty.com | click.virt.s51.exacttarget.com |
+| click.i.selinafinance.co.uk | click.virt.s51.exacttarget.com |
+| click.info.microsoftemail.com | click.virt.s51.exacttarget.com |
+| click.infos.leaudiledefrance.fr | click.virt.s51.exacttarget.com |
 | click.mail.almustafatrust.org | click.virt.s51.exacttarget.com |
-| click.news.szigetfestival.com | click.virt.s51.exacttarget.com |
+| click.mail.surebird.nl | click.virt.s51.exacttarget.com |
+| click.marketingrock.vedif.net | click.virt.s51.exacttarget.com |
+| click.news.gruppofarmacieitaliane.it | click.virt.s51.exacttarget.com |
 | click.radioooooo.com | click.virt.s51.exacttarget.com |
-| tl-8jhyppy63-dkg5gdw3srmlqv4.click-sap.sfmc-marketing.com | click.virt.s51.exacttarget.com |
+| click.sf.anchor-mail.org.uk | click.virt.s51.exacttarget.com |
+| click.uol.ac.cy | click.virt.s51.exacttarget.com |
+| tl2pwd30p26nvqf4mv15wdwb8xr4.click-sap.sfmc-marketing.com | click.virt.s51.exacttarget.com |
 | tldzlwntvw6w0l65l6m9dhxy-stm.click-sap.sfmc-marketing.com | click.virt.s51.exacttarget.com |
 | tlf6-sr4gnvvwh2mxp3mjyg5wqvy.click-sap.sfmc-marketing.com | click.virt.s51.exacttarget.com |
 | click.acpnycommunications.com | click.virt.s6.exacttarget.com |
@@ -4848,6 +4935,7 @@
 | click.amex.davidjones.com.au | click.virt.s6.exacttarget.com |
 | click.au.dendy.com.au | click.virt.s6.exacttarget.com |
 | click.b.blackberry.com | click.virt.s6.exacttarget.com |
+| click.bbcamerica.bbc.com | click.virt.s6.exacttarget.com |
 | click.bbcgoodfood.bbc.com | click.virt.s6.exacttarget.com |
 | click.bkdpt.com | click.virt.s6.exacttarget.com |
 | click.blog.trivago.com | click.virt.s6.exacttarget.com |
@@ -4928,6 +5016,7 @@
 | click.em-scs.sel.sony.com | click.virt.s6.exacttarget.com |
 | click.em.activision.com | click.virt.s6.exacttarget.com |
 | click.em.agiservices.com.au | click.virt.s6.exacttarget.com |
+| click.em.crackle.com | click.virt.s6.exacttarget.com |
 | click.em.guitarhero.com | click.virt.s6.exacttarget.com |
 | click.em.outrigger.com | click.virt.s6.exacttarget.com |
 | click.em.personalizationmall.com | click.virt.s6.exacttarget.com |
@@ -4950,6 +5039,7 @@
 | click.email.amnesty.org | click.virt.s6.exacttarget.com |
 | click.email.athlinks.com | click.virt.s6.exacttarget.com |
 | click.email.beachbody.com | click.virt.s6.exacttarget.com |
+| click.email.bellacor.com | click.virt.s6.exacttarget.com |
 | click.email.bulq.com | click.virt.s6.exacttarget.com |
 | click.email.buysub.com | click.virt.s6.exacttarget.com |
 | click.email.cabelas.com | click.virt.s6.exacttarget.com |
@@ -4984,6 +5074,7 @@
 | click.email.meyerdc.com | click.virt.s6.exacttarget.com |
 | click.email.meyerpt.com | click.virt.s6.exacttarget.com |
 | click.email.milletsports.co.uk | click.virt.s6.exacttarget.com |
+| click.email.mslifelines.com | click.virt.s6.exacttarget.com |
 | click.email.mylwwjournals.com | click.virt.s6.exacttarget.com |
 | click.email.mypharmacy.shoppersdrugmart.ca | click.virt.s6.exacttarget.com |
 | click.email.ngsmedicare.com | click.virt.s6.exacttarget.com |
@@ -5000,6 +5091,7 @@
 | click.email.seton.com | click.virt.s6.exacttarget.com |
 | click.email.shopfirstlinebenefits.com | click.virt.s6.exacttarget.com |
 | click.email.spe.sony.com | click.virt.s6.exacttarget.com |
+| click.email.spplus.com | click.virt.s6.exacttarget.com |
 | click.email.supre.com.au | click.virt.s6.exacttarget.com |
 | click.email.suunto.com | click.virt.s6.exacttarget.com |
 | click.email.techdata.co.uk | click.virt.s6.exacttarget.com |
@@ -5029,6 +5121,7 @@
 | click.emails.themobileshop.ca | click.virt.s6.exacttarget.com |
 | click.emails.wyndhamhotelgroup.com | click.virt.s6.exacttarget.com |
 | click.emailsabcautoinsurance.com | click.virt.s6.exacttarget.com |
+| click.emailservices.americanexpress.com | click.virt.s6.exacttarget.com |
 | click.emailsprojectwedding.com | click.virt.s6.exacttarget.com |
 | click.emailyeticoolers.com | click.virt.s6.exacttarget.com |
 | click.emasia.avnet.com | click.virt.s6.exacttarget.com |
@@ -5172,58 +5265,62 @@
 | click.xtm.warbyparker.com | click.virt.s6.exacttarget.com |
 | tl00kb23523hwjcq1fjq4wtj23t8.click-sap.sfmc-marketing.com | click.virt.s6.exacttarget.com |
 | tl3y0j148t-7zc0c7r-d25c82wg4.click-sap.sfmc-marketing.com | click.virt.s6.exacttarget.com |
+| tlcm2m5fc1kq8p9gxk7pw4p-kh91.click-sap.sfmc-marketing.com | click.virt.s6.exacttarget.com |
 | tldbb4xzdwgw84vn0bw7xx9nb5y0.click-sap.sfmc-marketing.com | click.virt.s6.exacttarget.com |
 | tldd15-8vtvyymgp974n89g4chhq.click-sap.sfmc-marketing.com | click.virt.s6.exacttarget.com |
 | tlnyxs1qw769y8drdf57z9vsxgb1.click-sap.sfmc-marketing.com | click.virt.s6.exacttarget.com |
-| click.a32.amsidlr.com | click.virt.s7.exacttarget.com |
 | click.alohaunitedway.gives | click.virt.s7.exacttarget.com |
 | click.amicalolafallslodge-email.com | click.virt.s7.exacttarget.com |
 | click.apac.foodpanda.com | click.virt.s7.exacttarget.com |
 | click.autofinance-email.com | click.virt.s7.exacttarget.com |
 | click.barsala-email.com | click.virt.s7.exacttarget.com |
-| click.brasstownvalley-email.com | click.virt.s7.exacttarget.com |
 | click.business.neteller.com | click.virt.s7.exacttarget.com |
 | click.ccg.nintendo.net | click.virt.s7.exacttarget.com |
 | click.cciio-spidr.cms.gov | click.virt.s7.exacttarget.com |
 | click.cee.foodpanda.com | click.virt.s7.exacttarget.com |
 | click.chemicalguys-email.com | click.virt.s7.exacttarget.com |
 | click.communication.ruelala.com | click.virt.s7.exacttarget.com |
+| click.communications.deserres.ca | click.virt.s7.exacttarget.com |
 | click.communications.neteller.com | click.virt.s7.exacttarget.com |
+| click.communications.sunnova.com | click.virt.s7.exacttarget.com |
 | click.conservationminnesota-email.org | click.virt.s7.exacttarget.com |
-| click.coralhospitality-email.com | click.virt.s7.exacttarget.com |
+| click.contacts.pagesjaunes.fr | click.virt.s7.exacttarget.com |
 | click.crm-cervezacorona-ar.com | click.virt.s7.exacttarget.com |
-| click.deutscheam.db.com | click.virt.s7.exacttarget.com |
 | click.disney-email.com | click.virt.s7.exacttarget.com |
+| click.e-nastygal.com | click.virt.s7.exacttarget.com |
+| click.e-natsem.com | click.virt.s7.exacttarget.com |
 | click.e-uwba.org | click.virt.s7.exacttarget.com |
 | click.e-uwgkc.org | click.virt.s7.exacttarget.com |
-| click.e.daytondailynews.com | click.virt.s7.exacttarget.com |
+| click.e.asu.edu | click.virt.s7.exacttarget.com |
+| click.e.clifbar.com | click.virt.s7.exacttarget.com |
 | click.e.f-secure.com | click.virt.s7.exacttarget.com |
 | click.e.gifts.com | click.virt.s7.exacttarget.com |
 | click.e.mastercard.com.br | click.virt.s7.exacttarget.com |
 | click.e.personalcreations.com | click.virt.s7.exacttarget.com |
+| click.e.proflowers.com | click.virt.s7.exacttarget.com |
 | click.e.zurich.co.uk | click.virt.s7.exacttarget.com |
+| click.edm1.onlineinvesting.westpac.com.au | click.virt.s7.exacttarget.com |
 | click.em-commercial.keurig.com | click.virt.s7.exacttarget.com |
-| click.em.battle.net | click.virt.s7.exacttarget.com |
 | click.em.blizzard.com | click.virt.s7.exacttarget.com |
 | click.em.tespa.org | click.virt.s7.exacttarget.com |
-| click.email-anbholding.com | click.virt.s7.exacttarget.com |
 | click.email-bluestarfam.org | click.virt.s7.exacttarget.com |
 | click.email-iuw.org | click.virt.s7.exacttarget.com |
-| click.email-merckgroup.com | click.virt.s7.exacttarget.com |
 | click.email-nrinstitute.org | click.virt.s7.exacttarget.com |
 | click.email-uway.org | click.virt.s7.exacttarget.com |
 | click.email-uwcentralcarolinas.org | click.virt.s7.exacttarget.com |
-| click.email.aloyoga.com | click.virt.s7.exacttarget.com |
+| click.email.actrol.com.au | click.virt.s7.exacttarget.com |
 | click.email.americastestkitchen.com | click.virt.s7.exacttarget.com |
+| click.email.churchofjesuschrist.org | click.virt.s7.exacttarget.com |
 | click.email.coupons.cnn.com | click.virt.s7.exacttarget.com |
-| click.email.eintracht.de | click.virt.s7.exacttarget.com |
 | click.email.eqbank.ca | click.virt.s7.exacttarget.com |
+| click.email.growingminds.nl | click.virt.s7.exacttarget.com |
+| click.email.hirezstudios.net | click.virt.s7.exacttarget.com |
 | click.email.just-eat.com | click.virt.s7.exacttarget.com |
 | click.email.just-eat.fr | click.virt.s7.exacttarget.com |
-| click.email.kortingscode.nl | click.virt.s7.exacttarget.com |
 | click.email.ldschurch.org | click.virt.s7.exacttarget.com |
 | click.email.myhermes.de | click.virt.s7.exacttarget.com |
 | click.email.nn-group.com | click.virt.s7.exacttarget.com |
+| click.email.nzz.ch | click.virt.s7.exacttarget.com |
 | click.email.oberlo.com | click.virt.s7.exacttarget.com |
 | click.email.opentable.co.uk | click.virt.s7.exacttarget.com |
 | click.email.opentable.com | click.virt.s7.exacttarget.com |
@@ -5232,48 +5329,58 @@
 | click.email.radins.com | click.virt.s7.exacttarget.com |
 | click.email.rio.cloud | click.virt.s7.exacttarget.com |
 | click.email.skype.com | click.virt.s7.exacttarget.com |
-| click.email.tab.co.nz | click.virt.s7.exacttarget.com |
 | click.email.tesla.com | click.virt.s7.exacttarget.com |
+| click.email.timeincuk.co.uk | click.virt.s7.exacttarget.com |
 | click.email.vakantiediscounter.nl | click.virt.s7.exacttarget.com |
+| click.emailcoral.co.uk | click.virt.s7.exacttarget.com |
+| click.emailladbrokes.com | click.virt.s7.exacttarget.com |
 | click.emailpontosmultiplus.com.br | click.virt.s7.exacttarget.com |
 | click.emails.trip.com | click.virt.s7.exacttarget.com |
 | click.emails.turbodebitcard.intuit.com | click.virt.s7.exacttarget.com |
+| click.emails.volotea.com | click.virt.s7.exacttarget.com |
 | click.emanuelsf-email.org | click.virt.s7.exacttarget.com |
-| click.engage.surface.com | click.virt.s7.exacttarget.com |
 | click.engage.windows.com | click.virt.s7.exacttarget.com |
 | click.et.cheaptickets.com | click.virt.s7.exacttarget.com |
-| click.et.tessco.com | click.virt.s7.exacttarget.com |
 | click.et.usaa.com | click.virt.s7.exacttarget.com |
-| click.f38.fdautodealer.com | click.virt.s7.exacttarget.com |
+| click.ex.doctorondemand.com | click.virt.s7.exacttarget.com |
+| click.fairmail.fairus.org | click.virt.s7.exacttarget.com |
 | click.fedcirbar-mail.org | click.virt.s7.exacttarget.com |
 | click.firstcitizens.us | click.virt.s7.exacttarget.com |
 | click.gecu.com | click.virt.s7.exacttarget.com |
+| click.grupoliberty.libertyseguros.es | click.virt.s7.exacttarget.com |
+| click.hello.belong.com.au | click.virt.s7.exacttarget.com |
+| click.i.hepsiburada.com | click.virt.s7.exacttarget.com |
 | click.info-business.myhermes.de | click.virt.s7.exacttarget.com |
 | click.info.gumtree.com | click.virt.s7.exacttarget.com |
+| click.info.lazada.com | click.virt.s7.exacttarget.com |
 | click.information.neteller.com | click.virt.s7.exacttarget.com |
-| click.innatpatricksquare-email.com | click.virt.s7.exacttarget.com |
 | click.insideindianabusiness.news | click.virt.s7.exacttarget.com |
 | click.jacwestcc-email.com | click.virt.s7.exacttarget.com |
-| click.m.akamongames.com | click.virt.s7.exacttarget.com |
+| click.littleocmulgeelodge-email.com | click.virt.s7.exacttarget.com |
+| click.magneto.motordlr.com | click.virt.s7.exacttarget.com |
 | click.mail-unitedwayhouston.org | click.virt.s7.exacttarget.com |
-| click.mail.blu.com | click.virt.s7.exacttarget.com |
+| click.mail.brands4friends.de | click.virt.s7.exacttarget.com |
 | click.mail.casper.com | click.virt.s7.exacttarget.com |
 | click.mail.familysearch.org | click.virt.s7.exacttarget.com |
 | click.mail.fmasfarmacias.es | click.virt.s7.exacttarget.com |
+| click.mail.myhub.ia.br | click.virt.s7.exacttarget.com |
+| click.mail.nbc.com | click.virt.s7.exacttarget.com |
+| click.mail.nbcnews.com | click.virt.s7.exacttarget.com |
 | click.mail03.travian.com | click.virt.s7.exacttarget.com |
-| click.mailer.fideliscare.org | click.virt.s7.exacttarget.com |
 | click.mailer.hoteltonight.com | click.virt.s7.exacttarget.com |
+| click.mailing.omoda.com | click.virt.s7.exacttarget.com |
 | click.mails.glenans.asso.fr | click.virt.s7.exacttarget.com |
-| click.marketing.foodandwinevic.com.au | click.virt.s7.exacttarget.com |
+| click.marketing-omig.com | click.virt.s7.exacttarget.com |
 | click.mcld.salesforce.com | click.virt.s7.exacttarget.com |
 | click.meaaction.org | click.virt.s7.exacttarget.com |
+| click.medicalupdate.novartis.at | click.virt.s7.exacttarget.com |
 | click.messages.postmates.com | click.virt.s7.exacttarget.com |
 | click.metrounitedway-email.org | click.virt.s7.exacttarget.com |
-| click.miniclipmail.com | click.virt.s7.exacttarget.com |
 | click.mktmarathonkids.org | click.virt.s7.exacttarget.com |
-| click.morning7.theskimm.com | click.virt.s7.exacttarget.com |
 | click.my.natixis.com | click.virt.s7.exacttarget.com |
+| click.n.ebookers.com | click.virt.s7.exacttarget.com |
 | click.neureca.ucb.com | click.virt.s7.exacttarget.com |
+| click.news.boerding.org | click.virt.s7.exacttarget.com |
 | click.news.eatoye.pk | click.virt.s7.exacttarget.com |
 | click.news.homegate.ch | click.virt.s7.exacttarget.com |
 | click.news.pureology.com | click.virt.s7.exacttarget.com |
@@ -5287,6 +5394,7 @@
 | click.phillysjunited.info | click.virt.s7.exacttarget.com |
 | click.pmcu-email.org | click.virt.s7.exacttarget.com |
 | click.portillos-hotdogs.com | click.virt.s7.exacttarget.com |
+| click.promotions.sprouts.com | click.virt.s7.exacttarget.com |
 | click.q.fossil.com | click.virt.s7.exacttarget.com |
 | click.r.onstar.com | click.virt.s7.exacttarget.com |
 | click.renoaces-mail.com | click.virt.s7.exacttarget.com |
@@ -5296,23 +5404,26 @@
 | click.sfmc-staging.upstart.com | click.virt.s7.exacttarget.com |
 | click.sfwateroutreach.org | click.virt.s7.exacttarget.com |
 | click.simplify.vivint.com | click.virt.s7.exacttarget.com |
+| click.smc.mix.tokyo | click.virt.s7.exacttarget.com |
 | click.smcemail.zynga.com | click.virt.s7.exacttarget.com |
+| click.steambus.motordlr.com | click.virt.s7.exacttarget.com |
 | click.t.clearme.com | click.virt.s7.exacttarget.com |
-| click.thriftbooks-email.com | click.virt.s7.exacttarget.com |
+| click.tapit-email.com.co | click.virt.s7.exacttarget.com |
+| click.tim.sf.celulardireto.com.br | click.virt.s7.exacttarget.com |
 | click.uanext.underarmour.com | click.virt.s7.exacttarget.com |
 | click.unitedwaydm-email.org | click.virt.s7.exacttarget.com |
 | click.unitedwayem-email.ca | click.virt.s7.exacttarget.com |
 | click.unitedwayoc-email.org | click.virt.s7.exacttarget.com |
 | click.unitedwayofnyc.org | click.virt.s7.exacttarget.com |
 | click.uwwc-email.org | click.virt.s7.exacttarget.com |
-| click.uwwesternct-email.com | click.virt.s7.exacttarget.com |
 | click.v25.eautodlr.com | click.virt.s7.exacttarget.com |
+| click.verabradleyemail.com | click.virt.s7.exacttarget.com |
+| click.virtue-email.com | click.virt.s7.exacttarget.com |
 | click.wm.chmedia.ch | click.virt.s7.exacttarget.com |
-| click.yesnetwork-info.com | click.virt.s7.exacttarget.com |
+| tl-97pn39y7k8jj253n6swfjpckm.click-sap.sfmc-marketing.com | click.virt.s7.exacttarget.com |
+| tl5hyg4zgfjvcgl3hmf23t4zm5f8.click-sap.sfmc-marketing.com | click.virt.s7.exacttarget.com |
 | tl8m6xvgjt9yrr2gl6xlswplqqj8.click-sap.sfmc-marketing.com | click.virt.s7.exacttarget.com |
-| tldtt8kj41klrk430x3r0s8mvpjq.click-sap.sfmc-marketing.com | click.virt.s7.exacttarget.com |
-| tlh-dn4gwrcc-3slnzt51xyds7-4.click-sap.sfmc-marketing.com | click.virt.s7.exacttarget.com |
-| tlnwjdwrqdk98djmhs-437vwzb7q.click-sap.sfmc-marketing.com | click.virt.s7.exacttarget.com |
+| tl967l29wn4h92sbtwmx1f4w53v0.click-sap.sfmc-marketing.com | click.virt.s7.exacttarget.com |
 | click.pubsec.salesforce.com | click.virt.s8.exacttarget.com |
 | click.s8test.candymcnall.com | click.virt.s8.exacttarget.com |
 | cloud.ieb.es | cloud.formacion.ieb.es |
@@ -5507,6 +5618,7 @@
 | 11309.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 11311.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 11312.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 11316.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 11317.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 11321.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 11343.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -5576,6 +5688,7 @@
 | 11735.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 11741.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 11760.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 11763.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 11774.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 11778.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 11779.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -5728,6 +5841,7 @@
 | 13043.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13055.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13065.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 13083.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13088.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 1310.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13118.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -5799,6 +5913,7 @@
 | 13558.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13559.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 1357.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 13583.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13599.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13602.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13603.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -5816,6 +5931,7 @@
 | 13672.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13674.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13687.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 13700.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13710.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13722.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 13728.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -6071,6 +6187,7 @@
 | 15547.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 1555.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 15550.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 15553.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 15558.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 15562.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 15569.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -6102,6 +6219,7 @@
 | 15749.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 15773.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 15775.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 15790.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 15792.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 15796.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 15820.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -6162,6 +6280,7 @@
 | 16266.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 16273.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 16282.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 16283.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 16286.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 16295.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 16297.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -6218,6 +6337,7 @@
 | 16722.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 16723.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 16732.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 16735.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 16745.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 1679.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 16791.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -6327,6 +6447,7 @@
 | 17477.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 17483.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 17484.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 17489.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 17499.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 17500.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 17507.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -6348,6 +6469,7 @@
 | 17633.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 17651.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 17657.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 17663.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 17669.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 17672.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 1771.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -6414,6 +6536,7 @@
 | 18222.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 18228.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 18231.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 18282.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 18289.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 18307.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 1831.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -6430,6 +6553,7 @@
 | 18378.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 18381.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 18390.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 18399.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 18400.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 18402.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 18404.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -6637,6 +6761,7 @@
 | 2003.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 20033.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 20038.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 20071.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 2008.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 20082.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 20085.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -6687,6 +6812,7 @@
 | 20354.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 20364.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 20365.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 20368.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 20374.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 20375.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 20380.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -6814,6 +6940,7 @@
 | 21452.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 21457.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 21459.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 21460.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 21482.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 21493.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 21504.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -6934,6 +7061,7 @@
 | 22365.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 22371.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 22382.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 22389.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 2239.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 22399.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 224.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -7033,6 +7161,7 @@
 | 23162.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 23178.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 23180.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 23186.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 23187.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 23208.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 23223.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -7089,6 +7218,7 @@
 | 23604.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 23611.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 23630.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 23635.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 23646.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 23653.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 23663.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -7137,6 +7267,7 @@
 | 24.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 2400.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 2401.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 24014.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 24019.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 24022.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 24033.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -7217,6 +7348,7 @@
 | 24583.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 24598.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 246.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 24600.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 24601.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 2462.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 24621.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -7409,6 +7541,7 @@
 | 25985.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 26002.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 26005.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 26006.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 26009.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 26015.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 26016.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -7654,6 +7787,7 @@
 | 28026.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 28038.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 28051.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 28056.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 28059.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 28061.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 28065.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -7741,6 +7875,7 @@
 | 28718.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 28727.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 2874.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 28752.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 28758.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 28760.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 28761.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -8019,6 +8154,7 @@
 | 30805.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 30829.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 30838.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 30851.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 30853.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 30855.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 30868.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -8122,6 +8258,7 @@
 | 31604.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 31607.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 31636.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 31649.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 31659.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 31680.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 31697.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -8396,6 +8533,7 @@
 | 4509.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 4513.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 4520.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 4524.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 4528.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 4536.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 4556.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -8508,6 +8646,7 @@
 | 5431.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 5438.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 544.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 5446.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 545.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 5450.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 547.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -8629,6 +8768,7 @@
 | 6446.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 6448.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 645.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 6485.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 6499.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 6511.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 6515.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -8652,6 +8792,7 @@
 | 6645.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 6647.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 6673.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 6675.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 6676.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 6681.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 6683.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -8710,6 +8851,7 @@
 | 7061.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7063.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7067.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 707.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7079.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 708.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7081.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -8736,6 +8878,7 @@
 | 722.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7225.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7243.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 7244.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7251.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7253.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7264.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -8811,6 +8954,7 @@
 | 7866.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7878.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7888.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 7898.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 79.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7912.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 7937.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -8830,6 +8974,7 @@
 | 8146.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 8149.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 8153.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 8167.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 8168.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 8175.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 8182.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -8891,6 +9036,7 @@
 | 8688.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 8701.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 8705.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
+| 8719.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 8723.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 8735.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
 | 8748.editor-qa1.marketingcloudqaapis.com | editorsupport.s1.qa1.exacttarget.com |
@@ -9240,6 +9386,7 @@
 | 11307.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 11311.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 11312.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 11316.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 11317.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 11321.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 11343.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -9524,6 +9671,7 @@
 | 13558.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 13559.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 1357.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 13583.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 13599.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 13602.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 13603.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -9650,6 +9798,7 @@
 | 14466.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 1447.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 14470.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 14493.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 14494.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 14497.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 14507.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -9822,6 +9971,7 @@
 | 15685.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 15689.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 15693.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 15695.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 15699.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 15705.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 15716.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -9863,6 +10013,7 @@
 | 16046.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 16049.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 16058.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 16059.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 16067.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 16089.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 16097.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -9943,6 +10094,7 @@
 | 16722.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 16723.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 16732.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 16735.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 16745.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 1679.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 16791.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -10046,6 +10198,7 @@
 | 17441.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 17445.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 17450.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 17465.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 17477.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 17483.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 17484.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -10138,6 +10291,8 @@
 | 18222.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 18228.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 18231.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 18280.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 18282.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 18289.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 18307.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 1831.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -10196,6 +10351,7 @@
 | 1868.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 18683.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 18714.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 18715.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 18716.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 18718.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 18730.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -10313,6 +10469,7 @@
 | 19719.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 19739.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 19755.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 19758.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 1978.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 19781.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 19794.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -11111,6 +11268,7 @@
 | 25838.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 2584.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 25851.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 25856.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 25860.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 25873.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 25882.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -11402,6 +11560,7 @@
 | 28272.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28276.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28287.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 28290.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28293.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28294.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28302.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -11413,6 +11572,7 @@
 | 28340.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28347.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28358.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 28361.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28367.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28377.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28419.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -11474,6 +11634,7 @@
 | 28862.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28864.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28873.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 28877.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28890.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28902.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 28917.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -11715,6 +11876,7 @@
 | 30700.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 30701.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 30718.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 30720.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 30725.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 30738.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 30745.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -11722,6 +11884,7 @@
 | 30750.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 30757.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 30769.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 30770.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 30778.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 30788.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 30796.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -12103,6 +12266,7 @@
 | 4509.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 4513.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 4520.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 4524.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 4528.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 4536.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 4556.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -12125,6 +12289,7 @@
 | 4670.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 4677.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 4684.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 4688.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 4704.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 4710.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 4726.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -12335,6 +12500,7 @@
 | 6446.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 6448.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 645.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 6485.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 6499.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 6511.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 6515.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -12435,6 +12601,7 @@
 | 718.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 7193.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 7200.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 7206.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 7213.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 7215.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 722.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -12475,6 +12642,7 @@
 | 7511.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 7539.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 7541.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 7557.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 7565.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 7572.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 7586.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -12596,6 +12764,7 @@
 | 8688.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 8701.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 8705.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 8719.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 8723.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 8735.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 8748.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -12653,6 +12822,7 @@
 | 9151.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9163.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9185.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 9189.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9197.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9199.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 92.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -12707,6 +12877,7 @@
 | 9532.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9536.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9571.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 9583.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9605.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9610.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9625.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -12757,6 +12928,7 @@
 | 9922.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9937.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9945.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
+| 9954.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9965.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9974.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
 | 9985.connector-qa1.marketingcloudqaapis.com | etappx.s1.qa1.exacttarget.com |
@@ -13219,6 +13391,7 @@
 | 13462.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 13477.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 1348.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
+| 13480.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 13485.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 13486.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 13487.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
@@ -13377,6 +13550,7 @@
 | 1457.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 14574.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 14575.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
+| 14576.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 14577.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 1458.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 14587.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
@@ -14294,6 +14468,7 @@
 | 21786.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 21792.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 21798.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
+| 21807.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 21808.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 21812.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 21824.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
@@ -15189,6 +15364,7 @@
 | 28718.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 28727.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 2874.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
+| 28752.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 28758.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 28760.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 28761.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
@@ -15774,6 +15950,7 @@
 | 3944.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 3947.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 3950.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
+| 3956.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 396.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 3963.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
 | 3964.ftp-qa1.marketingcloudqaops.com | ftp.s1.qa1.exacttarget.com |
@@ -16537,6 +16714,7 @@
 | marketingcloud-np.delltechnologies.com | mc7jn2cvbwd4qgfhgmdt6nv0xn11.login.exacttarget.com |
 | mta.info.cotc.edu | mta.ellucian.exacttarget.com |
 | connect.northfoundation.org.au | ns1.exacttarget.com |
+| e.billini.com | ns1.exacttarget.com |
 | email.bristan.com | ns1.exacttarget.com |
 | email.chiroone.net | ns1.exacttarget.com |
 | email.datarati.com.au | ns1.exacttarget.com |
@@ -16575,18 +16753,22 @@
 | pages.aumkt.lge.com | pages.s12.exacttarget.com |
 | pages.bbbedu-marketing.com | pages.s12.exacttarget.com |
 | pages.brcc.blackriflecoffee.com | pages.s12.exacttarget.com |
+| pages.brcc.blackriflecoffee.com | pages.s12.exacttarget.com |
 | pages.calcasmail.com | pages.s12.exacttarget.com |
 | pages.calibercarwash-email.com | pages.s12.exacttarget.com |
+| pages.coles.suppliercentral.colesgroup.com.au | pages.s12.exacttarget.com |
 | pages.coles.suppliercentral.colesgroup.com.au | pages.s12.exacttarget.com |
 | pages.college.citizensbank.com | pages.s12.exacttarget.com |
 | pages.comms.expediagroup.com | pages.s12.exacttarget.com |
 | pages.comms.gocardless.com | pages.s12.exacttarget.com |
-| pages.comms.gocardless.com | pages.s12.exacttarget.com |
 | pages.comms.inl.gov | pages.s12.exacttarget.com |
 | pages.communications.brightspeed.com | pages.s12.exacttarget.com |
+| pages.communications.cobbcounty.gov | pages.s12.exacttarget.com |
+| pages.connect.csun.edu | pages.s12.exacttarget.com |
 | pages.contact.shopdisney.com | pages.s12.exacttarget.com |
 | pages.contacto-ambrosia.com | pages.s12.exacttarget.com |
 | pages.correo.ladespensadedonjuan.com.sv | pages.s12.exacttarget.com |
+| pages.correo.masxmenos.cr | pages.s12.exacttarget.com |
 | pages.crm.consorciojohndeere.com.br | pages.s12.exacttarget.com |
 | pages.customer.bankunited.com | pages.s12.exacttarget.com |
 | pages.datagobremail.com | pages.s12.exacttarget.com |
@@ -16602,13 +16784,10 @@
 | pages.eg.ebookers.com | pages.s12.exacttarget.com |
 | pages.eg.expedia.com | pages.s12.exacttarget.com |
 | pages.eg.expediagroup.com | pages.s12.exacttarget.com |
-| pages.eg.expediagroup.com | pages.s12.exacttarget.com |
 | pages.eg.hotels.com | pages.s12.exacttarget.com |
-| pages.eg.lastminute.com.au | pages.s12.exacttarget.com |
 | pages.eg.lastminute.com.au | pages.s12.exacttarget.com |
 | pages.eg.mrjet.se | pages.s12.exacttarget.com |
 | pages.eg.orbitz.com | pages.s12.exacttarget.com |
-| pages.eg.travelocity.com | pages.s12.exacttarget.com |
 | pages.eg.travelocity.com | pages.s12.exacttarget.com |
 | pages.eg.vrbo.com | pages.s12.exacttarget.com |
 | pages.eg.wotif.com | pages.s12.exacttarget.com |
@@ -16649,6 +16828,7 @@
 | pages.emails.paypal.com | pages.s12.exacttarget.com |
 | pages.emkt.clip.mx | pages.s12.exacttarget.com |
 | pages.enews.united.com | pages.s12.exacttarget.com |
+| pages.enews.united.com | pages.s12.exacttarget.com |
 | pages.engage.uwyo.edu | pages.s12.exacttarget.com |
 | pages.epsilonmcsandbox.com | pages.s12.exacttarget.com |
 | pages.flikcloud.com | pages.s12.exacttarget.com |
@@ -16669,7 +16849,6 @@
 | pages.info-compra-agora.com | pages.s12.exacttarget.com |
 | pages.info.bmwhk.com | pages.s12.exacttarget.com |
 | pages.info.br.fiserv.com | pages.s12.exacttarget.com |
-| pages.info.fanbox.cc | pages.s12.exacttarget.com |
 | pages.info.fly2houston.com | pages.s12.exacttarget.com |
 | pages.info.lightship.dev | pages.s12.exacttarget.com |
 | pages.info.lightship.dev | pages.s12.exacttarget.com |
@@ -16696,7 +16875,6 @@
 | pages.marketing-moshield.com | pages.s12.exacttarget.com |
 | pages.marketing-moshield.com | pages.s12.exacttarget.com |
 | pages.marketing.goodrx.com | pages.s12.exacttarget.com |
-| pages.marketing.goodrx.com | pages.s12.exacttarget.com |
 | pages.marketing.toyota.com.co | pages.s12.exacttarget.com |
 | pages.mc.carolinacat.com | pages.s12.exacttarget.com |
 | pages.mc.carolinacat.com | pages.s12.exacttarget.com |
@@ -16705,9 +16883,11 @@
 | pages.merchant.sezzle.com | pages.s12.exacttarget.com |
 | pages.messages.ntia.gov | pages.s12.exacttarget.com |
 | pages.messages.verisign.com | pages.s12.exacttarget.com |
+| pages.messages.verisign.com | pages.s12.exacttarget.com |
 | pages.mkt.mv.com.br | pages.s12.exacttarget.com |
 | pages.mktcontadigital.ifood.com.br | pages.s12.exacttarget.com |
 | pages.mktcontadigital.ifood.com.br | pages.s12.exacttarget.com |
+| pages.mktg.gxs.com.sg | pages.s12.exacttarget.com |
 | pages.mktg1.paypal.com | pages.s12.exacttarget.com |
 | pages.msg.ford.com | pages.s12.exacttarget.com |
 | pages.mymkt.lge.com | pages.s12.exacttarget.com |
@@ -16722,11 +16902,12 @@
 | pages.notificacoes.nutricaoatevoce.com.br | pages.s12.exacttarget.com |
 | pages.notifications-crowley.com | pages.s12.exacttarget.com |
 | pages.notifications.email.chargepoint.com | pages.s12.exacttarget.com |
+| pages.notifications.email.chargepoint.com | pages.s12.exacttarget.com |
 | pages.nursinginfo.utica.edu | pages.s12.exacttarget.com |
 | pages.nvgaming.nvidia.com | pages.s12.exacttarget.com |
 | pages.ohsuhealthmarketing.com | pages.s12.exacttarget.com |
 | pages.outreach.partners.playstation.net | pages.s12.exacttarget.com |
-| pages.outreach.partners.playstation.net | pages.s12.exacttarget.com |
+| pages.partner-email.klaviyo.com | pages.s12.exacttarget.com |
 | pages.partner-email.klaviyo.com | pages.s12.exacttarget.com |
 | pages.partner.nianticlabs.com | pages.s12.exacttarget.com |
 | pages.phmkt.lge.com | pages.s12.exacttarget.com |
@@ -16736,6 +16917,7 @@
 | pages.princesspartners.princess.com | pages.s12.exacttarget.com |
 | pages.relacionamento-empresas.ifood.com.br | pages.s12.exacttarget.com |
 | pages.rewards.starbucks.pe | pages.s12.exacttarget.com |
+| pages.richardharrislawfirm.com | pages.s12.exacttarget.com |
 | pages.s12.candymcnall.com | pages.s12.exacttarget.com |
 | pages.s12.deeplinking.sfmctest.com | pages.s12.exacttarget.com |
 | pages.s12.sfmctest.com | pages.s12.exacttarget.com |
@@ -16775,8 +16957,6 @@
 | pages.wglenergy-email.com | pages.s12.exacttarget.com |
 | pages.yulistamail.com | pages.s12.exacttarget.com |
 | pages.zettle.paypal.com | pages.s12.exacttarget.com |
-| pages.zettle.paypal.com | pages.s12.exacttarget.com |
-| pages.zurich.com | pages.s12.exacttarget.com |
 | pages.zurich.com | pages.s12.exacttarget.com |
 | tl000lytk6gm32zsg6sh8ryx56w1.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
 | tl0px2j0w0fnddhjtxzxgl4twtyq.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
@@ -16802,6 +16982,7 @@
 | tldwt5tybsc5flljwz08rknwtz84.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
 | tlfz5c60cr5fc6db-wyshssldxx1.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
 | tljmg9mfxcgnsfq1vplskjbc0-sm.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
+| tlk6cxm41g3vj17zjhvzqq273c68.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
 | tlkcxkbzyfjzy41tzgrmlfd0-5x8.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
 | tlkjx6dpd6nlltb0c40cwsc9nf2m.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
 | tll9bzyq7z28t2c8d5b0-zkzn7zq.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
@@ -16814,7 +16995,6 @@
 | tlrwmw7vpxvgqdh6sf3ddg29d8sm.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
 | tls5vb21qrmmk2hhxxd45sq45gc0.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
 | tlvp5zwcwg48-fdfyr70bb2jz950.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
-| tlw70rf1crsdpnd3fk071ss5chxm.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
 | tlw70rf1crsdpnd3fk071ss5chxm.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
 | tlwtt-k99rc7db3fzmyb57-6b391.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
 | tly4y8cp21t87fq15pkwhjz5kp28.cp-sap.sfmc-content.com | pages.s12.exacttarget.com |
@@ -16832,6 +17012,7 @@
 | pages.e.biotherm.co.kr | pages.s13.exacttarget.com |
 | pages.e.humm90.com | pages.s13.exacttarget.com |
 | pages.e.lancome.co.kr | pages.s13.exacttarget.com |
+| pages.e.lancome.co.kr | pages.s13.exacttarget.com |
 | pages.e.mountsinai.org | pages.s13.exacttarget.com |
 | pages.e.thrivent.com | pages.s13.exacttarget.com |
 | pages.e.thrivent.com | pages.s13.exacttarget.com |
@@ -16847,6 +17028,7 @@
 | pages.m.bomgaars.com | pages.s13.exacttarget.com |
 | pages.mail.certinia.com | pages.s13.exacttarget.com |
 | pages.mail.kick.com | pages.s13.exacttarget.com |
+| pages.marketing.gxbank.my | pages.s13.exacttarget.com |
 | pages.marketing.snd.com.br | pages.s13.exacttarget.com |
 | pages.mc.siriusxm.ca | pages.s13.exacttarget.com |
 | pages.mc.siriusxm.ca | pages.s13.exacttarget.com |
@@ -16878,6 +17060,7 @@
 | tl0vh-fccglk7j5yj5q3mcnkf3q4.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tl239brm39vx3lczkmpwzt37-52m.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tl3c2v86pdmn3d4stdfxvpf1cml0.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
+| tl4ylyvf2298mblxx7dbrxkhh391.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tl5pk6f-bdgr4jrl3pv9vlxq8c-y.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tl6sgb3nxht7387cpx3qpg85cgk8.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tl876zbxd36xyz2d4hg7m1p0twxq.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
@@ -16888,7 +17071,10 @@
 | tlfch1mld7dy6y85p1p1vjc9cdk8.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tlg4lk8s2l4rd26m49r-xy3rp7j1.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tlgkfbk30yj3gvv54s34vtxcyb14.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
+| tlh6cb5hz5k4v5yvmzdjxdfgy7f1.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tlhc120sr66t9wtjqc8-3f3-66q1.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
+| tlhc120sr66t9wtjqc8-3f3-66q1.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
+| tlhhgy75v6ds6f5yqjg80sr0jdbm.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tlhhgy75v6ds6f5yqjg80sr0jdbm.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tljgt2j0lfyv4rhhspxcs0qwgg08.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tlk6g6dxhz82v8tmrl1vzqf8ccx1.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
@@ -16904,15 +17090,13 @@
 | tlvl5pkgk5b-rchhflfwn3pnghy8.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tlwhlcjfvswnp0j2xyzr2s1-tlq8.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tlxc7cpkckm4v15xn9mry179rljm.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
-| tlxc7cpkckm4v15xn9mry179rljm.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
+| tlz0wmdmm5437drd236rtgz9lfpq.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tlzdrlvktl2xwvkkjkt8r33w-hly.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | tlzs7q-tcnbpnmz9ll-vfzjxb2q4.cp-sap.sfmc-content.com | pages.s13.exacttarget.com |
 | pages.s2.qa2.sfmctest.com | pages.s2.qa2.exacttarget.com |
 | pages.abojassure.ecureuilvie.fr | pages.s51.exacttarget.com |
 | pages.account.chmedia.ch | pages.s51.exacttarget.com |
 | pages.client.portdebarcelona.cat | pages.s51.exacttarget.com |
-| pages.coms.payzy.gr | pages.s51.exacttarget.com |
-| pages.contact.assurance.carrefour.fr | pages.s51.exacttarget.com |
 | pages.contact.assurance.carrefour.fr | pages.s51.exacttarget.com |
 | pages.de.bayer.com | pages.s51.exacttarget.com |
 | pages.dickies.jp | pages.s51.exacttarget.com |
@@ -16934,6 +17118,7 @@
 | pages.email.vgz.nl | pages.s51.exacttarget.com |
 | pages.email.vidaxl.com | pages.s51.exacttarget.com |
 | pages.emails.asda.com | pages.s51.exacttarget.com |
+| pages.emails.myhermes.de | pages.s51.exacttarget.com |
 | pages.emails.nestle.co.uk | pages.s51.exacttarget.com |
 | pages.emails.nestle.co.uk | pages.s51.exacttarget.com |
 | pages.euncet.com | pages.s51.exacttarget.com |
@@ -16957,8 +17142,6 @@
 | pages.mc.agenciaseguros.elcorteingles.es | pages.s51.exacttarget.com |
 | pages.mc.politico.eu | pages.s51.exacttarget.com |
 | pages.mc.seguros.elcorteingles.es | pages.s51.exacttarget.com |
-| pages.mc.seguros.elcorteingles.es | pages.s51.exacttarget.com |
-| pages.mc.vtdseguros.elcorteingles.es | pages.s51.exacttarget.com |
 | pages.mc.vtdseguros.elcorteingles.es | pages.s51.exacttarget.com |
 | pages.news.brt.it | pages.s51.exacttarget.com |
 | pages.news.intermarche.com | pages.s51.exacttarget.com |
@@ -16980,6 +17163,7 @@
 | pages.villares-metals.com | pages.s51.exacttarget.com |
 | tl-hphy6t11qh0kj633f42w630my.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
 | tl02tll229w05f8wxltf67xcb9t4.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
+| tl02tll229w05f8wxltf67xcb9t4.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
 | tl42401gm589vbh2vv5lwtk0z2w4.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
 | tl809-9xk285hd-7bgwvw5yz1qb4.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
 | tl89wz222q1f7yq46d7wngkvrtjy.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
@@ -16989,7 +17173,6 @@
 | tld62514tvldlxgq11dk1tkfk040.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
 | tlf8nnc2xz06n0kpwdlhdlx20-c8.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
 | tlg6j1zj61-vt1yz6jc2qn3j991q.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
-| tlgwb64qs9b-rq6kjkx6t-hrdkb1.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
 | tlgwb64qs9b-rq6kjkx6t-hrdkb1.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
 | tljg9r7sshxfbzldwdcr-jpst171.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
 | tlk4008r76yt6428b3s8h698d5b1.cp-sap.sfmc-content.com | pages.s51.exacttarget.com |
@@ -17023,6 +17206,7 @@
 | pages.amq.mq.edu.au | pages.virt.exacttarget.com |
 | pages.angieslist.com | pages.virt.exacttarget.com |
 | pages.anthem-email.com | pages.virt.exacttarget.com |
+| pages.ascentcrm.net | pages.virt.exacttarget.com |
 | pages.audi.es | pages.virt.exacttarget.com |
 | pages.baltics.nestle.com | pages.virt.exacttarget.com |
 | pages.belk.com | pages.virt.exacttarget.com |
@@ -17062,7 +17246,10 @@
 | pages.e-mail.mercermarshbenefits.com | pages.virt.exacttarget.com |
 | pages.e-marketing.premierfarnell.com | pages.virt.exacttarget.com |
 | pages.e-penske.com | pages.virt.exacttarget.com |
+| pages.e.acegroup.com | pages.virt.exacttarget.com |
 | pages.e.atlassian.com | pages.virt.exacttarget.com |
+| pages.e.costar.com | pages.virt.exacttarget.com |
+| pages.e.emirates.email | pages.virt.exacttarget.com |
 | pages.e.nba.com | pages.virt.exacttarget.com |
 | pages.e.netgear.com | pages.virt.exacttarget.com |
 | pages.e.producernews.metlife.com | pages.virt.exacttarget.com |
@@ -17118,7 +17305,6 @@
 | pages.email.aaabanking.mi.aaa.com | pages.virt.exacttarget.com |
 | pages.email.acg.aaa.com | pages.virt.exacttarget.com |
 | pages.email.ancestry.com | pages.virt.exacttarget.com |
-| pages.email.aol.americangreetings.com | pages.virt.exacttarget.com |
 | pages.email.apartments.com | pages.virt.exacttarget.com |
 | pages.email.arizona.aaa.com | pages.virt.exacttarget.com |
 | pages.email.autoclub.aaa.com | pages.virt.exacttarget.com |
@@ -17150,6 +17336,7 @@
 | pages.email.hoteles.com | pages.virt.exacttarget.com |
 | pages.email.hotels.com | pages.virt.exacttarget.com |
 | pages.email.icelandair.is | pages.virt.exacttarget.com |
+| pages.email.iggroup.com | pages.virt.exacttarget.com |
 | pages.email.internationalsos.com | pages.virt.exacttarget.com |
 | pages.email.jansport.com | pages.virt.exacttarget.com |
 | pages.email.lasvegas.com | pages.virt.exacttarget.com |
@@ -17176,6 +17363,7 @@
 | pages.email.pv.aaa.com | pages.virt.exacttarget.com |
 | pages.email.rockport.com | pages.virt.exacttarget.com |
 | pages.email.sj.aaa.com | pages.virt.exacttarget.com |
+| pages.email.slackhq.com | pages.virt.exacttarget.com |
 | pages.email.smh.com.au | pages.virt.exacttarget.com |
 | pages.email.southdakota.aaa.com | pages.virt.exacttarget.com |
 | pages.email.southpa.aaa.com | pages.virt.exacttarget.com |
@@ -17288,6 +17476,7 @@
 | pages.mybestbuyonlinemall-email.com | pages.virt.exacttarget.com |
 | pages.myoffers.verizonwireless.com | pages.virt.exacttarget.com |
 | pages.mystream-email.com | pages.virt.exacttarget.com |
+| pages.myvolvoinfo.com | pages.virt.exacttarget.com |
 | pages.mywelldyne.com | pages.virt.exacttarget.com |
 | pages.n.beiersdorf.com | pages.virt.exacttarget.com |
 | pages.nava-email.com | pages.virt.exacttarget.com |
@@ -17390,6 +17579,7 @@
 | tl0pls3x4b-3hxjcqsdkx2744q74.cp-sap.sfmc-content.com | pages.virt.exacttarget.com |
 | tl3ww1sz06c5qv8dx-2-1b-87pvq.cp-sap.sfmc-content.com | pages.virt.exacttarget.com |
 | tl5309js6fnrhkff029ljgxwxtl8.cp-sap.sfmc-content.com | pages.virt.exacttarget.com |
+| tl7k-x25jzyy9jcchv7z9qq3ppj0.cp-sap.sfmc-content.com | pages.virt.exacttarget.com |
 | tl7z4ydgp6f7ccrrh6bsj-v5cwxq.cp-sap.sfmc-content.com | pages.virt.exacttarget.com |
 | tl87vv46xlqshlkxzjcq97fyfd11.cp-sap.sfmc-content.com | pages.virt.exacttarget.com |
 | tl9x7b0zh5lh--bw7bps5j0xp6xy.cp-sap.sfmc-content.com | pages.virt.exacttarget.com |
@@ -17403,6 +17593,7 @@
 | tlsdbhlf5hdq78yn2kk1fhzjjvp4.cp-sap.sfmc-content.com | pages.virt.exacttarget.com |
 | tlsq8lqxxbp0f8g4hxl4pv0tt9wm.cp-sap.sfmc-content.com | pages.virt.exacttarget.com |
 | tltjlfcfk9tt2cvhc-s4tx6p-9d4.cp-sap.sfmc-content.com | pages.virt.exacttarget.com |
+| tlvn9thc50c4zz3rc2z7kgswd744.cp-sap.sfmc-content.com | pages.virt.exacttarget.com |
 | tlyvfl-v024s31dtbkjppc03t510.cp-sap.sfmc-content.com | pages.virt.exacttarget.com |
 | www.ir-2.com | pages.virt.exacttarget.com |
 | www.proudlyuc.com | pages.virt.exacttarget.com |
@@ -17412,7 +17603,9 @@
 | pages.adssecuritymail.com | pages.virt.s10.exacttarget.com |
 | pages.adssmc-email.com | pages.virt.s10.exacttarget.com |
 | pages.adstudio.byspotify.com | pages.virt.s10.exacttarget.com |
+| pages.airageinc.com | pages.virt.s10.exacttarget.com |
 | pages.americas.stellantis.com | pages.virt.s10.exacttarget.com |
+| pages.anicuragroup-mail.com | pages.virt.s10.exacttarget.com |
 | pages.apacsfmc.roche.com | pages.virt.s10.exacttarget.com |
 | pages.apttravelgroupsales.com | pages.virt.s10.exacttarget.com |
 | pages.atiptemails.com | pages.virt.s10.exacttarget.com |
@@ -17626,6 +17819,7 @@
 | pages.email.realcommercial.com.au | pages.virt.s10.exacttarget.com |
 | pages.email.realestate.com.au | pages.virt.s10.exacttarget.com |
 | pages.email.repsol.com | pages.virt.s10.exacttarget.com |
+| pages.email.rspca.org.uk | pages.virt.s10.exacttarget.com |
 | pages.email.shatterproof.org | pages.virt.s10.exacttarget.com |
 | pages.email.shopee.co.id | pages.virt.s10.exacttarget.com |
 | pages.email.shopee.co.th | pages.virt.s10.exacttarget.com |
@@ -17829,6 +18023,7 @@
 | pages.offers.caseys.com | pages.virt.s10.exacttarget.com |
 | pages.oliverhume.com.au | pages.virt.s10.exacttarget.com |
 | pages.online.rmit.edu.au | pages.virt.s10.exacttarget.com |
+| pages.orlandohealth-email.com | pages.virt.s10.exacttarget.com |
 | pages.pan.com.vc | pages.virt.s10.exacttarget.com |
 | pages.partners.just-eat.co.uk | pages.virt.s10.exacttarget.com |
 | pages.payments.barclaycard.co.uk | pages.virt.s10.exacttarget.com |
@@ -17937,10 +18132,12 @@
 | pages.wearetrueu.com | pages.virt.s10.exacttarget.com |
 | pages.web.cvs.com | pages.virt.s10.exacttarget.com |
 | pages.wfae.info | pages.virt.s10.exacttarget.com |
+| pages.wps.fyi | pages.virt.s10.exacttarget.com |
 | pages.ymcacf-email.org | pages.virt.s10.exacttarget.com |
 | tl-bprbb044rwy605sgn4g07ttz4.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tl-f9my19ttgnxpvyxd4t2nfv5ly.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tl016-cxmhfpm7pmgtlwlmdzccs1.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
+| tl25dxsm618z0tn9jr59kn1gf6f4.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tl56njl6yjb0m7kw6yrl9p4l7s80.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tl6l8msg7nqs55m-gj0h-3g86qr8.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tl831lnw3qkz-875mlt-0xv1qtjm.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
@@ -17965,6 +18162,7 @@
 | tlms0nfy357t8pb382vmvj9-nkm4.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tlmt3n5j5bcz-99ylj45hp8918c4.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tlmyncym1t41sz29pgvw4cq2c800.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
+| tln2y-rp5whx-gctfp09h4s8d7t0.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tlnf5y7b2-08dl0r1sfvp6nq6r0m.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tlnlwsr-2bmwr0rmxp5rsyn1jyw4.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tlnnmhr4fclqsx2y2072bhfydzky.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
@@ -17983,6 +18181,7 @@
 | tlrtsrm8xz53qlt7--v6z5c-yqhy.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tls-1cct8qj0lc47769rzncdnf7y.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tls-4s81c61-yh8lhgg7vdqybhy4.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
+| tlt1789v3d9p2cb3x0wl-9j29c1m.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tltfrp600cfs0l5r2lttyv3h3m0m.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tlv5jfynw5rg88sc7xv5f16rs-c4.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
 | tlvbjsndx1-5mdyyh6qdnrh-8f3q.cp-sap.sfmc-content.com | pages.virt.s10.exacttarget.com |
@@ -18186,6 +18385,7 @@
 | pages.fedcomms-np.delltechnologies.com | pages.virt.s11.exacttarget.com |
 | pages.fi.regions.com | pages.virt.s11.exacttarget.com |
 | pages.frl-research.facebookmail.com | pages.virt.s11.exacttarget.com |
+| pages.fun88angel.com | pages.virt.s11.exacttarget.com |
 | pages.gafutures-gsfc.com | pages.virt.s11.exacttarget.com |
 | pages.gardenforwildlife.email | pages.virt.s11.exacttarget.com |
 | pages.gdit.com | pages.virt.s11.exacttarget.com |
@@ -18346,6 +18546,7 @@
 | pages.sharing-innovations-mail.com | pages.virt.s11.exacttarget.com |
 | pages.sicoob.com.br | pages.virt.s11.exacttarget.com |
 | pages.sinfultradess.com | pages.virt.s11.exacttarget.com |
+| pages.sistemaailos.coop.br | pages.virt.s11.exacttarget.com |
 | pages.smartfitco.com.co | pages.virt.s11.exacttarget.com |
 | pages.smashthemarkets.net | pages.virt.s11.exacttarget.com |
 | pages.smtp-mkt.travel.rakuten.co.jp | pages.virt.s11.exacttarget.com |
@@ -18359,6 +18560,7 @@
 | pages.stockmarketsresearch.com | pages.virt.s11.exacttarget.com |
 | pages.stoughtontrailers-communications.com | pages.virt.s11.exacttarget.com |
 | pages.suaconta.serasa.com.br | pages.virt.s11.exacttarget.com |
+| pages.surgerypartners-email.com | pages.virt.s11.exacttarget.com |
 | pages.sylvania-automotive-email.com | pages.virt.s11.exacttarget.com |
 | pages.t.godaddy.com | pages.virt.s11.exacttarget.com |
 | pages.tabio.com | pages.virt.s11.exacttarget.com |
@@ -18410,6 +18612,7 @@
 | tl89c2t121ss-829s8vksk55xl9q.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlbqyb7vy59hvx3h5l7v10414jzy.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlcx7hmzyt7scp7m70w68qdbpjb4.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
+| tldsqj58hxs234wksnnmjp8x70my.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlfc7qsxwxlpf-h0slpvvvhtmps1.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlfdzk8xdjq6kyst61rjq7fbxk34.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlh-kg0r7f5y-0z7y7x6p9h8g6-4.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
@@ -18419,6 +18622,7 @@
 | tljzpht5nwz5gnrm06dm8jfp1t14.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlkr521kvdjqfttrpgqy5q1kc04m.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlkynf7459vm3ptpchx4z4b517n1.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
+| tllklvd4xzldsqh9mv679rj314x1.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tllytqsf27pvwl83zxbb0fyhl33q.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlm16fz460d6k51cwj3j3nvglmbq.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlmkl1c8jkdksbbgk7kt0xv1smzy.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
@@ -18426,6 +18630,7 @@
 | tlr144jw2-mk0b42z4lf4n92dgyy.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlr14tmchhfd9nw8g5fvxnn4w4q4.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlrbzjzyrdfyhkbr720lzj-hl3fq.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
+| tlsw668lsh5b01-gc1lgqnql8hd8.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlvh2663gyqrbdhcknpj40yl6q94.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlvzgjv40pds2s12y-nycylqvr-0.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
 | tlx8dh055pfw3h0n-ms1vwqs4s-y.cp-sap.sfmc-content.com | pages.virt.s11.exacttarget.com |
@@ -18439,16 +18644,18 @@
 | z4nn5jfexqsdg395.pages.s11.sfmc-osl.com | pages.virt.s11.exacttarget.com |
 | zlxb04o25h359vtp.pages.s11.sfmc-osl.com | pages.virt.s11.exacttarget.com |
 | pages.auction.carvana.com | pages.virt.s12.exacttarget.com |
-| pages.comms.gocardless.com | pages.virt.s12.exacttarget.com |
+| pages.brcc.blackriflecoffee.com | pages.virt.s12.exacttarget.com |
+| pages.coles.suppliercentral.colesgroup.com.au | pages.virt.s12.exacttarget.com |
+| pages.communications.cobbcounty.gov | pages.virt.s12.exacttarget.com |
+| pages.connect.csun.edu | pages.virt.s12.exacttarget.com |
 | pages.contact.shopdisney.com | pages.virt.s12.exacttarget.com |
 | pages.contacto-ambrosia.com | pages.virt.s12.exacttarget.com |
+| pages.correo.masxmenos.cr | pages.virt.s12.exacttarget.com |
 | pages.e.fordpro.com | pages.virt.s12.exacttarget.com |
 | pages.e.gmgneverrests.com | pages.virt.s12.exacttarget.com |
-| pages.eg.expediagroup.com | pages.virt.s12.exacttarget.com |
-| pages.eg.lastminute.com.au | pages.virt.s12.exacttarget.com |
-| pages.eg.travelocity.com | pages.virt.s12.exacttarget.com |
 | pages.email-4implus.com | pages.virt.s12.exacttarget.com |
 | pages.email-australian-digital.com | pages.virt.s12.exacttarget.com |
+| pages.email.bmwasia.com | pages.virt.s12.exacttarget.com |
 | pages.email.briviact.com | pages.virt.s12.exacttarget.com |
 | pages.email.eero.com | pages.virt.s12.exacttarget.com |
 | pages.email.neupro.com | pages.virt.s12.exacttarget.com |
@@ -18459,11 +18666,10 @@
 | pages.email01.ucb-usa.com | pages.virt.s12.exacttarget.com |
 | pages.emailmpowerfinancing.com | pages.virt.s12.exacttarget.com |
 | pages.emails.paypal.com | pages.virt.s12.exacttarget.com |
-| pages.engage.uwyo.edu | pages.virt.s12.exacttarget.com |
+| pages.enews.united.com | pages.virt.s12.exacttarget.com |
 | pages.gmginfo.ucb.com | pages.virt.s12.exacttarget.com |
 | pages.halpartners.hollandamerica.com | pages.virt.s12.exacttarget.com |
 | pages.home-internet.t-mobile.com | pages.virt.s12.exacttarget.com |
-| pages.info.fanbox.cc | pages.virt.s12.exacttarget.com |
 | pages.info.lightship.dev | pages.virt.s12.exacttarget.com |
 | pages.info.pixiv.net | pages.virt.s12.exacttarget.com |
 | pages.info.ucbonward.com | pages.virt.s12.exacttarget.com |
@@ -18472,42 +18678,44 @@
 | pages.mail.ascendex.com | pages.virt.s12.exacttarget.com |
 | pages.mail.wisdomtree.com | pages.virt.s12.exacttarget.com |
 | pages.marketing-moshield.com | pages.virt.s12.exacttarget.com |
-| pages.marketing.goodrx.com | pages.virt.s12.exacttarget.com |
-| pages.marketing.toyota.com.co | pages.virt.s12.exacttarget.com |
 | pages.mc.carolinacat.com | pages.virt.s12.exacttarget.com |
+| pages.messages.verisign.com | pages.virt.s12.exacttarget.com |
 | pages.mktcontadigital.ifood.com.br | pages.virt.s12.exacttarget.com |
+| pages.mktg.gxs.com.sg | pages.virt.s12.exacttarget.com |
 | pages.mktg1.paypal.com | pages.virt.s12.exacttarget.com |
 | pages.nestle.jp | pages.virt.s12.exacttarget.com |
 | pages.notificacoes.br.starbucksathome.com | pages.virt.s12.exacttarget.com |
 | pages.notificacoes.kitkatchocolatory.com.br | pages.virt.s12.exacttarget.com |
 | pages.notificacoes.nestlebabyandme.com.br | pages.virt.s12.exacttarget.com |
-| pages.outreach.partners.playstation.net | pages.virt.s12.exacttarget.com |
+| pages.notifications.email.chargepoint.com | pages.virt.s12.exacttarget.com |
+| pages.partner-email.klaviyo.com | pages.virt.s12.exacttarget.com |
 | pages.partner.nianticlabs.com | pages.virt.s12.exacttarget.com |
 | pages.princesspartners.princess.com | pages.virt.s12.exacttarget.com |
 | pages.relacionamento-empresas.ifood.com.br | pages.virt.s12.exacttarget.com |
 | pages.rewards.starbucks.pe | pages.virt.s12.exacttarget.com |
+| pages.richardharrislawfirm.com | pages.virt.s12.exacttarget.com |
 | pages.salesforce.snowflake.com | pages.virt.s12.exacttarget.com |
 | pages.seabournpartners.seabourn.com | pages.virt.s12.exacttarget.com |
 | pages.send.axon.com | pages.virt.s12.exacttarget.com |
 | pages.send.marriott.com | pages.virt.s12.exacttarget.com |
+| pages.suppliercentralcomms.coles.com.au | pages.virt.s12.exacttarget.com |
 | pages.tmobiz.t-mobile.com | pages.virt.s12.exacttarget.com |
-| pages.toyota.com.co | pages.virt.s12.exacttarget.com |
 | pages.tryalivemembers.net | pages.virt.s12.exacttarget.com |
 | pages.txn-email03.playstation.com | pages.virt.s12.exacttarget.com |
 | pages.ucbonward.com | pages.virt.s12.exacttarget.com |
 | pages.updates.ucb-usa.com | pages.virt.s12.exacttarget.com |
-| pages.zettle.paypal.com | pages.virt.s12.exacttarget.com |
-| pages.zurich.com | pages.virt.s12.exacttarget.com |
-| tl67bc0pf7zqf4f74m1k3st2jdd4.cp-sap.sfmc-content.com | pages.virt.s12.exacttarget.com |
-| tlq0d5jn0xn63h0zjqyywj1lwwl4.cp-sap.sfmc-content.com | pages.virt.s12.exacttarget.com |
-| tlr628c7bsb2v3bh2dpnx-lgx2r1.cp-sap.sfmc-content.com | pages.virt.s12.exacttarget.com |
-| tlw70rf1crsdpnd3fk071ss5chxm.cp-sap.sfmc-content.com | pages.virt.s12.exacttarget.com |
+| tlk6cxm41g3vj17zjhvzqq273c68.cp-sap.sfmc-content.com | pages.virt.s12.exacttarget.com |
+| tlpsn8v6zgstvl6dm6sblcw-2q04.cp-sap.sfmc-content.com | pages.virt.s12.exacttarget.com |
 | pages.13.mail.salesforce.com | pages.virt.s13.exacttarget.com |
+| pages.communications.upsstore.com | pages.virt.s13.exacttarget.com |
+| pages.e.lancome.co.kr | pages.virt.s13.exacttarget.com |
 | pages.e.mountsinai.org | pages.virt.s13.exacttarget.com |
 | pages.e.thrivent.com | pages.virt.s13.exacttarget.com |
 | pages.hello.cdbaby.com | pages.virt.s13.exacttarget.com |
+| pages.hr.upsstore.com | pages.virt.s13.exacttarget.com |
 | pages.mail.certinia.com | pages.virt.s13.exacttarget.com |
 | pages.mail.kick.com | pages.virt.s13.exacttarget.com |
+| pages.marketing.gxbank.my | pages.virt.s13.exacttarget.com |
 | pages.mc.siriusxm.ca | pages.virt.s13.exacttarget.com |
 | pages.mc.siriusxm.com | pages.virt.s13.exacttarget.com |
 | pages.mc.whatnot.com | pages.virt.s13.exacttarget.com |
@@ -18517,7 +18725,11 @@
 | pages.seekercommunications.wbd.com | pages.virt.s13.exacttarget.com |
 | pages.send.plusgrade.com | pages.virt.s13.exacttarget.com |
 | pages.technology.upsstore.com | pages.virt.s13.exacttarget.com |
-| tlxc7cpkckm4v15xn9mry179rljm.cp-sap.sfmc-content.com | pages.virt.s13.exacttarget.com |
+| tl4ylyvf2298mblxx7dbrxkhh391.cp-sap.sfmc-content.com | pages.virt.s13.exacttarget.com |
+| tlh6cb5hz5k4v5yvmzdjxdfgy7f1.cp-sap.sfmc-content.com | pages.virt.s13.exacttarget.com |
+| tlhc120sr66t9wtjqc8-3f3-66q1.cp-sap.sfmc-content.com | pages.virt.s13.exacttarget.com |
+| tlhhgy75v6ds6f5yqjg80sr0jdbm.cp-sap.sfmc-content.com | pages.virt.s13.exacttarget.com |
+| tlz0wmdmm5437drd236rtgz9lfpq.cp-sap.sfmc-content.com | pages.virt.s13.exacttarget.com |
 | content.barclayswealth.com | pages.virt.s4.exacttarget.com |
 | content.info.barclayswealth.com | pages.virt.s4.exacttarget.com |
 | pages-card.capitalone.com | pages.virt.s4.exacttarget.com |
@@ -18610,6 +18822,7 @@
 | pages.email.nridigital.com | pages.virt.s4.exacttarget.com |
 | pages.email.paymentsolutions.intuit.com | pages.virt.s4.exacttarget.com |
 | pages.email.petinsurance.com | pages.virt.s4.exacttarget.com |
+| pages.email.rcrdlbl.com | pages.virt.s4.exacttarget.com |
 | pages.email.schneiderjobs.com | pages.virt.s4.exacttarget.com |
 | pages.email.tbccentral.com | pages.virt.s4.exacttarget.com |
 | pages.email.thetimes.co.uk | pages.virt.s4.exacttarget.com |
@@ -18628,6 +18841,7 @@
 | pages.emails.zappos.com | pages.virt.s4.exacttarget.com |
 | pages.emarketing.cambridge.org | pages.virt.s4.exacttarget.com |
 | pages.enewsletters.cheezburger.com | pages.virt.s4.exacttarget.com |
+| pages.espoounited.net | pages.virt.s4.exacttarget.com |
 | pages.etihadstadium.tmmsg.com | pages.virt.s4.exacttarget.com |
 | pages.exactmail.contiki.com | pages.virt.s4.exacttarget.com |
 | pages.faw.tmmsg.com | pages.virt.s4.exacttarget.com |
@@ -18699,6 +18913,7 @@
 | pages.oslospektrum.info.tmmsg.com | pages.virt.s4.exacttarget.com |
 | pages.ouka.tmmsg.com | pages.virt.s4.exacttarget.com |
 | pages.oulunkarpat.info | pages.virt.s4.exacttarget.com |
+| pages.outreach.barclays.com | pages.virt.s4.exacttarget.com |
 | pages.passholder.disneyparks.com | pages.virt.s4.exacttarget.com |
 | pages.photoemail.walgreens.com | pages.virt.s4.exacttarget.com |
 | pages.playstationmail.net | pages.virt.s4.exacttarget.com |
@@ -18712,6 +18927,7 @@
 | pages.prosi.abbvie.com | pages.virt.s4.exacttarget.com |
 | pages.prosn.abbvie.com | pages.virt.s4.exacttarget.com |
 | pages.qstock.info | pages.virt.s4.exacttarget.com |
+| pages.raumanlukko.net | pages.virt.s4.exacttarget.com |
 | pages.raymourflanigan-email.com | pages.virt.s4.exacttarget.com |
 | pages.refer.mail.fidelity.com | pages.virt.s4.exacttarget.com |
 | pages.regular-music.com | pages.virt.s4.exacttarget.com |
@@ -18720,6 +18936,7 @@
 | pages.results.equinox.com | pages.virt.s4.exacttarget.com |
 | pages.retsupport-mail.com | pages.virt.s4.exacttarget.com |
 | pages.rogaland-teater.tmmsg.com | pages.virt.s4.exacttarget.com |
+| pages.ruhcp.abbottnutrition.com | pages.virt.s4.exacttarget.com |
 | pages.s4.deeplinking.sfmctest.com | pages.virt.s4.exacttarget.com |
 | pages.s4.subscribertestdomain.com | pages.virt.s4.exacttarget.com |
 | pages.sansebastianwinery-email.com | pages.virt.s4.exacttarget.com |
@@ -18774,6 +18991,7 @@
 | pages.web.bluenile.com | pages.virt.s4.exacttarget.com |
 | pages.website.rbc.com | pages.virt.s4.exacttarget.com |
 | pages.yourfavourites.marksandspencer.eu | pages.virt.s4.exacttarget.com |
+| tl29jhm-37lbp6804ywxqjfrp110.cp-sap.sfmc-content.com | pages.virt.s4.exacttarget.com |
 | tl8k2jk4qnxkbhc3347lfg711xhq.cp-sap.sfmc-content.com | pages.virt.s4.exacttarget.com |
 | tldrs1lj62-bt2pzxg4td2ql83v4.cp-sap.sfmc-content.com | pages.virt.s4.exacttarget.com |
 | tlf7cvcwx72y533zc9hyf9c-myn0.cp-sap.sfmc-content.com | pages.virt.s4.exacttarget.com |
@@ -18792,6 +19010,7 @@
 | pages.abbviecare.com | pages.virt.s50.exacttarget.com |
 | pages.ad-mailer.nespresso.com | pages.virt.s50.exacttarget.com |
 | pages.alidays.digital | pages.virt.s50.exacttarget.com |
+| pages.allerganaestheticsalpine.com | pages.virt.s50.exacttarget.com |
 | pages.allerganaestheticsanz.com | pages.virt.s50.exacttarget.com |
 | pages.allerganaestheticsca.com | pages.virt.s50.exacttarget.com |
 | pages.allerganaestheticsde.com | pages.virt.s50.exacttarget.com |
@@ -18800,6 +19019,7 @@
 | pages.allerganaestheticsnordics.com | pages.virt.s50.exacttarget.com |
 | pages.allerganaestheticsuk.com | pages.virt.s50.exacttarget.com |
 | pages.applicationperfectionltd.com | pages.virt.s50.exacttarget.com |
+| pages.arboned.nl | pages.virt.s50.exacttarget.com |
 | pages.astrowi-email.com | pages.virt.s50.exacttarget.com |
 | pages.azafinance.com | pages.virt.s50.exacttarget.com |
 | pages.b2b.deliveroo.com | pages.virt.s50.exacttarget.com |
@@ -18831,6 +19051,7 @@
 | pages.connect.etoro.com | pages.virt.s50.exacttarget.com |
 | pages.connect.volkswagen.de | pages.virt.s50.exacttarget.com |
 | pages.contact-bromptonbikehire.com | pages.virt.s50.exacttarget.com |
+| pages.contact.airbus.com | pages.virt.s50.exacttarget.com |
 | pages.contactmyeasysante.com | pages.virt.s50.exacttarget.com |
 | pages.crm.ba.com | pages.virt.s50.exacttarget.com |
 | pages.crm.bentleymotors.com | pages.virt.s50.exacttarget.com |
@@ -18883,6 +19104,7 @@
 | pages.email-freepik.com | pages.virt.s50.exacttarget.com |
 | pages.email-imparfaiteparis.com | pages.virt.s50.exacttarget.com |
 | pages.email-irp-auto.com | pages.virt.s50.exacttarget.com |
+| pages.email-pampers.it | pages.virt.s50.exacttarget.com |
 | pages.email-pepsico.com | pages.virt.s50.exacttarget.com |
 | pages.email-sirocco.com | pages.virt.s50.exacttarget.com |
 | pages.email-slidesgo.com | pages.virt.s50.exacttarget.com |
@@ -18901,6 +19123,7 @@
 | pages.email.givenchybeauty.com | pages.virt.s50.exacttarget.com |
 | pages.email.guess.eu | pages.virt.s50.exacttarget.com |
 | pages.email.helvetia.ch | pages.virt.s50.exacttarget.com |
+| pages.email.hollandandbarrett.com | pages.virt.s50.exacttarget.com |
 | pages.email.jaguarlandrover.ie | pages.virt.s50.exacttarget.com |
 | pages.email.labelleadresse.com | pages.virt.s50.exacttarget.com |
 | pages.email.laprairie.com | pages.virt.s50.exacttarget.com |
@@ -18938,6 +19161,7 @@
 | pages.info-bmw-foundation.org | pages.virt.s50.exacttarget.com |
 | pages.info-uvic.cat | pages.virt.s50.exacttarget.com |
 | pages.info.financescout24.de | pages.virt.s50.exacttarget.com |
+| pages.info.focusnederland.nl | pages.virt.s50.exacttarget.com |
 | pages.info.interhyp.de | pages.virt.s50.exacttarget.com |
 | pages.info.kiehls.com | pages.virt.s50.exacttarget.com |
 | pages.info.kornit.com | pages.virt.s50.exacttarget.com |
@@ -18951,6 +19175,7 @@
 | pages.juvedermbr.com | pages.virt.s50.exacttarget.com |
 | pages.laskasas.com | pages.virt.s50.exacttarget.com |
 | pages.lead.volkswagenag.com | pages.virt.s50.exacttarget.com |
+| pages.leadership-feedback.sc.com | pages.virt.s50.exacttarget.com |
 | pages.lgchem-lifescience.com | pages.virt.s50.exacttarget.com |
 | pages.link.chefsplate.com | pages.virt.s50.exacttarget.com |
 | pages.link.everyplate.com | pages.virt.s50.exacttarget.com |
@@ -19044,6 +19269,7 @@
 | pages.onecrmsfpoc.com | pages.virt.s50.exacttarget.com |
 | pages.partenaire.generali.fr | pages.virt.s50.exacttarget.com |
 | pages.payment.barclaycard.co.uk | pages.virt.s50.exacttarget.com |
+| pages.pkf.uk | pages.virt.s50.exacttarget.com |
 | pages.prhge-mail.com | pages.virt.s50.exacttarget.com |
 | pages.propstack.de | pages.virt.s50.exacttarget.com |
 | pages.quintessentially-email.com | pages.virt.s50.exacttarget.com |
@@ -19051,6 +19277,7 @@
 | pages.retail-media.coop.ch | pages.virt.s50.exacttarget.com |
 | pages.rsmsg.randstad.com | pages.virt.s50.exacttarget.com |
 | pages.rtm.autoscout24.com | pages.virt.s50.exacttarget.com |
+| pages.rulaw.de | pages.virt.s50.exacttarget.com |
 | pages.s50.candymcnall.com | pages.virt.s50.exacttarget.com |
 | pages.s50.deeplinking.sfmctest.com | pages.virt.s50.exacttarget.com |
 | pages.s50.sfmctest.com | pages.virt.s50.exacttarget.com |
@@ -19092,6 +19319,8 @@
 | tl13f6z-ylv9-lksjyl9zvlxccqq.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tl1nkd-s2ljp3xtn7w0rh8wpx7l4.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tl2851xj-0psq45hsp52pt8ql2m4.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
+| tl2mz3tpv1qxllb657wbr7g7b3f8.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
+| tl41jnfl-tqy-8hcgqfvh4l8thw4.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tl4qxnj926wt1pqty4ldqts5s83y.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tl5dpmp5y-h37sf311cy5v0vvwf1.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tl5hmf9js0cccngcrvcsmwcqdhbq.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
@@ -19101,6 +19330,7 @@
 | tlbhw1h1hhnwdz0bbcv78sz7ppq1.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tlbjfn51ksvhc9m7w94czlxhn6f1.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tlbt8357ms5ys0v06xd2pz-3znfy.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
+| tld--xlzhlf1266jsd8858972w4y.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tldc5p8z6qvhx0f9m0k4tvlc6bbm.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tlf05mkzcrfh8fsd7ns0j0h6-yl4.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tlgjvmtrbxhhwz681h11350g93d1.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
@@ -19130,6 +19360,7 @@
 | tls02thqdv1rcbt67x3qv88q34-4.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tlsdl9xjnrg5z3g8yk5ltyqtts30.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tlsmq90-sp2hzjpvfjg440l19sh0.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
+| tlvg1d243s2jk1kw7m88cjhw3qyq.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tlvsjdc092s7z7rkktp7x0q3hm24.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tlw-l8d0g1016bs09nxrdd604sc1.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | tlw918lsclyw61xd96lh563yhwny.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
@@ -19138,29 +19369,25 @@
 | tlz5wwcrhhcz0-yyw00dql21yx14.cp-sap.sfmc-content.com | pages.virt.s50.exacttarget.com |
 | pages.abojassure.ecureuilvie.fr | pages.virt.s51.exacttarget.com |
 | pages.account.chmedia.ch | pages.virt.s51.exacttarget.com |
-| pages.coms.payzy.gr | pages.virt.s51.exacttarget.com |
-| pages.contact.assurance.carrefour.fr | pages.virt.s51.exacttarget.com |
 | pages.e.cottages.com | pages.virt.s51.exacttarget.com |
 | pages.e.hoseasons.co.uk | pages.virt.s51.exacttarget.com |
 | pages.email.partnerships.booking.com | pages.virt.s51.exacttarget.com |
 | pages.email.vgz.nl | pages.virt.s51.exacttarget.com |
 | pages.email.vidaxl.com | pages.virt.s51.exacttarget.com |
 | pages.emails.asda.com | pages.virt.s51.exacttarget.com |
+| pages.emails.myhermes.de | pages.virt.s51.exacttarget.com |
 | pages.emails.nestle.co.uk | pages.virt.s51.exacttarget.com |
 | pages.immonews.raiffeisen.ch | pages.virt.s51.exacttarget.com |
 | pages.info.business.myhermes.de | pages.virt.s51.exacttarget.com |
 | pages.ma.bynder.com | pages.virt.s51.exacttarget.com |
 | pages.mail.f-secure.com | pages.virt.s51.exacttarget.com |
 | pages.mc.politico.eu | pages.virt.s51.exacttarget.com |
-| pages.mc.seguros.elcorteingles.es | pages.virt.s51.exacttarget.com |
-| pages.mc.vtdseguros.elcorteingles.es | pages.virt.s51.exacttarget.com |
 | pages.nl.chmedia.ch | pages.virt.s51.exacttarget.com |
 | pages.personalbroker.allianz.co.uk | pages.virt.s51.exacttarget.com |
 | pages.recruiting.stepstone.de | pages.virt.s51.exacttarget.com |
 | pages.test.mc.salesforce.com | pages.virt.s51.exacttarget.com |
 | pages.updates.jfrog.com | pages.virt.s51.exacttarget.com |
-| tlg6j1zj61-vt1yz6jc2qn3j991q.cp-sap.sfmc-content.com | pages.virt.s51.exacttarget.com |
-| tlgwb64qs9b-rq6kjkx6t-hrdkb1.cp-sap.sfmc-content.com | pages.virt.s51.exacttarget.com |
+| tl02tll229w05f8wxltf67xcb9t4.cp-sap.sfmc-content.com | pages.virt.s51.exacttarget.com |
 | et.capitalbankmd.com | pages.virt.s6.exacttarget.com |
 | go.bluetarp.com | pages.virt.s6.exacttarget.com |
 | pages.acpnycommunications.com | pages.virt.s6.exacttarget.com |
@@ -19186,6 +19413,7 @@
 | pages.collegeadvantageoutreach.com | pages.virt.s6.exacttarget.com |
 | pages.commonsense-email.org | pages.virt.s6.exacttarget.com |
 | pages.computershareloanservices-email.com | pages.virt.s6.exacttarget.com |
+| pages.comunica.quemdisseberenice.com.br | pages.virt.s6.exacttarget.com |
 | pages.comunicaciones.bbva.com.ar | pages.virt.s6.exacttarget.com |
 | pages.connect.notification.webmd.com | pages.virt.s6.exacttarget.com |
 | pages.corp.homecenter.com.co | pages.virt.s6.exacttarget.com |
@@ -19216,6 +19444,7 @@
 | pages.e.ta-petro.com | pages.virt.s6.exacttarget.com |
 | pages.e.travelocity.ca | pages.virt.s6.exacttarget.com |
 | pages.e.travelocity.com | pages.virt.s6.exacttarget.com |
+| pages.e.trenery.com.au | pages.virt.s6.exacttarget.com |
 | pages.e.trivago.com | pages.virt.s6.exacttarget.com |
 | pages.e.uptown-news.com | pages.virt.s6.exacttarget.com |
 | pages.elite.points.com | pages.virt.s6.exacttarget.com |
@@ -19228,6 +19457,7 @@
 | pages.email-audionetwork.com | pages.virt.s6.exacttarget.com |
 | pages.email-ccservicing.com | pages.virt.s6.exacttarget.com |
 | pages.email-commonwealthfund.org | pages.virt.s6.exacttarget.com |
+| pages.email-ftbadvisors.com | pages.virt.s6.exacttarget.com |
 | pages.email-homeusaa.com | pages.virt.s6.exacttarget.com |
 | pages.email-macfound.org | pages.virt.s6.exacttarget.com |
 | pages.email-michiganfirst.com | pages.virt.s6.exacttarget.com |
@@ -19239,6 +19469,7 @@
 | pages.email-servicingpaddio.com | pages.virt.s6.exacttarget.com |
 | pages.email-tuftshealth.com | pages.virt.s6.exacttarget.com |
 | pages.email.bananarepublic.ca | pages.virt.s6.exacttarget.com |
+| pages.email.bulq.com | pages.virt.s6.exacttarget.com |
 | pages.email.candriam.com | pages.virt.s6.exacttarget.com |
 | pages.email.carrefour.com.br | pages.virt.s6.exacttarget.com |
 | pages.email.centerpointenergy.com | pages.virt.s6.exacttarget.com |
@@ -19319,6 +19550,7 @@
 | pages.mail.skinceuticals.com.br | pages.virt.s6.exacttarget.com |
 | pages.mail.statefarm.com | pages.virt.s6.exacttarget.com |
 | pages.mail.tripbeat.com | pages.virt.s6.exacttarget.com |
+| pages.mail.wehkamp.nl | pages.virt.s6.exacttarget.com |
 | pages.mail.yslbeauty.com.br | pages.virt.s6.exacttarget.com |
 | pages.mailer.bethesda.net | pages.virt.s6.exacttarget.com |
 | pages.mastercare.mastercraft.com | pages.virt.s6.exacttarget.com |
@@ -19387,6 +19619,7 @@
 | pages.updates.tntdrama.com | pages.virt.s6.exacttarget.com |
 | pages.uq.uniqlo.com.my | pages.virt.s6.exacttarget.com |
 | pages.us-news.aberlour.com | pages.virt.s6.exacttarget.com |
+| pages.us-news.absolutelyx.com | pages.virt.s6.exacttarget.com |
 | pages.us-news.beefeatergin.com | pages.virt.s6.exacttarget.com |
 | pages.us-news.jamesonwhiskey.com | pages.virt.s6.exacttarget.com |
 | pages.us-news.kahlua.com | pages.virt.s6.exacttarget.com |
@@ -19412,6 +19645,7 @@
 | tlg0b9799fd7ysfh30h-k9kpxrt1.cp-sap.sfmc-content.com | pages.virt.s6.exacttarget.com |
 | tljjxn470-7ky7h5z93h66100zzy.cp-sap.sfmc-content.com | pages.virt.s6.exacttarget.com |
 | tlkv2ym8l-9b09flf9--y6h8wbtm.cp-sap.sfmc-content.com | pages.virt.s6.exacttarget.com |
+| tllht14l7y6ctnhnnwbl18w53s51.cp-sap.sfmc-content.com | pages.virt.s6.exacttarget.com |
 | tlmbt4fz0c9b2w25t6kbbzg8-jz8.cp-sap.sfmc-content.com | pages.virt.s6.exacttarget.com |
 | tlnxb7dmw227x7b1tgq4gzbncqc4.cp-sap.sfmc-content.com | pages.virt.s6.exacttarget.com |
 | tlrppwdybbc3vdxhl36vgxyz6-c0.cp-sap.sfmc-content.com | pages.virt.s6.exacttarget.com |
@@ -19425,6 +19659,7 @@
 | tlx759mgs7v9b04vssd2c7spyy88.cp-sap.sfmc-content.com | pages.virt.s6.exacttarget.com |
 | tlxbfp6hvjmrmmdx5r1nlpl613d4.cp-sap.sfmc-content.com | pages.virt.s6.exacttarget.com |
 | tlyxx3myzm2370yj6pb7jjv27ph4.cp-sap.sfmc-content.com | pages.virt.s6.exacttarget.com |
+| www.mydiscoverkeys.com | pages.virt.s6.exacttarget.com |
 | www.unitedhealthoneplans.com | pages.virt.s6.exacttarget.com |
 | pages-cardcommunication.capitalone.com | pages.virt.s7.exacttarget.com |
 | pages.a.e.monash.edu | pages.virt.s7.exacttarget.com |
@@ -19438,6 +19673,7 @@
 | pages.anz-kcc.com | pages.virt.s7.exacttarget.com |
 | pages.apac.foodpanda.com | pages.virt.s7.exacttarget.com |
 | pages.arrowheadgolfnaples-email.com | pages.virt.s7.exacttarget.com |
+| pages.assinanteoglobo.com.br | pages.virt.s7.exacttarget.com |
 | pages.autofinance-email.com | pages.virt.s7.exacttarget.com |
 | pages.b2b.vfc.com | pages.virt.s7.exacttarget.com |
 | pages.b2c-amnca.emobilityshare.com | pages.virt.s7.exacttarget.com |
@@ -19453,6 +19689,7 @@
 | pages.campaign.totalplay.com.mx | pages.virt.s7.exacttarget.com |
 | pages.candymcnall.com | pages.virt.s7.exacttarget.com |
 | pages.care.orbitz.com | pages.virt.s7.exacttarget.com |
+| pages.cbfddlr.com | pages.virt.s7.exacttarget.com |
 | pages.cbrecommunications.com | pages.virt.s7.exacttarget.com |
 | pages.ccb.citi.com | pages.virt.s7.exacttarget.com |
 | pages.ccb10.citi.com | pages.virt.s7.exacttarget.com |
@@ -19484,6 +19721,7 @@
 | pages.deutscheam.db.com | pages.virt.s7.exacttarget.com |
 | pages.deutscheawm.db.com | pages.virt.s7.exacttarget.com |
 | pages.deutschebankwm.db.com | pages.virt.s7.exacttarget.com |
+| pages.drfmail.com | pages.virt.s7.exacttarget.com |
 | pages.e-nastygal.com | pages.virt.s7.exacttarget.com |
 | pages.e-natsem.com | pages.virt.s7.exacttarget.com |
 | pages.e-nti.org | pages.virt.s7.exacttarget.com |
@@ -19524,6 +19762,7 @@
 | pages.e.proplanvetdirect.com | pages.virt.s7.exacttarget.com |
 | pages.e.pureology.com.au | pages.virt.s7.exacttarget.com |
 | pages.e.purina.com | pages.virt.s7.exacttarget.com |
+| pages.e.redken.com.au | pages.virt.s7.exacttarget.com |
 | pages.e.safelite.com | pages.virt.s7.exacttarget.com |
 | pages.e.savingstar.com | pages.virt.s7.exacttarget.com |
 | pages.e.scotiabank.com | pages.virt.s7.exacttarget.com |
@@ -19617,6 +19856,7 @@
 | pages.email.skype.com | pages.virt.s7.exacttarget.com |
 | pages.email.subito.it | pages.virt.s7.exacttarget.com |
 | pages.email.tesla.com | pages.virt.s7.exacttarget.com |
+| pages.email.timeincuk.co.uk | pages.virt.s7.exacttarget.com |
 | pages.email.uberdebitcard.com | pages.virt.s7.exacttarget.com |
 | pages.email.vakantiediscounter.nl | pages.virt.s7.exacttarget.com |
 | pages.email.wework.com | pages.virt.s7.exacttarget.com |
@@ -19642,6 +19882,7 @@
 | pages.enews-kcc.ca | pages.virt.s7.exacttarget.com |
 | pages.enewsletter-target.bannerhealth.com | pages.virt.s7.exacttarget.com |
 | pages.engage.cee.novartis.com | pages.virt.s7.exacttarget.com |
+| pages.engage.frontiersin.net | pages.virt.s7.exacttarget.com |
 | pages.engage.surface.com | pages.virt.s7.exacttarget.com |
 | pages.engage.windows.com | pages.virt.s7.exacttarget.com |
 | pages.enviosemail.carrefour.es | pages.virt.s7.exacttarget.com |
@@ -19654,6 +19895,7 @@
 | pages.exact.staysure.co.uk | pages.virt.s7.exacttarget.com |
 | pages.experience.michelin.com | pages.virt.s7.exacttarget.com |
 | pages.famehouse-em.com | pages.virt.s7.exacttarget.com |
+| pages.fcb-mail.com | pages.virt.s7.exacttarget.com |
 | pages.fedcirbar-mail.org | pages.virt.s7.exacttarget.com |
 | pages.financeiro.zapimoveis.com.br | pages.virt.s7.exacttarget.com |
 | pages.firstcitizens.us | pages.virt.s7.exacttarget.com |
@@ -19667,6 +19909,7 @@
 | pages.go2ust.stthomas.edu | pages.virt.s7.exacttarget.com |
 | pages.goodnites-enews.com | pages.virt.s7.exacttarget.com |
 | pages.hbhospitality-email.com | pages.virt.s7.exacttarget.com |
+| pages.hcpspaceinfo.com | pages.virt.s7.exacttarget.com |
 | pages.hello.belong.com.au | pages.virt.s7.exacttarget.com |
 | pages.hello.ovo-live.com | pages.virt.s7.exacttarget.com |
 | pages.hg-email.com | pages.virt.s7.exacttarget.com |
@@ -19675,10 +19918,12 @@
 | pages.hotel.orbitz.com | pages.virt.s7.exacttarget.com |
 | pages.hsr-email.com | pages.virt.s7.exacttarget.com |
 | pages.huggies-enews.com | pages.virt.s7.exacttarget.com |
+| pages.info-business.myhermes.de | pages.virt.s7.exacttarget.com |
 | pages.info-durhamcollege.ca | pages.virt.s7.exacttarget.com |
 | pages.info-enel.com | pages.virt.s7.exacttarget.com |
 | pages.info.amerisourcebergen.com | pages.virt.s7.exacttarget.com |
 | pages.info.berkley.com | pages.virt.s7.exacttarget.com |
+| pages.info.brighthorizons.com | pages.virt.s7.exacttarget.com |
 | pages.info.fiskars.com | pages.virt.s7.exacttarget.com |
 | pages.info.gumtree.com | pages.virt.s7.exacttarget.com |
 | pages.info.lider.cl | pages.virt.s7.exacttarget.com |
@@ -19768,6 +20013,7 @@
 | pages.msd.com | pages.virt.s7.exacttarget.com |
 | pages.my.natixis.com | pages.virt.s7.exacttarget.com |
 | pages.n.ebookers.com | pages.virt.s7.exacttarget.com |
+| pages.ndbhealth.com | pages.virt.s7.exacttarget.com |
 | pages.neureca.ucb.com | pages.virt.s7.exacttarget.com |
 | pages.news.armanibeauty.com.my | pages.virt.s7.exacttarget.com |
 | pages.news.armanibeauty.com.sg | pages.virt.s7.exacttarget.com |
@@ -19876,10 +20122,12 @@
 | pages.spirit.honda.co.jp | pages.virt.s7.exacttarget.com |
 | pages.support.bualuang.co.th | pages.virt.s7.exacttarget.com |
 | pages.t.clearme.com | pages.virt.s7.exacttarget.com |
+| pages.t.zoro.com | pages.virt.s7.exacttarget.com |
 | pages.tapit-email.com.co | pages.virt.s7.exacttarget.com |
 | pages.teammatecomms.underarmour.com | pages.virt.s7.exacttarget.com |
 | pages.teamzakelijk.essent.nl | pages.virt.s7.exacttarget.com |
 | pages.terredeshommesmail.nl | pages.virt.s7.exacttarget.com |
+| pages.test-accu-chek-email.com | pages.virt.s7.exacttarget.com |
 | pages.th-kcc.com | pages.virt.s7.exacttarget.com |
 | pages.thriftbooks-email.com | pages.virt.s7.exacttarget.com |
 | pages.tmmessenger.ticketmaster.com | pages.virt.s7.exacttarget.com |
@@ -19903,9 +20151,11 @@
 | pages.uwwc-email.org | pages.virt.s7.exacttarget.com |
 | pages.uwwesternct-email.com | pages.virt.s7.exacttarget.com |
 | pages.venturesendurancecycling-mail.com | pages.virt.s7.exacttarget.com |
+| pages.viasfmc.com | pages.virt.s7.exacttarget.com |
 | pages.vivagym-email.es | pages.virt.s7.exacttarget.com |
 | pages.vn-kcc.com | pages.virt.s7.exacttarget.com |
 | pages.votreprofil.pagesjaunes.fr | pages.virt.s7.exacttarget.com |
+| pages.whr.com.br | pages.virt.s7.exacttarget.com |
 | pages.wm.chmedia.ch | pages.virt.s7.exacttarget.com |
 | pages.xpsegurosnews.com.br | pages.virt.s7.exacttarget.com |
 | pages.yesnetwork-info.com | pages.virt.s7.exacttarget.com |
@@ -19914,6 +20164,7 @@
 | tl-d-2z8cyzyg055vrvpklrqh8p4.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
 | tl-qb-5mx-qqqpfl1s17pb63bjt4.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
 | tl05ycvbjrkspq442lrbh7572tmy.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
+| tl0mcj5wnmg2mc5vy95mdfjysbcy.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
 | tl130j5ktgn-b9-c83jys52vtmr8.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
 | tl2674rkf5h9drqs1j86xjs5m78m.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
 | tl4v-4qqvkgk1k2fy8xwbm-mfz98.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
@@ -19922,6 +20173,7 @@
 | tl6jg6l42jccs4fk27w8zd6pk74q.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
 | tl6qt78j6tqmqdjx92wrvn47n5d4.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
 | tl7470f2k06589prbqzv-5f3brmq.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
+| tl7g3ctlv7dc-3scz376clncvvgm.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
 | tl7l8pm0pl5zb8pnjwxmh5dzg7q4.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
 | tl7z0s0pd-wh-r3m7tnmb1dq1f1y.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
 | tl870rn8f071sf7fxpf8hr2d4vz1.cp-sap.sfmc-content.com | pages.virt.s7.exacttarget.com |
@@ -19979,6 +20231,7 @@
 | cloud.drham.sfmctest.com | pub.s1.exacttarget.com |
 | cloud.e-lincolnuniversity.com | pub.s1.exacttarget.com |
 | cloud.e.ashleyhomestore.ca | pub.s1.exacttarget.com |
+| cloud.e.guideinvestimentos.com.br | pub.s1.exacttarget.com |
 | cloud.e.nba.com | pub.s1.exacttarget.com |
 | cloud.e.solgar.com | pub.s1.exacttarget.com |
 | cloud.e.yelp.com | pub.s1.exacttarget.com |
@@ -19992,6 +20245,7 @@
 | cloud.email.donauzentrum.at | pub.s1.exacttarget.com |
 | cloud.email.duesseldorf-arcaden.de | pub.s1.exacttarget.com |
 | cloud.email.euralille.fr.westfield.com | pub.s1.exacttarget.com |
+| cloud.email.farmershawaii.com | pub.s1.exacttarget.com |
 | cloud.email.forumdeshalles.fr.westfield.com | pub.s1.exacttarget.com |
 | cloud.email.galeriawilenska.pl | pub.s1.exacttarget.com |
 | cloud.email.glories.es.westfield.com | pub.s1.exacttarget.com |
@@ -20110,6 +20364,7 @@
 | pub.mail-gwynniebee.com | pub.s1.exacttarget.com |
 | pub.mail.23andme.com | pub.s1.exacttarget.com |
 | pub.mc.apartments.com | pub.s1.exacttarget.com |
+| pub.mc.costar.com | pub.s1.exacttarget.com |
 | pub.mcmemberreport.com | pub.s1.exacttarget.com |
 | pub.t.uniqlo.com | pub.s1.exacttarget.com |
 | tl7qlxnm2rk6znp2hbwykhvy8sg8.cp-sap.sfmc-content.com | pub.s1.exacttarget.com |
@@ -20178,6 +20433,7 @@
 | cloud.connect-tollgroup.com | pub.s10.exacttarget.com |
 | cloud.connect.cfna.com | pub.s10.exacttarget.com |
 | cloud.consumermarketing.time.com | pub.s10.exacttarget.com |
+| cloud.contactstellantis.com | pub.s10.exacttarget.com |
 | cloud.contactvauxhall.co.uk | pub.s10.exacttarget.com |
 | cloud.contenu-information.com | pub.s10.exacttarget.com |
 | cloud.convoymarketing-email.com | pub.s10.exacttarget.com |
@@ -20272,6 +20528,7 @@
 | cloud.email.delfriscos.com | pub.s10.exacttarget.com |
 | cloud.email.directenergy.com | pub.s10.exacttarget.com |
 | cloud.email.elmejornido.com | pub.s10.exacttarget.com |
+| cloud.email.employmentleap.com | pub.s10.exacttarget.com |
 | cloud.email.ergotron.com | pub.s10.exacttarget.com |
 | cloud.email.foxsports.com | pub.s10.exacttarget.com |
 | cloud.email.greyhound.com | pub.s10.exacttarget.com |
@@ -20345,6 +20602,7 @@
 | cloud.ism-usa-email.com | pub.s10.exacttarget.com |
 | cloud.join-tempo.co.il | pub.s10.exacttarget.com |
 | cloud.jokerit-markkinointi.com | pub.s10.exacttarget.com |
+| cloud.k12edu.follettlearning.com | pub.s10.exacttarget.com |
 | cloud.kong-strong.com | pub.s10.exacttarget.com |
 | cloud.landmarkhealth-email.org | pub.s10.exacttarget.com |
 | cloud.leadership.cognizant.com | pub.s10.exacttarget.com |
@@ -20416,6 +20674,7 @@
 | cloud.news.osiander.de | pub.s10.exacttarget.com |
 | cloud.news.thalia.at | pub.s10.exacttarget.com |
 | cloud.news.thalia.de | pub.s10.exacttarget.com |
+| cloud.newsletter-mercedes.fi | pub.s10.exacttarget.com |
 | cloud.newsletteroasishoteles.com | pub.s10.exacttarget.com |
 | cloud.newsthecorner.com | pub.s10.exacttarget.com |
 | cloud.page-contenu.com | pub.s10.exacttarget.com |
@@ -20434,6 +20693,7 @@
 | cloud.s10.inboundtestdomain.com | pub.s10.exacttarget.com |
 | cloud.s10.sfmctest.com | pub.s10.exacttarget.com |
 | cloud.s10.subscribertestdomain.com | pub.s10.exacttarget.com |
+| cloud.sancarlosapachecasinos.com | pub.s10.exacttarget.com |
 | cloud.scgacomms.org | pub.s10.exacttarget.com |
 | cloud.secure.payanywhere.com | pub.s10.exacttarget.com |
 | cloud.secure.tmscapital.com | pub.s10.exacttarget.com |
@@ -20468,6 +20728,7 @@
 | cloud.uschinab.org | pub.s10.exacttarget.com |
 | cloud.utsouthwestern.edu | pub.s10.exacttarget.com |
 | cloud.validationinstitute.email | pub.s10.exacttarget.com |
+| cloud.vgo-email.com | pub.s10.exacttarget.com |
 | cloud.vibepaymail.com | pub.s10.exacttarget.com |
 | cloud.wearetrueu.com | pub.s10.exacttarget.com |
 | cloud.wfae.info | pub.s10.exacttarget.com |
@@ -20566,6 +20827,8 @@
 | cloud.e-ruved.com | pub.s11.exacttarget.com |
 | cloud.e.berettaaustralia.com.au | pub.s11.exacttarget.com |
 | cloud.e.eddiebygiddy.com | pub.s11.exacttarget.com |
+| cloud.e.harrolds.com.au | pub.s11.exacttarget.com |
+| cloud.e.havaianas.com | pub.s11.exacttarget.com |
 | cloud.e.icing.com | pub.s11.exacttarget.com |
 | cloud.e.lifelibertydirect.com | pub.s11.exacttarget.com |
 | cloud.e.mgbwhome.com | pub.s11.exacttarget.com |
@@ -20598,6 +20861,7 @@
 | cloud.email-straine.com | pub.s11.exacttarget.com |
 | cloud.email.azgfd.gov | pub.s11.exacttarget.com |
 | cloud.email.berkshirebank.com | pub.s11.exacttarget.com |
+| cloud.email.boxycharm.com | pub.s11.exacttarget.com |
 | cloud.email.cavpac.com | pub.s11.exacttarget.com |
 | cloud.email.conveyancing.com.au | pub.s11.exacttarget.com |
 | cloud.email.coursera.org | pub.s11.exacttarget.com |
@@ -20648,7 +20912,6 @@
 | cloud.firstboca-email.net | pub.s11.exacttarget.com |
 | cloud.flash.mylio.com | pub.s11.exacttarget.com |
 | cloud.free2move-email.com | pub.s11.exacttarget.com |
-| cloud.futurefemaleentrepreneurs.com.au | pub.s11.exacttarget.com |
 | cloud.gafutures-gsfc.com | pub.s11.exacttarget.com |
 | cloud.gardenforwildlife.email | pub.s11.exacttarget.com |
 | cloud.gghson.com | pub.s11.exacttarget.com |
@@ -20674,6 +20937,7 @@
 | cloud.jrtokaitours.com | pub.s11.exacttarget.com |
 | cloud.justfoodfordogs.com | pub.s11.exacttarget.com |
 | cloud.kendallhunt.com | pub.s11.exacttarget.com |
+| cloud.kidsclubcares.com.au | pub.s11.exacttarget.com |
 | cloud.klasresearch.com | pub.s11.exacttarget.com |
 | cloud.lovewellness-email.com | pub.s11.exacttarget.com |
 | cloud.lucrativemarkets.net | pub.s11.exacttarget.com |
@@ -20682,6 +20946,7 @@
 | cloud.m-mtrustcompany.com | pub.s11.exacttarget.com |
 | cloud.m.tokyu-hands.co.jp | pub.s11.exacttarget.com |
 | cloud.m5shop.email | pub.s11.exacttarget.com |
+| cloud.ma.daiyak.co.jp | pub.s11.exacttarget.com |
 | cloud.ma.kyowa-group.co.jp | pub.s11.exacttarget.com |
 | cloud.ma.readerstore.jp | pub.s11.exacttarget.com |
 | cloud.maga-supporters.com | pub.s11.exacttarget.com |
@@ -20791,6 +21056,7 @@
 | cloud.seguroviagem.travelace.com.br | pub.s11.exacttarget.com |
 | cloud.seniormarketingadvisors.com | pub.s11.exacttarget.com |
 | cloud.service.att-mail.com | pub.s11.exacttarget.com |
+| cloud.services.smartone.com | pub.s11.exacttarget.com |
 | cloud.servicetest.att-mail.com | pub.s11.exacttarget.com |
 | cloud.sf.aibinternational.com | pub.s11.exacttarget.com |
 | cloud.sf.hellotend.com | pub.s11.exacttarget.com |
@@ -20834,7 +21100,6 @@
 | cloud.wellcare.com | pub.s11.exacttarget.com |
 | cloud.willofarm.com | pub.s11.exacttarget.com |
 | cloud.winnersinvestings.com | pub.s11.exacttarget.com |
-| cloud.wish.com | pub.s11.exacttarget.com |
 | cloud.woodssupermarket.me | pub.s11.exacttarget.com |
 | cloud.wukong-email.com | pub.s11.exacttarget.com |
 | cloud.wwmarquis.com | pub.s11.exacttarget.com |
@@ -20938,6 +21203,7 @@
 | www.employee.cloud.s11.sfmc-osl.com | pub.s11.exacttarget.com |
 | www.esamples-7.cloud.s11.sfmc-osl.com | pub.s11.exacttarget.com |
 | www.eu-west-b12b.cloud.s11.sfmc-osl.com | pub.s11.exacttarget.com |
+| www.eu-west-virt.cloud.s11.sfmc-osl.com | pub.s11.exacttarget.com |
 | www.globalid3adobe-0.cloud.s11.sfmc-osl.com | pub.s11.exacttarget.com |
 | www.globalid3kafka-16.cloud.s11.sfmc-osl.com | pub.s11.exacttarget.com |
 | www.globalid3stage-14.cloud.s11.sfmc-osl.com | pub.s11.exacttarget.com |
@@ -20976,7 +21242,6 @@
 | cloud.caretrack.com | pub.s12.exacttarget.com |
 | cloud.celebrate.korbel.com | pub.s12.exacttarget.com |
 | cloud.cherokee-federal.com | pub.s12.exacttarget.com |
-| cloud.choa.org | pub.s12.exacttarget.com |
 | cloud.clientes.clinicaeverest.cl | pub.s12.exacttarget.com |
 | cloud.coles.suppliercentral.colesgroup.com.au | pub.s12.exacttarget.com |
 | cloud.comms.betr.com.au | pub.s12.exacttarget.com |
@@ -21006,6 +21271,8 @@
 | cloud.e.cbb-bank.com | pub.s12.exacttarget.com |
 | cloud.e.computershare-loan-services.com | pub.s12.exacttarget.com |
 | cloud.e.elinemedia.com | pub.s12.exacttarget.com |
+| cloud.e.pennstatehealth.psu.edu | pub.s12.exacttarget.com |
+| cloud.e.rspcansw.org.au | pub.s12.exacttarget.com |
 | cloud.e.swoop.com.au | pub.s12.exacttarget.com |
 | cloud.e.teakdecking.com | pub.s12.exacttarget.com |
 | cloud.e.themrggroup.com | pub.s12.exacttarget.com |
@@ -21028,6 +21295,7 @@
 | cloud.email.akam.com | pub.s12.exacttarget.com |
 | cloud.email.akrikks.com | pub.s12.exacttarget.com |
 | cloud.email.aldersonloop.com | pub.s12.exacttarget.com |
+| cloud.email.ausnetservices.com.au | pub.s12.exacttarget.com |
 | cloud.email.churchome.org | pub.s12.exacttarget.com |
 | cloud.email.collectiblesgroup.com | pub.s12.exacttarget.com |
 | cloud.email.damafinancial.com | pub.s12.exacttarget.com |
@@ -21082,6 +21350,7 @@
 | cloud.fr8onboarding.app | pub.s12.exacttarget.com |
 | cloud.globalbuyer.alibaba.com | pub.s12.exacttarget.com |
 | cloud.go.mail.fresenius-kabi.com | pub.s12.exacttarget.com |
+| cloud.gruposalus-info.com.br | pub.s12.exacttarget.com |
 | cloud.healthhub-email.internationalsos.com | pub.s12.exacttarget.com |
 | cloud.hello.falconx.com | pub.s12.exacttarget.com |
 | cloud.hello.teachable.com | pub.s12.exacttarget.com |
@@ -21182,6 +21451,7 @@
 | cloud.subscribe.stratfor.com | pub.s12.exacttarget.com |
 | cloud.tryalivemembers.net | pub.s12.exacttarget.com |
 | cloud.tryaliveteam.com | pub.s12.exacttarget.com |
+| cloud.unext-info.jp | pub.s12.exacttarget.com |
 | cloud.updates.funko.com | pub.s12.exacttarget.com |
 | cloud.updates.tuckercarlson.com | pub.s12.exacttarget.com |
 | cloud.us.chiesi.com | pub.s12.exacttarget.com |
@@ -21190,6 +21460,7 @@
 | cloud.vax4nev.com | pub.s12.exacttarget.com |
 | cloud.veltassahcpinfo.com | pub.s12.exacttarget.com |
 | cloud.waphyto-info.com | pub.s12.exacttarget.com |
+| cloud.www.welciamembermc.welcia.co.jp | pub.s12.exacttarget.com |
 | cloud.yulistamail.com | pub.s12.exacttarget.com |
 | events.epicbrokers.com | pub.s12.exacttarget.com |
 | landingpage.mkt.quetalcompra.com | pub.s12.exacttarget.com |
@@ -21251,7 +21522,6 @@
 | cloud.20260415.qa1s3.sfmc-tlsprovisioningqa.com | pub.s3.qa1.exacttarget.com |
 | cloud.20260415anj.qa1s3.sfmc-tlsprovisioningqa.com | pub.s3.qa1.exacttarget.com |
 | cloud.20260713.qa1s3.sfmc-tlsprovisioningqa.com | pub.s3.qa1.exacttarget.com |
-| cloud.20260827.ns1e2e.sfmc-tlsprovisioningqa.com | pub.s3.qa1.exacttarget.com |
 | cloud.s3.qa1.inboundtestdomain.com | pub.s3.qa1.exacttarget.com |
 | cloud.s3.qa1.subscribertestdomain.com | pub.s3.qa1.exacttarget.com |
 | tl074tfwf556kx7ss524mpqhkffq.cp-sap.sfmc-contentqa.com | pub.s3.qa1.exacttarget.com |
@@ -21345,9 +21615,6 @@
 | tlqh0tdk8ddr67cnnys9kpwvmdr4.cp-sap.sfmc-content.com | pub.s4.exacttarget.com |
 | cloud.20250408-2.qa1s4.sfmc-tlsprovisioningqa.com | pub.s4.qa1.exacttarget.com |
 | cloud.20260819.qa1s4.sfmc-tlsprovisioningqa.com | pub.s4.qa1.exacttarget.com |
-| cloud.20260915.ns1e2e.sfmc-tlsprovisioningqa.com | pub.s4.qa1.exacttarget.com |
-| cloud.20260918.qa1s4.sfmc-tlsprovisioningqa.com | pub.s4.qa1.exacttarget.com |
-| cloud.20260924-2.qa1s4.sfmc-tlsprovisioningqa.com | pub.s4.qa1.exacttarget.com |
 | cloud.20260924-3.qa1s4.sfmc-tlsprovisioningqa.com | pub.s4.qa1.exacttarget.com |
 | cloud.20260924-4.qa1s4.sfmc-tlsprovisioningqa.com | pub.s4.qa1.exacttarget.com |
 | cloud.20260924-5.qa1s4.sfmc-tlsprovisioningqa.com | pub.s4.qa1.exacttarget.com |
@@ -21426,6 +21693,7 @@
 | cloud.email.topocentras.lt | pub.s50.exacttarget.com |
 | cloud.email.wearebo.co.uk | pub.s50.exacttarget.com |
 | cloud.emailgo-upc.com | pub.s50.exacttarget.com |
+| cloud.emailing.grupodanigarcia.com | pub.s50.exacttarget.com |
 | cloud.emails.mancity.com | pub.s50.exacttarget.com |
 | cloud.emails.tgifridays.co.uk | pub.s50.exacttarget.com |
 | cloud.emailuniversalwolf.com | pub.s50.exacttarget.com |
@@ -21443,6 +21711,8 @@
 | cloud.grandistazioniretail-email.com | pub.s50.exacttarget.com |
 | cloud.hello.9e-store.fr | pub.s50.exacttarget.com |
 | cloud.iberia.lundbeck.info | pub.s50.exacttarget.com |
+| cloud.ideallt.lt | pub.s50.exacttarget.com |
+| cloud.info-hc.com | pub.s50.exacttarget.com |
 | cloud.info.beautyupdate.email | pub.s50.exacttarget.com |
 | cloud.info.bobbibrown.co.uk | pub.s50.exacttarget.com |
 | cloud.info.cremedelamer.co.uk | pub.s50.exacttarget.com |
@@ -21459,6 +21729,7 @@
 | cloud.info.uloyola.es | pub.s50.exacttarget.com |
 | cloud.info.vwgroup.se | pub.s50.exacttarget.com |
 | cloud.jardineriepoullain-news.com | pub.s50.exacttarget.com |
+| cloud.leadership-feedback.sc.com | pub.s50.exacttarget.com |
 | cloud.leolandiadigital.it | pub.s50.exacttarget.com |
 | cloud.m.tripletex.no | pub.s50.exacttarget.com |
 | cloud.ma.mailenvelope.bbc.co.uk | pub.s50.exacttarget.com |
@@ -21499,6 +21770,7 @@
 | cloud.marketing.freistil-rolfbenz.com | pub.s50.exacttarget.com |
 | cloud.marketing.meridianbet.rs | pub.s50.exacttarget.com |
 | cloud.marketing.renuar.co.il | pub.s50.exacttarget.com |
+| cloud.marketing.rolf-benz.com | pub.s50.exacttarget.com |
 | cloud.marketing.shamir.pt | pub.s50.exacttarget.com |
 | cloud.marketing.tess.no | pub.s50.exacttarget.com |
 | cloud.marketing.twentyfourseven.co.il | pub.s50.exacttarget.com |
@@ -21513,6 +21785,8 @@
 | cloud.mgruppenemail.com | pub.s50.exacttarget.com |
 | cloud.mistermenuiserie-email.com | pub.s50.exacttarget.com |
 | cloud.mitarbeiter-fotoservice.cewe.de | pub.s50.exacttarget.com |
+| cloud.mitele.mediaset.es | pub.s50.exacttarget.com |
+| cloud.motorpoint-email.co.uk | pub.s50.exacttarget.com |
 | cloud.my.heyhalfway.com | pub.s50.exacttarget.com |
 | cloud.news-aidexa.com | pub.s50.exacttarget.com |
 | cloud.news.alpine-rrg.com | pub.s50.exacttarget.com |
@@ -21535,6 +21809,7 @@
 | cloud.rtm.autoscout24.com | pub.s50.exacttarget.com |
 | cloud.rutlandcyclingmail.com | pub.s50.exacttarget.com |
 | cloud.s50-delegated-test.sfmc-tlsprovisioning.com | pub.s50.exacttarget.com |
+| cloud.s50.candymcnall.com | pub.s50.exacttarget.com |
 | cloud.s50.inboundtestdomain.com | pub.s50.exacttarget.com |
 | cloud.s50.subscribertestdomain.com | pub.s50.exacttarget.com |
 | cloud.sender.emailunifarco.com | pub.s50.exacttarget.com |
@@ -21612,6 +21887,7 @@
 | mail.genny.com | pub.s51.exacttarget.com |
 | tl826r42k39prbg27h88n-q45cg4.cp-sap.sfmc-content.com | pub.s51.exacttarget.com |
 | tlgjh0mvfshv4ltg0ycjpv7bbtq8.cp-sap.sfmc-content.com | pub.s51.exacttarget.com |
+| tljz89fyhdp47jnblbh2r2w0vs44.cp-sap.sfmc-content.com | pub.s51.exacttarget.com |
 | tllp0yg86sdp42tf3t1f862kp828.cp-sap.sfmc-content.com | pub.s51.exacttarget.com |
 | tlqf1s15rjs203wbslqtsmm-z3w0.cp-sap.sfmc-content.com | pub.s51.exacttarget.com |
 | cloud-s6-236.sfmc-tlsprovisioning.com | pub.s6.exacttarget.com |
@@ -21621,8 +21897,10 @@
 | cloud.computershareloanservices-email.com | pub.s6.exacttarget.com |
 | cloud.e.bosswatches.co.uk | pub.s6.exacttarget.com |
 | cloud.e.clubmama.com.ph | pub.s6.exacttarget.com |
+| cloud.e.dupagecu.com | pub.s6.exacttarget.com |
 | cloud.e.equifax.com | pub.s6.exacttarget.com |
 | cloud.e.mvmt.com | pub.s6.exacttarget.com |
+| cloud.e.nurofen.com.au | pub.s6.exacttarget.com |
 | cloud.e.planlend.com.au | pub.s6.exacttarget.com |
 | cloud.e.planlending.com.au | pub.s6.exacttarget.com |
 | cloud.e.rb.health | pub.s6.exacttarget.com |
@@ -21665,6 +21943,7 @@
 | cloud.purepointemail.com | pub.s6.exacttarget.com |
 | cloud.redstagnews.com | pub.s6.exacttarget.com |
 | cloud.responsiblesourcing.walmart.com | pub.s6.exacttarget.com |
+| cloud.slotonews.com | pub.s6.exacttarget.com |
 | cloud.sslpix.securethemails.com | pub.s6.exacttarget.com |
 | cloud.suncommunities.com | pub.s6.exacttarget.com |
 | cloud.sunoutdoors.com | pub.s6.exacttarget.com |
@@ -21700,6 +21979,7 @@
 | tltpyrpgzys2phfxw3v1v3m6zp6m.cp-sap.sfmc-content.com | pub.s6.exacttarget.com |
 | tlz374ssxlzrk0974-3142c6-x81.cp-sap.sfmc-content.com | pub.s6.exacttarget.com |
 | www.whispers.rolls-roycemotorcars.com | pub.s6.exacttarget.com |
+| www.whispers.rolls-roycemotorcarsna.com | pub.s6.exacttarget.com |
 | appli.contacts.pagesjaunes.fr | pub.s7.exacttarget.com |
 | click.pilotflyingj.com | pub.s7.exacttarget.com |
 | cloud.aljazirahford.com | pub.s7.exacttarget.com |
@@ -21709,6 +21989,7 @@
 | cloud.benelux.medela.com | pub.s7.exacttarget.com |
 | cloud.brasstownvalley-email.com | pub.s7.exacttarget.com |
 | cloud.callofdutyleague.com | pub.s7.exacttarget.com |
+| cloud.campanhas.kinoplex.com.br | pub.s7.exacttarget.com |
 | cloud.cciio-spidr.cms.gov | pub.s7.exacttarget.com |
 | cloud.cms.hhs.gov | pub.s7.exacttarget.com |
 | cloud.collectiblescenter.ebay.com | pub.s7.exacttarget.com |
@@ -21790,6 +22071,7 @@
 | cloud.mail.brands4friends.es | pub.s7.exacttarget.com |
 | cloud.mail.gerbergear.com | pub.s7.exacttarget.com |
 | cloud.mail.modelo.com.mx | pub.s7.exacttarget.com |
+| cloud.mail.qrl.com.au | pub.s7.exacttarget.com |
 | cloud.mailing.blokker.be | pub.s7.exacttarget.com |
 | cloud.mailing.omoda.com | pub.s7.exacttarget.com |
 | cloud.mailndb.bbva.com | pub.s7.exacttarget.com |
@@ -21831,6 +22113,7 @@
 | cloud.uwwesternct-email.com | pub.s7.exacttarget.com |
 | cloud.venturesendurancecycling-mail.com | pub.s7.exacttarget.com |
 | cloud.wm.chmedia.ch | pub.s7.exacttarget.com |
+| cloud.xdexnews.com.br | pub.s7.exacttarget.com |
 | cloud.xpsegurosnews.com.br | pub.s7.exacttarget.com |
 | cloud.yesnetwork-info.com | pub.s7.exacttarget.com |
 | customer.intego.com | pub.s7.exacttarget.com |
@@ -21877,6 +22160,7 @@
 | pub.crossriverbank-email.com | pub.s7.exacttarget.com |
 | pub.delivery.magazinediscountcenter.com | pub.s7.exacttarget.com |
 | pub.dentsu-em1-email-co.jp | pub.s7.exacttarget.com |
+| pub.dexcom-email.com | pub.s7.exacttarget.com |
 | pub.e-nti.org | pub.s7.exacttarget.com |
 | pub.e-uwba.org | pub.s7.exacttarget.com |
 | pub.e-uwgkc.org | pub.s7.exacttarget.com |
@@ -21942,6 +22226,7 @@
 | pub.mail-sonepar.it | pub.s7.exacttarget.com |
 | pub.mail.itcosmetics.com | pub.s7.exacttarget.com |
 | pub.mail.lider.cl | pub.s7.exacttarget.com |
+| pub.mail.mercer.com | pub.s7.exacttarget.com |
 | pub.mail.nintendo-europe.com | pub.s7.exacttarget.com |
 | pub.mail.onedrive.com | pub.s7.exacttarget.com |
 | pub.mail.prodigyfinance.com | pub.s7.exacttarget.com |
@@ -21992,6 +22277,8 @@
 | rwvtest.hippinopages.com | pub.s7.exacttarget.com |
 | sfmc.marathon-health.com | pub.s7.exacttarget.com |
 | site.email.oberlo.com | pub.s7.exacttarget.com |
+| spotlight.deutscheawm.com | pub.s7.exacttarget.com |
+| test.candymcnall.com | pub.s7.exacttarget.com |
 | tl1x0jx3vbk18plw4k6lxbzq5bhm.cp-sap.sfmc-content.com | pub.s7.exacttarget.com |
 | tl22993z29h7fhq62ckxs4xr64g8.cp-sap.sfmc-content.com | pub.s7.exacttarget.com |
 | tl2mf7r55-hcl3p0t97q792z9dty.cp-sap.sfmc-content.com | pub.s7.exacttarget.com |
@@ -22009,6 +22296,7 @@
 | tlfgjhb0grg-803pb04k28cs2vmy.cp-sap.sfmc-contentqa.com | pub.s8.exacttarget.com |
 | email.store.purina.com | reply-mx.exacttarget.com |
 | connect.hyundaiauto.in | reply.401.exacttarget.com |
+| e.centralohio.com | reply.exacttarget.com |
 | e.delawareonline.com | reply.exacttarget.com |
 | e.delmarvanow.com | reply.exacttarget.com |
 | e.desmoinesregister.com | reply.exacttarget.com |
@@ -23391,6 +23679,7 @@
 | 26827.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 2684.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 26844.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
+| 26918.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 26933.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 26938.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 26979.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
@@ -24047,6 +24336,7 @@
 | 7866.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 7888.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 7893.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
+| 79.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 7912.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 7937.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 7952.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
@@ -24114,6 +24404,7 @@
 | 8978.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 9033.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 9163.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
+| 92.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 9203.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 9219.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
 | 9224.reply-qa1.sfmc-marketingqa.com | reply.s1.qa1.exacttarget.com |
@@ -26628,6 +26919,7 @@
 | 29021.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 29026.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 29028.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
+| 29035.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 29059.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 29069.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 29076.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
@@ -27284,6 +27576,7 @@
 | 4791.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 4801.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 4810.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
+| 4821.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 4829.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 4837.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 4851.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
@@ -27503,6 +27796,7 @@
 | 6624.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 6626.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 6645.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
+| 6647.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 6671.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 6673.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 6675.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
@@ -27842,6 +28136,7 @@
 | 943.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 9447.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 9449.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
+| 9451.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 9463.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 9465.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
 | 9479.sfap-qa1.marketingcloudqaops.com | sfap.s1.qa1.exacttarget.com |
@@ -28128,6 +28423,7 @@
 | 11495.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 11498.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 115.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
+| 11504.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 1151.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 11532.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 11538.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
@@ -28434,6 +28730,7 @@
 | 1383.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 13839.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 13841.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
+| 13843.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 13845.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 13851.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 13861.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
@@ -28593,6 +28890,7 @@
 | 15014.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 15021.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 15039.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
+| 15041.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 15060.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 15062.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 15065.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
@@ -29502,6 +29800,7 @@
 | 22124.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 22127.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 22138.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
+| 22142.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 22143.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 22146.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
 | 22147.sock-qa1.marketingcloudqaops.com | sock.s1.qa1.exacttarget.com |
@@ -31729,6 +32028,7 @@
 | tl0lrq1057k473mh56z3z3fr32mq.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
 | tl0x5ltzqkj9d8jy8zlyshptmzp4.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
 | tl1769ptgzqcz-smyx4wd0df-3f8.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
+| tl1769ptgzqcz-smyx4wd0df-3f8.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
 | tl1l5h12w42k4-klflqr4x7x6l6m.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
 | tl1lg6w1j65zpx6n1t-btpjsyr9m.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
 | tl1lh4khhnfrt9g9z1cc-z7vb-wm.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
@@ -31755,6 +32055,7 @@
 | tlcxkh5fv3lcw8lzjctrq-xjqxz1.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
 | tld-q-2wzxbh6d3jtnck6-fkcgl4.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
 | tld38qszfl601x3gb-5-6vhg6j00.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
+| tlg4615sbfhbr1djmrygn9lw05t1.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
 | tlgv08l6dcs6bqbdt0g32nbw30wy.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
 | tlhf9k9mzdqybvv2sysxhjvy1tf1.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
 | tlj24gg8kdz137r8c5kf1wmq32dy.view-sap.sfmc-marketing.com | view.s12.exacttarget.com |
@@ -31818,7 +32119,6 @@
 | view.crm.pharmacity.io | view.s12.exacttarget.com |
 | view.cuusoo-mail.com.au | view.s12.exacttarget.com |
 | view.digital-pharlab.com | view.s12.exacttarget.com |
-| view.digital.allcare.com.br | view.s12.exacttarget.com |
 | view.digital.shoulder.com.br | view.s12.exacttarget.com |
 | view.dio-clinic.com | view.s12.exacttarget.com |
 | view.divulga.mktsebrae.com.br | view.s12.exacttarget.com |
@@ -31847,6 +32147,7 @@
 | view.edm.nothing.tech | view.s12.exacttarget.com |
 | view.edm.nothing.tech | view.s12.exacttarget.com |
 | view.education.dispatchhealth.com | view.s12.exacttarget.com |
+| view.element3health.club | view.s12.exacttarget.com |
 | view.em-parallelwireless.com | view.s12.exacttarget.com |
 | view.em.guante.cl | view.s12.exacttarget.com |
 | view.em.invictastores.com | view.s12.exacttarget.com |
@@ -31865,6 +32166,7 @@
 | view.email.branchenergy.com | view.s12.exacttarget.com |
 | view.email.centraldeconcursos.com.br | view.s12.exacttarget.com |
 | view.email.christineforgov.com | view.s12.exacttarget.com |
+| view.email.christineforgov.com | view.s12.exacttarget.com |
 | view.email.churchome.org | view.s12.exacttarget.com |
 | view.email.driven.com.br | view.s12.exacttarget.com |
 | view.email.ezra.com | view.s12.exacttarget.com |
@@ -31872,6 +32174,7 @@
 | view.email.getsporttrade.com | view.s12.exacttarget.com |
 | view.email.gigroup.inf.br | view.s12.exacttarget.com |
 | view.email.gitlab.cn | view.s12.exacttarget.com |
+| view.email.gla.world | view.s12.exacttarget.com |
 | view.email.guaranteedrateinsurance.com | view.s12.exacttarget.com |
 | view.email.hatley.com | view.s12.exacttarget.com |
 | view.email.honeybirdette.com | view.s12.exacttarget.com |
@@ -31955,8 +32258,10 @@
 | view.info.acertx.com | view.s12.exacttarget.com |
 | view.info.acieta.com | view.s12.exacttarget.com |
 | view.info.advisys.com | view.s12.exacttarget.com |
+| view.info.aeon.com.hk | view.s12.exacttarget.com |
 | view.info.avancecare.com | view.s12.exacttarget.com |
 | view.info.blockmint.com | view.s12.exacttarget.com |
+| view.info.comhs.org | view.s12.exacttarget.com |
 | view.info.comhs.org | view.s12.exacttarget.com |
 | view.info.definingus.org | view.s12.exacttarget.com |
 | view.info.dmacc.edu | view.s12.exacttarget.com |
@@ -31988,13 +32293,17 @@
 | view.mail.bigsllc.com | view.s12.exacttarget.com |
 | view.mail.brillmedia.co | view.s12.exacttarget.com |
 | view.mail.chefcookit.com | view.s12.exacttarget.com |
+| view.mail.datamedweb.com.br | view.s12.exacttarget.com |
 | view.mail.disneystore.asia | view.s12.exacttarget.com |
 | view.mail.herocycles.com | view.s12.exacttarget.com |
+| view.mail.karmiccoldpressedjuice.com.au | view.s12.exacttarget.com |
 | view.mail.nurturebynaps.com | view.s12.exacttarget.com |
 | view.mail.p1fcu.org | view.s12.exacttarget.com |
 | view.mail.parkccu.com | view.s12.exacttarget.com |
 | view.mail.poupex.com.br | view.s12.exacttarget.com |
+| view.mail.venturecafeglobal.org | view.s12.exacttarget.com |
 | view.mail.workithealth.com | view.s12.exacttarget.com |
+| view.mail.yandy.com | view.s12.exacttarget.com |
 | view.mail.yandy.com | view.s12.exacttarget.com |
 | view.mailer.sgcarmart.com | view.s12.exacttarget.com |
 | view.mailer.stage32.com | view.s12.exacttarget.com |
@@ -32025,6 +32334,7 @@
 | view.medlabemail.slu.edu | view.s12.exacttarget.com |
 | view.members.shiro-shiro.jp | view.s12.exacttarget.com |
 | view.membervalue.com.au | view.s12.exacttarget.com |
+| view.merzaestheticsbrasil.com | view.s12.exacttarget.com |
 | view.merzaestheticsbrasil.com | view.s12.exacttarget.com |
 | view.merzaestheticsmexico.com | view.s12.exacttarget.com |
 | view.migraineinfo.axsome.com | view.s12.exacttarget.com |
@@ -32086,6 +32396,7 @@
 | view.tryalivemembers.net | view.s12.exacttarget.com |
 | view.tryalivemembers.net | view.s12.exacttarget.com |
 | view.tryaliveteam.com | view.s12.exacttarget.com |
+| view.tryaliveteam.com | view.s12.exacttarget.com |
 | view.unext-info.jp | view.s12.exacttarget.com |
 | view.updates.funko.com | view.s12.exacttarget.com |
 | view.updates.tuckercarlson.com | view.s12.exacttarget.com |
@@ -32095,6 +32406,7 @@
 | view.vax4nev.com | view.s12.exacttarget.com |
 | view.viewstream-v.com | view.s12.exacttarget.com |
 | view.waphyto-info.com | view.s12.exacttarget.com |
+| view.www.welciamembermc.welcia.co.jp | view.s12.exacttarget.com |
 | view.yulistamail.com | view.s12.exacttarget.com |
 | view.zurich.com | view.s12.exacttarget.com |
 | tl--c6m8zx-zw8n100qtlxvt3df4.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
@@ -32116,15 +32428,16 @@
 | tl6l9n72rbm0vtc2mblft3-v1wf4.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tl7vmzjwp47nzfqbx40s41w16cd4.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tl7ysp2qfn3xyrzdnyssvlssqcq0.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
-| tl7ysp2qfn3xyrzdnyssvlssqcq0.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tl8t69xq1fr7p50rf4bhk-8ycgj4.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tl9-ps25pm9x2w0h9lvpj-0ftddy.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tl9gv5j93lq820c6vfl3th20dpv4.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tl9my9dw6v9hn4xw451xrnr3wv41.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tld7jx7wltq73b1c6rg4p5pkbrq0.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
+| tlf7z2-z8bzqk6hjcq81phf7-9p0.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlfs0g1t5xrt685rqymrdxb03rdq.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlg4wc-ql29p78j3mdvrdkftdgh1.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlgx1wd47bf1sv5hlqmpyyvxg8d4.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
+| tlh8bjgj766q70956mvk2-ymrqn1.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlh8bjgj766q70956mvk2-ymrqn1.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlhx2yk9nl3d0mf7d81q2th9hdkm.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlj-90ml8bsd3sg7r9v8f77-0kz8.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
@@ -32149,7 +32462,6 @@
 | tlqj4dnkyq13ddjs0h3jykcxnhzm.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlrgdtrfc5pjs5p-nck8-487rb81.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlrrlgfgn9rmbxn3126hrw33dmq4.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
-| tlrrlgfgn9rmbxn3126hrw33dmq4.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlrxrdg0k9vxr-fn65z-jtwjc7j4.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlt6tsmqfsqm64w71j0wpdwyq2ym.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlt75srrc7c44b4fkpdzbgxz707q.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
@@ -32162,6 +32474,7 @@
 | tlwyjnlgb9r9jqx6-wpxjbnxzjnq.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlx47n566nkb9kpyq3cljlfpjdn1.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | tlx8cy8zby5bfjzckq1cq24yxlq0.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
+| tly3zmsv-fghzfr7y7ht1y6zp5z8.view-sap.sfmc-marketing.com | view.s13.exacttarget.com |
 | view.13.mail.salesforce.com | view.s13.exacttarget.com |
 | view.cm-test.sfmctest.com | view.s13.exacttarget.com |
 | view.email.tandon.nyu.edu | view.s13.exacttarget.com |
@@ -32171,6 +32484,7 @@
 | view.mail.vctrainings.com | view.s13.exacttarget.com |
 | view.messaging.logicool.co.jp | view.s13.exacttarget.com |
 | view.pages.trimble.com | view.s13.exacttarget.com |
+| view.primeair.amazon.com | view.s13.exacttarget.com |
 | view.primeair.amazon.com | view.s13.exacttarget.com |
 | view.s13.sfmc-tlsprovisioning.com | view.s13.exacttarget.com |
 | view.s13.sfmctest.com | view.s13.exacttarget.com |
@@ -32189,7 +32503,6 @@
 | view.20250408-2.qa1s4.sfmc-tlsprovisioningqa.com | view.s4.qa1.exacttarget.com |
 | view.20250514.qa1s4.sfmc-tlsprovisioningqa.com | view.s4.qa1.exacttarget.com |
 | view.20250520.qa1s4.sfmc-tlsprovisioningqa.com | view.s4.qa1.exacttarget.com |
-| view.20260915.ns1e2e.sfmc-tlsprovisioningqa.com | view.s4.qa1.exacttarget.com |
 | view.20260921-1.qa1s4.sfmc-tlsprovisioningqa.com | view.s4.qa1.exacttarget.com |
 | view.20260923-1.qa1s4.sfmc-tlsprovisioningqa.com | view.s4.qa1.exacttarget.com |
 | view.20260924-3.qa1s4.sfmc-tlsprovisioningqa.com | view.s4.qa1.exacttarget.com |
@@ -32265,6 +32578,7 @@
 | tlq3jqp8klp749txl1bvrybz8254.view-sap.sfmc-marketing.com | view.virt.exacttarget.com |
 | tlrqlf7r0hs8rl528vcpyh21z1sq.view-sap.sfmc-marketing.com | view.virt.exacttarget.com |
 | tlynk626h6-c17kzpb864cfkz2mq.view-sap.sfmc-marketing.com | view.virt.exacttarget.com |
+| view.aadvantageeshopping.com | view.virt.exacttarget.com |
 | view.absolutesoftware-email.com | view.virt.exacttarget.com |
 | view.academy-enews.com | view.virt.exacttarget.com |
 | view.action-sports.email | view.virt.exacttarget.com |
@@ -32341,6 +32655,7 @@
 | view.e.littelfuse.com | view.virt.exacttarget.com |
 | view.e.medel.com | view.virt.exacttarget.com |
 | view.e.nba.com | view.virt.exacttarget.com |
+| view.e.pocketgeekhome.com | view.virt.exacttarget.com |
 | view.e.producernews.metlife.com | view.virt.exacttarget.com |
 | view.e.revolutiongolf.com | view.virt.exacttarget.com |
 | view.e.yelp.com | view.virt.exacttarget.com |
@@ -32355,6 +32670,7 @@
 | view.em.anastasiabeverlyhills.com | view.virt.exacttarget.com |
 | view.em.birdwatchingdaily.com | view.virt.exacttarget.com |
 | view.em.blackburndesign.com | view.virt.exacttarget.com |
+| view.em.bmwgroup.ca | view.virt.exacttarget.com |
 | view.em.boltbus.com | view.virt.exacttarget.com |
 | view.em.copilotgear.com | view.virt.exacttarget.com |
 | view.em.greyhound.com | view.virt.exacttarget.com |
@@ -32368,16 +32684,19 @@
 | view.email-henryschein.co.uk | view.virt.exacttarget.com |
 | view.email-henryscheinmedical.co.uk | view.virt.exacttarget.com |
 | view.email-ideacenter.nd.edu | view.virt.exacttarget.com |
+| view.email-ingolstadtvillage.com | view.virt.exacttarget.com |
 | view.email-juicycouture.com | view.virt.exacttarget.com |
 | view.email-kildarevillage.com | view.virt.exacttarget.com |
 | view.email-larocavillage.com | view.virt.exacttarget.com |
 | view.email-lavalleevillage.com | view.virt.exacttarget.com |
 | view.email-lifetouch.com | view.virt.exacttarget.com |
 | view.email-luckybrand.com | view.virt.exacttarget.com |
+| view.email-maasmechelenvillage.com | view.virt.exacttarget.com |
 | view.email-novanthealth.org | view.virt.exacttarget.com |
 | view.email-onpoint.com | view.virt.exacttarget.com |
 | view.email-peruvianconnection.co.uk | view.virt.exacttarget.com |
 | view.email-peruvianconnection.com | view.virt.exacttarget.com |
+| view.email-protective.com | view.virt.exacttarget.com |
 | view.email-protectivedistributors.com | view.virt.exacttarget.com |
 | view.email-protectiveinsurance.com | view.virt.exacttarget.com |
 | view.email-reedexpo.com | view.virt.exacttarget.com |
@@ -32454,7 +32773,6 @@
 | view.email.outback.com | view.virt.exacttarget.com |
 | view.email.outdoorusa.com | view.virt.exacttarget.com |
 | view.email.packers.com | view.virt.exacttarget.com |
-| view.email.parcel2go.com | view.virt.exacttarget.com |
 | view.email.parly2.fr.westfield.com | view.virt.exacttarget.com |
 | view.email.parquesur.es.westfield.com | view.virt.exacttarget.com |
 | view.email.patientfusion.com | view.virt.exacttarget.com |
@@ -32505,6 +32823,7 @@
 | view.emails.orange-business.com | view.virt.exacttarget.com |
 | view.emails.pershing.com | view.virt.exacttarget.com |
 | view.emails.priceline.com | view.virt.exacttarget.com |
+| view.emails.trustedhousesitters.com | view.virt.exacttarget.com |
 | view.emails.united.com | view.virt.exacttarget.com |
 | view.emailtoryburch.com | view.virt.exacttarget.com |
 | view.emarketing.musicarts.com | view.virt.exacttarget.com |
@@ -32516,6 +32835,7 @@
 | view.enews-aaanonj.com | view.virt.exacttarget.com |
 | view.enews-bjupress.com | view.virt.exacttarget.com |
 | view.enews.popcap.com | view.virt.exacttarget.com |
+| view.engage.minecraft.net | view.virt.exacttarget.com |
 | view.engage.xbox.com | view.virt.exacttarget.com |
 | view.engagearhaus.com | view.virt.exacttarget.com |
 | view.erewards.marks.com | view.virt.exacttarget.com |
@@ -32617,6 +32937,7 @@
 | view.mailfredmeyerjewelers.com | view.virt.exacttarget.com |
 | view.mallconfirmation.com | view.virt.exacttarget.com |
 | view.mallofthenetherlands.nl.westfield.com | view.virt.exacttarget.com |
+| view.marketing.kfc.co.in | view.virt.exacttarget.com |
 | view.marketing.triumph-adler.net | view.virt.exacttarget.com |
 | view.marketingbmdp.org | view.virt.exacttarget.com |
 | view.mc.apartments.com | view.virt.exacttarget.com |
@@ -32661,6 +32982,7 @@
 | view.papajohnspizza.net | view.virt.exacttarget.com |
 | view.pdrelacionamento.com | view.virt.exacttarget.com |
 | view.petfinder-email.com | view.virt.exacttarget.com |
+| view.postgazette-mail.com | view.virt.exacttarget.com |
 | view.preview.etmailservices.com | view.virt.exacttarget.com |
 | view.priorityhealthmail.com | view.virt.exacttarget.com |
 | view.proequitiesemail.com | view.virt.exacttarget.com |
@@ -32895,6 +33217,7 @@
 | view.email.latimes.com | view.virt.s10.exacttarget.com |
 | view.email.laurelroad.com | view.virt.s10.exacttarget.com |
 | view.email.lawson.jp | view.virt.s10.exacttarget.com |
+| view.email.liveparallel.com | view.virt.s10.exacttarget.com |
 | view.email.mainstartrust.com | view.virt.s10.exacttarget.com |
 | view.email.mmp.michigancompletehealth.com | view.virt.s10.exacttarget.com |
 | view.email.myistore.com.ng | view.virt.s10.exacttarget.com |
@@ -32975,6 +33298,7 @@
 | view.lead.connectjc.com.br | view.virt.s10.exacttarget.com |
 | view.legacyscs-mail.com | view.virt.s10.exacttarget.com |
 | view.legendboats-email.com | view.virt.s10.exacttarget.com |
+| view.lendlease-email.co.uk | view.virt.s10.exacttarget.com |
 | view.line-onboarding.com | view.virt.s10.exacttarget.com |
 | view.livingwell-email.com | view.virt.s10.exacttarget.com |
 | view.loews-emails.com | view.virt.s10.exacttarget.com |
@@ -33014,6 +33338,7 @@
 | view.majesticholdingco.com | view.virt.s10.exacttarget.com |
 | view.marketing-cloud.homeworksenergy.com | view.virt.s10.exacttarget.com |
 | view.marketing-upfield.com | view.virt.s10.exacttarget.com |
+| view.marketing.beaurepaires.com.au | view.virt.s10.exacttarget.com |
 | view.marketing.hemic.com | view.virt.s10.exacttarget.com |
 | view.marketing.mcdonalds.no | view.virt.s10.exacttarget.com |
 | view.marketing.mcdonalds.se | view.virt.s10.exacttarget.com |
@@ -33046,6 +33371,7 @@
 | view.myboscolo.com | view.virt.s10.exacttarget.com |
 | view.mycomputercareer-email.com | view.virt.s10.exacttarget.com |
 | view.neopostcommunications.com | view.virt.s10.exacttarget.com |
+| view.news.alfursan-online.com | view.virt.s10.exacttarget.com |
 | view.news.amedigital.com | view.virt.s10.exacttarget.com |
 | view.news.bol.de | view.virt.s10.exacttarget.com |
 | view.news.bringmeister.de | view.virt.s10.exacttarget.com |
@@ -33387,6 +33713,7 @@
 | view.insure-247.com | view.virt.s11.exacttarget.com |
 | view.iqiyitw.com | view.virt.s11.exacttarget.com |
 | view.iwsc-watchrepair.com | view.virt.s11.exacttarget.com |
+| view.jd.id | view.virt.s11.exacttarget.com |
 | view.jobs.oreillyauto.com | view.virt.s11.exacttarget.com |
 | view.jrtokaitours.com | view.virt.s11.exacttarget.com |
 | view.landeavor-email.com | view.virt.s11.exacttarget.com |
@@ -33442,7 +33769,6 @@
 | view.mail.servermonkey.com | view.virt.s11.exacttarget.com |
 | view.mail.swellenergy.com | view.virt.s11.exacttarget.com |
 | view.mail.tiendamolinos.com | view.virt.s11.exacttarget.com |
-| view.mail.vitowa.co.jp | view.virt.s11.exacttarget.com |
 | view.mailer.airmusictech.com | view.virt.s11.exacttarget.com |
 | view.mailer.akaipro.com | view.virt.s11.exacttarget.com |
 | view.mailer.alesis.com | view.virt.s11.exacttarget.com |
@@ -33503,7 +33829,6 @@
 | view.msig-insurance.com | view.virt.s11.exacttarget.com |
 | view.mvp-x.com | view.virt.s11.exacttarget.com |
 | view.my.lifespark.com | view.virt.s11.exacttarget.com |
-| view.my.serviceking.co.nz | view.virt.s11.exacttarget.com |
 | view.myretirementsolutionsinfo.com | view.virt.s11.exacttarget.com |
 | view.myrjlig.com | view.virt.s11.exacttarget.com |
 | view.myxperiencefitness.net | view.virt.s11.exacttarget.com |
@@ -33618,21 +33943,34 @@
 | zlxb04o25h359vtp.click.view.s11.sfmc-osl.com | view.virt.s11.exacttarget.com |
 | zlxb04o25h359vtp.view.s11.sfmc-osl.com | view.virt.s11.exacttarget.com |
 | zy4jviawqldmteoh.view.s11.sfmc-osl.com | view.virt.s11.exacttarget.com |
+| tl1769ptgzqcz-smyx4wd0df-3f8.view-sap.sfmc-marketing.com | view.virt.s12.exacttarget.com |
 | tl391nm5wbhdl0fz9-r0pmhs0z4m.view-sap.sfmc-marketing.com | view.virt.s12.exacttarget.com |
+| tlg4615sbfhbr1djmrygn9lw05t1.view-sap.sfmc-marketing.com | view.virt.s12.exacttarget.com |
+| tll92cmfm9szlbd-m5fl1911vmny.view-sap.sfmc-marketing.com | view.virt.s12.exacttarget.com |
 | view.carteiradigital.ifood.com.br | view.virt.s12.exacttarget.com |
-| view.comms.gocardless.com | view.virt.s12.exacttarget.com |
+| view.coles.suppliercentral.colesgroup.com.au | view.virt.s12.exacttarget.com |
 | view.contact.disneystore.com | view.virt.s12.exacttarget.com |
 | view.contact.shopdisney.com | view.virt.s12.exacttarget.com |
 | view.edm.nothing.tech | view.virt.s12.exacttarget.com |
+| view.element3health.club | view.virt.s12.exacttarget.com |
 | view.email-4implus.com | view.virt.s12.exacttarget.com |
-| view.email-sperotherapeutics.com | view.virt.s12.exacttarget.com |
+| view.email.christineforgov.com | view.virt.s12.exacttarget.com |
+| view.email.gla.world | view.virt.s12.exacttarget.com |
 | view.email.neupro.com | view.virt.s12.exacttarget.com |
-| view.email.pipersandler.com | view.virt.s12.exacttarget.com |
 | view.email.smartline.com.au | view.virt.s12.exacttarget.com |
+| view.healthhub-email.internationalsos.com | view.virt.s12.exacttarget.com |
 | view.hello.teachable.com | view.virt.s12.exacttarget.com |
+| view.info-codehunter.com | view.virt.s12.exacttarget.com |
+| view.info.aeon.com.hk | view.virt.s12.exacttarget.com |
+| view.info.comhs.org | view.virt.s12.exacttarget.com |
 | view.info.lightship.dev | view.virt.s12.exacttarget.com |
-| view.mailing.karuneyewear.com | view.virt.s12.exacttarget.com |
+| view.itripcharleston.co | view.virt.s12.exacttarget.com |
+| view.mail.datamedweb.com.br | view.virt.s12.exacttarget.com |
+| view.mail.karmiccoldpressedjuice.com.au | view.virt.s12.exacttarget.com |
+| view.mail.venturecafeglobal.org | view.virt.s12.exacttarget.com |
+| view.mail.yandy.com | view.virt.s12.exacttarget.com |
 | view.marketing-moshield.com | view.virt.s12.exacttarget.com |
+| view.merzaestheticsbrasil.com | view.virt.s12.exacttarget.com |
 | view.mktg1.paypal.com | view.virt.s12.exacttarget.com |
 | view.notifications.email.chargepoint.com | view.virt.s12.exacttarget.com |
 | view.partner.nianticlabs.com | view.virt.s12.exacttarget.com |
@@ -33641,9 +33979,14 @@
 | view.send.axon.com | view.virt.s12.exacttarget.com |
 | view.ship.vercel.com | view.virt.s12.exacttarget.com |
 | view.tryalivemembers.net | view.virt.s12.exacttarget.com |
-| tl7ysp2qfn3xyrzdnyssvlssqcq0.view-sap.sfmc-marketing.com | view.virt.s13.exacttarget.com |
-| tlrrlgfgn9rmbxn3126hrw33dmq4.view-sap.sfmc-marketing.com | view.virt.s13.exacttarget.com |
+| view.tryaliveteam.com | view.virt.s12.exacttarget.com |
+| view.www.welciamembermc.welcia.co.jp | view.virt.s12.exacttarget.com |
+| tlf7z2-z8bzqk6hjcq81phf7-9p0.view-sap.sfmc-marketing.com | view.virt.s13.exacttarget.com |
+| tlh8bjgj766q70956mvk2-ymrqn1.view-sap.sfmc-marketing.com | view.virt.s13.exacttarget.com |
+| tly3zmsv-fghzfr7y7ht1y6zp5z8.view-sap.sfmc-marketing.com | view.virt.s13.exacttarget.com |
 | view.messaging.logicool.co.jp | view.virt.s13.exacttarget.com |
+| view.primeair.amazon.com | view.virt.s13.exacttarget.com |
+| view.s13.sfmc-tlsprovisioning.com | view.virt.s13.exacttarget.com |
 | tl1m0x3y6ncyw1h-v2l5h28-hzz4.view-sap.sfmc-marketing.com | view.virt.s4.exacttarget.com |
 | tl9yzp1h37-n63cpfzpmslf34gpm.view-sap.sfmc-marketing.com | view.virt.s4.exacttarget.com |
 | tlb7ypmf-thh8pr25gt6mj8xrp04.view-sap.sfmc-marketing.com | view.virt.s4.exacttarget.com |
@@ -33746,6 +34089,7 @@
 | view.email.cruisecritic.com.au | view.virt.s4.exacttarget.com |
 | view.email.espnwwos.com | view.virt.s4.exacttarget.com |
 | view.email.eurekareport.com.au | view.virt.s4.exacttarget.com |
+| view.email.gillyhicks.com | view.virt.s4.exacttarget.com |
 | view.email.hollisterco.com | view.virt.s4.exacttarget.com |
 | view.email.livenation.me | view.virt.s4.exacttarget.com |
 | view.email.lookout.com | view.virt.s4.exacttarget.com |
@@ -33771,6 +34115,7 @@
 | view.email.ticketmaster.es | view.virt.s4.exacttarget.com |
 | view.email.ticketmaster.ie | view.virt.s4.exacttarget.com |
 | view.email.ticketmaster.nl | view.virt.s4.exacttarget.com |
+| view.email.ticketmaster.se | view.virt.s4.exacttarget.com |
 | view.email.ticketweb.com | view.virt.s4.exacttarget.com |
 | view.email.ussoccer.com | view.virt.s4.exacttarget.com |
 | view.email.yammer.com | view.virt.s4.exacttarget.com |
@@ -33806,6 +34151,7 @@
 | view.greatwolfresorts-eclub.com | view.virt.s4.exacttarget.com |
 | view.gskfirstandfast.com | view.virt.s4.exacttarget.com |
 | view.hctps.info | view.virt.s4.exacttarget.com |
+| view.hcv.abbvie.com | view.virt.s4.exacttarget.com |
 | view.heartsfc.tmmsg.com | view.virt.s4.exacttarget.com |
 | view.helsinkifestival.info | view.virt.s4.exacttarget.com |
 | view.heroeswelcome2018.com | view.virt.s4.exacttarget.com |
@@ -33821,6 +34167,7 @@
 | view.info.livenation.no | view.virt.s4.exacttarget.com |
 | view.info.livenation.se | view.virt.s4.exacttarget.com |
 | view.info.mexicogp.mx | view.virt.s4.exacttarget.com |
+| view.info.picaboo.com | view.virt.s4.exacttarget.com |
 | view.info.simpletuition.com | view.virt.s4.exacttarget.com |
 | view.info.ticketmaster.com.br | view.virt.s4.exacttarget.com |
 | view.info.ticketmaster.com.mx | view.virt.s4.exacttarget.com |
@@ -33894,6 +34241,7 @@
 | view.produo.abbvie.com | view.virt.s4.exacttarget.com |
 | view.produv.abbvie.com | view.virt.s4.exacttarget.com |
 | view.prohsm.abbvie.com | view.virt.s4.exacttarget.com |
+| view.prokl.abbvie.com | view.virt.s4.exacttarget.com |
 | view.prolp.abbvie.com | view.virt.s4.exacttarget.com |
 | view.proni.abbvie.com | view.virt.s4.exacttarget.com |
 | view.proonc.abbvie.com | view.virt.s4.exacttarget.com |
@@ -33958,6 +34306,7 @@
 | view.vphcp.abbvie.com | view.virt.s4.exacttarget.com |
 | view.warnermusiclive.info | view.virt.s4.exacttarget.com |
 | view.wawa-email.com | view.virt.s4.exacttarget.com |
+| tlljkghslk97jrhqy4yrfnb7794y.view-sap.sfmc-marketing.com | view.virt.s5.exacttarget.com |
 | view.appointment.bankofamerica.com | view.virt.s5.exacttarget.com |
 | view.cdp.bankofamerica.com | view.virt.s5.exacttarget.com |
 | view.gcsr.bankofamerica.com | view.virt.s5.exacttarget.com |
@@ -33966,6 +34315,7 @@
 | view.s5.sfmctest.com | view.virt.s5.exacttarget.com |
 | tl0bxs2-vzq--s5dfbm4q5zkyhg4.view-sap.sfmc-marketing.com | view.virt.s50.exacttarget.com |
 | tl41rhq29vzwvx5zzw87t115tbym.view-sap.sfmc-marketing.com | view.virt.s50.exacttarget.com |
+| tlmv02wp03qvrhth25zqpzr385qq.view-sap.sfmc-marketing.com | view.virt.s50.exacttarget.com |
 | view.absarbb.absa.africa | view.virt.s50.exacttarget.com |
 | view.adjust.dev | view.virt.s50.exacttarget.com |
 | view.applicationperfectionltd.com | view.virt.s50.exacttarget.com |
@@ -33991,6 +34341,7 @@
 | view.contact.gvb.nl | view.virt.s50.exacttarget.com |
 | view.contactmyeasysante.com | view.virt.s50.exacttarget.com |
 | view.contactoaxahk.com | view.virt.s50.exacttarget.com |
+| view.coronadirect.be | view.virt.s50.exacttarget.com |
 | view.crm.lexus.ie | view.virt.s50.exacttarget.com |
 | view.crm.lexus.ru | view.virt.s50.exacttarget.com |
 | view.crm.toyota.ie | view.virt.s50.exacttarget.com |
@@ -34023,6 +34374,7 @@
 | view.email-pampers.it | view.virt.s50.exacttarget.com |
 | view.email-slidesgo.com | view.virt.s50.exacttarget.com |
 | view.email-vitecimagingsolutions.com | view.virt.s50.exacttarget.com |
+| view.email.1a.lv | view.virt.s50.exacttarget.com |
 | view.email.aldi.dk | view.virt.s50.exacttarget.com |
 | view.email.allerganfrance.com | view.virt.s50.exacttarget.com |
 | view.email.allerganrussia.com | view.virt.s50.exacttarget.com |
@@ -34034,13 +34386,16 @@
 | view.email.comparafacile.com | view.virt.s50.exacttarget.com |
 | view.email.continental-tyres.co.uk | view.virt.s50.exacttarget.com |
 | view.email.crosscall.com | view.virt.s50.exacttarget.com |
+| view.email.dubaifuture.ae | view.virt.s50.exacttarget.com |
 | view.email.grandvision.it | view.virt.s50.exacttarget.com |
 | view.email.gskhealthpartner.com | view.virt.s50.exacttarget.com |
+| view.email.hindawi.com | view.virt.s50.exacttarget.com |
 | view.email.hollandandbarrett.com | view.virt.s50.exacttarget.com |
 | view.email.irwintools.co.uk | view.virt.s50.exacttarget.com |
 | view.email.kasanova.com | view.virt.s50.exacttarget.com |
 | view.email.ksenukai.lv | view.virt.s50.exacttarget.com |
 | view.email.lge.pl | view.virt.s50.exacttarget.com |
+| view.email.lidl.be | view.virt.s50.exacttarget.com |
 | view.email.lidl.cz | view.virt.s50.exacttarget.com |
 | view.email.lidl.fr | view.virt.s50.exacttarget.com |
 | view.email.lightspeed.co.uk | view.virt.s50.exacttarget.com |
@@ -34049,6 +34404,7 @@
 | view.email.modon.ae | view.virt.s50.exacttarget.com |
 | view.email.movemove.com | view.virt.s50.exacttarget.com |
 | view.email.multiopticas.pt | view.virt.s50.exacttarget.com |
+| view.email.novartis.es | view.virt.s50.exacttarget.com |
 | view.email.podme.com | view.virt.s50.exacttarget.com |
 | view.email.quiveutdufromage.com | view.virt.s50.exacttarget.com |
 | view.email.relationclient-matmut.fr | view.virt.s50.exacttarget.com |
@@ -34057,7 +34413,6 @@
 | view.email.vesteralens.com | view.virt.s50.exacttarget.com |
 | view.email.vnp.no | view.virt.s50.exacttarget.com |
 | view.email.warchild.nl | view.virt.s50.exacttarget.com |
-| view.email.widilo.fr | view.virt.s50.exacttarget.com |
 | view.email.xaar.com | view.virt.s50.exacttarget.com |
 | view.email.zmarta.info | view.virt.s50.exacttarget.com |
 | view.emailgo-upc.com | view.virt.s50.exacttarget.com |
@@ -34082,6 +34437,7 @@
 | view.hello.9e-store.fr | view.virt.s50.exacttarget.com |
 | view.hifi-mail.lu | view.virt.s50.exacttarget.com |
 | view.hu.mercedes-benz.eu | view.virt.s50.exacttarget.com |
+| view.idealfi.eu | view.virt.s50.exacttarget.com |
 | view.indonesia.mercedes-benz.asia | view.virt.s50.exacttarget.com |
 | view.info.amarincorp.eu | view.virt.s50.exacttarget.com |
 | view.info.amdnet.de | view.virt.s50.exacttarget.com |
@@ -34123,6 +34479,7 @@
 | view.mail.smunch.co | view.virt.s50.exacttarget.com |
 | view.mail.star1.be | view.virt.s50.exacttarget.com |
 | view.mail.sydostran.se | view.virt.s50.exacttarget.com |
+| view.mail.vermant.be | view.virt.s50.exacttarget.com |
 | view.mail.voltatec.com | view.virt.s50.exacttarget.com |
 | view.mailing.fidante.com | view.virt.s50.exacttarget.com |
 | view.mails.autoscout24.fr | view.virt.s50.exacttarget.com |
@@ -34174,6 +34531,7 @@
 | view.news.soyou.es | view.virt.s50.exacttarget.com |
 | view.news.standprive.com | view.virt.s50.exacttarget.com |
 | view.news.vamos.shop | view.virt.s50.exacttarget.com |
+| view.newsactivtrades.com | view.virt.s50.exacttarget.com |
 | view.nutribalance-email.com | view.virt.s50.exacttarget.com |
 | view.oceanhome.online | view.virt.s50.exacttarget.com |
 | view.offersbahiaprinciperesidences.com | view.virt.s50.exacttarget.com |
@@ -34232,8 +34590,6 @@
 | view.wundermanthompson-demo.com | view.virt.s50.exacttarget.com |
 | view.zoko-marketing.co.il | view.virt.s50.exacttarget.com |
 | tl67t46fg2xl407bjsxg0c2fjbzy.view-sap.sfmc-marketing.com | view.virt.s51.exacttarget.com |
-| tlxwkvbyhrwqlzr06qlvydmlkll1.view-sap.sfmc-marketing.com | view.virt.s51.exacttarget.com |
-| view.developpement.laforet.com | view.virt.s51.exacttarget.com |
 | view.octopusenergy.de | view.virt.s51.exacttarget.com |
 | tl-0yyhyx5c3xzy8jqhzyrvq2jy0.view-sap.sfmc-marketing.com | view.virt.s6.exacttarget.com |
 | tlchshbw65-j3l0hpfcq7gxv0kj8.view-sap.sfmc-marketing.com | view.virt.s6.exacttarget.com |
@@ -34267,6 +34623,7 @@
 | view.computershareloanservices-email.com | view.virt.s6.exacttarget.com |
 | view.comunica.infracommerce.com.br | view.virt.s6.exacttarget.com |
 | view.connect.notification.webmd.com | view.virt.s6.exacttarget.com |
+| view.coverage.unitedhealthcare.com | view.virt.s6.exacttarget.com |
 | view.cservice.eddiebauer.com | view.virt.s6.exacttarget.com |
 | view.csnpenslsc.ca | view.virt.s6.exacttarget.com |
 | view.customeremails.westernunion.com | view.virt.s6.exacttarget.com |
@@ -34286,6 +34643,7 @@
 | view.e.draftkings.com | view.virt.s6.exacttarget.com |
 | view.e.durexcanada.com | view.virt.s6.exacttarget.com |
 | view.e.giftcards.com | view.virt.s6.exacttarget.com |
+| view.e.intermixonline.com | view.virt.s6.exacttarget.com |
 | view.e.juiceplus.com | view.virt.s6.exacttarget.com |
 | view.e.kaspick.com | view.virt.s6.exacttarget.com |
 | view.e.maccas.com.au | view.virt.s6.exacttarget.com |
@@ -34297,11 +34655,13 @@
 | view.e.odpbusiness.com | view.virt.s6.exacttarget.com |
 | view.e.planlending.com.au | view.virt.s6.exacttarget.com |
 | view.e.protection1.com | view.virt.s6.exacttarget.com |
+| view.e.scholl.com | view.virt.s6.exacttarget.com |
 | view.e.travelocity.ca | view.virt.s6.exacttarget.com |
 | view.e.travelocity.com | view.virt.s6.exacttarget.com |
 | view.e.vitalminsandyou.com | view.virt.s6.exacttarget.com |
 | view.e.vrtp.com.au | view.virt.s6.exacttarget.com |
 | view.e.witchery.com.au | view.virt.s6.exacttarget.com |
+| view.e.xperthr.co.uk | view.virt.s6.exacttarget.com |
 | view.e.xperthr.com | view.virt.s6.exacttarget.com |
 | view.em-scs.sel.sony.com | view.virt.s6.exacttarget.com |
 | view.em.activision.com | view.virt.s6.exacttarget.com |
@@ -34321,6 +34681,7 @@
 | view.email-rgs.com | view.virt.s6.exacttarget.com |
 | view.email-tuftshealth.com | view.virt.s6.exacttarget.com |
 | view.email.activerecoveryessentials.com | view.virt.s6.exacttarget.com |
+| view.email.airwick.us | view.virt.s6.exacttarget.com |
 | view.email.athlinks.com | view.virt.s6.exacttarget.com |
 | view.email.bananarepublic.eu | view.virt.s6.exacttarget.com |
 | view.email.beautyboutique.ca | view.virt.s6.exacttarget.com |
@@ -34431,8 +34792,10 @@
 | view.mtb.com | view.virt.s6.exacttarget.com |
 | view.museumoffineartshouston.info | view.virt.s6.exacttarget.com |
 | view.my.myfun.com.au | view.virt.s6.exacttarget.com |
+| view.myprosperitymail.com | view.virt.s6.exacttarget.com |
 | view.mysub.hearstmags.com | view.virt.s6.exacttarget.com |
 | view.news-h5g.com | view.virt.s6.exacttarget.com |
+| view.news.arezzonews.com.br | view.virt.s6.exacttarget.com |
 | view.news.caluversand.de | view.virt.s6.exacttarget.com |
 | view.news.delmaguey.com | view.virt.s6.exacttarget.com |
 | view.news.epicgames.com | view.virt.s6.exacttarget.com |
@@ -34491,7 +34854,9 @@
 | tl8x643-kgv2yj08wbpvy9qg205y.view-sap.sfmc-marketing.com | view.virt.s7.exacttarget.com |
 | tlj34r-7vrrxpmh1q98r98zly-y4.view-sap.sfmc-marketing.com | view.virt.s7.exacttarget.com |
 | tlpqhggmbgkdd155mvgknd2plrcq.view-sap.sfmc-marketing.com | view.virt.s7.exacttarget.com |
+| tlpxg6g8y8r6lqj47c1829cr0n44.view-sap.sfmc-marketing.com | view.virt.s7.exacttarget.com |
 | tly3gfm8yxj9qmd5bcjz9-qy4-3y.view-sap.sfmc-marketing.com | view.virt.s7.exacttarget.com |
+| tlztwvf8kxw8vt8np41-885x7ffy.view-sap.sfmc-marketing.com | view.virt.s7.exacttarget.com |
 | view.1stcentralmail.com | view.virt.s7.exacttarget.com |
 | view.acronis.email | view.virt.s7.exacttarget.com |
 | view.alohaunitedway.gives | view.virt.s7.exacttarget.com |
@@ -34508,6 +34873,7 @@
 | view.c.nutrlusa.com | view.virt.s7.exacttarget.com |
 | view.cacnews.novartis.com | view.virt.s7.exacttarget.com |
 | view.calzedoniagroup-email.com | view.virt.s7.exacttarget.com |
+| view.candymcnall.com | view.virt.s7.exacttarget.com |
 | view.canondigital.com.br | view.virt.s7.exacttarget.com |
 | view.care.orbitz.com | view.virt.s7.exacttarget.com |
 | view.ccg.nintendo.net | view.virt.s7.exacttarget.com |
@@ -34697,8 +35063,8 @@
 | view.grupoliberty.libertyseguros.es | view.virt.s7.exacttarget.com |
 | view.hbhospitality-email.com | view.virt.s7.exacttarget.com |
 | view.hcpspaceinfo.com | view.virt.s7.exacttarget.com |
-| view.hearing-sensation.com | view.virt.s7.exacttarget.com |
 | view.hello.belong.com.au | view.virt.s7.exacttarget.com |
+| view.hfemail.sjm.com | view.virt.s7.exacttarget.com |
 | view.homecreditus-mail.com | view.virt.s7.exacttarget.com |
 | view.homestar-email.com | view.virt.s7.exacttarget.com |
 | view.homestarfc-connect.com | view.virt.s7.exacttarget.com |
@@ -34714,6 +35080,7 @@
 | view.infos.sncf.com | view.virt.s7.exacttarget.com |
 | view.innatpatricksquare-email.com | view.virt.s7.exacttarget.com |
 | view.insideindianabusiness.news | view.virt.s7.exacttarget.com |
+| view.invistaspiti.com.br | view.virt.s7.exacttarget.com |
 | view.jacwestcc-email.com | view.virt.s7.exacttarget.com |
 | view.jp.novartis.com | view.virt.s7.exacttarget.com |
 | view.lakeblackshearresort-email.com | view.virt.s7.exacttarget.com |
@@ -34744,6 +35111,7 @@
 | view.mail.onedrive.com | view.virt.s7.exacttarget.com |
 | view.mail.sbtpg.com | view.virt.s7.exacttarget.com |
 | view.mail.seeso.com | view.virt.s7.exacttarget.com |
+| view.mail.sharks.com.au | view.virt.s7.exacttarget.com |
 | view.mail.stylistbeauty-centroamerica.com | view.virt.s7.exacttarget.com |
 | view.mail.toio.io | view.virt.s7.exacttarget.com |
 | view.mail.vichy.cl | view.virt.s7.exacttarget.com |
@@ -34808,6 +35176,7 @@
 | view.ownerservices.onstar.com | view.virt.s7.exacttarget.com |
 | view.personalhealth.philips.com | view.virt.s7.exacttarget.com |
 | view.phillysjunited.info | view.virt.s7.exacttarget.com |
+| view.playeagleridge-email.com | view.virt.s7.exacttarget.com |
 | view.pmcu-email.org | view.virt.s7.exacttarget.com |
 | view.pokercentralemail.com | view.virt.s7.exacttarget.com |
 | view.polmail.dk | view.virt.s7.exacttarget.com |
@@ -34833,6 +35202,7 @@
 | view.scotchoakburncollege.com | view.virt.s7.exacttarget.com |
 | view.se.abbvie.com | view.virt.s7.exacttarget.com |
 | view.sea.foodpanda.com | view.virt.s7.exacttarget.com |
+| view.search.foreclosure.homes.com | view.virt.s7.exacttarget.com |
 | view.seminar.axa.co.jp | view.virt.s7.exacttarget.com |
 | view.services.total-liban.com | view.virt.s7.exacttarget.com |
 | view.services.total.co.ke | view.virt.s7.exacttarget.com |
@@ -34870,6 +35240,7 @@
 | view.teamzakelijk.essent.nl | view.virt.s7.exacttarget.com |
 | view.teliab2b.no | view.virt.s7.exacttarget.com |
 | view.test-accu-chek-email.com | view.virt.s7.exacttarget.com |
+| view.test.t.connect.transportnsw.info | view.virt.s7.exacttarget.com |
 | view.thriftbooks-email.com | view.virt.s7.exacttarget.com |
 | view.tim.sf.celulardireto.com.br | view.virt.s7.exacttarget.com |
 | view.tmmessenger.ticketmaster.com | view.virt.s7.exacttarget.com |
@@ -35316,6 +35687,7 @@
 | 14744.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | 14746.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | 14749.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
+| 14760.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | 14811.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | 14828.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | 14832.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
@@ -36000,6 +36372,7 @@
 | 24237.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | 2424.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | 24256.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
+| 24266.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | 24280.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | 24292.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | 24294.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
@@ -36957,10 +37330,12 @@
 | mca469a2.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | mca469b5.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | mca469b9.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
+| mca469e4.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | mca46a12.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | mca46a2d.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | mca46a31.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | mca46a3d.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
+| mca46a7b.view-qa1.sfmc-marketingqa.com | vw.s1.qa1.exacttarget.com |
 | view.s1.qa1.subscribertestdomain.com | vw.s1.qa1.exacttarget.com |
 | 10285.soap-qa1.marketingcloudqaapis.com | webservice.s1.qa1.exacttarget.com |
 | www.exacttarget.co.uk | www.global.exacttarget.com |

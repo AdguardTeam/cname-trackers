@@ -15,8 +15,10 @@ r.spttrck.com
 r.tracklume1.space
 r.veltrix1.space
 r.wholehall.com
+t.aibestiehub.com
 t.asiantrk.name
 t.boldtrck.fun
+t.ciphertrck.fun
 t.clickscope.fun
 t.coretrck.uno
 t.drifttrck.store
@@ -34,7 +36,6 @@ t.maxtrck.shop
 t.metrivo.website
 t.nettrck.store
 t.nexustrck.site
-t.pathtrck.website
 t.peaktrck.uno
 t.plantrck.space
 t.primtrck.fun
@@ -42,7 +43,6 @@ t.quanttrck.space
 t.rallytrck.website
 t.ranktrck.uno
 t.risetrck.website
-t.snaptrckr.fun
 t.sptrck.com
 t.steptrck.site
 t.tracknexa.space

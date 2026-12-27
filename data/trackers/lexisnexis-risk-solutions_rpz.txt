@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797246540485        ; Serial
+           1798405723046        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -215,6 +215,7 @@ cdn2.moneycorp.com CNAME .
 cdn2.online.gatehousebanksavings.com CNAME .
 cdn2.services.fordmoney.co.uk CNAME .
 cdn2.services.newcastle.co.uk CNAME .
+cdn2.swedbank.se CNAME .
 cdn3.littlecaesars.com CNAME .
 cdn3.moneycorp.com CNAME .
 cdna-paymentncb.cofidis.be CNAME .
@@ -241,10 +242,6 @@ cdna.tiranabank.al CNAME .
 cdna.tst-paiement.cofidis.fr CNAME .
 cdna.zopa.com CNAME .
 cdnb.cashcentral.com CNAME .
-cdncy.bgasc.com CNAME .
-cdncy.jmbullion.com CNAME .
-cdncy.providentmetals.com CNAME .
-cdncy.silver.com CNAME .
 cdnfp.accurint.com CNAME .
 cdnfp.lexisnexisrisk.com CNAME .
 cdnfp.lexisnexisrisk.eu CNAME .
@@ -370,6 +367,7 @@ content.biggerbooks.com CNAME .
 content.billdomain.com CNAME .
 content.billsupport.com CNAME .
 content.bnl.it CNAME .
+content.bnpparibas.lu CNAME .
 content.byabcd.com CNAME .
 content.canadiantire.ca CNAME .
 content.certifid.com CNAME .
@@ -422,6 +420,7 @@ content.gaptechol.com CNAME .
 content.gofundme-services.com CNAME .
 content.goodsamrvinsurance.com CNAME .
 content.govidentityportal.lexisnexisrisk.com CNAME .
+content.hapic.com CNAME .
 content.happen.com CNAME .
 content.happybank.com CNAME .
 content.heidipay.com CNAME .
@@ -517,6 +516,7 @@ content.shop.post.ch CNAME .
 content.smart-glocal.com CNAME .
 content.solutions-corporate.com CNAME .
 content.spincasino.ca CNAME .
+content.spincasinoonline.ca CNAME .
 content.sportchek.ca CNAME .
 content.sportscheck.ch CNAME .
 content.sportsexperts.ca CNAME .
@@ -765,10 +765,8 @@ id.charge-auth.com CNAME .
 id.latitudefinancial.com CNAME .
 id.solidgate.com CNAME .
 identidaddigital.credicomer.com.sv CNAME .
-identity.blueprintportal.com CNAME .
 identity.hcu.coop CNAME .
 identity.myblueprint.arkansasbluecross.com CNAME .
-idhtm.bb.com.br CNAME .
 idstatus.sky.com CNAME .
 idstatus.sky.it CNAME .
 im2.prod.amount.com CNAME .
@@ -847,6 +845,7 @@ irmp.caa.com CNAME .
 ivaacontent.ers.ga.gov CNAME .
 jj203.equitablebank.ca CNAME .
 jplspr.jackpot.com CNAME .
+jplspr.jackpotarena.com CNAME .
 jpubs.zodia.io CNAME .
 jytrnq.cm-cic.com CNAME .
 kyc.usend.com CNAME .
@@ -1169,8 +1168,6 @@ scontent.opuscard.co.uk CNAME .
 scontent.uat-marbles.com CNAME .
 scuicss.dew.sc.gov CNAME .
 sec.hikaritv.net CNAME .
-sec.lin101.mail.goo.ne.jp CNAME .
-sec.login.mail.goo.ne.jp CNAME .
 sec.login.ocn.ne.jp CNAME .
 sec.login.sdnp.ntt.ocn.ne.jp CNAME .
 sec.mypage.ocn.ne.jp CNAME .
@@ -1329,6 +1326,7 @@ tm.bcc.kz CNAME .
 tm.bdc-cdn.com CNAME .
 tm.beachbody.com CNAME .
 tm.benevity.org CNAME .
+tm.betanno.com CNAME .
 tm.betano.ar CNAME .
 tm.betano.be CNAME .
 tm.betano.bet.ar CNAME .
@@ -1341,9 +1339,12 @@ tm.betano.com.gh CNAME .
 tm.betano.cz CNAME .
 tm.betano.de CNAME .
 tm.betano.dk CNAME .
+tm.betano.es CNAME .
 tm.betano.ng CNAME .
 tm.betano.pe CNAME .
 tm.betano.ph CNAME .
+tm.betano.pt CNAME .
+tm.betanosports.com CNAME .
 tm.cbd.ae CNAME .
 tm.clearcover.com CNAME .
 tm.computeruniverse.net CNAME .

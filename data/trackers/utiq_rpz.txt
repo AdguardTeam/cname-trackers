@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1797257396388        ; Serial
+           1798408527108        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -13,6 +13,7 @@ $TTL 300
 
 a1at.mno.link CNAME .
 bgtfr-test.mno.link CNAME .
+bgtfr46.mno.link CNAME .
 bgtfr6.mno.link CNAME .
 bob-a1at.mno.link CNAME .
 dtde-test.mno.link CNAME .
@@ -349,6 +350,7 @@ utiq.linternaute.fr CNAME .
 utiq.listisima.com CNAME .
 utiq.ln-online.de CNAME .
 utiq.lne.es CNAME .
+utiq.ludwigshafen24.de CNAME .
 utiq.lunion.fr CNAME .
 utiq.lvz.de CNAME .
 utiq.lyonne.fr CNAME .
@@ -400,6 +402,7 @@ utiq.movistar.es CNAME .
 utiq.mowmag.com CNAME .
 utiq.mundoxiaomi.com CNAME .
 utiq.myhomebook.de CNAME .
+utiq.myself.de CNAME .
 utiq.n-tv.de CNAME .
 utiq.nationalgeographic.com.es CNAME .
 utiq.ndz.de CNAME .
@@ -444,6 +447,7 @@ utiq.paris-normandie.fr CNAME .
 utiq.paroledemamans.com CNAME .
 utiq.paruvendu.fr CNAME .
 utiq.paz-online.de CNAME .
+utiq.pbimetrics.com CNAME .
 utiq.pcgames.de CNAME .
 utiq.pcgameshardware.de CNAME .
 utiq.petbook-magazine.com CNAME .
@@ -560,6 +564,7 @@ utiq.travelbook.de CNAME .
 utiq.trendencias.com CNAME .
 utiq.tuobenessere.it CNAME .
 utiq.tvdigital.de CNAME .
+utiq.tvdirekt.de CNAME .
 utiq.tvspielfilm.de CNAME .
 utiq.tvtoday.de CNAME .
 utiq.tvzap.it CNAME .
@@ -614,5 +619,6 @@ vfes.mno.link CNAME .
 vfesmsp.mno.link CNAME .
 vfuk-test.mno.link CNAME .
 vfuk.mno.link CNAME .
+vmo2uk-test.mno.link CNAME .
 vmo2uk.mno.link CNAME .
 yesss-a1at.mno.link CNAME .
