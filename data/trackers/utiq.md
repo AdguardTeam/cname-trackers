@@ -221,6 +221,7 @@
 | utiq.giga.de | frontend.prod.utiq-aws.net |
 | utiq.gnz.de | frontend.prod.utiq-aws.net |
 | utiq.goettinger-tageblatt.de | frontend.prod.utiq-aws.net |
+| utiq.gofeminin.de | frontend.prod.utiq-aws.net |
 | utiq.grazia.fr | frontend.prod.utiq-aws.net |
 | utiq.groupmintelligence.com | frontend.prod.utiq-aws.net |
 | utiq.gumtree.com | frontend.prod.utiq-aws.net |

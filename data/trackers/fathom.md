@@ -1239,7 +1239,6 @@
 | octopus.evobend.com | starman.fathomdns.com |
 | octopus.hans-hornberger.de | starman.fathomdns.com |
 | octopus.katrinebrandborg.dk | starman.fathomdns.com |
-| orangutan.equaliteam.com | starman.fathomdns.com |
 | orangutan.renovare.org | starman.fathomdns.com |
 | orca.overbold.co | starman.fathomdns.com |
 | ostrich.getschools.org | starman.fathomdns.com |

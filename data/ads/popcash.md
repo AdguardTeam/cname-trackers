@@ -606,7 +606,6 @@
 | octopus.evobend.com | deprecated-custom-domains.b-cdn.net |
 | octopus.hans-hornberger.de | deprecated-custom-domains.b-cdn.net |
 | octopus.katrinebrandborg.dk | deprecated-custom-domains.b-cdn.net |
-| orangutan.equaliteam.com | deprecated-custom-domains.b-cdn.net |
 | orangutan.renovare.org | deprecated-custom-domains.b-cdn.net |
 | orca.overbold.co | deprecated-custom-domains.b-cdn.net |
 | ostrich.getschools.org | deprecated-custom-domains.b-cdn.net |
@@ -924,6 +923,7 @@
 | metrics.aspose.com | metrics-aspose-com.b-cdn.net |
 | qa-metrics.aspose.com | metrics-aspose-com.b-cdn.net |
 | metrics.groupdocs.com | metrics-groupdocs-com.b-cdn.net |
+| qa-metrics.groupdocs.com | metrics-groupdocs-com.b-cdn.net |
 | pa.firefox.com | mozilla-analytics.b-cdn.net |
 | cache.myth.dev | mythdev.b-cdn.net |
 | cdn.myth.dev | mythdev.b-cdn.net |
@@ -1033,6 +1033,7 @@
 | cdn.uiopkl.com | popcashjs.b-cdn.net |
 | cdn.ulesxbo.com | popcashjs.b-cdn.net |
 | cdn.vcxzp.com | popcashjs.b-cdn.net |
+| cdn.vehosw.com | popcashjs.b-cdn.net |
 | cdn.verwh.com | popcashjs.b-cdn.net |
 | cdn.vinit.cloud | popcashjs.b-cdn.net |
 | cdn.viowrel.com | popcashjs.b-cdn.net |
@@ -1067,6 +1068,7 @@
 | sudoku30.rumbleapp.gg | sudoku-ads2.b-cdn.net |
 | sudoku34.rumbleapp.gg | sudoku-ads2.b-cdn.net |
 | sudoku35.rumbleapp.gg | sudoku-ads2.b-cdn.net |
+| sudoku5.rumbleapp.gg | sudoku-ads2.b-cdn.net |
 | a.th.gl | thgl-analytics.b-cdn.net |
 | ads.downloader.bot | ttdl-ads.b-cdn.net |
 | matomo.turkifsahub.com | turkifsahub-matomo.b-cdn.net |

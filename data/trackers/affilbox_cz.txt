@@ -427,7 +427,6 @@
 ||partner.bio-nehty.cz^
 ||partner.biomag.cz^
 ||partner.birne.com^
-||partner.bitcoinmat.org^
 ||partner.bloominds.cz^
 ||partner.bohempia.com^
 ||partner.bomtonbeauty.cz^

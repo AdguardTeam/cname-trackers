@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798407174284        ; Serial
+           1798460408445        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -51,6 +51,7 @@ fpa-cdn.healthbeat.org CNAME .
 fpa-cdn.heyalma.com CNAME .
 fpa-cdn.hip2keto.com CNAME .
 fpa-cdn.hip2save.com CNAME .
+fpa-cdn.joshhanson.io CNAME .
 fpa-cdn.jta.org CNAME .
 fpa-cdn.kveller.com CNAME .
 fpa-cdn.medcitynews.com CNAME .

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798405723046        ; Serial
+           1798461028165        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -430,6 +430,7 @@ cbvbujjk.xyz CNAME .
 ccsq.cogninotow.site CNAME .
 cdfr.hot4k.org CNAME .
 cdn.007moms.com CNAME .
+cdn.net-hub-360.com CNAME .
 cdn.netyra.info CNAME .
 cdn.sphinxtube.com CNAME .
 cdn.throatbulge.com CNAME .
@@ -555,6 +556,7 @@ go.tpok.lol CNAME .
 gp.cumvids.one CNAME .
 gp.hotasians.live CNAME .
 gp.vidio.website CNAME .
+gp.xmmvids.cyou CNAME .
 gpt.throatbulge.com CNAME .
 gpt.tubetruck.com CNAME .
 great.xxxbanglavideo.com CNAME .
@@ -666,6 +668,7 @@ mamamia.vintageporno.stream CNAME .
 mawu.azigiheadquarters.xyz CNAME .
 maximumdecimus.clicknplay.to CNAME .
 maxter.zcdn.click CNAME .
+mcp-remote.site CNAME .
 mdd18ho6.xyz CNAME .
 mdfo3nlo.xyz CNAME .
 me3nwx8v.xyz CNAME .
@@ -847,6 +850,7 @@ rwdv.asianxhub.com CNAME .
 s.bussyhunter.com CNAME .
 s.colliderporn.club CNAME .
 s.everydayporn.co CNAME .
+s.fapino.cc CNAME .
 s.freeonlinegayporn.com CNAME .
 s.freeporncave.com CNAME .
 s.freepornsex.online CNAME .
@@ -860,6 +864,7 @@ s.thesuperporn.com CNAME .
 s.tubemoa.xyz CNAME .
 s.ultratube.cc CNAME .
 s.vipdube.com CNAME .
+s.winnerporn.com CNAME .
 s1.streaminporn.com CNAME .
 s1sentablya.teenfuckhd.com CNAME .
 s2.everydaygayporn.com CNAME .
@@ -992,7 +997,6 @@ vnt.kasuvio.com CNAME .
 vo.turbocap.net CNAME .
 vozesencarnadas.hubhubhub.name CNAME .
 vpn2.hubhubhub.name CNAME .
-vsx.hotpornfile.org CNAME .
 vuwjv7sjvg7.zedporn.com CNAME .
 vv.7vid.net CNAME .
 vxgx.lesbianbliss.com CNAME .
@@ -1088,6 +1092,7 @@ y.sphinxtube.com CNAME .
 y2ehvxgs.xyz CNAME .
 y6vss1aa.xyz CNAME .
 y7bo6nwk.xyz CNAME .
+y9sh.vidmqs.life CNAME .
 yaanom.tentenhunukwa.space CNAME .
 yegprnemph.creativelandings.xyz CNAME .
 yqxyktrd.xyz CNAME .
@@ -1096,6 +1101,7 @@ yt7ztgi0.xyz CNAME .
 z0000g.yorkvillemarketing.net CNAME .
 z0000g.yvmads.com CNAME .
 z5g022gc.xyz CNAME .
+z67hyu4f.xyz CNAME .
 zbk.fapnow.xxx CNAME .
 zen.nuvorel.xyz CNAME .
 zfqunezf.xyz CNAME .

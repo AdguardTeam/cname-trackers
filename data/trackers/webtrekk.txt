@@ -62,6 +62,7 @@
 ||data.engelhorn.de^
 ||data.goertz.de^
 ||data.iberojet.es^
+||data.iberojet.pt^
 ||data.inbank.it^
 ||data.janvanderstorm.de^
 ||data.kulturkaufhaus.de^

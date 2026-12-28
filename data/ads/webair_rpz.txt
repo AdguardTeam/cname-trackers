@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798407174284        ; Serial
+           1798460408445        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -840,6 +840,7 @@ login.a1.0network.com CNAME .
 login.acertb.com CNAME .
 login.ad-maven.com CNAME .
 login.adbite.com CNAME .
+login.adconclave.com CNAME .
 login.additionalmedia.com CNAME .
 login.adexone.com CNAME .
 login.adflores.com CNAME .
@@ -930,6 +931,7 @@ login.felixads.com CNAME .
 login.fmlabsonline.com CNAME .
 login.foremedia.net CNAME .
 login.freevpnplanet.com CNAME .
+login.fusionforcex.com CNAME .
 login.fw.tv CNAME .
 login.globalsun.io CNAME .
 login.globlemath.com CNAME .
@@ -944,6 +946,7 @@ login.infinety.hu CNAME .
 login.infinityexplorers.com CNAME .
 login.insightadz.com CNAME .
 login.jotterads.com CNAME .
+login.junni-team.com CNAME .
 login.junnifyteam.com CNAME .
 login.junnifytech.com CNAME .
 login.keenkale.com CNAME .
@@ -1022,6 +1025,7 @@ login.unibots.in CNAME .
 login.upremium.asia CNAME .
 login.valueklicks.com CNAME .
 login.vespymedia.com CNAME .
+login.voisetech.com CNAME .
 login.vuukle.net CNAME .
 login.waardex.com CNAME .
 login.winkleads.com CNAME .
@@ -1556,6 +1560,7 @@ rtb-useast.blueparrot.media CNAME .
 rtb-useast.boffoadsapi.com CNAME .
 rtb-useast.chocolateplatform.com CNAME .
 rtb-useast.clickmi.net CNAME .
+rtb-useast.convergeselect.com CNAME .
 rtb-useast.convergeselect.net CNAME .
 rtb-useast.convertap.com CNAME .
 rtb-useast.cortexbid.com CNAME .
@@ -1904,7 +1909,6 @@ static-rtb.waardex.com CNAME .
 static-rtb.webtradingspot.com CNAME .
 static-rtb2.adpix.online CNAME .
 static-rtb2.adpluto.com CNAME .
-static-rtb2.adright.co CNAME .
 static-rtb2.advantagedsp.com CNAME .
 static-rtb2.affinity.net CNAME .
 static-rtb2.afkwa.com CNAME .
@@ -1918,6 +1922,7 @@ static-rtb2.appnerve.com CNAME .
 static-rtb2.arteabee.com CNAME .
 static-rtb2.artilleryads.com CNAME .
 static-rtb2.assemblyexchange.com CNAME .
+static-rtb2.bidmetrix.ai CNAME .
 static-rtb2.branchdsp.io CNAME .
 static-rtb2.buhomedia.com CNAME .
 static-rtb2.clickout.app CNAME .
@@ -1989,6 +1994,7 @@ static.adconverge.com CNAME .
 static.additionaldisplay.com CNAME .
 static.aderbid.co CNAME .
 static.adexone.com CNAME .
+static.adexpressmarketing.com CNAME .
 static.adflores.com CNAME .
 static.adflyer.media CNAME .
 static.adgebra.co CNAME .
@@ -1996,6 +2002,7 @@ static.adjux.com CNAME .
 static.adlive.io CNAME .
 static.adlunar.com CNAME .
 static.admeridianads.com CNAME .
+static.admeridianopenrtb.com CNAME .
 static.admidadsp.com CNAME .
 static.admidainsight.com CNAME .
 static.admnrtb.com CNAME .
@@ -2007,6 +2014,7 @@ static.adokutcontextual.com CNAME .
 static.adokutrtb.com CNAME .
 static.adop.co CNAME .
 static.adoperatorx.com CNAME .
+static.adoptimix.com CNAME .
 static.adora.network CNAME .
 static.adpluto.com CNAME .
 static.adportonic.com CNAME .
@@ -2041,6 +2049,7 @@ static.apexnative.com CNAME .
 static.app-shake.com CNAME .
 static.appbroda.com CNAME .
 static.applixir.com CNAME .
+static.appmonsta.ai CNAME .
 static.appocean.media CNAME .
 static.arbigo.com CNAME .
 static.aserve1.net CNAME .
@@ -2066,11 +2075,9 @@ static.blutonic.net CNAME .
 static.boffoadsapi.com CNAME .
 static.boffoadsfeeds.com CNAME .
 static.boldthrives.com CNAME .
-static.brightmountainads.com CNAME .
 static.cachegorilla.com CNAME .
 static.cerineas.com CNAME .
 static.chaoticinteractions.com CNAME .
-static.city-bid.com CNAME .
 static.clears-bid.com CNAME .
 static.clickmi.net CNAME .
 static.clickvoraads.com CNAME .
@@ -2123,7 +2130,6 @@ static.felixads.com CNAME .
 static.fidgiant.com CNAME .
 static.fidgiantback.com CNAME .
 static.fidmakr.com CNAME .
-static.flurryad.com CNAME .
 static.fmlabsonline.com CNAME .
 static.foremedia.net CNAME .
 static.freevpnplanet.com CNAME .
@@ -2162,6 +2168,7 @@ static.jambojar.com CNAME .
 static.jotterads.com CNAME .
 static.joytech.us CNAME .
 static.junplatdirect.com CNAME .
+static.keekooads.in CNAME .
 static.kellartv.com CNAME .
 static.kerntix.com CNAME .
 static.kigoras.com CNAME .
@@ -2173,7 +2180,6 @@ static.kremsondigital.com CNAME .
 static.kunvertads.com CNAME .
 static.kuratedigital.com CNAME .
 static.landingpaged.com CNAME .
-static.leoback.com CNAME .
 static.liftmyads.com CNAME .
 static.lowsshehasnom.org CNAME .
 static.lthroughthesum.org CNAME .
@@ -2212,8 +2218,6 @@ static.pdn-1.com CNAME .
 static.pixelpluses.com CNAME .
 static.plarimoplus.com CNAME .
 static.plariplus.com CNAME .
-static.popmonetizer.com CNAME .
-static.poprtb.com CNAME .
 static.poprtb.pro CNAME .
 static.pops.gg CNAME .
 static.popxml.com CNAME .
@@ -2276,6 +2280,7 @@ static.srqck1.com CNAME .
 static.srvglc.com CNAME .
 static.srvqk.com CNAME .
 static.srvqk2.com CNAME .
+static.srvqk4.com CNAME .
 static.strongkeyword.com CNAME .
 static.strongmetrics.io CNAME .
 static.supernova.inc CNAME .
@@ -2313,7 +2318,6 @@ static.vexa-bid.com CNAME .
 static.vistarsagency.com CNAME .
 static.voisetech.com CNAME .
 static.vokutads.com CNAME .
-static.vuukle.net CNAME .
 static.wawayftertheyh.org CNAME .
 static.webfindi.com CNAME .
 static.webmedxml.com CNAME .
@@ -2493,6 +2497,7 @@ tq.hillflippush.info CNAME .
 tq.hintcore-grid.info CNAME .
 tq.hypercast-shop.online CNAME .
 tq.icdsoap-1.online CNAME .
+tq.icdsoap-2.online CNAME .
 tq.icdsoap-3.online CNAME .
 tq.icdsoap-4.online CNAME .
 tq.incs-xa.online CNAME .
@@ -3143,6 +3148,7 @@ xml-eu.techdoor.com CNAME .
 xml-eu.techmintrain.online CNAME .
 xml-eu.tenxads.com CNAME .
 xml-eu.thenetwork18.com CNAME .
+xml-eu.tigerlab.online CNAME .
 xml-eu.topsolutionsmedia.com CNAME .
 xml-eu.trabinec.online CNAME .
 xml-eu.trackifyy.com CNAME .
@@ -3629,6 +3635,7 @@ xml.boffoadsfeeds.com CNAME .
 xml.boldthrives.com CNAME .
 xml.bookmarkstar.pro CNAME .
 xml.boostadtraffic.com CNAME .
+xml.brightmountainads.com CNAME .
 xml.cachegorilla.com CNAME .
 xml.cashlelo.com CNAME .
 xml.cerineas.com CNAME .
@@ -3731,7 +3738,6 @@ xml.hypercast-shop.online CNAME .
 xml.icdsoap-1.online CNAME .
 xml.icdsoap-2.online CNAME .
 xml.icdsoap-3.online CNAME .
-xml.icyads.com CNAME .
 xml.incs-xa.online CNAME .
 xml.incs-xc.online CNAME .
 xml.indeedtheriverw.org CNAME .
@@ -3785,6 +3791,7 @@ xml.mostbeautifule.com CNAME .
 xml.myadcampaigns.com CNAME .
 xml.mymedia.club CNAME .
 xml.mywaymedia.co CNAME .
+xml.nanopro-node.online CNAME .
 xml.nditlastedallthrou.com CNAME .
 xml.newbluetrue.xyz CNAME .
 xml.nexo-bid.com CNAME .
@@ -3847,6 +3854,7 @@ xml.revrtb.net CNAME .
 xml.ripamatic.com CNAME .
 xml.riseskydove.online CNAME .
 xml.riverlight-app.info CNAME .
+xml.rockblack-room.online CNAME .
 xml.rollcore.online CNAME .
 xml.route-code.online CNAME .
 xml.rtbdemand.com CNAME .
@@ -3997,3 +4005,11 @@ xmlv4-eu.mobuppsrtb.com CNAME .
 xmlv4.mobuppsrtb.com CNAME .
 xmlv4.reklama.network CNAME .
 xmlv6.aimkweb.com CNAME .
+static.brightmountainads.com CNAME .
+static.city-bid.com CNAME .
+static.flurryad.com CNAME .
+static.leoback.com CNAME .
+static.popmonetizer.com CNAME .
+static.poprtb.com CNAME .
+static.vuukle.net CNAME .
+static-rtb2.adright.co CNAME .

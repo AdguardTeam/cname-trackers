@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798405723046        ; Serial
+           1798458956271        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -128,6 +128,7 @@ stats-ruzickap-github-io.ruzicka.dev CNAME .
 stats.45rpm.ch CNAME .
 stats.abdo.wtf CNAME .
 stats.abdodaoud.com CNAME .
+stats.abdullahalfahim.bd CNAME .
 stats.adaliaworks.com CNAME .
 stats.alanscoops.co.uk CNAME .
 stats.alextecplayz.com CNAME .
@@ -184,6 +185,7 @@ stats.enclavia.xyz CNAME .
 stats.eomoment.com CNAME .
 stats.ercan-atak.de CNAME .
 stats.evolverai.ch CNAME .
+stats.ewoutvanderveer.nl CNAME .
 stats.fabianmersch.com CNAME .
 stats.felix-spricht.de CNAME .
 stats.fgoetinck.dev CNAME .
@@ -289,6 +291,7 @@ stats.rezhajul.io CNAME .
 stats.risanne.nl CNAME .
 stats.rocketgoboom.lol CNAME .
 stats.ryanchmelir.com CNAME .
+stats.scottberrevoets.com CNAME .
 stats.sd-art.be CNAME .
 stats.sebastianzehner.com CNAME .
 stats.seds.nl CNAME .
@@ -299,6 +302,7 @@ stats.snowman.carlomega.it CNAME .
 stats.sophia.fish CNAME .
 stats.soundboardio.com CNAME .
 stats.spflow.com CNAME .
+stats.stefanomondino.com CNAME .
 stats.stegzero.com CNAME .
 stats.studiodeerenberg.nl CNAME .
 stats.svc.lol CNAME .
@@ -321,6 +325,7 @@ stats.toughersports.org CNAME .
 stats.trailassociation.uk CNAME .
 stats.trainsley69.me CNAME .
 stats.transactional.blog CNAME .
+stats.travelweather.global CNAME .
 stats.tsv-eppstein-badminton.de CNAME .
 stats.tungjung.nz CNAME .
 stats.twop0intfive.xyz CNAME .
@@ -340,6 +345,7 @@ stats.wjmallard.net CNAME .
 stats.wqon.link CNAME .
 stats.xavierroy.com CNAME .
 stats.ybbond.id CNAME .
+stats.yera.be CNAME .
 stats.yolandakeiser.ch CNAME .
 stats.yunseo.kim CNAME .
 stats.zbahn.de CNAME .

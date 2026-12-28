@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798408527108        ; Serial
+           1798457593124        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -264,6 +264,7 @@ b30.prodrt.southwest.com CNAME .
 b30.stagert.southwest.com CNAME .
 bdtestsendpulse.branch.rocks CNAME .
 bf35f69f2c6f6bcda64064b1f5b49218.domain.com.au CNAME .
+blinks.zeemail.in CNAME .
 bluecore-email.branch.rocks CNAME .
 bmf.branch.rocks CNAME .
 bnc.autopass.xyz CNAME .
@@ -301,6 +302,7 @@ branch.clicks.anchor.fm CNAME .
 branch.connect.actionnetwork.com CNAME .
 branch.edenledger.com CNAME .
 branch.livenation.com CNAME .
+branch.musvc5.net CNAME .
 branch.nc.mails.sssports.com CNAME .
 branch.pgatour-mail.com CNAME .
 branch.promo.zivame.com CNAME .
@@ -406,6 +408,7 @@ clicks.justfab.de CNAME .
 clicks.justfab.dk CNAME .
 clicks.justfab.es CNAME .
 clicks.justfab.fr CNAME .
+clicks.justfab.se CNAME .
 clicks.kfc.co.uk CNAME .
 clicks.mail.noodles.com CNAME .
 clicks.metronautapp.com CNAME .
@@ -612,6 +615,7 @@ emailclktest.dutchbros.com CNAME .
 emailct.enfavr.com CNAME .
 emailer45.clovinfo.com CNAME .
 emails.ahctv.com CNAME .
+emails.allcal.com CNAME .
 emails.animalplanet.com CNAME .
 emails.cookingchanneltv.com CNAME .
 emails.destinationamerica.com CNAME .
@@ -713,6 +717,7 @@ link.hello-au.circles.life CNAME .
 link.hello-sg.circles.life CNAME .
 link.hello.soothe.com CNAME .
 link.hello2-sg.circles.life CNAME .
+link.hey.koramoney.com CNAME .
 link.hey.mypostcard.com CNAME .
 link.home-appliances.philips CNAME .
 link.im.intermiles.com CNAME .
@@ -881,6 +886,7 @@ m1.stadiumgoods.com CNAME .
 mail.blueapronwine.com CNAME .
 mail.central.co.th CNAME .
 mail.tops.co.th CNAME .
+mailjet.getcoral.app CNAME .
 mailredirect.tradee.com CNAME .
 matthewk.tantawy.app CNAME .
 mlinks.fluz.app CNAME .
@@ -1104,6 +1110,7 @@ yiyemail.branch.rocks CNAME .
 1.ftb.al CNAME .
 3skickasurf.tre.se CNAME .
 40caidaylimpia.catzolab.net CNAME .
+4u.fluics.com CNAME .
 a-t.topya.com CNAME .
 a.a23.in CNAME .
 a.careangel.com CNAME .
@@ -1197,6 +1204,7 @@ app-dev.goodiez.io CNAME .
 app-dev.hayhayapp.se CNAME .
 app-dev.mave.ly CNAME .
 app-dev.mschfsneakers.com CNAME .
+app-dev.stressbuoy.com CNAME .
 app-dudewipes.brandclub.com CNAME .
 app-gardenoflife.brandclub.com CNAME .
 app-install-live.deaftawk.com CNAME .
@@ -1243,9 +1251,11 @@ app-test.nala.money CNAME .
 app-test.plantd.life CNAME .
 app-test.rusticgram.com CNAME .
 app-test.servotrack.com.au CNAME .
+app-test.tailz.in CNAME .
 app-test.thestaxapp.com CNAME .
 app-test.thewishlist.com CNAME .
 app-test.usim.me CNAME .
+app-test.utlob.com CNAME .
 app-test.wwwash.com CNAME .
 app-testing.goodfinance.com CNAME .
 app-testing.tsgo.io CNAME .
@@ -1359,6 +1369,7 @@ app.cookdtv.com CNAME .
 app.coolwallet.io CNAME .
 app.coraconnect.ai CNAME .
 app.csewhy.com CNAME .
+app.ctlmedia.vn CNAME .
 app.cuahealth.com.au CNAME .
 app.curesk.in CNAME .
 app.currenciesdirect.com CNAME .
@@ -1548,6 +1559,7 @@ app.levi.com CNAME .
 app.libre.org CNAME .
 app.lifetime.life CNAME .
 app.liftclub.co.za CNAME .
+app.lighthousemtg.com CNAME .
 app.lingusta.com.tr CNAME .
 app.link.justincase.jp CNAME .
 app.link.nba.com CNAME .
@@ -1730,6 +1742,7 @@ app.segno.org CNAME .
 app.select.id CNAME .
 app.semusi.com CNAME .
 app.seoultravelpass.com CNAME .
+app.sepioguard.com CNAME .
 app.servotrack.com.au CNAME .
 app.sharemo.com.my CNAME .
 app.shopcloo.com CNAME .
@@ -1744,6 +1757,7 @@ app.skideal-prod.ynadev.com CNAME .
 app.skip.dating CNAME .
 app.skurtt.me CNAME .
 app.skydo.cloud CNAME .
+app.slotxbros.com CNAME .
 app.smartcredit.com CNAME .
 app.sortedai.com CNAME .
 app.sosocial.com CNAME .
@@ -1753,6 +1767,7 @@ app.stage.alle.com CNAME .
 app.staging.siin.live CNAME .
 app.starsinemax.com CNAME .
 app.stasher.com CNAME .
+app.straitpay.com CNAME .
 app.stressbuoy.com CNAME .
 app.strideschool.ai CNAME .
 app.subs.tv CNAME .
@@ -1775,6 +1790,7 @@ app.teebly.io CNAME .
 app.teletabeb.com CNAME .
 app.territoryhealth.com.au CNAME .
 app.test.elly.com CNAME .
+app.test.gobuncha.com CNAME .
 app.th3rdwave.coffee CNAME .
 app.theachieveapp.com CNAME .
 app.theclub.com.hk CNAME .
@@ -1852,11 +1868,13 @@ app.yollty.com CNAME .
 app.youla.io CNAME .
 app.your6.com CNAME .
 app.yourmoji.co CNAME .
+app.ziki.kitchen CNAME .
 app.zip.co CNAME .
 app.zipline.com CNAME .
 app.ziptoss.com CNAME .
 app.zirtue.com CNAME .
 app.zwilling.com CNAME .
+app1.heroes.jobs CNAME .
 appbxp.abphotos.link CNAME .
 appgiveshop.abphotos.link CNAME .
 applink-agent-dev.ammoze.com.au CNAME .
@@ -1910,12 +1928,15 @@ applink.nulifespanrx.com CNAME .
 applink.oskar.de CNAME .
 applink.picmasters.de CNAME .
 applink.picnic.fan CNAME .
+applink.plumpop.com CNAME .
 applink.pod.io CNAME .
 applink.podimo.com CNAME .
 applink.prestigeautomobile.vn CNAME .
 applink.psychonline.com CNAME .
 applink.qa.tarjetabumeran.com CNAME .
 applink.raaho.in CNAME .
+applink.raceon.app CNAME .
+applink.rxhacker.com CNAME .
 applink.senekid.com CNAME .
 applink.simmonsbars.tech CNAME .
 applink.tanamduit.com CNAME .
@@ -1929,6 +1950,7 @@ applink.viya.ae CNAME .
 applink.wanderlog.com CNAME .
 applink.whizzl.com CNAME .
 applink.youareaceo.com CNAME .
+applink.zuscoffee.com CNAME .
 applinkidme.calciumhealth.com CNAME .
 applinks-test.flybuys.com.au CNAME .
 applinks-test.shipt.com CNAME .
@@ -1945,13 +1967,16 @@ applinks.lowes.com CNAME .
 applinks.pluto.markets CNAME .
 applinks.shipt.com CNAME .
 applinks.tarrakki.com CNAME .
+applinks.tiffinmotorhomes.com CNAME .
 applinks.truckersnearby.com CNAME .
 applinks.useveo.africa CNAME .
 applinks.zerista.com CNAME .
 applinktest.wanderlog.com CNAME .
+applywithwendy.loanzify.app CNAME .
 appnppthuanphong.abphotos.link CNAME .
 appqua.millenniumbcp.pt CNAME .
 appredirect.snapdeal.com CNAME .
+apps-test.ovloop.com CNAME .
 apps-test.spectrum-member.com CNAME .
 apps.airmeet.com CNAME .
 apps.bannerman.com CNAME .
@@ -1983,6 +2008,7 @@ appuat.intermiles.com CNAME .
 apssdc.epoise.com CNAME .
 apssdctest.epoise.com CNAME .
 ar.interiordefine.com CNAME .
+argo.qa.loanzify.app CNAME .
 art.b.inhaabit.com CNAME .
 art.bgaworks.com CNAME .
 ascmart.abphotos.link CNAME .
@@ -2028,7 +2054,9 @@ ba-app.foodtruck-qa.com CNAME .
 ba-app.foodtruck-uat.com CNAME .
 baccarat.abzorbagames.com CNAME .
 backoffice.abphotos.link CNAME .
+balance.hotcoin.iscriptsdemo.com CNAME .
 banking.digital.acutx.org CNAME .
+bapslink.cohort.social CNAME .
 basket.mondo.link CNAME .
 bastion.openapp.link CNAME .
 baton.cuetv.online CNAME .
@@ -2040,6 +2068,7 @@ beat.openapp.link CNAME .
 beautybar.openapp.link CNAME .
 bellmedia-rds.rds.ca CNAME .
 bellmedia-tsn.tsn.ca CNAME .
+bentley.app.mobilapp.io CNAME .
 bepartof.wechain.eu CNAME .
 beta-link.liilix.com CNAME .
 beta-link.rmbr.in CNAME .
@@ -2062,6 +2091,7 @@ blackdagger.openapp.link CNAME .
 blackjack.abzorbagames.com CNAME .
 blacks.ibeor.com CNAME .
 blink.checkworkrights.com.au CNAME .
+blink.machobear.ca CNAME .
 blinks.outcomes4me.com CNAME .
 blk.bonapp.cn CNAME .
 bmj.tupimob.com CNAME .
@@ -2227,6 +2257,7 @@ brvoltx.tupimob.com CNAME .
 bstrealty5352.myre.io CNAME .
 btn.listonic.com CNAME .
 btn.rtl2.de CNAME .
+bucep.peerbie.com CNAME .
 build.1tap.tax CNAME .
 bulgaria.openapp.link CNAME .
 bulgariarestaurant.openapp.link CNAME .
@@ -2239,6 +2270,7 @@ bzk.gruvi.link CNAME .
 c-app.heroes.jobs CNAME .
 c-t.topya.com CNAME .
 c.aquaservice.com CNAME .
+c.clos.vc CNAME .
 c.creatorplus.com CNAME .
 c.ixi.to CNAME .
 c.refun.do CNAME .
@@ -2314,7 +2346,9 @@ colors.chamoji.com CNAME .
 community.fonerewards.com CNAME .
 community.keeperz.app CNAME .
 community.ritz-fit.com CNAME .
+community.serveware.io CNAME .
 comptiaexam.quantresear.ch CNAME .
+congdoankhu.abphotos.link CNAME .
 congdoanvsip.abphotos.link CNAME .
 congnhankhu.abphotos.link CNAME .
 connect.flic.me CNAME .
@@ -2362,34 +2396,52 @@ ct-dev.taskhuman.com CNAME .
 ct.taskhuman.com CNAME .
 cucaido.abphotos.link CNAME .
 customer-link.huddex.com CNAME .
+customer.chatsumer.app CNAME .
 cwapp.cw.com.tw CNAME .
 cz-anag.m-shop.me CNAME .
 cz-awashop.m-shop.me CNAME .
 cz-babynabytek.m-shop.me CNAME .
 cz-babyplaza.m-shop.me CNAME .
 cz-batteryimport.m-shop.me CNAME .
+cz-carltorsberg.m-shop.me CNAME .
 cz-caruso.m-shop.me CNAME .
 cz-cassidi.m-shop.me CNAME .
 cz-countrylife.m-shop.me CNAME .
+cz-dameprotein.m-shop.me CNAME .
 cz-dobreknihy.m-shop.me CNAME .
 cz-efitness.m-shop.me CNAME .
 cz-fightstore.m-shop.me CNAME .
+cz-fitness007.m-shop.me CNAME .
 cz-grafficon.m-shop.me CNAME .
 cz-harleydavidson.m-shop.me CNAME .
+cz-hopsej.m-shop.me CNAME .
 cz-joealex.m-shop.me CNAME .
+cz-laznejupiter.m-shop.me CNAME .
 cz-maluna.m-shop.me CNAME .
+cz-milobrno.m-shop.me CNAME .
 cz-mjmodely.m-shop.me CNAME .
+cz-mujkoberec.m-shop.me CNAME .
 cz-myhealth.m-shop.me CNAME .
+cz-newbag.m-shop.me CNAME .
+cz-nobilistilia.m-shop.me CNAME .
 cz-originalstore.m-shop.me CNAME .
+cz-preppersshop.m-shop.me CNAME .
 cz-rekant.m-shop.me CNAME .
+cz-rychleleky.m-shop.me CNAME .
 cz-sanasport.m-shop.me CNAME .
 cz-sasoo.m-shop.me CNAME .
+cz-scootshop.m-shop.me CNAME .
+cz-shim.m-shop.me CNAME .
 cz-styx.m-shop.me CNAME .
 cz-tattoomania.m-shop.me CNAME .
 cz-topalkohol.m-shop.me CNAME .
 cz-topgal.m-shop.me CNAME .
+cz-trenyrkarna.m-shop.me CNAME .
+cz-trikator.m-shop.me CNAME .
+cz-tropicliberec.m-shop.me CNAME .
 cz-velkykosik.m-shop.me CNAME .
 cz-victus.m-shop.me CNAME .
+cz-wellness4you.m-shop.me CNAME .
 d-app.progressive.com CNAME .
 d-safetravelsapp.progressive.com CNAME .
 d-snapshotapp.progressive.com CNAME .
@@ -2406,11 +2458,13 @@ d.xapcard.com CNAME .
 dainik.bhaskar.com CNAME .
 dayspringapp.koyamedical.com CNAME .
 dbd9fffe-dfc5-43f4-8038-7db8c3ca093a.random.loanzify.app CNAME .
+de-metalshop.m-shop.me CNAME .
 dealfastfood.openapp.link CNAME .
 debug-r.rover.com CNAME .
 deep-link-cisp.kanttum.com CNAME .
 deep.app.itboxhub.co.uk CNAME .
 deep.dev.itboxhub.co.uk CNAME .
+deep.jengamahjong.com CNAME .
 deep.myfitapp.de CNAME .
 deep.souk.com.br CNAME .
 deep.zvga.me CNAME .
@@ -2482,8 +2536,10 @@ dev-link.appimin.com CNAME .
 dev-link.getprizepool.com CNAME .
 dev-link.myoptimity.com CNAME .
 dev-link.propertydollar.com.au CNAME .
+dev-link.qanva.st CNAME .
 dev-link.unhedged.com.au CNAME .
 dev-links.datinglab.com CNAME .
+dev-links.konsuld.app CNAME .
 dev-share.haloedapp.com CNAME .
 dev-share.metamotor.run CNAME .
 dev-share.sneaker.fit CNAME .
@@ -2529,6 +2585,7 @@ dinocraft-test.animocabrands.com CNAME .
 dinocraft.animocabrands.com CNAME .
 direct-concession.enpointe.io CNAME .
 direct.diarymuslim.com CNAME .
+direct.lando.health CNAME .
 directory.loanzify.app CNAME .
 discover.avios.com CNAME .
 distiller.kano.link CNAME .
@@ -2585,6 +2642,7 @@ dl.solidappmaker.in CNAME .
 dl.spotangels.com CNAME .
 dl.stg.buenro.com CNAME .
 dl.tablelist.com CNAME .
+dl.test.fluent.care CNAME .
 dl.thebeat.co CNAME .
 dl.touchofjasminekw.com CNAME .
 dl.touringbee.com CNAME .
@@ -2612,6 +2670,7 @@ do.usefireside.com CNAME .
 dogfriend.tailblaze.app CNAME .
 domains.abphotos.link CNAME .
 domino.flycl.ps CNAME .
+download-stage.petpartnerapp.com CNAME .
 download-staging.planify.io CNAME .
 download.addpinch.com CNAME .
 download.backpackergame.com CNAME .
@@ -2662,14 +2721,17 @@ drngoc.abphotos.link CNAME .
 dropcoffee.openapp.link CNAME .
 dslcharger.tupimob.com CNAME .
 dsmexam.quantresear.ch CNAME .
+dutchrosetest.dutchrosemedia.com CNAME .
 dv.hyundaicard.com CNAME .
 dynamic.kayana.co.uk CNAME .
+dynamiclink.cyg-daily.net CNAME .
 e.airtel.in CNAME .
 e.ingressorapido.com.br CNAME .
 e.vcty.co CNAME .
 echxanh.abphotos.link CNAME .
 ecocharge.tupimob.com CNAME .
 ecogreen.tupimob.com CNAME .
+edocs.didgigo.com CNAME .
 edu.quizdom.gr CNAME .
 educationlink.clear360.com CNAME .
 effenaarlab.dutchrosemedia.com CNAME .
@@ -2696,6 +2758,7 @@ enterpriselink.clear360.com CNAME .
 eon.tupimob.com CNAME .
 epanta.tupimob.com CNAME .
 epoisejobs.epoise.com CNAME .
+epoiseprep.epoise.com CNAME .
 epoisepreptest.epoise.com CNAME .
 es.cost.co CNAME .
 es.openapp.link CNAME .
@@ -2713,6 +2776,7 @@ event-dev.ava.me CNAME .
 event.ava.me CNAME .
 event.themoonlight.ch CNAME .
 evvo.tupimob.com CNAME .
+eximius.epoise.com CNAME .
 exitachieve.myre.io CNAME .
 exp.playz.com CNAME .
 expert.minnect.com CNAME .
@@ -2752,6 +2816,7 @@ fro.ntiers.in CNAME .
 fscareers.epoise.com CNAME .
 fscareerstest.epoise.com CNAME .
 ftm.bl.frequentvalues.com.au CNAME .
+fubar.kano.link CNAME .
 fullerton-app.hotdoc.com.au CNAME .
 fun.lety.fun CNAME .
 furycharger.tupimob.com CNAME .
@@ -2947,6 +3012,7 @@ go-prirodoslovni.naratourapp.com CNAME .
 go-staging.covoiturage.iledefrance-mobilites.fr CNAME .
 go-staging.panda.sa CNAME .
 go-test.bigspring.io CNAME .
+go-test.citizen.com CNAME .
 go-test.goflux.de CNAME .
 go-test.homepass.com CNAME .
 go-test.karos.fr CNAME .
@@ -3002,6 +3068,7 @@ go.cb-w.com CNAME .
 go.channel.io CNAME .
 go.chile.innovatedating.com CNAME .
 go.china.innovatedating.com CNAME .
+go.chinacupid.date CNAME .
 go.christsingles.mingle.com CNAME .
 go.citizen.com CNAME .
 go.citycom.ge CNAME .
@@ -3111,6 +3178,7 @@ go.karos.fr CNAME .
 go.kasa.co.kr CNAME .
 go.keenvibe.com CNAME .
 go.keenvibe.de CNAME .
+go.khayal.com CNAME .
 go.kindaling.de CNAME .
 go.kitchenpalapp.com CNAME .
 go.korea.innovatedating.com CNAME .
@@ -3151,6 +3219,7 @@ go.malaysiacupid.co CNAME .
 go.malaysingles.ignite.technology CNAME .
 go.mapstr.com CNAME .
 go.mashable.com CNAME .
+go.maturesingles.ignite.technology CNAME .
 go.medicall.cc CNAME .
 go.mercedesbenzsouthorlando.com CNAME .
 go.mexicancupid.date CNAME .
@@ -3163,6 +3232,7 @@ go.moka.ai CNAME .
 go.muglife.com CNAME .
 go.muslim-meet.com CNAME .
 go.muslim.mingle.com CNAME .
+go.muzenly.com CNAME .
 go.myfave.com CNAME .
 go.mylike-app.com CNAME .
 go.mytwc.com.au CNAME .
@@ -3272,6 +3342,7 @@ go.usecaya.com CNAME .
 go.vanbreda.be CNAME .
 go.venezuela.innovatedating.com CNAME .
 go.viet.innovatedating.com CNAME .
+go.vietsingles.ignite.technology CNAME .
 go.voot.com CNAME .
 go.voypost.com CNAME .
 go.vsee.me CNAME .
@@ -3287,6 +3358,7 @@ go.wondavr.com CNAME .
 go.worldwinner.com CNAME .
 go.wu.com CNAME .
 go.yapishtir.com CNAME .
+go.yapistirsat.com CNAME .
 go.zakatpedia.com CNAME .
 go.zapyle.com CNAME .
 go.zartoo.ir CNAME .
@@ -3322,8 +3394,10 @@ gsol.tupimob.com CNAME .
 gsttapp.nexus-dt.com CNAME .
 guardian-app.hotdoc.com.au CNAME .
 guide.loanzify.app CNAME .
+guilty.openapp.link CNAME .
 guitarjam.soundsfun.app CNAME .
 guitarlearning.deplike.com CNAME .
+gum.mygiddyup.com CNAME .
 gym.daashfit.com CNAME .
 gyradiko.openapp.link CNAME .
 gyropoleion.openapp.link CNAME .
@@ -3374,6 +3448,7 @@ hv-link.workplace.social CNAME .
 i-dev.villa.ge CNAME .
 i-staging.villa.ge CNAME .
 i.airtel.in CNAME .
+i.apbl.in CNAME .
 i.degoo.com CNAME .
 i.hypeapp.co CNAME .
 i.lf360.co CNAME .
@@ -3401,6 +3476,7 @@ in.app.puma.com CNAME .
 in.invitd.us CNAME .
 in.murolegal.com CNAME .
 in.upipr.co CNAME .
+info.nyulangone.org CNAME .
 inform.fsm.kz CNAME .
 inhouse.link.snapfeet.io CNAME .
 inresort.aspensnowmass.com CNAME .
@@ -3415,6 +3491,7 @@ install.mindmaster.app CNAME .
 install.mushroomgui.de CNAME .
 install.ottoradio.com CNAME .
 install.pranavconstructions.com CNAME .
+install.xchange.sabx.com CNAME .
 installer-links.meter.me CNAME .
 internal.openapp.link CNAME .
 internet.degoo.com CNAME .
@@ -3522,6 +3599,7 @@ ipn-app.hotdoc.com.au CNAME .
 ipre-test.myre.io CNAME .
 ipre.myre.io CNAME .
 iqpizza.openapp.link CNAME .
+isign-link.shares.social CNAME .
 isign-uat-app.a4b.vn CNAME .
 ivonitsa.openapp.link CNAME .
 jacolux.abphotos.link CNAME .
@@ -3574,6 +3652,7 @@ join.talker.network CNAME .
 join.theblankapp.com CNAME .
 join.thecaretrackerapp.net CNAME .
 join.themalla.app CNAME .
+join.theselekt.com CNAME .
 join.tlon.io CNAME .
 join.travelxp.com CNAME .
 join.tribefy.com CNAME .
@@ -3585,6 +3664,7 @@ join.yapeal.ch CNAME .
 join.ziva.chat CNAME .
 joinmygroup.hollarhype.com CNAME .
 joinmygroup.staging.hollarhype.com CNAME .
+joinnow.acutx.org CNAME .
 jom.kfc.com.my CNAME .
 joy.openapp.link CNAME .
 jp.cost.co CNAME .
@@ -3624,6 +3704,7 @@ l.coachos.app CNAME .
 l.coastapp.com CNAME .
 l.cultgear.com CNAME .
 l.elfie.co CNAME .
+l.fitzmedia.com.au CNAME .
 l.fusionos.ai CNAME .
 l.getpyfl.com CNAME .
 l.gocement.com CNAME .
@@ -3649,6 +3730,7 @@ l.nmdpn.com CNAME .
 l.nomadphone.com CNAME .
 l.numba.app CNAME .
 l.numba.ng CNAME .
+l.openhouseapp.ai CNAME .
 l.post2b.com CNAME .
 l.practicepay.ai CNAME .
 l.prk.bz CNAME .
@@ -3681,6 +3763,7 @@ learn.mywallst.app CNAME .
 learn.rubicoin.com CNAME .
 leb-app.diasporaid.com CNAME .
 legacy.greengage.co CNAME .
+lekhha.cumulations.com CNAME .
 leospizza.openapp.link CNAME .
 lets-dev.irl.com CNAME .
 lets.irl.com CNAME .
@@ -3690,6 +3773,7 @@ lets.vzy.one CNAME .
 lets.watcho.com CNAME .
 lexri.applywise.com CNAME .
 lhp-mortgage.loanzify.com CNAME .
+li.icredit.works CNAME .
 li.rtl2.de CNAME .
 lin.majoong.io CNAME .
 link-app-dev.agvisorpro.com CNAME .
@@ -3837,6 +3921,7 @@ link.booknet.com CNAME .
 link.booknet.ua CNAME .
 link.booksy.com CNAME .
 link.bounce.cx CNAME .
+link.bouncepay.ca CNAME .
 link.bounty.com CNAME .
 link.brainfm.io CNAME .
 link.brilliant.org CNAME .
@@ -3916,6 +4001,7 @@ link.dev.deilma.app CNAME .
 link.dev.global.id CNAME .
 link.dev.joinly.live CNAME .
 link.dev.nowjobs.dev CNAME .
+link.dev.quicktakes.io CNAME .
 link.dev.sagenverse.com CNAME .
 link.develapme.com CNAME .
 link.di.fm CNAME .
@@ -3939,7 +4025,9 @@ link.dralilabolsanelo.com CNAME .
 link.duprcoach.com CNAME .
 link.dynatics.fun CNAME .
 link.dyreid.no CNAME .
+link.ealiox.com CNAME .
 link.easy.me CNAME .
+link.easyweek.io CNAME .
 link.eatiful.co CNAME .
 link.ecliphealth.com CNAME .
 link.edapp.com CNAME .
@@ -3959,6 +4047,7 @@ link.evergreen-life.co.uk CNAME .
 link.everlance.com CNAME .
 link.evewaii.dev CNAME .
 link.evolia.com CNAME .
+link.exchvnge.co CNAME .
 link.exer.ai CNAME .
 link.exercast.app CNAME .
 link.exotrails.com CNAME .
@@ -3978,6 +4067,7 @@ link.federatedinsurancepersonal.biz CNAME .
 link.federatedinsurancepersonal.com CNAME .
 link.fedins.biz CNAME .
 link.fieldcamp.com CNAME .
+link.filosofie.nl CNAME .
 link.financie.online CNAME .
 link.findyourzo.com CNAME .
 link.finfinchannel.com CNAME .
@@ -3994,6 +4084,7 @@ link.foodliapp.com CNAME .
 link.footbond.com CNAME .
 link.forest.me CNAME .
 link.forexhero.eu CNAME .
+link.forrunners.app CNAME .
 link.foxy-game.com CNAME .
 link.freetrade.io CNAME .
 link.frescoymas.com CNAME .
@@ -4041,6 +4132,7 @@ link.gohappyclub.in CNAME .
 link.goldies.com.br CNAME .
 link.goliaths.io CNAME .
 link.gomla.sa CNAME .
+link.gonuven.com CNAME .
 link.goodfika.com CNAME .
 link.gradeproof.com CNAME .
 link.gradeviewapp.com CNAME .
@@ -4070,6 +4162,7 @@ link.healthycities.io CNAME .
 link.healthyplanetcanada.com CNAME .
 link.hebbes.app CNAME .
 link.hereweare.io CNAME .
+link.heynow.me CNAME .
 link.heyzyra.ai CNAME .
 link.hiccup.dev CNAME .
 link.historischnieuwsblad.nl CNAME .
@@ -4100,6 +4193,7 @@ link.immobilienscout24.at CNAME .
 link.imprint.co CNAME .
 link.incredmoneybroking.com CNAME .
 link.indogold.id CNAME .
+link.industrii.co CNAME .
 link.infina.vn CNAME .
 link.infinitcare.co CNAME .
 link.infotbm.com CNAME .
@@ -4138,6 +4232,7 @@ link.kaleela.com CNAME .
 link.kidzapp.com CNAME .
 link.killi.io CNAME .
 link.kindred.co CNAME .
+link.kingmakerdata.com CNAME .
 link.kitchnrock.com CNAME .
 link.knackcity.com CNAME .
 link.knotnow.co CNAME .
@@ -4146,11 +4241,14 @@ link.kokengenieten.nl CNAME .
 link.kontist.com CNAME .
 link.ktg.oliv.org CNAME .
 link.kttipay.com CNAME .
+link.kwickie.io CNAME .
 link.laosgolf.la CNAME .
+link.lawnlo.com CNAME .
 link.lazarillo.app CNAME .
 link.lcdg.io CNAME .
 link.lead-out-app-staging.specialized.com CNAME .
 link.lead-out-app.specialized.com CNAME .
+link.leesmap-acceptance.publishing-plus.com CNAME .
 link.legapass.com CNAME .
 link.lendingtree.com CNAME .
 link.letsdayout.com CNAME .
@@ -4165,6 +4263,7 @@ link.litte.ru CNAME .
 link.liveoon.com CNAME .
 link.livingoak.org CNAME .
 link.livoon.com CNAME .
+link.locaholic.io CNAME .
 link.localapp.app CNAME .
 link.localmasters.com CNAME .
 link.lomolist.com CNAME .
@@ -4176,6 +4275,7 @@ link.lumihome.dev CNAME .
 link.lumihome.io CNAME .
 link.lvc.answeringlegal.com CNAME .
 link.maartenonline.nl CNAME .
+link.maatt.nl CNAME .
 link.made.com CNAME .
 link.magnifi.com CNAME .
 link.maho.ai CNAME .
@@ -4287,6 +4387,8 @@ link.onlinelotto.com CNAME .
 link.onsight.librestream.com CNAME .
 link.onsightnow.com CNAME .
 link.oomph.app CNAME .
+link.openigloo.com CNAME .
+link.osper.com CNAME .
 link.ottencoffee.co.id CNAME .
 link.ourhdc.com CNAME .
 link.outgo.com.br CNAME .
@@ -4305,6 +4407,7 @@ link.pbrry.com CNAME .
 link.pebble.us CNAME .
 link.perzzle.com CNAME .
 link.petbom.com CNAME .
+link.petronmilesapp.com CNAME .
 link.phaze.io CNAME .
 link.pickpack.de CNAME .
 link.pideloya.delivery CNAME .
@@ -4334,6 +4437,7 @@ link.propspoints.com CNAME .
 link.protomedi.com.br CNAME .
 link.pulsz.com CNAME .
 link.pylon.nl CNAME .
+link.qa.newming.io CNAME .
 link.qanva.st CNAME .
 link.qcareplus.com CNAME .
 link.qonto.eu CNAME .
@@ -4418,6 +4522,7 @@ link.sleephappy.com CNAME .
 link.sleepworlds.app CNAME .
 link.sluv.org CNAME .
 link.smartfutures.org CNAME .
+link.smartrbuyer.com CNAME .
 link.smile.com.au CNAME .
 link.smit.fit CNAME .
 link.smokeandsoda.com CNAME .
@@ -4428,6 +4533,7 @@ link.sniffynose.com CNAME .
 link.snipit.digital CNAME .
 link.snippz.com CNAME .
 link.socar.my CNAME .
+link.somaproteinclub.com CNAME .
 link.somm.io CNAME .
 link.sooooon.com CNAME .
 link.soultime.com CNAME .
@@ -4571,6 +4677,7 @@ link.vacattlemen.org CNAME .
 link.vaultpay.io CNAME .
 link.vaultps.com.au CNAME .
 link.velas.com CNAME .
+link.verv.energy CNAME .
 link.vezeeta.com CNAME .
 link.vibo.io CNAME .
 link.victoriatheapp.com CNAME .
@@ -4905,6 +5012,7 @@ m.aecrimecentral.com CNAME .
 m.aetv.com CNAME .
 m.afiray.ma CNAME .
 m.alto.com CNAME .
+m.appget.in CNAME .
 m.bell.ca CNAME .
 m.bigroad.com CNAME .
 m.brandbassador.com CNAME .
@@ -4950,6 +5058,7 @@ m.realself.com CNAME .
 m.riipay.my CNAME .
 m.rooktook.com CNAME .
 m.rsvy.io CNAME .
+m.saycheese.my CNAME .
 m.shoppre.com CNAME .
 m.shopprecouriers.com CNAME .
 m.shoppreparcels.com CNAME .
@@ -5063,6 +5172,7 @@ motivation.app.hopin.it CNAME .
 motoprep.mapo.la CNAME .
 mpakal.openapp.link CNAME .
 mpesstopshto.openapp.link CNAME .
+mpoumpas.openapp.link CNAME .
 mrpoteto.openapp.link CNAME .
 msand.turnsignl.com CNAME .
 mt.plateiq.com CNAME .
@@ -5099,6 +5209,7 @@ myprideapp.pridemobility.com CNAME .
 mystaging.blueprint.ai CNAME .
 mytimepartner-link-dev.timepartner.com CNAME .
 mytimepartner-link-uat.timepartner.com CNAME .
+mytimepartner-link.timepartner.com CNAME .
 mywav-link.jazz.hoverstate.io CNAME .
 n.homepass.com CNAME .
 nairapp.malayogamonline.com CNAME .
@@ -5196,11 +5307,13 @@ osn-link.shares.social CNAME .
 othanasis.openapp.link CNAME .
 our.cauze.com CNAME .
 outdoor.theres.co CNAME .
+outfastrealty3423.myre.io CNAME .
 oxia.tupimob.com CNAME .
 panceexam.quantresear.ch CNAME .
 panda.openapp.link CNAME .
 paramedicexam.quantresear.ch CNAME .
 parent-factcool.m-shop.me CNAME .
+parent-rekrabicka-test.m-shop.me CNAME .
 parent-rekrabicka.m-shop.me CNAME .
 parentapp.byjus.com CNAME .
 parents.app.playosmo.com CNAME .
@@ -5481,6 +5594,7 @@ s100031.shoppingappsg.com CNAME .
 s100036.shoppingappsg.com CNAME .
 s100042.shoppingappsg.com CNAME .
 s100043.shoppingappsg.com CNAME .
+s100047.shoppingappsg.com CNAME .
 s100048.shoppingappsg.com CNAME .
 s100059.shoppingappsg.com CNAME .
 s100066.shoppingappsg.com CNAME .
@@ -5614,6 +5728,7 @@ share.intelnet.vn CNAME .
 share.ipforum.app CNAME .
 share.jisp.com CNAME .
 share.jobeo.net CNAME .
+share.jp.arcules.com CNAME .
 share.jugnoo.in CNAME .
 share.kamipuzzle.com CNAME .
 share.keeano.com CNAME .
@@ -5667,6 +5782,7 @@ share.sparemin.com CNAME .
 share.squeakycamera.com CNAME .
 share.stupidraisins.space CNAME .
 share.sush.app CNAME .
+share.swinx.io CNAME .
 share.swishpick.com CNAME .
 share.talkit.app CNAME .
 share.teleprompter.com CNAME .
@@ -5699,6 +5815,7 @@ share.yugengamers.com CNAME .
 share.zoomi.pet CNAME .
 share2-test.360vuz.com CNAME .
 share2.360vuz.com CNAME .
+shared.guided-doing.com CNAME .
 shared.jodel.com CNAME .
 sharelink.oppvenuz.com CNAME .
 sharezip.quizizz.com CNAME .
@@ -5711,9 +5828,11 @@ shop.corner.chat CNAME .
 shop.hyves.co CNAME .
 shop.lincolnforyou.com CNAME .
 shop.myaeon2go.com CNAME .
+shop.trilo.io CNAME .
 shophoom.abphotos.link CNAME .
 shopperapp.gobuncha.com CNAME .
 shoppingapp.norwex.com CNAME .
+short-agh.isdev.info CNAME .
 short.afgruppen.no CNAME .
 short.isdev.info CNAME .
 short.paven.io CNAME .
@@ -5735,6 +5854,7 @@ skypark.openapp.link CNAME .
 sl.mamaapp.co CNAME .
 sl.trycircle.com CNAME .
 slotabrosdev.zharev.com CNAME .
+slotabrosuat.slotxbros.com CNAME .
 slotabrosuat.zharev.com CNAME .
 sm.sylectus.com CNAME .
 smap.littlefreelibrary.org CNAME .
@@ -5877,6 +5997,8 @@ test.apac.links.discoveryplus.com CNAME .
 test.app.kravein.com.au CNAME .
 test.app.tmro.com CNAME .
 test.asteride.co CNAME .
+test.branch.poc-fido.net CNAME .
+test.bw.app CNAME .
 test.dv-i.io CNAME .
 test.fbird.co CNAME .
 test.findeck.link CNAME .
@@ -6097,6 +6219,7 @@ won.wooribank.com CNAME .
 worker-app-dev.buildforce.com CNAME .
 worker-app-staging.buildforce.com CNAME .
 worker-app.buildforce.com CNAME .
+workplace-dev.clipboardworks.com CNAME .
 workplace.clipboardworks.com CNAME .
 wpbpocket.external.wealth-park.com CNAME .
 wpunkt.newsweek.pl CNAME .
@@ -6110,6 +6233,7 @@ www.devishetty.com CNAME .
 www.fundsola.com CNAME .
 www.gawayez.e-postserv.com CNAME .
 www.getone.today CNAME .
+www.grc.openapp.link CNAME .
 www.khazna.app CNAME .
 www.khazna.online CNAME .
 www.link.amprewards.com.au CNAME .

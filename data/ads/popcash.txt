@@ -104,6 +104,7 @@
 ||cdn.uiopkl.com^
 ||cdn.ulesxbo.com^
 ||cdn.vcxzp.com^
+||cdn.vehosw.com^
 ||cdn.verwh.com^
 ||cdn.vinit.cloud^
 ||cdn.viowrel.com^
@@ -598,7 +599,6 @@
 ||octopus.evobend.com^
 ||octopus.hans-hornberger.de^
 ||octopus.katrinebrandborg.dk^
-||orangutan.equaliteam.com^
 ||orangutan.renovare.org^
 ||orca.overbold.co^
 ||ostrich.getschools.org^
@@ -1026,6 +1026,7 @@
 ||pbs-bunny.receptivity.io^
 ||pbs.receptivity.io^
 ||qa-metrics.aspose.com^
+||qa-metrics.groupdocs.com^
 ||sp.lenspk.com^
 ||sp.theladyshop.pk^
 ||ss.hokmnd.com^
@@ -1040,6 +1041,7 @@
 ||sudoku30.rumbleapp.gg^
 ||sudoku34.rumbleapp.gg^
 ||sudoku35.rumbleapp.gg^
+||sudoku5.rumbleapp.gg^
 ||thirty-good.lugg.com^
 ||ua.daito.io^
 ||video.adsninja.ca^

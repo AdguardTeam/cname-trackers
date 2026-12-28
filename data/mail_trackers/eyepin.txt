@@ -1,4 +1,7 @@
 !
 ! Company name: Eyepin
+||epkey1._domainkey.news.post.at^
+||epkey1._domainkey.post.at^
 ||news.post.at^
 ||news.vorteilspost.at^
+||voting.prospektaward.at^

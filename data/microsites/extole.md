@@ -476,6 +476,7 @@
     * refer-maccosmetics-com.extole.io
     * refer-maccosmetics-fr.extole.io
     * reliasacademy.extole.io
+    * rent.em.extole.io
     * rentapp.extole.io
     * resume-now.extole.io
     * reveneer.extole.io
@@ -1097,6 +1098,7 @@
 | refer.last-stitch.com | last-stitch.extole.io |
 | refer.lastcall.com | lastcall.extole.io |
 | refer.lauramercier.com | laura-mercier.extole.io |
+| refer.laylaletsme.com | layla-sleep.extole.io |
 | refer.laylasleep.com | layla-sleep.extole.io |
 | refer.leadmd.com | leadmd.extole.com |
 | share.learnersedge.com | learnersedge.extole.io |
@@ -1271,6 +1273,7 @@
 | share.refer-maccosmetics.fr | refer-maccosmetics-fr.extole.io |
 | refer.xoom.com | referxoom.extole.com |
 | refer.reliasacademy.com | reliasacademy.extole.io |
+| emxxxx.rent.app | rent.em.extole.io |
 | refer.rent.app | rentapp.extole.io |
 | refer.resume-now.com | resume-now.extole.io |
 | share.reveneer.io | reveneer.extole.io |

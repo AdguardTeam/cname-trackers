@@ -4,6 +4,7 @@
 21203s17.goaserv.com
 8gf6awwgawnw.beta.tbadni.com
 a.tbadni.com
+a.tbepc.com
 a.thetbull.com
 accounts.goasrv.com
 ad.srvupads.com
@@ -208,6 +209,7 @@ careermitra.goasrv.com
 careers-dignityhealth.goaserv.com
 careers-endeavorair.goasrv.com
 careers-keypoint.goasrv.com
+careers.tbllem.com
 careertime.goaserv.com
 cas.tbllreg.com
 casaderafael.goaserv.com
@@ -340,6 +342,7 @@ db1.goasrv.com
 dbzwhisrocks.goaserv.com
 dd.nexvoxi.com
 ddfullload.goasrv.com
+deadcheck-wc-b27f4cfe0405.goasrv.com
 deadcheck-wc-ff4569cebb86.goasrv.com
 deathcaverna.goaserv.com
 deathlikecoast22.goaserv.com
@@ -1808,7 +1811,6 @@ www-spokanecomedyclub-com.goaserv.com
 www.21203s17.goaserv.com
 www.26thmeu.goaserv.com
 www.a.tbadni.com
-www.a.thetbull.com
 www.agrar.goasrv.com
 www.ah.goasrv.com
 www.apoio.cear.goasrv.com
@@ -1901,7 +1903,6 @@ www.strassen.goaserv.com
 www.swroch.goaserv.com
 www.tbllad.com
 www.tbllem.com
-www.tbllprem.com
 www.tbllzon.com
 www.tepos.goaserv.com
 www.tramitacastillayleon.goaserv.com
@@ -2001,12 +2002,13 @@ zooey.goasrv.com
 zq7x8nx.gsrv.dev
 zsoelblag.goasrv.com
 ztm.goaserv.com
+www.a.thetbull.com
+www.tbllprem.com
 admin.momovip.com
 dsp.reacheffect.com
 panel.adtryx.com
 up.admoxi.com
 up.reacheffect.com
-up.soobix.com
 userpanel.ero-advertising.com
 app.noviclick.com
 apps.go-static.info
@@ -2164,6 +2166,7 @@ data.goasrv.com
 datsuen.go-static.info
 dcloud2-sng.go-static.info
 deadcheck-wc-3330daef7440.blog.go-static.info
+deadcheck-wc-b92fbd451e74.blog88.go-static.info
 denverprocomp.go-static.info
 depotstatustool.go-static.info
 detallefacturas.go-static.info

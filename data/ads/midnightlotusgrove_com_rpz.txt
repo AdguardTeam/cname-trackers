@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798408527108        ; Serial
+           1798457593124        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -34,6 +34,7 @@ bh.latenedkogia.click CNAME .
 bi.coothcapling.cyou CNAME .
 bl.droverseidels.qpon CNAME .
 bm.cliquymyowun.cfd CNAME .
+bm.oaklingdit.cfd CNAME .
 bm.retunedgnomons.cyou CNAME .
 bn.dodgerytracked.shop CNAME .
 bn.guppiesbizonal.cfd CNAME .
@@ -55,6 +56,7 @@ cl.laicityexhaust.cyou CNAME .
 cm.angicosonger.shop CNAME .
 cn.mastagesatrae.cfd CNAME .
 cp.bribeesioni.click CNAME .
+cr.outletnicer.qpon CNAME .
 ct.catespicotah.qpon CNAME .
 cx.wackstoun.cyou CNAME .
 cz.northenexplore.qpon CNAME .
@@ -89,6 +91,7 @@ fh.asciticlargy.click CNAME .
 fh.dreameddsnames.cfd CNAME .
 fj.waferssneaks.cfd CNAME .
 fm.lowingdine.cyou CNAME .
+fn.cunnermikveh.cyou CNAME .
 fn.grailleboppers.qpon CNAME .
 fo.wrochtsimial.rest CNAME .
 fq.europehitting.click CNAME .
@@ -340,6 +343,7 @@ wh.albaceaabhors.cfd CNAME .
 wi.flambsumpt.cfd CNAME .
 wk.karrooyere.cfd CNAME .
 wk.sanpoiljejuna.cfd CNAME .
+wl.kulakikids.rest CNAME .
 wn.amebouslockian.rest CNAME .
 wn.lainerneedily.cyou CNAME .
 wo.podwarecystoid.cfd CNAME .

@@ -117,12 +117,9 @@ plan.devbyexample.com
 plans.fundtherebuild.com
 plau.caisy.io
 plau.devitjobs.us
-plauplauplau.app.budg.co
-plauplauplau.budg.co
 plaus.outpost.pub
 plausdj2ajskljzx0ikwkiasible.ethics.info
 plausible-stats.tangodelta.media
-plausible.adreform.com
 plausible.alexandar.me
 plausible.altkey.club
 plausible.app.kdojang.com
@@ -373,7 +370,6 @@ stats.flightformation.com
 stats.flightsphere.com
 stats.footwork.co
 stats.foxyapps.co
-stats.frantic.im
 stats.frenlo.com
 stats.fs4c.org
 stats.fundimmo.com
@@ -576,7 +572,6 @@ stats.shareup.app
 stats.shepherd.com
 stats.shiftx.com
 stats.simplinetworks.com
-stats.sirdata.com
 stats.ski.com
 stats.sparkloop.app
 stats.spreadtheworld.net

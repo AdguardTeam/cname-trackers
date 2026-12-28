@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798408527108        ; Serial
+           1798458956271        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -136,6 +136,7 @@ em7952.dailypay.com CNAME .
 em8031.soundcloud.com CNAME .
 em8642.notifications.acorns.com CNAME .
 em924.refer.starbucks.com CNAME .
+emxxxx.rent.app CNAME .
 externalreferral.freshworks.com CNAME .
 friend.discover.com CNAME .
 friend.discoverstudentloans.com CNAME .
@@ -308,6 +309,7 @@ refer.last-stitch.com CNAME .
 refer.lastcall.com CNAME .
 refer.latexforless.com CNAME .
 refer.lauramercier.com CNAME .
+refer.laylaletsme.com CNAME .
 refer.laylasleep.com CNAME .
 refer.legalshield.com CNAME .
 refer.lemonaidhealth.com CNAME .
@@ -870,7 +872,6 @@ em9129.lightstream.com CNAME .
 em9290.carparts.com CNAME .
 em9347.shareus.viktor-rolf.com CNAME .
 em9523.walmartmoneycard.com CNAME .
-emxxxx.rent.app CNAME .
 xtl._domainkey.dailypay.com CNAME .
 xtl._domainkey.forgetrust.com CNAME .
 xtl._domainkey.hollandamerica.com CNAME .

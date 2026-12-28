@@ -19,8 +19,9 @@
 ||tagcommander.laredoute.it^
 ||tagcommander.laredoute.pt^
 ||tagcommander.laredoute.ru^
-||tc.europcar.com.au^
-||tcdata.fnac.com^
 ||tc.europcar.com^
+||tc.europcar.com.au^
 ||tc.europcar.de^
 ||tc.europcar.es^
+||tc.europcar.it^
+||tcdata.fnac.com^

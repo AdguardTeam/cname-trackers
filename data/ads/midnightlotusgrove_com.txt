@@ -23,6 +23,7 @@
 ||bi.coothcapling.cyou^
 ||bl.droverseidels.qpon^
 ||bm.cliquymyowun.cfd^
+||bm.oaklingdit.cfd^
 ||bm.retunedgnomons.cyou^
 ||bn.dodgerytracked.shop^
 ||bn.guppiesbizonal.cfd^
@@ -44,6 +45,7 @@
 ||cm.angicosonger.shop^
 ||cn.mastagesatrae.cfd^
 ||cp.bribeesioni.click^
+||cr.outletnicer.qpon^
 ||ct.catespicotah.qpon^
 ||cx.wackstoun.cyou^
 ||cz.northenexplore.qpon^
@@ -78,6 +80,7 @@
 ||fh.dreameddsnames.cfd^
 ||fj.waferssneaks.cfd^
 ||fm.lowingdine.cyou^
+||fn.cunnermikveh.cyou^
 ||fn.grailleboppers.qpon^
 ||fo.wrochtsimial.rest^
 ||fq.europehitting.click^
@@ -329,6 +332,7 @@
 ||wi.flambsumpt.cfd^
 ||wk.karrooyere.cfd^
 ||wk.sanpoiljejuna.cfd^
+||wl.kulakikids.rest^
 ||wn.amebouslockian.rest^
 ||wn.lainerneedily.cyou^
 ||wo.podwarecystoid.cfd^

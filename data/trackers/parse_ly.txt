@@ -40,6 +40,7 @@
 ||fpa-cdn.heyalma.com^
 ||fpa-cdn.hip2keto.com^
 ||fpa-cdn.hip2save.com^
+||fpa-cdn.joshhanson.io^
 ||fpa-cdn.jta.org^
 ||fpa-cdn.kveller.com^
 ||fpa-cdn.medcitynews.com^

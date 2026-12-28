@@ -1178,6 +1178,7 @@
 | ivaacontent.ers.ga.gov | h-42guvm37.online-metrix.net |
 | tools.citruscollege.edu | h-42lmkgm9.online-metrix.net |
 | dmo-services-tmx.cofidis.cz | h-460nu0c9.online-metrix.net |
+| rqt-services-tmx.cofidis.cz | h-460nu0c9.online-metrix.net |
 | services-tmx.cofidis.cz | h-460nu0c9.online-metrix.net |
 | api.v1.threatmetrix.space.ge | h-47blm1l4.online-metrix.net |
 | content002.bet365.bet.ar | h-47z24dz9.online-metrix.net |
@@ -1734,6 +1735,7 @@
 | fpcn.bpsgameserver.com | h-bpsgameserver.online-metrix.net |
 | 4652415544.balancecredit.com | h-braviant.online-metrix.net |
 | contentservices.brightlending.com | h-brightlending.online-metrix.net |
+| content.bgl.lu | h-brou1nk1.online-metrix.net |
 | content.bnpparibas.lu | h-brou1nk1.online-metrix.net |
 | verification.ndtco.com | h-bscelhtc.online-metrix.net |
 | tm.computeruniverse.net | h-bsdbdv1g-1.online-metrix.net |

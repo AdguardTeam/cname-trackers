@@ -9,7 +9,6 @@
 06df67950b.cd2ef10dae.com
 08aa393741.700d5deaa5.com
 09492f25c7.5475a282b8.com
-0a186254d0.cf25ba90cc.com
 0a4717b2d2.731cf893fe.com
 0b915ef367.2ccbdf54e8.com
 0bfb38fa62.ad6afd1671.com
@@ -24,6 +23,7 @@
 130e7eb7f1.57626432d9.com
 1461ff57a0.3f38ffbdb5.com
 14912224a7.48328f40df.com
+15d01af175.a1c955f039.com
 17084727b1.61d1b409d4.com
 1790abdbaf.efb25c42eb.com
 1a0886d72a.0b206686c8.com
@@ -438,6 +438,7 @@ fe4b0f5775.0b6f7dc9d8.com
 6a6a8b8cff.5ca014db2d.com
 6a8dca7508.43429a7552.com
 6a8ef65933.512c23d5e6.com
+6b2e6fbd65.10e7c46519.com
 6b35e006cb.99892220ca.com
 6d87c519e1.84067f6a2e.com
 6e3ca6b11f.9f38fe9b98.com
@@ -542,7 +543,6 @@ acdbc409c2.30c774812d.com
 ad8fcd6370.029d52f978.com
 ada8b397b6.f586988d17.com
 ae33d7ee85.029519cbdc.com
-ae96afdd8c.3af72b9c4c.com
 af3f6cf803.3a2ffd59df.com
 ajs.allnestinfinite.com
 ajs.bowintelligence.com
@@ -734,7 +734,6 @@ tw.wpu.sh
 1978fa25f3.9715e7fea4.com
 197f058bb4.99ad29e111.com
 19c1cd4c61.9a8f641701.com
-1a9cb1c203.7d7a497317.com
 1aa3f7c8a4.74cc9179e1.com
 1ad397fd59.10b68222ab.com
 1b1626eb9f.b0e81fb2f1.com
@@ -747,6 +746,7 @@ tw.wpu.sh
 1f92a26341.0a57f6bbfd.com
 1faa592a07.edff0c48cc.com
 1fe6b5ca5a.5ea748c035.com
+20009bf7f5.a89db740f4.com
 2002bdac6b.b6587458ed.com
 204ecf5066.2dbfd83dac.com
 2055dcda4a.fd4d94c6f7.com
@@ -829,6 +829,7 @@ tw.wpu.sh
 5c2d02d6b7.f85fd721ad.com
 5c59217171.bc0f9d6545.com
 5d8b19b64a.642596c296.com
+5e0ee51bda.b446e82525.com
 5e56217cd5.396d8aaa17.com
 6003ed4af4.947e33602e.com
 60ce03308e.40eb87c767.com
@@ -869,6 +870,7 @@ tw.wpu.sh
 7d55f566a6.abf0864b1b.com
 7e7cc674a2.befd86368b.com
 7e82112292.dbff6f4e78.com
+80d5b3d841.40a10a2606.com
 84c78cbaee.a65d5614b2.com
 860cf317a5.ab3e36472b.com
 8707c7e689.dec0c1a14f.com
@@ -893,6 +895,7 @@ tw.wpu.sh
 9bd66765d7.0214217ebc.com
 9c5a572f0f.efddd3de51.com
 9c8df2f37d.2f44166f35.com
+9cfcbee823.fd8980dd1c.com
 9dd3e12b2a.cc5ffcfc7f.com
 9e46808d9e.ff12e2369d.com
 9e56cf205d.3a3df91b05.com
@@ -1014,12 +1017,15 @@ fd01ce9a02.0012e30263.com
 fd2c05ba60.83c62d9964.com
 fd7c9241c8.3d7b481b4d.com
 fe7cc13f95.21f5f01ad3.com
-12114200.pix-cdn.org
+0a186254d0.cf25ba90cc.com
+1a9cb1c203.7d7a497317.com
 7fc3407df0.3b8e4eb36d.com
 84149f947f.065b6e69b5.com
 9f3f0241c6.812f3647c3.com
+ae96afdd8c.3af72b9c4c.com
 defa27b393.bb2c68869a.com
 e91a3a5039.0737ebd153.com
+12114200.pix-cdn.org
 access.belatedexternal.com
 access.dimpled-plan.com
 dnsbl.test.www.brief-kitchen.com
@@ -1041,6 +1047,7 @@ www.insistentdevil.com
 www.jumpy-leadership.com
 www.mortifiedpresident.com
 www.pleasingstudio.com
+www.worthless-witness.com
 www.yawningwinter.com
 zqbwlcgv.belatedexternal.com
 zqhbiktw.insistentdevil.com

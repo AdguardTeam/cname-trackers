@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798410788235        ; Serial
+           1798457593124        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -1236,6 +1236,7 @@ a8cv.wakan.shop CNAME .
 a8cv.waterserver.co.jp CNAME .
 a8cv.web-planners.net CNAME .
 a8cv.wedding.mynavi.jp CNAME .
+a8cv.whynot.jp CNAME .
 a8cv.will-agaclinic.com CNAME .
 a8cv.will-gocon.net CNAME .
 a8cv.womanmoney.net CNAME .
@@ -1299,6 +1300,7 @@ a8live-vote.eventos.work CNAME .
 a8lp-tebiki.e-sogi.com CNAME .
 a8lpclk.club-marriage.jp CNAME .
 a8n.radishbo-ya.co.jp CNAME .
+a8net-tracking.alulu.com CNAME .
 a8net.augustberg.jp CNAME .
 a8net.beyond-gym.com CNAME .
 a8net.hassyadai.com CNAME .

@@ -125,6 +125,7 @@
 ||em8031.soundcloud.com^
 ||em8642.notifications.acorns.com^
 ||em924.refer.starbucks.com^
+||emxxxx.rent.app^
 ||externalreferral.freshworks.com^
 ||friend.discover.com^
 ||friend.discoverstudentloans.com^
@@ -297,6 +298,7 @@
 ||refer.lastcall.com^
 ||refer.latexforless.com^
 ||refer.lauramercier.com^
+||refer.laylaletsme.com^
 ||refer.laylasleep.com^
 ||refer.legalshield.com^
 ||refer.lemonaidhealth.com^
@@ -859,7 +861,6 @@
 ||em9290.carparts.com^
 ||em9347.shareus.viktor-rolf.com^
 ||em9523.walmartmoneycard.com^
-||emxxxx.rent.app^
 ||xtl._domainkey.dailypay.com^
 ||xtl._domainkey.forgetrust.com^
 ||xtl._domainkey.hollandamerica.com^

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798408527108        ; Serial
+           1798458956271        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -20,7 +20,6 @@ $TTL 300
 06df67950b.cd2ef10dae.com CNAME .
 08aa393741.700d5deaa5.com CNAME .
 09492f25c7.5475a282b8.com CNAME .
-0a186254d0.cf25ba90cc.com CNAME .
 0a4717b2d2.731cf893fe.com CNAME .
 0b915ef367.2ccbdf54e8.com CNAME .
 0bfb38fa62.ad6afd1671.com CNAME .
@@ -35,6 +34,7 @@ $TTL 300
 130e7eb7f1.57626432d9.com CNAME .
 1461ff57a0.3f38ffbdb5.com CNAME .
 14912224a7.48328f40df.com CNAME .
+15d01af175.a1c955f039.com CNAME .
 17084727b1.61d1b409d4.com CNAME .
 1790abdbaf.efb25c42eb.com CNAME .
 1a0886d72a.0b206686c8.com CNAME .
@@ -449,6 +449,7 @@ fe4b0f5775.0b6f7dc9d8.com CNAME .
 6a6a8b8cff.5ca014db2d.com CNAME .
 6a8dca7508.43429a7552.com CNAME .
 6a8ef65933.512c23d5e6.com CNAME .
+6b2e6fbd65.10e7c46519.com CNAME .
 6b35e006cb.99892220ca.com CNAME .
 6d87c519e1.84067f6a2e.com CNAME .
 6e3ca6b11f.9f38fe9b98.com CNAME .
@@ -553,7 +554,6 @@ acdbc409c2.30c774812d.com CNAME .
 ad8fcd6370.029d52f978.com CNAME .
 ada8b397b6.f586988d17.com CNAME .
 ae33d7ee85.029519cbdc.com CNAME .
-ae96afdd8c.3af72b9c4c.com CNAME .
 af3f6cf803.3a2ffd59df.com CNAME .
 ajs.allnestinfinite.com CNAME .
 ajs.bowintelligence.com CNAME .
@@ -745,7 +745,6 @@ tw.wpu.sh CNAME .
 1978fa25f3.9715e7fea4.com CNAME .
 197f058bb4.99ad29e111.com CNAME .
 19c1cd4c61.9a8f641701.com CNAME .
-1a9cb1c203.7d7a497317.com CNAME .
 1aa3f7c8a4.74cc9179e1.com CNAME .
 1ad397fd59.10b68222ab.com CNAME .
 1b1626eb9f.b0e81fb2f1.com CNAME .
@@ -758,6 +757,7 @@ tw.wpu.sh CNAME .
 1f92a26341.0a57f6bbfd.com CNAME .
 1faa592a07.edff0c48cc.com CNAME .
 1fe6b5ca5a.5ea748c035.com CNAME .
+20009bf7f5.a89db740f4.com CNAME .
 2002bdac6b.b6587458ed.com CNAME .
 204ecf5066.2dbfd83dac.com CNAME .
 2055dcda4a.fd4d94c6f7.com CNAME .
@@ -840,6 +840,7 @@ tw.wpu.sh CNAME .
 5c2d02d6b7.f85fd721ad.com CNAME .
 5c59217171.bc0f9d6545.com CNAME .
 5d8b19b64a.642596c296.com CNAME .
+5e0ee51bda.b446e82525.com CNAME .
 5e56217cd5.396d8aaa17.com CNAME .
 6003ed4af4.947e33602e.com CNAME .
 60ce03308e.40eb87c767.com CNAME .
@@ -880,6 +881,7 @@ tw.wpu.sh CNAME .
 7d55f566a6.abf0864b1b.com CNAME .
 7e7cc674a2.befd86368b.com CNAME .
 7e82112292.dbff6f4e78.com CNAME .
+80d5b3d841.40a10a2606.com CNAME .
 84c78cbaee.a65d5614b2.com CNAME .
 860cf317a5.ab3e36472b.com CNAME .
 8707c7e689.dec0c1a14f.com CNAME .
@@ -904,6 +906,7 @@ tw.wpu.sh CNAME .
 9bd66765d7.0214217ebc.com CNAME .
 9c5a572f0f.efddd3de51.com CNAME .
 9c8df2f37d.2f44166f35.com CNAME .
+9cfcbee823.fd8980dd1c.com CNAME .
 9dd3e12b2a.cc5ffcfc7f.com CNAME .
 9e46808d9e.ff12e2369d.com CNAME .
 9e56cf205d.3a3df91b05.com CNAME .
@@ -1025,12 +1028,15 @@ fd01ce9a02.0012e30263.com CNAME .
 fd2c05ba60.83c62d9964.com CNAME .
 fd7c9241c8.3d7b481b4d.com CNAME .
 fe7cc13f95.21f5f01ad3.com CNAME .
-12114200.pix-cdn.org CNAME .
+0a186254d0.cf25ba90cc.com CNAME .
+1a9cb1c203.7d7a497317.com CNAME .
 7fc3407df0.3b8e4eb36d.com CNAME .
 84149f947f.065b6e69b5.com CNAME .
 9f3f0241c6.812f3647c3.com CNAME .
+ae96afdd8c.3af72b9c4c.com CNAME .
 defa27b393.bb2c68869a.com CNAME .
 e91a3a5039.0737ebd153.com CNAME .
+12114200.pix-cdn.org CNAME .
 access.belatedexternal.com CNAME .
 access.dimpled-plan.com CNAME .
 dnsbl.test.www.brief-kitchen.com CNAME .
@@ -1052,6 +1058,7 @@ www.insistentdevil.com CNAME .
 www.jumpy-leadership.com CNAME .
 www.mortifiedpresident.com CNAME .
 www.pleasingstudio.com CNAME .
+www.worthless-witness.com CNAME .
 www.yawningwinter.com CNAME .
 zqbwlcgv.belatedexternal.com CNAME .
 zqhbiktw.insistentdevil.com CNAME .

@@ -21,6 +21,7 @@
 ||ads.fnch.ch^
 ||ads.i-bidder.com^
 ||ads.lot-tissimo.com^
+||ads.pinktriangle.ca^
 ||ads.postandparcel.info^
 ||ads.proxibid.com^
 ||ads.swiss-equestrian.ch^
@@ -295,6 +296,7 @@
 ||static.tahoe.com^
 ||static.the-saleroom.com^
 ||static.thinkresult.in^
+||static.thoroughbreddailynews.com^
 ||static.trackandfieldnews.com^
 ||static.walaplusadserver.com^
 ||static.wwoz.org^

@@ -117,6 +117,7 @@ stats-ruzickap-github-io.ruzicka.dev
 stats.45rpm.ch
 stats.abdo.wtf
 stats.abdodaoud.com
+stats.abdullahalfahim.bd
 stats.adaliaworks.com
 stats.alanscoops.co.uk
 stats.alextecplayz.com
@@ -173,6 +174,7 @@ stats.enclavia.xyz
 stats.eomoment.com
 stats.ercan-atak.de
 stats.evolverai.ch
+stats.ewoutvanderveer.nl
 stats.fabianmersch.com
 stats.felix-spricht.de
 stats.fgoetinck.dev
@@ -278,6 +280,7 @@ stats.rezhajul.io
 stats.risanne.nl
 stats.rocketgoboom.lol
 stats.ryanchmelir.com
+stats.scottberrevoets.com
 stats.sd-art.be
 stats.sebastianzehner.com
 stats.seds.nl
@@ -288,6 +291,7 @@ stats.snowman.carlomega.it
 stats.sophia.fish
 stats.soundboardio.com
 stats.spflow.com
+stats.stefanomondino.com
 stats.stegzero.com
 stats.studiodeerenberg.nl
 stats.svc.lol
@@ -310,6 +314,7 @@ stats.toughersports.org
 stats.trailassociation.uk
 stats.trainsley69.me
 stats.transactional.blog
+stats.travelweather.global
 stats.tsv-eppstein-badminton.de
 stats.tungjung.nz
 stats.twop0intfive.xyz
@@ -329,6 +334,7 @@ stats.wjmallard.net
 stats.wqon.link
 stats.xavierroy.com
 stats.ybbond.id
+stats.yera.be
 stats.yolandakeiser.ch
 stats.yunseo.kim
 stats.zbahn.de

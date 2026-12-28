@@ -10,7 +10,6 @@
     * bmd.edge.nc0.co
     * caltimes.edge.nc0.co
     * capitalone.edge.nc0.co
-    * cedar.edge.nc0.co
     * cheq.edge.nc0.co
     * citi.edge.nc0.co
     * clicksafety.edge.nc0.co
@@ -23,14 +22,18 @@
     * danskespil.edge.nc0.co
     * dell.edge.nc0.co
     * delta.edge.nc0.co
+    * demoretail.edge.nc0.co
     * dieteren.edge.nc0.co
     * distrelec.edge.nc0.co
     * eastwestbank.edge.nc0.co
     * easyjet.edge.nc0.co
     * edge-geo.nc0.co
     * ens-edge.edge.nc0.co
+    * epsilon.edge.nc0.co
     * experian.edge.nc0.co
     * experianus.edge.nc0.co
+    * ferguson.edge.nc0.co
+    * fidelity.edge.nc0.co
     * fidelitycgf.edge.nc0.co
     * ford.edge.nc0.co
     * gecapitalau.edge.nc0.co
@@ -60,9 +63,11 @@
     * rac.edge.nc0.co
     * rsa.edge.nc0.co
     * sagaplc.edge.nc0.co
+    * selectcomfort.edge.nc0.co
     * stapleseu.edge.nc0.co
     * statefarm.edge.nc0.co
     * sterlingjewelers.edge.nc0.co
+    * stokke.edge.nc0.co
     * subzero.edge.nc0.co
     * suncorp.edge.nc0.co
     * symantec.edge.nc0.co
@@ -105,7 +110,6 @@
 | t.hagebau.de | bmd.edge.nc0.co |
 | activate.platform.californiatimes.com | caltimes.edge.nc0.co |
 | tms.capitalone.com | capitalone.edge.nc0.co |
-| ensighten.staging2.cedar.digital | cedar.edge.nc0.co |
 | tms.cheq.ai | cheq.edge.nc0.co |
 | tagmanager1.citi.com | citi.edge.nc0.co |
 | tagmanager1.citibank.com | citi.edge.nc0.co |
@@ -123,11 +127,11 @@
 | sst.dell.com | dell.edge.nc0.co |
 | pulse.delta.com | delta.edge.nc0.co |
 | tms.delta.com | delta.edge.nc0.co |
+| data.ensightendemo.com | demoretail.edge.nc0.co |
 | cmp.audi.be | dieteren.edge.nc0.co |
 | cmp.audifinance.be | dieteren.edge.nc0.co |
 | cmp.cupra.be | dieteren.edge.nc0.co |
 | cmp.dieteren.be | dieteren.edge.nc0.co |
-| cmp.dieterencenters.be | dieteren.edge.nc0.co |
 | cmp.dieterengroup.com | dieteren.edge.nc0.co |
 | cmp.dieterenmobilitycompany.be | dieteren.edge.nc0.co |
 | cmp.mamobilitezen.be | dieteren.edge.nc0.co |
@@ -217,6 +221,7 @@
 | activate.ranchosantafereview.com | edge-geo.nc0.co |
 | activate.redeyechicago.com | edge-geo.nc0.co |
 | activate.solanabeachsun.com | edge-geo.nc0.co |
+| activate.solanabeachsun.com | edge-geo.nc0.co |
 | activate.southflorida.com | edge-geo.nc0.co |
 | activate.sun-sentinel.com | edge-geo.nc0.co |
 | activate.sun-sentinel.com | edge-geo.nc0.co |
@@ -234,8 +239,10 @@
 | activate.vagazette.com | edge-geo.nc0.co |
 | activate.vivelohoy.com | edge-geo.nc0.co |
 | activate1.fmr.com | edge-geo.nc0.co |
+| activate1.fmr.com | edge-geo.nc0.co |
 | agility.cartoonnetwork.com | edge-geo.nc0.co |
 | agility.cnn.com | edge-geo.nc0.co |
+| agility.cnvrm.com | edge-geo.nc0.co |
 | agility.cnvrm.com | edge-geo.nc0.co |
 | agility.nba.com | edge-geo.nc0.co |
 | agility.nba.com | edge-geo.nc0.co |
@@ -249,6 +256,7 @@
 | agility.tbs.com | edge-geo.nc0.co |
 | agility.tbs.com | edge-geo.nc0.co |
 | agility.tbs.tv | edge-geo.nc0.co |
+| agility.tbs.tv | edge-geo.nc0.co |
 | agility.tcm.com | edge-geo.nc0.co |
 | agility.tcm.com | edge-geo.nc0.co |
 | agility.tntdrama.com | edge-geo.nc0.co |
@@ -256,6 +264,7 @@
 | agility.trutv.com | edge-geo.nc0.co |
 | agility.trutv.com | edge-geo.nc0.co |
 | agility.unaturalhistoryseries.com | edge-geo.nc0.co |
+| agility.veryfunnyspots.com | edge-geo.nc0.co |
 | agility.veryfunnyspots.com | edge-geo.nc0.co |
 | analytics.amica.com | edge-geo.nc0.co |
 | analytics.athome.com | edge-geo.nc0.co |
@@ -267,18 +276,22 @@
 | analytics.ensighten.com | edge-geo.nc0.co |
 | analytics.mysynchrony.com | edge-geo.nc0.co |
 | analytics.ovative.com | edge-geo.nc0.co |
+| analytics.ovative.com | edge-geo.nc0.co |
 | analytics.polaris.com | edge-geo.nc0.co |
 | analytics.syf.com | edge-geo.nc0.co |
 | analytics.synchrony.com | edge-geo.nc0.co |
+| analytics.synchronyannualreport.com | edge-geo.nc0.co |
 | analytics.synchronyannualreport.com | edge-geo.nc0.co |
 | analytics.synchronybank.com | edge-geo.nc0.co |
 | analytics.synchronybank.com | edge-geo.nc0.co |
 | analytics.synchronybusiness.com | edge-geo.nc0.co |
 | analytics.synchronycareers.com | edge-geo.nc0.co |
+| analytics.synchronycareers.com | edge-geo.nc0.co |
 | analytics.synchronycredit.com | edge-geo.nc0.co |
 | analytics.synchronycredit.com | edge-geo.nc0.co |
 | analytics.synchronyfinancial.com | edge-geo.nc0.co |
 | analytics.synchronyfinancial.com | edge-geo.nc0.co |
+| analytics.synchronyretail.com | edge-geo.nc0.co |
 | analytics.synchronyretail.com | edge-geo.nc0.co |
 | analytics.synchronyuniversity.com | edge-geo.nc0.co |
 | analyticstest.amica.com | edge-geo.nc0.co |
@@ -422,6 +435,7 @@
 | csp.prod.saga.co.uk | edge-geo.nc0.co |
 | csp.prod.saga.co.uk | edge-geo.nc0.co |
 | data.ensightendemo.com | edge-geo.nc0.co |
+| data.ensightendemo.com | edge-geo.nc0.co |
 | data.experian.co.uk | edge-geo.nc0.co |
 | data.experianidentityservice.co.uk | edge-geo.nc0.co |
 | data.lincoln.com | edge-geo.nc0.co |
@@ -430,11 +444,13 @@
 | data.privacy.ensighten.com | edge-geo.nc0.co |
 | dc.esterethyl.com | edge-geo.nc0.co |
 | dc.jared.com | edge-geo.nc0.co |
+| dc.jared.com | edge-geo.nc0.co |
 | dc.kay.com | edge-geo.nc0.co |
 | dc.kayoutlet.com | edge-geo.nc0.co |
 | dc.pagoda.com | edge-geo.nc0.co |
 | dc.peoplesjewellers.com | edge-geo.nc0.co |
 | dc.peoplesjewellers.com | edge-geo.nc0.co |
+| dc.stokke.com | edge-geo.nc0.co |
 | dc.stokke.com | edge-geo.nc0.co |
 | dc.volkswagen.com | edge-geo.nc0.co |
 | dc.volkswagen.com | edge-geo.nc0.co |
@@ -457,6 +473,7 @@
 | dc.vw.com | edge-geo.nc0.co |
 | dc.vw.com.mx | edge-geo.nc0.co |
 | dc.vw.com.mx | edge-geo.nc0.co |
+| dc.zales.com | edge-geo.nc0.co |
 | dc.zales.com | edge-geo.nc0.co |
 | dc.zalesoutlet.com | edge-geo.nc0.co |
 | dcf.espn.com | edge-geo.nc0.co |
@@ -513,6 +530,7 @@
 | ensightenone.danskespil.dk | edge-geo.nc0.co |
 | ensightenone.danskespil.dk | edge-geo.nc0.co |
 | fctms.demo-charitablegift.com | edge-geo.nc0.co |
+| fctms.demo-charitablegift.com | edge-geo.nc0.co |
 | fctms.fidelity.com | edge-geo.nc0.co |
 | fctms.fidelity.com | edge-geo.nc0.co |
 | fctms.fidelitycharitable.org | edge-geo.nc0.co |
@@ -533,11 +551,13 @@
 | nexus.ensighten.tiaa.org | edge-geo.nc0.co |
 | nexus.ensighten.tiaa.org | edge-geo.nc0.co |
 | nexus.mbna.ca | edge-geo.nc0.co |
+| nexus.mbna.ca | edge-geo.nc0.co |
 | nexus.td.com | edge-geo.nc0.co |
 | nexus.td.com | edge-geo.nc0.co |
 | nexus.tdassurance.com | edge-geo.nc0.co |
 | nexus.tdassurance.com | edge-geo.nc0.co |
 | nexus.tdbank.com | edge-geo.nc0.co |
+| nexus.tdinsurance.com | edge-geo.nc0.co |
 | nexus.tdinsurance.com | edge-geo.nc0.co |
 | nexus.toyota.com | edge-geo.nc0.co |
 | nexus.toyota.com | edge-geo.nc0.co |
@@ -548,7 +568,6 @@
 | ntms-test.koganmoney.com.au | edge-geo.nc0.co |
 | ntms-test.koganmoney.com.au | edge-geo.nc0.co |
 | ntms-test.virginmoney.com.au | edge-geo.nc0.co |
-| ntms.boq.com.au | edge-geo.nc0.co |
 | ntms.boq.com.au | edge-geo.nc0.co |
 | ntms.coles.com.au | edge-geo.nc0.co |
 | ntms.coles.com.au | edge-geo.nc0.co |
@@ -632,6 +651,7 @@
 | pulse.quaero.com | edge-geo.nc0.co |
 | pulse.rac.co.uk | edge-geo.nc0.co |
 | pulse.rac.co.uk | edge-geo.nc0.co |
+| pulse.sleepnumber.com | edge-geo.nc0.co |
 | pulse.sleepnumber.com | edge-geo.nc0.co |
 | pulse.wyndhamhotels.com | edge-geo.nc0.co |
 | pulse.wyndhamhotels.com | edge-geo.nc0.co |
@@ -750,9 +770,14 @@
 | www.privacy.merchantprocessorsolutions.com | edge-geo.nc0.co |
 | www.themorningcallmediagroup.com | edge-geo.nc0.co |
 | data.privacy.ensighten.com | ens-edge.edge.nc0.co |
+| agility.cnvrm.com | epsilon.edge.nc0.co |
 | data.experian.co.uk | experian.edge.nc0.co |
+| data.experianidentityservice.co.uk | experian.edge.nc0.co |
 | tags.experian.co.uk | experian.edge.nc0.co |
 | tms.experian.com | experianus.edge.nc0.co |
+| activate.ferguson.com | ferguson.edge.nc0.co |
+| activate1.fmr.com | fidelity.edge.nc0.co |
+| fctms.demo-charitablegift.com | fidelitycgf.edge.nc0.co |
 | fctms.fidelity.com | fidelitycgf.edge.nc0.co |
 | fctms.fidelitycharitable.org | fidelitycgf.edge.nc0.co |
 | data.lincoln.com | ford.edge.nc0.co |
@@ -786,6 +811,7 @@
 | privacy.heishop.com.br | heineken.edge.nc0.co |
 | privacy.online.heineken.co.za | heineken.edge.nc0.co |
 | prv.heineken.com | heineken.edge.nc0.co |
+| ensighten.huntington.com | huntington.edge.nc0.co |
 | ensighten.huntingtonbank.com | huntington.edge.nc0.co |
 | t.janieandjack.com | janieandjack.edge.nc0.co |
 | cookies.jll-mena.com | jll.edge.nc0.co |
@@ -865,18 +891,25 @@
 | ens.thurgauerzeitung.ch | nzz.edge.nc0.co |
 | ens.toggenburgertagblatt.ch | nzz.edge.nc0.co |
 | ens.urnerzeitung.ch | nzz.edge.nc0.co |
+| ens.wilerzeitung.ch | nzz.edge.nc0.co |
 | ens.zugerzeitung.ch | nzz.edge.nc0.co |
 | analytics.athome.com | ovative.edge.nc0.co |
+| analytics.polaris.com | ovative.edge.nc0.co |
 | ensighten.postoffice.co.uk | postoffice.edge.nc0.co |
 | pulse.rac.co.uk | rac.edge.nc0.co |
 | tms.rsa.com | rsa.edge.nc0.co |
 | tms.securid.com | rsa.edge.nc0.co |
 | csp.prod.saga.co.uk | sagaplc.edge.nc0.co |
+| pulse.sleepnumber.com | selectcomfort.edge.nc0.co |
 | agility.staples-solutions.com | stapleseu.edge.nc0.co |
 | ddc.statefarm.com | statefarm.edge.nc0.co |
+| dc.jared.com | sterlingjewelers.edge.nc0.co |
 | dc.peoplesjewellers.com | sterlingjewelers.edge.nc0.co |
+| dc.zales.com | sterlingjewelers.edge.nc0.co |
 | dc.zalesoutlet.com | sterlingjewelers.edge.nc0.co |
+| test3-dc.jared.com | sterlingjewelers.edge.nc0.co |
 | uat1-dc.pagoda.com | sterlingjewelers.edge.nc0.co |
+| dc.stokke.com | stokke.edge.nc0.co |
 | sst.subzero-wolf.com | subzero.edge.nc0.co |
 | activate.aami.com.au | suncorp.edge.nc0.co |
 | activate.apia.com.au | suncorp.edge.nc0.co |
@@ -904,7 +937,10 @@
 | analytics.carecreditprovidercenter.com | synchrony.edge.nc0.co |
 | analytics.syf.com | synchrony.edge.nc0.co |
 | analytics.synchrony.com | synchrony.edge.nc0.co |
+| analytics.synchronyannualreport.com | synchrony.edge.nc0.co |
+| analytics.synchronycareers.com | synchrony.edge.nc0.co |
 | analytics.synchronyfinancial.com | synchrony.edge.nc0.co |
+| analytics.synchronyuniversity.com | synchrony.edge.nc0.co |
 | metrics.mysynchrony.com | synchrony.edge.nc0.co |
 | secureanalytics.mysynchrony.com | synchrony.edge.nc0.co |
 | secureanalytics.syf.com | synchrony.edge.nc0.co |
@@ -912,6 +948,7 @@
 | secureanalytics.synchronybank.com | synchrony.edge.nc0.co |
 | secureanalytics.synchronybusiness.com | synchrony.edge.nc0.co |
 | secureanalytics.synchronycredit.com | synchrony.edge.nc0.co |
+| securemetrics.synchronybusiness.com | synchrony.edge.nc0.co |
 | analytics.synchronybank.com | synchronybank.edge.nc0.co |
 | analytics.synchronybusiness.com | synchronybrc.edge.nc0.co |
 | businessmetrics.syf.com | synchronybrc.edge.nc0.co |
@@ -922,7 +959,10 @@
 | securemetrics.mysynchrony.com | synchronypscc.edge.nc0.co |
 | securemetrics.syf.com | synchronypscc.edge.nc0.co |
 | analytics.synchronycredit.com | synchronyretail.edge.nc0.co |
+| analytics.synchronyretail.com | synchronyretail.edge.nc0.co |
 | metrics.syf.com | synchronyretail.edge.nc0.co |
+| analytics.ovative.com | t.nc0.co |
+| dc.volkswagen.com.ar | t.nc0.co |
 | dc.volkswagen.com.au | t.nc0.co |
 | dc.volkswagen.de | t.nc0.co |
 | dc.volkswagen.es | t.nc0.co |
@@ -937,9 +977,11 @@
 | dc.vw.com.mx | t.nc0.co |
 | measure.ensighten.com | t.nc0.co |
 | sst.nab.com.au | t.nc0.co |
+| nexus.mbna.ca | tdb.edge.nc0.co |
 | nexus.td.com | tdb.edge.nc0.co |
 | nexus.tdassurance.com | tdb.edge.nc0.co |
 | nexus.tdbank.com | tdb.edge.nc0.co |
+| nexus.tdinsurance.com | tdb.edge.nc0.co |
 | tea.tescobank.com | tescobank-ngt.edge.nc0.co |
 | sst.tescogiftcards.com | tescoims.edge.nc0.co |
 | sst.tescoinsurance.com | tescoims.edge.nc0.co |
@@ -990,6 +1032,7 @@
 | activate.ramonasentinel.com | tronc.edge.nc0.co |
 | activate.ranchosantafereview.com | tronc.edge.nc0.co |
 | activate.redeyechicago.com | tronc.edge.nc0.co |
+| activate.solanabeachsun.com | tronc.edge.nc0.co |
 | activate.southflorida.com | tronc.edge.nc0.co |
 | activate.sun-sentinel.com | tronc.edge.nc0.co |
 | activate.theaegis.com | tronc.edge.nc0.co |
@@ -1001,17 +1044,20 @@
 | activate.vagazette.com | tronc.edge.nc0.co |
 | activate.vivelohoy.com | tronc.edge.nc0.co |
 | eb.trbas.com | tronc.edge.nc0.co |
-| www.themorningcallmediagroup.com | tronc.edge.nc0.co |
 | agility.cartoonnetwork.com | turner.edge.nc0.co |
 | agility.cnn.com | turner.edge.nc0.co |
 | agility.nba.com | turner.edge.nc0.co |
 | agility.ncaa.com | turner.edge.nc0.co |
+| agility.scoobylive.com | turner.edge.nc0.co |
 | agility.spaceghost.com | turner.edge.nc0.co |
 | agility.tbs.com | turner.edge.nc0.co |
+| agility.tbs.tv | turner.edge.nc0.co |
 | agility.tcm.com | turner.edge.nc0.co |
 | agility.tntdrama.com | turner.edge.nc0.co |
 | agility.trutv.com | turner.edge.nc0.co |
 | agility.unaturalhistoryseries.com | turner.edge.nc0.co |
+| agility.veryfunnyspots.com | turner.edge.nc0.co |
+| ensighten.filmstruck.com | turner.edge.nc0.co |
 | tdi.cartoonnetwork.com | turnerintl.edge.nc0.co |
 | dcf.espn.com | twdc-dtci.edge.nc0.co |
 | dcf.espn.com.do | twdc-dtci.edge.nc0.co |
@@ -1029,7 +1075,6 @@
 | ntms-test.coles.com.au | wlp-cardservices.edge.nc0.co |
 | ntms-test.creditcards.money.qantas.com | wlp-cardservices.edge.nc0.co |
 | ntms-test.koganmoney.com.au | wlp-cardservices.edge.nc0.co |
-| ntms.boq.com.au | wlp-cardservices.edge.nc0.co |
 | ntms.coles.com.au | wlp-cardservices.edge.nc0.co |
 | ntms.creditcards.money.qantas.com | wlp-cardservices.edge.nc0.co |
 | ntms.koganmoney.com.au | wlp-cardservices.edge.nc0.co |

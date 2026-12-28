@@ -17,12 +17,19 @@
     * blackberry.basf.de.greylabeldelivery.com
     * blackberry.btc-europe.com.greylabeldelivery.com
     * blackberry.suvinil.com.br.greylabeldelivery.com
+    * collect.ansons.de.greylabeldelivery.com
     * collect.asics.com.greylabeldelivery.com
     * collect.bi.serviceplan.com.greylabeldelivery.com
     * collect.calvinklein.at.greylabeldelivery.com
+    * collect.calvinklein.be.greylabeldelivery.com
+    * collect.calvinklein.bg.greylabeldelivery.com
+    * collect.calvinklein.ca.greylabeldelivery.com
     * collect.calvinklein.ch.greylabeldelivery.com
     * collect.calvinklein.co.uk.greylabeldelivery.com
+    * collect.calvinklein.com.greylabeldelivery.com
+    * collect.calvinklein.cz.greylabeldelivery.com
     * collect.calvinklein.de.greylabeldelivery.com
+    * collect.calvinklein.dk.greylabeldelivery.com
     * collect.calvinklein.ee.greylabeldelivery.com
     * collect.calvinklein.es.greylabeldelivery.com
     * collect.calvinklein.fi.greylabeldelivery.com
@@ -33,16 +40,20 @@
     * collect.calvinklein.it.greylabeldelivery.com
     * collect.calvinklein.lt.greylabeldelivery.com
     * collect.calvinklein.lu.greylabeldelivery.com
+    * collect.calvinklein.lv.greylabeldelivery.com
     * collect.calvinklein.nl.greylabeldelivery.com
     * collect.calvinklein.pl.greylabeldelivery.com
     * collect.calvinklein.pt.greylabeldelivery.com
     * collect.calvinklein.se.greylabeldelivery.com
+    * collect.calvinklein.si.greylabeldelivery.com
     * collect.calvinklein.sk.greylabeldelivery.com
     * collect.fashionid.de.greylabeldelivery.com
     * collect.kinto-jp.greylabeldelivery.com
     * collect.mtgec.jp.greylabeldelivery.com
     * collect.oportun.com.greylabeldelivery.com
+    * collect.peek-cloppenburg.de.greylabeldelivery.com
     * collect.purple.com.greylabeldelivery.com
+    * collect.sixpad.jp.greylabeldelivery.com
     * collect.stylebob.com.greylabeldelivery.com
     * collect.tommy.com.greylabeldelivery.com
     * collect.uhsm.com.greylabeldelivery.com
@@ -59,6 +70,7 @@
     * d.meinschiff.com.greylabeldelivery.com
     * data.magento.opensourcebrokers.ca.greylabeldelivery.com
     * data.magento2.opensourcebrokers.ca.greylabeldelivery.com
+    * databridge.mtgec.jp.greylabeldelivery.com
     * dcjm-tms.gestalterbank.de.greylabeldelivery.com
     * dcjm-tms.hannoversche-volksbank.de.greylabeldelivery.com
     * dcjm-tms.vb-mittelhessen.de.greylabeldelivery.com
@@ -314,6 +326,7 @@
     * tags.partenamut.be.greylabeldelivery.com
     * tags.pashtovoa.com.greylabeldelivery.com
     * tags.peek-cloppenburg.nl.greylabeldelivery.com
+    * tags.peek-cloppenburg.pl.greylabeldelivery.com
     * tags.penelopeseguros.com.greylabeldelivery.com
     * tags.pepperl-fuchs.com.greylabeldelivery.com
     * tags.pocruises.com.au.greylabeldelivery.com
@@ -530,22 +543,22 @@
     * tptd.parfumdreams.de.greylabeldelivery.com
     * ts.congstar.de.greylabeldelivery.com
     * ttm.goertz.de.greylabeldelivery.com
+    * tttd.disapo.de.greylabeldelivery.com
+    * tttd.douglas.at.greylabeldelivery.com
     * tttd.douglas.be.greylabeldelivery.com
-    * tttd.douglas.ch.greylabeldelivery.com
+    * tttd.douglas.bg.greylabeldelivery.com
     * tttd.douglas.de.greylabeldelivery.com
     * tttd.douglas.es.greylabeldelivery.com
-    * tttd.douglas.hr.greylabeldelivery.com
     * tttd.douglas.hu.greylabeldelivery.com
     * tttd.douglas.it.greylabeldelivery.com
-    * tttd.douglas.lt.greylabeldelivery.com
     * tttd.douglas.lv.greylabeldelivery.com
     * tttd.douglas.nl.greylabeldelivery.com
     * tttd.douglas.pl.greylabeldelivery.com
     * tttd.douglas.pt.greylabeldelivery.com
-    * tttd.douglas.ro.greylabeldelivery.com
     * tttd.niche-beauty.com.greylabeldelivery.com
     * tttd.nocibe.fr.greylabeldelivery.com
     * tttd.parfumdreams.be.greylabeldelivery.com
+    * tttd.parfumdreams.ch.greylabeldelivery.com
     * tttd.parfumdreams.cz.greylabeldelivery.com
     * tttd.parfumdreams.de.greylabeldelivery.com
     * tttd.parfumdreams.dk.greylabeldelivery.com
@@ -553,11 +566,16 @@
     * tttd.parfumdreams.fr.greylabeldelivery.com
     * tttd.parfumdreams.ie.greylabeldelivery.com
     * tttd.parfumdreams.pl.greylabeldelivery.com
+    * tttd.parfumdreams.pt.greylabeldelivery.com
+    * tttd.parfumdreams.se.greylabeldelivery.com
     * tvtd.douglas.cz.greylabeldelivery.com
+    * tvtd.douglas.de.greylabeldelivery.com
+    * tvtd.douglas.hr.greylabeldelivery.com
     * tvtd.niche-beauty.com.greylabeldelivery.com
     * view.bi.serviceplan.com.greylabeldelivery.com
     * view.oportun.com.greylabeldelivery.com
     * view.peek-cloppenburg.de.greylabeldelivery.com
+    * view.stylebob.com.greylabeldelivery.com
     * visitor-service.ansons.de.greylabeldelivery.com
     * visitor-service.fashionid.de.greylabeldelivery.com
     * visitor-service.kinto-jp.com.greylabeldelivery.com
@@ -615,12 +633,19 @@
 | blackberry.basf.de | blackberry.basf.de.greylabeldelivery.com |
 | blackberry.btc-europe.com | blackberry.btc-europe.com.greylabeldelivery.com |
 | blackberry.suvinil.com.br | blackberry.suvinil.com.br.greylabeldelivery.com |
+| collect.ansons.de | collect.ansons.de.greylabeldelivery.com |
 | collect.asics.com | collect.asics.com.greylabeldelivery.com |
 | collect.bi.serviceplan.com | collect.bi.serviceplan.com.greylabeldelivery.com |
 | collect.calvinklein.at | collect.calvinklein.at.greylabeldelivery.com |
+| collect.calvinklein.be | collect.calvinklein.be.greylabeldelivery.com |
+| collect.calvinklein.bg | collect.calvinklein.bg.greylabeldelivery.com |
+| collect.calvinklein.ca | collect.calvinklein.ca.greylabeldelivery.com |
 | collect.calvinklein.ch | collect.calvinklein.ch.greylabeldelivery.com |
 | collect.calvinklein.co.uk | collect.calvinklein.co.uk.greylabeldelivery.com |
+| collect.calvinklein.com | collect.calvinklein.com.greylabeldelivery.com |
+| collect.calvinklein.cz | collect.calvinklein.cz.greylabeldelivery.com |
 | collect.calvinklein.de | collect.calvinklein.de.greylabeldelivery.com |
+| collect.calvinklein.dk | collect.calvinklein.dk.greylabeldelivery.com |
 | collect.calvinklein.ee | collect.calvinklein.ee.greylabeldelivery.com |
 | collect.calvinklein.es | collect.calvinklein.es.greylabeldelivery.com |
 | collect.calvinklein.fi | collect.calvinklein.fi.greylabeldelivery.com |
@@ -631,16 +656,20 @@
 | collect.calvinklein.it | collect.calvinklein.it.greylabeldelivery.com |
 | collect.calvinklein.lt | collect.calvinklein.lt.greylabeldelivery.com |
 | collect.calvinklein.lu | collect.calvinklein.lu.greylabeldelivery.com |
+| collect.calvinklein.lv | collect.calvinklein.lv.greylabeldelivery.com |
 | collect.calvinklein.nl | collect.calvinklein.nl.greylabeldelivery.com |
 | collect.calvinklein.pl | collect.calvinklein.pl.greylabeldelivery.com |
 | collect.calvinklein.pt | collect.calvinklein.pt.greylabeldelivery.com |
 | collect.calvinklein.se | collect.calvinklein.se.greylabeldelivery.com |
+| collect.calvinklein.si | collect.calvinklein.si.greylabeldelivery.com |
 | collect.calvinklein.sk | collect.calvinklein.sk.greylabeldelivery.com |
 | collect.fashionid.de | collect.fashionid.de.greylabeldelivery.com |
 | collect.kinto-jp.com | collect.kinto-jp.greylabeldelivery.com |
 | collect.mtgec.jp | collect.mtgec.jp.greylabeldelivery.com |
 | collect.oportun.com | collect.oportun.com.greylabeldelivery.com |
+| collect.peek-cloppenburg.de | collect.peek-cloppenburg.de.greylabeldelivery.com |
 | collect.purple.com | collect.purple.com.greylabeldelivery.com |
+| collect.sixpad.jp | collect.sixpad.jp.greylabeldelivery.com |
 | collect.stylebob.com | collect.stylebob.com.greylabeldelivery.com |
 | collect.tommy.com | collect.tommy.com.greylabeldelivery.com |
 | collect.uhsm.com | collect.uhsm.com.greylabeldelivery.com |
@@ -734,6 +763,7 @@
 | mktg.tags.f5.com | d9uqc191xsuna.cloudfront.net |
 | data.magento.opensourcebrokers.ca | data.magento.opensourcebrokers.ca.greylabeldelivery.com |
 | data.magento2.opensourcebrokers.ca | data.magento2.opensourcebrokers.ca.greylabeldelivery.com |
+| databridge.mtgec.jp | databridge.mtgec.jp.greylabeldelivery.com |
 | dcjm-tms.gestalterbank.de | dcjm-tms.gestalterbank.de.greylabeldelivery.com |
 | dcjm-tms.hannoversche-volksbank.de | dcjm-tms.hannoversche-volksbank.de.greylabeldelivery.com |
 | dcjm-tms.vb-mittelhessen.de | dcjm-tms.vb-mittelhessen.de.greylabeldelivery.com |
@@ -1036,6 +1066,7 @@
 | tags.partenamut.be | tags.partenamut.be.greylabeldelivery.com |
 | tags.pashtovoa.com | tags.pashtovoa.com.greylabeldelivery.com |
 | tags.peek-cloppenburg.nl | tags.peek-cloppenburg.nl.greylabeldelivery.com |
+| tags.peek-cloppenburg.pl | tags.peek-cloppenburg.pl.greylabeldelivery.com |
 | tags.penelopeseguros.com | tags.penelopeseguros.com.greylabeldelivery.com |
 | tags.pepperl-fuchs.com | tags.pepperl-fuchs.com.greylabeldelivery.com |
 | tags.pocruises.com.au | tags.pocruises.com.au.greylabeldelivery.com |
@@ -1253,22 +1284,22 @@
 | tptd.parfumdreams.de | tptd.parfumdreams.de.greylabeldelivery.com |
 | ts.congstar.de | ts.congstar.de.greylabeldelivery.com |
 | ttm.goertz.de | ttm.goertz.de.greylabeldelivery.com |
+| tttd.disapo.de | tttd.disapo.de.greylabeldelivery.com |
+| tttd.douglas.at | tttd.douglas.at.greylabeldelivery.com |
 | tttd.douglas.be | tttd.douglas.be.greylabeldelivery.com |
-| tttd.douglas.ch | tttd.douglas.ch.greylabeldelivery.com |
+| tttd.douglas.bg | tttd.douglas.bg.greylabeldelivery.com |
 | tttd.douglas.de | tttd.douglas.de.greylabeldelivery.com |
 | tttd.douglas.es | tttd.douglas.es.greylabeldelivery.com |
-| tttd.douglas.hr | tttd.douglas.hr.greylabeldelivery.com |
 | tttd.douglas.hu | tttd.douglas.hu.greylabeldelivery.com |
 | tttd.douglas.it | tttd.douglas.it.greylabeldelivery.com |
-| tttd.douglas.lt | tttd.douglas.lt.greylabeldelivery.com |
 | tttd.douglas.lv | tttd.douglas.lv.greylabeldelivery.com |
 | tttd.douglas.nl | tttd.douglas.nl.greylabeldelivery.com |
 | tttd.douglas.pl | tttd.douglas.pl.greylabeldelivery.com |
 | tttd.douglas.pt | tttd.douglas.pt.greylabeldelivery.com |
-| tttd.douglas.ro | tttd.douglas.ro.greylabeldelivery.com |
 | tttd.niche-beauty.com | tttd.niche-beauty.com.greylabeldelivery.com |
 | tttd.nocibe.fr | tttd.nocibe.fr.greylabeldelivery.com |
 | tttd.parfumdreams.be | tttd.parfumdreams.be.greylabeldelivery.com |
+| tttd.parfumdreams.ch | tttd.parfumdreams.ch.greylabeldelivery.com |
 | tttd.parfumdreams.cz | tttd.parfumdreams.cz.greylabeldelivery.com |
 | tttd.parfumdreams.de | tttd.parfumdreams.de.greylabeldelivery.com |
 | tttd.parfumdreams.dk | tttd.parfumdreams.dk.greylabeldelivery.com |
@@ -1276,7 +1307,11 @@
 | tttd.parfumdreams.fr | tttd.parfumdreams.fr.greylabeldelivery.com |
 | tttd.parfumdreams.ie | tttd.parfumdreams.ie.greylabeldelivery.com |
 | tttd.parfumdreams.pl | tttd.parfumdreams.pl.greylabeldelivery.com |
+| tttd.parfumdreams.pt | tttd.parfumdreams.pt.greylabeldelivery.com |
+| tttd.parfumdreams.se | tttd.parfumdreams.se.greylabeldelivery.com |
 | tvtd.douglas.cz | tvtd.douglas.cz.greylabeldelivery.com |
+| tvtd.douglas.de | tvtd.douglas.de.greylabeldelivery.com |
+| tvtd.douglas.hr | tvtd.douglas.hr.greylabeldelivery.com |
 | tvtd.niche-beauty.com | tvtd.niche-beauty.com.greylabeldelivery.com |
 | collect.ansons.de | uconnect-alb-greylabel-1511792371.eu-central-1.elb.amazonaws.com |
 | collect.bi.serviceplan.com | uconnect-alb-greylabel-1511792371.eu-central-1.elb.amazonaws.com |
@@ -1351,6 +1386,7 @@
 | view.bi.serviceplan.com | view.bi.serviceplan.com.greylabeldelivery.com |
 | view.oportun.com | view.oportun.com.greylabeldelivery.com |
 | view.peek-cloppenburg.de | view.peek-cloppenburg.de.greylabeldelivery.com |
+| view.stylebob.com | view.stylebob.com.greylabeldelivery.com |
 | visitor-service.ansons.de | visitor-service.ansons.de.greylabeldelivery.com |
 | visitor-service.fashionid.de | visitor-service.fashionid.de.greylabeldelivery.com |
 | visitor-service.kinto-jp.com | visitor-service.kinto-jp.com.greylabeldelivery.com |

@@ -94,6 +94,8 @@
     * eo-arthurolan.goatcounter.com
     * eventgeek.goatcounter.com
     * evolverai.goatcounter.com
+    * ewoutvanderveer.goatcounter.com
+    * fahim.goatcounter.com
     * fangcc.goatcounter.com
     * felixspricht.goatcounter.com
     * fennell.goatcounter.com
@@ -256,6 +258,7 @@
     * sanmateo-ca-us-dev-openlawlibrary-us.goatcounter.com
     * sanmateo-ca-us-open-law.goatcounter.com
     * satanisk.goatcounter.com
+    * sberrevoets.goatcounter.com
     * sdart.goatcounter.com
     * sebastianzehner.goatcounter.com
     * semio.goatcounter.com
@@ -266,6 +269,7 @@
     * sockpuppet.goatcounter.com
     * sonar-wiki.goatcounter.com
     * ssnet.goatcounter.com
+    * stefanomondino.goatcounter.com
     * stegzero.goatcounter.com
     * storydragon.goatcounter.com
     * stoutlabs.goatcounter.com
@@ -298,6 +302,7 @@
     * trailassociation.goatcounter.com
     * trainsley69.goatcounter.com
     * transactionalblog.goatcounter.com
+    * travelweather.goatcounter.com
     * trool.goatcounter.com
     * tungjung.goatcounter.com
     * twoistoomany.goatcounter.com
@@ -326,6 +331,7 @@
     * xr-com.goatcounter.com
     * yacudzer.goatcounter.com
     * ybbond.goatcounter.com
+    * yera.goatcounter.com
     * ygoprint.goatcounter.com
     * yolandakeiser.goatcounter.com
     * yunseo.goatcounter.com
@@ -428,6 +434,8 @@
 | stats.eomoment.com | eo-arthurolan.goatcounter.com |
 | goatcounter.eventgeek.ie | eventgeek.goatcounter.com |
 | stats.evolverai.ch | evolverai.goatcounter.com |
+| stats.ewoutvanderveer.nl | ewoutvanderveer.goatcounter.com |
+| stats.abdullahalfahim.bd | fahim.goatcounter.com |
 | stats.liang.today | fangcc.goatcounter.com |
 | stats.felix-spricht.de | felixspricht.goatcounter.com |
 | stats.showthesteps.org | fennell.goatcounter.com |
@@ -612,6 +620,7 @@
 | analytics.sanmateo.ca.us.dev.openlawlibrary.us | sanmateo-ca-us-dev-openlawlibrary-us.goatcounter.com |
 | analytics.sanmateo.ca.us.open.law | sanmateo-ca-us-open-law.goatcounter.com |
 | anal.sataniskwijt.be | satanisk.goatcounter.com |
+| stats.scottberrevoets.com | sberrevoets.goatcounter.com |
 | stats.sd-art.be | sdart.goatcounter.com |
 | stats.sebastianzehner.com | sebastianzehner.goatcounter.com |
 | stats.docs.semio-tech.com | semio.goatcounter.com |
@@ -623,6 +632,7 @@
 | g.sockpuppet.band | sockpuppet.goatcounter.com |
 | stats.notactuallyready.wiki | sonar-wiki.goatcounter.com |
 | gc.sapienzastudents.net | ssnet.goatcounter.com |
+| stats.stefanomondino.com | stefanomondino.goatcounter.com |
 | stats.stegzero.com | stegzero.goatcounter.com |
 | counter.storydragon.nl | storydragon.goatcounter.com |
 | goats.stoutlabs.com | stoutlabs.goatcounter.com |
@@ -655,6 +665,7 @@
 | stats.trailassociation.uk | trailassociation.goatcounter.com |
 | stats.trainsley69.me | trainsley69.goatcounter.com |
 | stats.transactional.blog | transactionalblog.goatcounter.com |
+| stats.travelweather.global | travelweather.goatcounter.com |
 | moo.geopogs.party | trool.goatcounter.com |
 | stats.tungjung.nz | tungjung.goatcounter.com |
 | goat.twoistoomany.com | twoistoomany.goatcounter.com |
@@ -683,6 +694,7 @@
 | stats.xavierroy.com | xr-com.goatcounter.com |
 | stats.qupata.ge | yacudzer.goatcounter.com |
 | stats.ybbond.id | ybbond.goatcounter.com |
+| stats.yera.be | yera.goatcounter.com |
 | science.ygoprint.org | ygoprint.goatcounter.com |
 | stats.yolandakeiser.ch | yolandakeiser.goatcounter.com |
 | stats.yunseo.kim | yunseo.goatcounter.com |

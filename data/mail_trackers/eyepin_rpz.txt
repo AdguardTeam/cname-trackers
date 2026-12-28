@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798408527108        ; Serial
+           1798458956271        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -11,5 +11,8 @@ $TTL 300
 ;
 @    IN   NS    localhost.
 
+epkey1._domainkey.news.post.at CNAME .
+epkey1._domainkey.post.at CNAME .
 news.post.at CNAME .
 news.vorteilspost.at CNAME .
+voting.prospektaward.at CNAME .

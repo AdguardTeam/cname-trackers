@@ -122,6 +122,7 @@
 ||tr.asp10hg.espmp-cufr.net^
 ||tr.asp10hi.espmp-cufr.net^
 ||tr.asp10hj.espmp-pofr.net^
+||tr.asp10hk.espmp-cufr.net^
 ||tr.asp10if.espmp-cufr.net^
 ||tr.asp2.espmp-agfr.net^
 ||tr.asp202u.espmp-cufr.net^
@@ -229,6 +230,7 @@
 ||tr.clients.gemy.fr^
 ||tr.clients.pndata.fr^
 ||tr.cnaf.espmp-nifr.net^
+||tr.coasty.co.uk^
 ||tr.cobranca.younited-credit.com^
 ||tr.cogedim.espmp-agfr.net^
 ||tr.collectif.groupe-vyv.fr^

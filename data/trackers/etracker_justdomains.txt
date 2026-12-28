@@ -124,6 +124,7 @@ et.spirularin-hf.de
 et.trendvoice.ai
 et.university-of-labour.de
 et.vbvorpommern.de
+et.woodmark.de
 et.xenbyte.com
 etd.ganiran.de
 etd.gynokadin.de
@@ -211,6 +212,7 @@ met.werkstatt-betrieb.de
 meter.rhinobag.de
 metrics.bauwerk.de
 metrics.cannamedical.com
+metrics.click-solutions.de
 metrics.cnag.de
 metrics.die-bibel.de
 metrics.ehl.de

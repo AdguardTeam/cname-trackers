@@ -829,6 +829,7 @@
 ||login.acertb.com^
 ||login.ad-maven.com^
 ||login.adbite.com^
+||login.adconclave.com^
 ||login.additionalmedia.com^
 ||login.adexone.com^
 ||login.adflores.com^
@@ -919,6 +920,7 @@
 ||login.fmlabsonline.com^
 ||login.foremedia.net^
 ||login.freevpnplanet.com^
+||login.fusionforcex.com^
 ||login.fw.tv^
 ||login.globalsun.io^
 ||login.globlemath.com^
@@ -933,6 +935,7 @@
 ||login.infinityexplorers.com^
 ||login.insightadz.com^
 ||login.jotterads.com^
+||login.junni-team.com^
 ||login.junnifyteam.com^
 ||login.junnifytech.com^
 ||login.keenkale.com^
@@ -1011,6 +1014,7 @@
 ||login.upremium.asia^
 ||login.valueklicks.com^
 ||login.vespymedia.com^
+||login.voisetech.com^
 ||login.vuukle.net^
 ||login.waardex.com^
 ||login.winkleads.com^
@@ -1545,6 +1549,7 @@
 ||rtb-useast.boffoadsapi.com^
 ||rtb-useast.chocolateplatform.com^
 ||rtb-useast.clickmi.net^
+||rtb-useast.convergeselect.com^
 ||rtb-useast.convergeselect.net^
 ||rtb-useast.convertap.com^
 ||rtb-useast.cortexbid.com^
@@ -1893,7 +1898,6 @@
 ||static-rtb.webtradingspot.com^
 ||static-rtb2.adpix.online^
 ||static-rtb2.adpluto.com^
-||static-rtb2.adright.co^
 ||static-rtb2.advantagedsp.com^
 ||static-rtb2.affinity.net^
 ||static-rtb2.afkwa.com^
@@ -1907,6 +1911,7 @@
 ||static-rtb2.arteabee.com^
 ||static-rtb2.artilleryads.com^
 ||static-rtb2.assemblyexchange.com^
+||static-rtb2.bidmetrix.ai^
 ||static-rtb2.branchdsp.io^
 ||static-rtb2.buhomedia.com^
 ||static-rtb2.clickout.app^
@@ -1978,6 +1983,7 @@
 ||static.additionaldisplay.com^
 ||static.aderbid.co^
 ||static.adexone.com^
+||static.adexpressmarketing.com^
 ||static.adflores.com^
 ||static.adflyer.media^
 ||static.adgebra.co^
@@ -1985,6 +1991,7 @@
 ||static.adlive.io^
 ||static.adlunar.com^
 ||static.admeridianads.com^
+||static.admeridianopenrtb.com^
 ||static.admidadsp.com^
 ||static.admidainsight.com^
 ||static.admnrtb.com^
@@ -1996,6 +2003,7 @@
 ||static.adokutrtb.com^
 ||static.adop.co^
 ||static.adoperatorx.com^
+||static.adoptimix.com^
 ||static.adora.network^
 ||static.adpluto.com^
 ||static.adportonic.com^
@@ -2030,6 +2038,7 @@
 ||static.app-shake.com^
 ||static.appbroda.com^
 ||static.applixir.com^
+||static.appmonsta.ai^
 ||static.appocean.media^
 ||static.arbigo.com^
 ||static.aserve1.net^
@@ -2055,11 +2064,9 @@
 ||static.boffoadsapi.com^
 ||static.boffoadsfeeds.com^
 ||static.boldthrives.com^
-||static.brightmountainads.com^
 ||static.cachegorilla.com^
 ||static.cerineas.com^
 ||static.chaoticinteractions.com^
-||static.city-bid.com^
 ||static.clears-bid.com^
 ||static.clickmi.net^
 ||static.clickvoraads.com^
@@ -2112,7 +2119,6 @@
 ||static.fidgiant.com^
 ||static.fidgiantback.com^
 ||static.fidmakr.com^
-||static.flurryad.com^
 ||static.fmlabsonline.com^
 ||static.foremedia.net^
 ||static.freevpnplanet.com^
@@ -2151,6 +2157,7 @@
 ||static.jotterads.com^
 ||static.joytech.us^
 ||static.junplatdirect.com^
+||static.keekooads.in^
 ||static.kellartv.com^
 ||static.kerntix.com^
 ||static.kigoras.com^
@@ -2162,7 +2169,6 @@
 ||static.kunvertads.com^
 ||static.kuratedigital.com^
 ||static.landingpaged.com^
-||static.leoback.com^
 ||static.liftmyads.com^
 ||static.lowsshehasnom.org^
 ||static.lthroughthesum.org^
@@ -2201,8 +2207,6 @@
 ||static.pixelpluses.com^
 ||static.plarimoplus.com^
 ||static.plariplus.com^
-||static.popmonetizer.com^
-||static.poprtb.com^
 ||static.poprtb.pro^
 ||static.pops.gg^
 ||static.popxml.com^
@@ -2265,6 +2269,7 @@
 ||static.srvglc.com^
 ||static.srvqk.com^
 ||static.srvqk2.com^
+||static.srvqk4.com^
 ||static.strongkeyword.com^
 ||static.strongmetrics.io^
 ||static.supernova.inc^
@@ -2302,7 +2307,6 @@
 ||static.vistarsagency.com^
 ||static.voisetech.com^
 ||static.vokutads.com^
-||static.vuukle.net^
 ||static.wawayftertheyh.org^
 ||static.webfindi.com^
 ||static.webmedxml.com^
@@ -2482,6 +2486,7 @@
 ||tq.hintcore-grid.info^
 ||tq.hypercast-shop.online^
 ||tq.icdsoap-1.online^
+||tq.icdsoap-2.online^
 ||tq.icdsoap-3.online^
 ||tq.icdsoap-4.online^
 ||tq.incs-xa.online^
@@ -3132,6 +3137,7 @@
 ||xml-eu.techmintrain.online^
 ||xml-eu.tenxads.com^
 ||xml-eu.thenetwork18.com^
+||xml-eu.tigerlab.online^
 ||xml-eu.topsolutionsmedia.com^
 ||xml-eu.trabinec.online^
 ||xml-eu.trackifyy.com^
@@ -3618,6 +3624,7 @@
 ||xml.boldthrives.com^
 ||xml.bookmarkstar.pro^
 ||xml.boostadtraffic.com^
+||xml.brightmountainads.com^
 ||xml.cachegorilla.com^
 ||xml.cashlelo.com^
 ||xml.cerineas.com^
@@ -3720,7 +3727,6 @@
 ||xml.icdsoap-1.online^
 ||xml.icdsoap-2.online^
 ||xml.icdsoap-3.online^
-||xml.icyads.com^
 ||xml.incs-xa.online^
 ||xml.incs-xc.online^
 ||xml.indeedtheriverw.org^
@@ -3774,6 +3780,7 @@
 ||xml.myadcampaigns.com^
 ||xml.mymedia.club^
 ||xml.mywaymedia.co^
+||xml.nanopro-node.online^
 ||xml.nditlastedallthrou.com^
 ||xml.newbluetrue.xyz^
 ||xml.nexo-bid.com^
@@ -3836,6 +3843,7 @@
 ||xml.ripamatic.com^
 ||xml.riseskydove.online^
 ||xml.riverlight-app.info^
+||xml.rockblack-room.online^
 ||xml.rollcore.online^
 ||xml.route-code.online^
 ||xml.rtbdemand.com^
@@ -3986,3 +3994,11 @@
 ||xmlv4.mobuppsrtb.com^
 ||xmlv4.reklama.network^
 ||xmlv6.aimkweb.com^
+||static.brightmountainads.com^
+||static.city-bid.com^
+||static.flurryad.com^
+||static.leoback.com^
+||static.popmonetizer.com^
+||static.poprtb.com^
+||static.vuukle.net^
+||static-rtb2.adright.co^

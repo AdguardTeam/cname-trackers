@@ -221,6 +221,7 @@
 ||utiq.giga.de^
 ||utiq.gnz.de^
 ||utiq.goettinger-tageblatt.de^
+||utiq.gofeminin.de^
 ||utiq.grazia.fr^
 ||utiq.groupmintelligence.com^
 ||utiq.gumtree.com^

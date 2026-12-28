@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798410788235        ; Serial
+           1798461028165        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -397,12 +397,14 @@ s.fqjykbut.com CNAME .
 s.fsfxzllaw.com CNAME .
 s.fzioggf.com CNAME .
 s.gathvx.com CNAME .
+s.gevouxi.click CNAME .
 s.gfwiwi.com CNAME .
 s.gggblvs.com CNAME .
 s.gjkrwpafad.com CNAME .
 s.gqcyumr.com CNAME .
 s.grehhckjal.com CNAME .
 s.greixcv.com CNAME .
+s.gruipcu.click CNAME .
 s.gyptgkij.com CNAME .
 s.gzugqzgsfr.com CNAME .
 s.gzynllfiy.com CNAME .
@@ -410,6 +412,7 @@ s.hbewas.com CNAME .
 s.hcjzvzvavb.com CNAME .
 s.hdbmmpjli.com CNAME .
 s.hffwxt.com CNAME .
+s.hievckiyli.click CNAME .
 s.hkoosgxqn.com CNAME .
 s.hlfdmicon.com CNAME .
 s.hmafbkrm.com CNAME .
@@ -429,6 +432,7 @@ s.iooddx.com CNAME .
 s.iqhfpu.com CNAME .
 s.iyvzbbqlo.com CNAME .
 s.jcgdhqusv.com CNAME .
+s.jediwaxm.click CNAME .
 s.jeiwumcsw.com CNAME .
 s.jpwrwxvm.com CNAME .
 s.jwjtbna.com CNAME .
@@ -448,6 +452,7 @@ s.kxencag.com CNAME .
 s.lanpeatced.com CNAME .
 s.lkdykbudv.com CNAME .
 s.lqtxaxvnpa.com CNAME .
+s.lsxouekeen.click CNAME .
 s.ltarebldw.com CNAME .
 s.ltnktuzzjq.com CNAME .
 s.luoxpdawva.com CNAME .
@@ -569,6 +574,7 @@ s.ygwfdtm.com CNAME .
 s.yhslqeecgm.com CNAME .
 s.yhyonread.com CNAME .
 s.yjuxuvcryc.com CNAME .
+s.ykxjcnftv.click CNAME .
 s.ynwsxvtfm.com CNAME .
 s.yokvqzoeh.com CNAME .
 s.zcexuriph.com CNAME .
@@ -577,7 +583,9 @@ s.zfurfq.com CNAME .
 s.zgamlt.com CNAME .
 s.zikmlg.com CNAME .
 s.zjoacr.com CNAME .
+s.zmfakiva.click CNAME .
 s.zoxyxrmbk.com CNAME .
+s.zqjgvgf.click CNAME .
 s.zrimyxvxbn.com CNAME .
 s.zroukdhu.com CNAME .
 s.zwlhvuires.com CNAME .

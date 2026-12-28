@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798410788235        ; Serial
+           1798460408445        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -32,6 +32,7 @@ ads.environmentalleader.com CNAME .
 ads.fnch.ch CNAME .
 ads.i-bidder.com CNAME .
 ads.lot-tissimo.com CNAME .
+ads.pinktriangle.ca CNAME .
 ads.postandparcel.info CNAME .
 ads.proxibid.com CNAME .
 ads.swiss-equestrian.ch CNAME .
@@ -306,6 +307,7 @@ static.sonicplug.com CNAME .
 static.tahoe.com CNAME .
 static.the-saleroom.com CNAME .
 static.thinkresult.in CNAME .
+static.thoroughbreddailynews.com CNAME .
 static.trackandfieldnews.com CNAME .
 static.walaplusadserver.com CNAME .
 static.wwoz.org CNAME .

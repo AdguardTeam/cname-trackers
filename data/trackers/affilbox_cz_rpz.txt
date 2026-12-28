@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798407174284        ; Serial
+           1798460408445        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -438,7 +438,6 @@ partner.bio-nechty.sk CNAME .
 partner.bio-nehty.cz CNAME .
 partner.biomag.cz CNAME .
 partner.birne.com CNAME .
-partner.bitcoinmat.org CNAME .
 partner.bloominds.cz CNAME .
 partner.bohempia.com CNAME .
 partner.bomtonbeauty.cz CNAME .

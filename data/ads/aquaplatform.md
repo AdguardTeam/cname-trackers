@@ -137,6 +137,7 @@
     * sonicplug-delivery.aquaplatform.com
     * sonicplug-static.aquaplatform.com
     * tdn-delivery.aquaplatform.com
+    * tdn-static.aquaplatform.com
     * tfn-console.aquaplatform.com
     * tfn-delivery.aquaplatform.com
     * tfn-static.aquaplatform.com
@@ -453,6 +454,7 @@
 | www.static.the-saleroom.com | proxibid-static.aquaplatform.com |
 | console.pinktriangle.ca | ptp-console.aquaplatform.com |
 | www.console.pinktriangle.ca | ptp-console.aquaplatform.com |
+| ads.pinktriangle.ca | ptp-delivery.aquaplatform.com |
 | ads.xtra.ca | ptp-delivery.aquaplatform.com |
 | servedby.pinktriangle.ca | ptp-delivery.aquaplatform.com |
 | www.servedby.pinktriangle.ca | ptp-delivery.aquaplatform.com |
@@ -506,6 +508,7 @@
 | static.sonicplug.com | sonicplug-static.aquaplatform.com |
 | www.static.sonicplug.com | sonicplug-static.aquaplatform.com |
 | as.thoroughbreddailynews.com | tdn-delivery.aquaplatform.com |
+| static.thoroughbreddailynews.com | tdn-static.aquaplatform.com |
 | console.trackandfieldnews.com | tfn-console.aquaplatform.com |
 | servedby.trackandfieldnews.com | tfn-delivery.aquaplatform.com |
 | www.servedby.trackandfieldnews.com | tfn-delivery.aquaplatform.com |

@@ -455,7 +455,6 @@
 | partner.bio-nehty.cz | cz.affilbox.cz |
 | partner.biomag.cz | cz.affilbox.cz |
 | partner.birne.com | cz.affilbox.cz |
-| partner.bitcoinmat.org | cz.affilbox.cz |
 | partner.bloominds.cz | cz.affilbox.cz |
 | partner.bohempia.com | cz.affilbox.cz |
 | partner.bomtonbeauty.cz | cz.affilbox.cz |

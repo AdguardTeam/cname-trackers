@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798410040528        ; Serial
+           1798456002422        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -133,6 +133,7 @@ tr.asp10hf.espmp-pofr.net CNAME .
 tr.asp10hg.espmp-cufr.net CNAME .
 tr.asp10hi.espmp-cufr.net CNAME .
 tr.asp10hj.espmp-pofr.net CNAME .
+tr.asp10hk.espmp-cufr.net CNAME .
 tr.asp10if.espmp-cufr.net CNAME .
 tr.asp2.espmp-agfr.net CNAME .
 tr.asp202u.espmp-cufr.net CNAME .
@@ -240,6 +241,7 @@ tr.clients.europrogres.fr CNAME .
 tr.clients.gemy.fr CNAME .
 tr.clients.pndata.fr CNAME .
 tr.cnaf.espmp-nifr.net CNAME .
+tr.coasty.co.uk CNAME .
 tr.cobranca.younited-credit.com CNAME .
 tr.cogedim.espmp-agfr.net CNAME .
 tr.collectif.groupe-vyv.fr CNAME .

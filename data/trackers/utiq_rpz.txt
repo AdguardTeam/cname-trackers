@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798408527108        ; Serial
+           1798458956271        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -232,6 +232,7 @@ utiq.giessener-allgemeine.de CNAME .
 utiq.giga.de CNAME .
 utiq.gnz.de CNAME .
 utiq.goettinger-tageblatt.de CNAME .
+utiq.gofeminin.de CNAME .
 utiq.grazia.fr CNAME .
 utiq.groupmintelligence.com CNAME .
 utiq.gumtree.com CNAME .

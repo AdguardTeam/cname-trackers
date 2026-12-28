@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798407174284        ; Serial
+           1798457593124        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -15,6 +15,7 @@ $TTL 300
 21203s17.goaserv.com CNAME .
 8gf6awwgawnw.beta.tbadni.com CNAME .
 a.tbadni.com CNAME .
+a.tbepc.com CNAME .
 a.thetbull.com CNAME .
 accounts.goasrv.com CNAME .
 ad.srvupads.com CNAME .
@@ -219,6 +220,7 @@ careermitra.goasrv.com CNAME .
 careers-dignityhealth.goaserv.com CNAME .
 careers-endeavorair.goasrv.com CNAME .
 careers-keypoint.goasrv.com CNAME .
+careers.tbllem.com CNAME .
 careertime.goaserv.com CNAME .
 cas.tbllreg.com CNAME .
 casaderafael.goaserv.com CNAME .
@@ -351,6 +353,7 @@ db1.goasrv.com CNAME .
 dbzwhisrocks.goaserv.com CNAME .
 dd.nexvoxi.com CNAME .
 ddfullload.goasrv.com CNAME .
+deadcheck-wc-b27f4cfe0405.goasrv.com CNAME .
 deadcheck-wc-ff4569cebb86.goasrv.com CNAME .
 deathcaverna.goaserv.com CNAME .
 deathlikecoast22.goaserv.com CNAME .
@@ -1819,7 +1822,6 @@ www-spokanecomedyclub-com.goaserv.com CNAME .
 www.21203s17.goaserv.com CNAME .
 www.26thmeu.goaserv.com CNAME .
 www.a.tbadni.com CNAME .
-www.a.thetbull.com CNAME .
 www.agrar.goasrv.com CNAME .
 www.ah.goasrv.com CNAME .
 www.apoio.cear.goasrv.com CNAME .
@@ -1912,7 +1914,6 @@ www.strassen.goaserv.com CNAME .
 www.swroch.goaserv.com CNAME .
 www.tbllad.com CNAME .
 www.tbllem.com CNAME .
-www.tbllprem.com CNAME .
 www.tbllzon.com CNAME .
 www.tepos.goaserv.com CNAME .
 www.tramitacastillayleon.goaserv.com CNAME .
@@ -2012,12 +2013,13 @@ zooey.goasrv.com CNAME .
 zq7x8nx.gsrv.dev CNAME .
 zsoelblag.goasrv.com CNAME .
 ztm.goaserv.com CNAME .
+www.a.thetbull.com CNAME .
+www.tbllprem.com CNAME .
 admin.momovip.com CNAME .
 dsp.reacheffect.com CNAME .
 panel.adtryx.com CNAME .
 up.admoxi.com CNAME .
 up.reacheffect.com CNAME .
-up.soobix.com CNAME .
 userpanel.ero-advertising.com CNAME .
 app.noviclick.com CNAME .
 apps.go-static.info CNAME .
@@ -2175,6 +2177,7 @@ data.goasrv.com CNAME .
 datsuen.go-static.info CNAME .
 dcloud2-sng.go-static.info CNAME .
 deadcheck-wc-3330daef7440.blog.go-static.info CNAME .
+deadcheck-wc-b92fbd451e74.blog88.go-static.info CNAME .
 denverprocomp.go-static.info CNAME .
 depotstatustool.go-static.info CNAME .
 detallefacturas.go-static.info CNAME .

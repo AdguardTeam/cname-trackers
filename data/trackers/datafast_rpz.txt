@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798408527108        ; Serial
+           1798458956271        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -11,12 +11,12 @@ $TTL 300
 ;
 @    IN   NS    localhost.
 
-a.aimlroles.com CNAME .
 a.airqualitydaily.com CNAME .
 a.allang.ai CNAME .
 a.appartur.pt CNAME .
 a.appitstudio.com CNAME .
 a.aymu.dev CNAME .
+a.blazehive.io CNAME .
 a.bonussok.no CNAME .
 a.chromegoldmine.com CNAME .
 a.concealed.com CNAME .
@@ -25,6 +25,7 @@ a.dailygram.me CNAME .
 a.dataroles.co CNAME .
 a.deploy-hermes.com CNAME .
 a.dockflowapp.io CNAME .
+a.dropcourse.com CNAME .
 a.engineeringroles.co CNAME .
 a.extradock.app CNAME .
 a.famorigins.com CNAME .
@@ -35,16 +36,18 @@ a.gleap.ai CNAME .
 a.goshipsmart.com CNAME .
 a.heardboard.com CNAME .
 a.heyweb.ai CNAME .
+a.hrroles.com CNAME .
 a.kolayimar.com CNAME .
+a.learnappgrowth.com CNAME .
 a.meeters.org CNAME .
 a.minecraftafk.com CNAME .
-a.ofc-poker.app CNAME .
 a.opportunity.sh CNAME .
 a.pactise.com CNAME .
 a.physicianroles.com CNAME .
 a.poster.ly CNAME .
+a.quickcv.io CNAME .
 a.quteo.com CNAME .
-a.remoteroles.so CNAME .
+a.refgrow.com CNAME .
 a.roomradr.com CNAME .
 a.salonsenfrance.fr CNAME .
 a.scroll.show CNAME .
@@ -58,6 +61,7 @@ a.tabell.eu CNAME .
 a.taskmachine.io CNAME .
 a.techroles.co CNAME .
 a.tradingwizard.ai CNAME .
+a.tripledger.app CNAME .
 a.tromografic.com CNAME .
 a.trustmrr.com CNAME .
 a.vaguslab.net CNAME .
@@ -65,11 +69,9 @@ a.vocalize.fm CNAME .
 a.wannathis.one CNAME .
 a.waveup.com CNAME .
 a.webpundits.in CNAME .
-a.wishbar.app CNAME .
 analytics.enxovaly.com CNAME .
 b.ra8m.com CNAME .
-cdn.extensionranker.com CNAME .
-cdn.pinpasta.hehe.studio CNAME .
+b.recordbuilds.com CNAME .
 cdn.proxyon.io CNAME .
 croissant.adkit.so CNAME .
 df.hcwebhook.com CNAME .
@@ -77,9 +79,10 @@ df.legalfina.com CNAME .
 df.ocasta.com CNAME .
 df.shadcnstudio.com CNAME .
 df.workin.space CNAME .
+df.www.formbackend.com CNAME .
 dtf.capgo.app CNAME .
 dtfst.goblin.tools CNAME .
-heythere.netcnnct.com CNAME .
+extras.habitpocket.io CNAME .
 heythere.sartorialconcepts.com CNAME .
 i.verbatik.com CNAME .
 t-dtfst.upstar.club CNAME .
@@ -87,52 +90,51 @@ t.briandoylewealth.com CNAME .
 v9pc.sparkl.gg CNAME .
 x.viraloop.io CNAME .
 a.9x12tools.com CNAME .
+a.aimlroles.com CNAME .
 a.airender.ai CNAME .
 a.applyfast.cc CNAME .
 a.baza-wiedzy.lekarski-w-rok.pl CNAME .
 a.benchlm.ai CNAME .
 a.biblemarriages.org CNAME .
-a.blazehive.io CNAME .
 a.bulkmark.io CNAME .
 a.devopsroles.co CNAME .
 a.douvery.com CNAME .
-a.dropcourse.com CNAME .
 a.faceless.so CNAME .
 a.gbpn.com CNAME .
 a.geohats.com CNAME .
 a.growthroles.com CNAME .
 a.hanooot.com CNAME .
-a.hrroles.com CNAME .
 a.jjgerrish.com CNAME .
 a.jomestays.com CNAME .
 a.logopack.app CNAME .
 a.mailyond.com CNAME .
+a.ofc-poker.app CNAME .
 a.oviowellness.com CNAME .
 a.pokermathtrainer.app CNAME .
 a.pssale.ru CNAME .
-a.refgrow.com CNAME .
+a.remoteroles.so CNAME .
 a.rocart.gg CNAME .
 a.sireclean.com CNAME .
 a.skyrivals.magnificentgames.com CNAME .
 a.slurpnetwork.com CNAME .
 a.storyolive.com CNAME .
 a.swivells.com CNAME .
-a.tripledger.app CNAME .
 a.useratio.app CNAME .
 a.webclaw.io CNAME .
+a.wishbar.app CNAME .
 a.zenedu.io CNAME .
-b.recordbuilds.com CNAME .
 b.resolvr.com CNAME .
 c.larpapps.com CNAME .
+cdn.extensionranker.com CNAME .
 cdn.gratitude-journal.dayruler.mx CNAME .
 cdn.holdtalk.app CNAME .
 cdn.hypeproxies.com CNAME .
+cdn.pinpasta.hehe.studio CNAME .
 cdn.yourready.site CNAME .
 df.sumly.cy CNAME .
-df.www.formbackend.com CNAME .
 dtf.laom.fr CNAME .
 dtf.webnativeapp.com CNAME .
-extras.habitpocket.io CNAME .
 goat.zerodot.io CNAME .
+heythere.netcnnct.com CNAME .
 knowledge.taskpocket.io CNAME .
 proxy.arkangel.ai CNAME .

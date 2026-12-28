@@ -8,13 +8,13 @@
     * sniffer.test-extern.oghub.io
     * te-ackermann-ch.oghub.io
     * te-baur-de.oghub.io
+    * te-creation-l-de.oghub.io
     * te-forwarder-ext.oghub.io
     * te-forwarder-ext.test-extern.oghub.io
-    * te-frankonia-com.oghub.io
     * te-frankonia-de.oghub.io
-    * te-heine-ch.oghub.io
     * te-heine-de.oghub.io
     * te-heine-shop-nl.oghub.io
+    * te-imwalking-de.oghub.io
     * te-jelmoli-shop-ch.oghub.io
     * te-lascana-at.oghub.io
     * te-lascana-ch.oghub.io
@@ -27,10 +27,10 @@
     * te-sieh-an-at.oghub.io
     * te-sieh-an-de.oghub.io
     * te-universal-at.oghub.io
-    * te-witt-international-nl.oghub.io
-    * te-witt-weiden-ch.oghub.io
+    * te-witt-international-cz.oghub.io
     * te-witt-weiden-de.oghub.io
     * te-yomonda-de.oghub.io
+    * te-your-look-for-less-nl.oghub.io
     * te.oghub.io
     * te.test-extern.oghub.io
     * tp-ackermann-ch.oghub.io
@@ -41,6 +41,8 @@
     * tp-frankonia-de.oghub.io
     * tp-frankoniamoda-ch.oghub.io
     * tp-heine-de.oghub.io
+    * tp-helline-fr.oghub.io
+    * tp-imwalking-de.oghub.io
     * tp-jelmoli-shop-ch.oghub.io
     * tp-lascana-at.oghub.io
     * tp-limango-de.oghub.io
@@ -52,8 +54,9 @@
     * tp-quelle-de.oghub.io
     * tp-sheego-de.oghub.io
     * tp-universal-at.oghub.io
+    * tp-waeschepur-de.oghub.io
     * tp-witt-weiden-at.oghub.io
-    * tp-your-look-for-less-se.oghub.io
+    * tp-witt-weiden-de.oghub.io
 
 ## Cloaking domains
 
@@ -96,6 +99,7 @@
 | tp.universal.at | js.oghub.io |
 | tp.universal.at | js.oghub.io |
 | tp.waeschepur.de | js.oghub.io |
+| tp.waeschepur.de | js.oghub.io |
 | tp.witt-international.cz | js.oghub.io |
 | tp.witt-international.nl | js.oghub.io |
 | tp.witt-international.sk | js.oghub.io |
@@ -112,13 +116,14 @@
 | test-extern.nitrosniffer.ottogroup.io | sniffer.test-extern.oghub.io |
 | te.ackermann.ch | te-ackermann-ch.oghub.io |
 | te.baur.de | te-baur-de.oghub.io |
+| te.creation-l.de | te-creation-l-de.oghub.io |
 | te.ackermann.ch | te-forwarder-ext.oghub.io |
 | te.ackermann.ch | te-forwarder-ext.oghub.io |
 | te.baur.de | te-forwarder-ext.oghub.io |
 | te.baur.de | te-forwarder-ext.oghub.io |
 | te.creation-l.de | te-forwarder-ext.oghub.io |
+| te.creation-l.de | te-forwarder-ext.oghub.io |
 | te.frankonia.at | te-forwarder-ext.oghub.io |
-| te.frankonia.com | te-forwarder-ext.oghub.io |
 | te.frankonia.com | te-forwarder-ext.oghub.io |
 | te.frankonia.de | te-forwarder-ext.oghub.io |
 | te.frankonia.de | te-forwarder-ext.oghub.io |
@@ -132,6 +137,7 @@
 | te.imwalking.de | te-forwarder-ext.oghub.io |
 | te.jelmoli-shop.ch | te-forwarder-ext.oghub.io |
 | te.jelmoli-shop.ch | te-forwarder-ext.oghub.io |
+| te.lascana.at | te-forwarder-ext.oghub.io |
 | te.lascana.at | te-forwarder-ext.oghub.io |
 | te.lascana.ch | te-forwarder-ext.oghub.io |
 | te.lascana.ch | te-forwarder-ext.oghub.io |
@@ -152,21 +158,22 @@
 | te.universal.at | te-forwarder-ext.oghub.io |
 | te.universal.at | te-forwarder-ext.oghub.io |
 | te.witt-international.cz | te-forwarder-ext.oghub.io |
+| te.witt-international.cz | te-forwarder-ext.oghub.io |
 | te.witt-international.nl | te-forwarder-ext.oghub.io |
 | te.witt-international.sk | te-forwarder-ext.oghub.io |
-| te.witt-weiden.ch | te-forwarder-ext.oghub.io |
 | te.witt-weiden.ch | te-forwarder-ext.oghub.io |
 | te.witt-weiden.de | te-forwarder-ext.oghub.io |
 | te.witt-weiden.de | te-forwarder-ext.oghub.io |
 | te.yomonda.de | te-forwarder-ext.oghub.io |
+| te.yomonda.de | te-forwarder-ext.oghub.io |
+| te.your-look-for-less.nl | te-forwarder-ext.oghub.io |
 | te.your-look-for-less.nl | te-forwarder-ext.oghub.io |
 | te.your-look-for-less.se | te-forwarder-ext.oghub.io |
 | te.nitro-test-extern.otto.boreus.de | te-forwarder-ext.test-extern.oghub.io |
-| te.frankonia.com | te-frankonia-com.oghub.io |
 | te.frankonia.de | te-frankonia-de.oghub.io |
-| te.heine.ch | te-heine-ch.oghub.io |
 | te.heine.de | te-heine-de.oghub.io |
 | te.heine-shop.nl | te-heine-shop-nl.oghub.io |
+| te.imwalking.de | te-imwalking-de.oghub.io |
 | te.jelmoli-shop.ch | te-jelmoli-shop-ch.oghub.io |
 | te.lascana.at | te-lascana-at.oghub.io |
 | te.lascana.ch | te-lascana-ch.oghub.io |
@@ -179,17 +186,17 @@
 | te.sieh-an.at | te-sieh-an-at.oghub.io |
 | te.sieh-an.de | te-sieh-an-de.oghub.io |
 | te.universal.at | te-universal-at.oghub.io |
-| te.witt-international.nl | te-witt-international-nl.oghub.io |
-| te.witt-weiden.ch | te-witt-weiden-ch.oghub.io |
+| te.witt-international.cz | te-witt-international-cz.oghub.io |
 | te.witt-weiden.de | te-witt-weiden-de.oghub.io |
 | te.yomonda.de | te-yomonda-de.oghub.io |
+| te.your-look-for-less.nl | te-your-look-for-less-nl.oghub.io |
 | te.ackermann.ch | te.oghub.io |
 | te.baur.de | te.oghub.io |
-| te.frankonia.com | te.oghub.io |
+| te.creation-l.de | te.oghub.io |
 | te.frankonia.de | te.oghub.io |
 | te.heine-shop.nl | te.oghub.io |
-| te.heine.ch | te.oghub.io |
 | te.heine.de | te.oghub.io |
+| te.imwalking.de | te.oghub.io |
 | te.jelmoli-shop.ch | te.oghub.io |
 | te.lascana.at | te.oghub.io |
 | te.lascana.ch | te.oghub.io |
@@ -203,10 +210,10 @@
 | te.sieh-an.at | te.oghub.io |
 | te.sieh-an.de | te.oghub.io |
 | te.universal.at | te.oghub.io |
-| te.witt-international.nl | te.oghub.io |
-| te.witt-weiden.ch | te.oghub.io |
+| te.witt-international.cz | te.oghub.io |
 | te.witt-weiden.de | te.oghub.io |
 | te.yomonda.de | te.oghub.io |
+| te.your-look-for-less.nl | te.oghub.io |
 | te.nitro-test-extern.otto.boreus.de | te.test-extern.oghub.io |
 | tp.ackermann.ch | tp-ackermann-ch.oghub.io |
 | tp.baur.de | tp-baur-de.oghub.io |
@@ -216,6 +223,8 @@
 | tp.frankonia.de | tp-frankonia-de.oghub.io |
 | tp.frankoniamoda.ch | tp-frankoniamoda-ch.oghub.io |
 | tp.heine.de | tp-heine-de.oghub.io |
+| tp.helline.fr | tp-helline-fr.oghub.io |
+| tp.imwalking.de | tp-imwalking-de.oghub.io |
 | tp.jelmoli-shop.ch | tp-jelmoli-shop-ch.oghub.io |
 | tp.lascana.at | tp-lascana-at.oghub.io |
 | tp.limango.de | tp-limango-de.oghub.io |
@@ -227,5 +236,6 @@
 | tp.quelle.de | tp-quelle-de.oghub.io |
 | tp.sheego.de | tp-sheego-de.oghub.io |
 | tp.universal.at | tp-universal-at.oghub.io |
+| tp.waeschepur.de | tp-waeschepur-de.oghub.io |
 | tp.witt-weiden.at | tp-witt-weiden-at.oghub.io |
-| tp.your-look-for-less.se | tp-your-look-for-less-se.oghub.io |
+| tp.witt-weiden.de | tp-witt-weiden-de.oghub.io |

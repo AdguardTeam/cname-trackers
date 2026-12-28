@@ -11,7 +11,6 @@
     * betus.piwik.pro
     * brunel.piwik.pro
     * ch-equans.piwik.pro
-    * com-on.piwik.pro
     * czgroep.piwik.pro
     * dorier-group.piwik.pro
     * ec-prod-infra.piwik.pro
@@ -22,7 +21,6 @@
     * ferreroanalytics.piwik.pro
     * fitchconnect.piwik.pro
     * helen.piwik.pro
-    * hogeschool.piwik.pro
     * ind.piwik.pro
     * klett.piwik.pro
     * kuka.piwik.pro
@@ -70,7 +68,6 @@
 | piwik.vegasaces.com | betus.piwik.pro |
 | analytics.brunel.net | brunel.piwik.pro |
 | metrics.equans.ch | ch-equans.piwik.pro |
-| piwik.com-online.com | com-on.piwik.pro |
 | inzicht.cz.nl | czgroep.piwik.pro |
 | analytics.digiplace.site | dorier-group.piwik.pro |
 | www.webanalytics.europa.eu | ec-prod-infra.piwik.pro |
@@ -82,8 +79,8 @@
 | analytics.ferrero.com | ferreroanalytics.piwik.pro |
 | purple.fitchconnect.com | fitchconnect.piwik.pro |
 | webanalytics.helen.fi | helen.piwik.pro |
-| analytics.hr.nl | hogeschool.piwik.pro |
 | statistics.ind.nl | ind.piwik.pro |
+| p.klett-vorschau.de | klett.piwik.pro |
 | p.klett.de | klett.piwik.pro |
 | p-k.kuka.com | kuka.piwik.pro |
 | stats.manz.at | manz.piwik.pro |
@@ -102,7 +99,6 @@
 | analytics.wavelz.com | pp-public-p-aea.piwik.pro |
 | analytics.effectory.com | pp-public-p-euw.piwik.pro |
 | analytics.effectory.com | pp-public-p-euw.piwik.pro |
-| analytics.hr.nl | pp-public-p-euw.piwik.pro |
 | analytics.hr.nl | pp-public-p-euw.piwik.pro |
 | analytics.hro.nl | pp-public-p-euw.piwik.pro |
 | analytics.kuka.com | pp-public-p-euw.piwik.pro |
@@ -152,6 +148,7 @@
 | logfiles.storck.com | pp-public-p-gwc.piwik.pro |
 | p.henckels.com | pp-public-p-gwc.piwik.pro |
 | p.henckels.com | pp-public-p-gwc.piwik.pro |
+| p.klett-vorschau.de | pp-public-p-gwc.piwik.pro |
 | p.klett-vorschau.de | pp-public-p-gwc.piwik.pro |
 | p.klett.de | pp-public-p-gwc.piwik.pro |
 | p.staub.com | pp-public-p-gwc.piwik.pro |

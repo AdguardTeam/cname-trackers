@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798408527108        ; Serial
+           1798458956271        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -65,6 +65,7 @@ a.cabinkey.app CNAME .
 a.cabinscore.com CNAME .
 a.capitalflow.app CNAME .
 a.carbos.app CNAME .
+a.careervectorhq.com CNAME .
 a.chunks.md CNAME .
 a.clibo.app CNAME .
 a.collegekickstart.com CNAME .
@@ -125,9 +126,11 @@ a.kevinsroofing.com CNAME .
 a.kie.ac CNAME .
 a.korpi.ai CNAME .
 a.ktuspot.in CNAME .
+a.kubewatcher.com CNAME .
 a.kumasupps.com CNAME .
 a.kuubiik.com CNAME .
 a.landmarkholdings.ai CNAME .
+a.lbm.co CNAME .
 a.leap0.dev CNAME .
 a.lemonblossoms.com CNAME .
 a.libphonenumberapi.com CNAME .
@@ -184,6 +187,7 @@ a.pomodoro.in CNAME .
 a.postflows.io CNAME .
 a.prettyfluent.app CNAME .
 a.projectyl.app CNAME .
+a.pushkarj.com CNAME .
 a.qorpiq.com CNAME .
 a.rb2b.com CNAME .
 a.recastr.io CNAME .
@@ -274,11 +278,13 @@ ab.questom.ai CNAME .
 abc.coffitivity.com CNAME .
 abc.helloventure.ai CNAME .
 abc.ideamaxing.com CNAME .
+abc.theyardstand.com CNAME .
 abmbags.com CNAME .
 absolutelynotasus.bdlord.com CNAME .
 access.givekingaring.com CNAME .
 acdn.99spokes.com CNAME .
 ace.idtenis.com.br CNAME .
+ace.jinnify.ai CNAME .
 activity.padelyst.app CNAME .
 activity.reeka.app CNAME .
 admin.lucidshark.com CNAME .
@@ -298,6 +304,7 @@ alpha.giraffe.build CNAME .
 alytc.artistdb.org CNAME .
 amar.azmoon-academy.com CNAME .
 amc.nlmc.dev CNAME .
+an.charted.com.br CNAME .
 an.cvtailor.ai CNAME .
 an.fanscribers.com CNAME .
 an.georats.net CNAME .
@@ -311,6 +318,7 @@ ana.vita-ai.net CNAME .
 analytics.callcow.ai CNAME .
 analytics.cartostar.com CNAME .
 analytics.choplulu.com CNAME .
+analytics.disty.dev CNAME .
 analytics.getgambit.ca CNAME .
 analytics.hamrahfelez.org CNAME .
 analytics.hoshilive.com CNAME .
@@ -320,6 +328,7 @@ analytics.notchdude.com CNAME .
 analytics.playdevs.com.br CNAME .
 analytics.trymerra.ai CNAME .
 analytics.usebeaconops.com CNAME .
+analytics.vintageclothingcollective.com CNAME .
 analyze.miaoko.plus CNAME .
 anaposh.stickerwords.online CNAME .
 anl.devutils.lol CNAME .
@@ -365,6 +374,7 @@ api2.gummble.com CNAME .
 api2.herecomessupper.com CNAME .
 api2.medialister.com CNAME .
 api2.nuvo.com CNAME .
+api2.revelstreet.co CNAME .
 apidata.breakmap.ca CNAME .
 apihog.creatorinsights.in CNAME .
 apit.askbruce.ai CNAME .
@@ -409,6 +419,7 @@ arp.getspike.ai CNAME .
 arp.nepaliconsultancy.com CNAME .
 as.earquest.app CNAME .
 as.filmics.app CNAME .
+as.videovector.ai CNAME .
 asd.thecareoasis.com CNAME .
 asdfoij23.unsupervised.com CNAME .
 assay.fundiesel.com CNAME .
@@ -440,6 +451,7 @@ atoms.spellement.app CNAME .
 aura.fairyaura.com CNAME .
 auth.uipkge.dev CNAME .
 auth.velio.co CNAME .
+awesome.mightytiny.com CNAME .
 awwal.joinrunit.com CNAME .
 b.8-fold.io CNAME .
 b.ablacim.com CNAME .
@@ -450,6 +462,7 @@ b.alkonos.ai CNAME .
 b.altruist.com CNAME .
 b.argoapply.com CNAME .
 b.asaplinks.com CNAME .
+b.asknovana.com CNAME .
 b.augmeta.ai CNAME .
 b.awardscholar.com CNAME .
 b.axiomancer.io CNAME .
@@ -487,10 +500,13 @@ b.digimenu.com.mx CNAME .
 b.dineu.app CNAME .
 b.dokly.io CNAME .
 b.domainepublic.ca CNAME .
+b.dreamflowsoftware.com CNAME .
 b.dropmagic.ai CNAME .
+b.drrodantesaballa.com CNAME .
 b.e3group.ai CNAME .
 b.ecomflows.io CNAME .
 b.educateapp.in CNAME .
+b.elowish.com CNAME .
 b.esportetenis.com CNAME .
 b.estimateone.com CNAME .
 b.favo.bio CNAME .
@@ -528,6 +544,7 @@ b.joist.now CNAME .
 b.jonathanreese.com CNAME .
 b.juggernautusa.com CNAME .
 b.juvana.io CNAME .
+b.kaitoi.io CNAME .
 b.kinly.tesselabs.com CNAME .
 b.kinoa.ai CNAME .
 b.knit-list.app CNAME .
@@ -539,6 +556,7 @@ b.lasertag4hire.com.au CNAME .
 b.legalcap.ai CNAME .
 b.limaois.me CNAME .
 b.maexamprep.com CNAME .
+b.magicdecor.in CNAME .
 b.mailpotion.com CNAME .
 b.makelocalads.com CNAME .
 b.makexo.com CNAME .
@@ -554,6 +572,7 @@ b.neno.social CNAME .
 b.nextlap.in CNAME .
 b.nia.training CNAME .
 b.ninjabuy.com CNAME .
+b.noderings.com CNAME .
 b.norelie-uk.com CNAME .
 b.notacompany.com CNAME .
 b.numbercrunchers.co CNAME .
@@ -569,11 +588,13 @@ b.oyla.us CNAME .
 b.patriotcompass.us CNAME .
 b.pause.do CNAME .
 b.pdf-redaction.com CNAME .
+b.peerbots.org CNAME .
 b.pet-health.net CNAME .
 b.phleboprep.com CNAME .
 b.plastno.com CNAME .
 b.playmas.app CNAME .
 b.playsport.com CNAME .
+b.plugg.in CNAME .
 b.plumb-all.com CNAME .
 b.polymer.co CNAME .
 b.poorleton.fit CNAME .
@@ -583,6 +604,7 @@ b.prismvideos.com CNAME .
 b.pscrpt.com CNAME .
 b.qarta.ge CNAME .
 b.qualfy.io CNAME .
+b.quietscroll.app CNAME .
 b.quizbase.app CNAME .
 b.quranportal.io CNAME .
 b.reiningstats.com CNAME .
@@ -618,6 +640,7 @@ b.talotrace.ai CNAME .
 b.taxgentic.ai CNAME .
 b.thenextstreet.com CNAME .
 b.tko.co CNAME .
+b.traderverity.com CNAME .
 b.transluce.org CNAME .
 b.tryknowmad.com CNAME .
 b.tryslate.markets CNAME .
@@ -633,6 +656,7 @@ b.vallypro.com CNAME .
 b.vnbx.io CNAME .
 b.vocalcentric.com CNAME .
 b.vsgpower.com CNAME .
+b.wearecws.com CNAME .
 b.weavelabs.io CNAME .
 b.whitepeakadvisors.com CNAME .
 b.withmantle.com CNAME .
@@ -647,6 +671,7 @@ backend.alertra.app CNAME .
 backend.barobuddy.app CNAME .
 backend.gtmdaily.io CNAME .
 backend.gtmsensei.com CNAME .
+backend.saagasolve.com CNAME .
 backend.tarifflens.ai CNAME .
 backend.wizleads.io CNAME .
 backend.wizmail.io CNAME .
@@ -684,6 +709,7 @@ beta.mintmystory.com CNAME .
 betting-app-ab.databet.cloud CNAME .
 bigbro.vthacks.com CNAME .
 bigbrother.attachecv.com CNAME .
+bill.uxduck.com CNAME .
 birch.budgetbestie.app CNAME .
 biscuits.archive.fm CNAME .
 blackvan.roastmycode.ai CNAME .
@@ -716,6 +742,7 @@ builder-t.pathwai.care CNAME .
 bulpcutz.ncrmro.com CNAME .
 bunseki.kokishin.com.br CNAME .
 buoy.floka.dev CNAME .
+burrito.korza.com.br CNAME .
 burrow.trendhog.io CNAME .
 bus.sfparcels.org CNAME .
 bussola.numpulo.com.br CNAME .
@@ -767,6 +794,7 @@ cdn.flipforce.gg CNAME .
 cdn.kipper-ai.cc CNAME .
 cdn.kipper.live CNAME .
 cdn.navishub.ai CNAME .
+cdn.nyomipatel.com CNAME .
 cdn.pediaca.app CNAME .
 cdn.vibecodinglist.com CNAME .
 cdn2.harempants.com CNAME .
@@ -823,11 +851,13 @@ core.diffmode.app CNAME .
 core.handlemart.com CNAME .
 core.remotestake.com CNAME .
 cortex.cordari.ai CNAME .
+counter.paninosprimoitaliano.com CNAME .
 cpp-a.doong.me CNAME .
 crash.plscompare.com CNAME .
 cricket.saasydb.com CNAME .
 crumbs.isaacscookies.com CNAME .
 crunching.makerhub.tech CNAME .
+crystal.michaelkorman.com CNAME .
 cs.terrakotta.ai CNAME .
 cs2.kapkit.ca CNAME .
 ct.api.dreamrock.io CNAME .
@@ -840,6 +870,7 @@ d.abem.org CNAME .
 d.acousticowl.com CNAME .
 d.actionbase.ai CNAME .
 d.actsxxix.org CNAME .
+d.adsthatconvert.co CNAME .
 d.afriklang.com CNAME .
 d.aiconsultant.com CNAME .
 d.aiejobs.com CNAME .
@@ -847,6 +878,7 @@ d.airgoods.com CNAME .
 d.ajri.io CNAME .
 d.akson.ch CNAME .
 d.alecemmons.com CNAME .
+d.ameliorationdev.com CNAME .
 d.aprendamesmo.com CNAME .
 d.askgrapple.com CNAME .
 d.asteik.com CNAME .
@@ -857,6 +889,7 @@ d.barberia.com.py CNAME .
 d.barkingllama.com CNAME .
 d.beamly.com CNAME .
 d.belugaro.com CNAME .
+d.bestof.app CNAME .
 d.bintafinancial.com CNAME .
 d.blauberry.app CNAME .
 d.bondrail.ca CNAME .
@@ -872,6 +905,7 @@ d.cerdazin.com CNAME .
 d.certera.ai CNAME .
 d.checkle.com CNAME .
 d.chorus.com CNAME .
+d.ciro.io CNAME .
 d.climacreators.com.br CNAME .
 d.codeandtrust.com CNAME .
 d.collared-app.com CNAME .
@@ -888,8 +922,10 @@ d.damcogroup.com CNAME .
 d.dductly.com CNAME .
 d.decoywines.com CNAME .
 d.dedaluslabs.ai CNAME .
+d.deeplyprofound.com CNAME .
 d.deleon.bio CNAME .
 d.dgnxgroup.com CNAME .
+d.didiacafe.com.br CNAME .
 d.dklo.co CNAME .
 d.donetick.com CNAME .
 d.dramtreepartners.com CNAME .
@@ -929,6 +965,7 @@ d.gtmlab.ai CNAME .
 d.guspus.com CNAME .
 d.h2hmethod.com CNAME .
 d.hellohumi.com CNAME .
+d.helpinghandsstamfordnorwalk.com CNAME .
 d.hero365.ai CNAME .
 d.hohsiang.com.tw CNAME .
 d.homesberg.com CNAME .
@@ -938,6 +975,7 @@ d.igotanoffer.com CNAME .
 d.immiva.com CNAME .
 d.ingy.app CNAME .
 d.insightopus.com CNAME .
+d.intelliflex.io CNAME .
 d.itheons.com CNAME .
 d.ivycafe-wi.com CNAME .
 d.jera.day CNAME .
@@ -946,6 +984,7 @@ d.joyolabs.com CNAME .
 d.justchurchjobs.com CNAME .
 d.justtips.com.au CNAME .
 d.kasratbook.com CNAME .
+d.kellynichole.com CNAME .
 d.kelviq.com CNAME .
 d.kevinnewman.ca CNAME .
 d.keystn.com CNAME .
@@ -963,9 +1002,13 @@ d.maypleglobal.com CNAME .
 d.mbgeo.ca CNAME .
 d.mebelinternational.com CNAME .
 d.meerkads.com CNAME .
+d.meetclawtask.com CNAME .
 d.meetzest.com CNAME .
+d.mentionai.app CNAME .
 d.metadata.care CNAME .
+d.mgea.ca CNAME .
 d.micuppa.com CNAME .
+d.midnightdev.dev CNAME .
 d.modefact.com CNAME .
 d.mundoai.world CNAME .
 d.musicbed.com CNAME .
@@ -982,6 +1025,7 @@ d.northlinesuite.com CNAME .
 d.nurturewithanna.com CNAME .
 d.obakelabs.io CNAME .
 d.objectionproof.ai CNAME .
+d.octolane.com CNAME .
 d.onai.studio CNAME .
 d.onestudios.co.il CNAME .
 d.openagents.org CNAME .
@@ -1004,6 +1048,7 @@ d.puralink.com CNAME .
 d.qawolf.com CNAME .
 d.quarterzip.ai CNAME .
 d.quick-quote.com.au CNAME .
+d.reachllm.com CNAME .
 d.realanalytica.com CNAME .
 d.reel.studio CNAME .
 d.referralreactor.com CNAME .
@@ -1013,6 +1058,7 @@ d.rideintent.com CNAME .
 d.rig.ai CNAME .
 d.rizzinvites.com CNAME .
 d.roame.travel CNAME .
+d.rosterlab.com CNAME .
 d.rostoc.co CNAME .
 d.runapperture.com CNAME .
 d.runplutus.com CNAME .
@@ -1035,6 +1081,7 @@ d.tandemone.net CNAME .
 d.tanktrack.com CNAME .
 d.tasteze.app CNAME .
 d.teambuyin.com CNAME .
+d.tentensoftware.com CNAME .
 d.terriqon.com CNAME .
 d.testdriver.ai CNAME .
 d.thecommonnews.com CNAME .
@@ -1069,6 +1116,7 @@ d.wozi.io CNAME .
 d.zamaomakase.com CNAME .
 d.zenkei.co CNAME .
 d.zoonk.com CNAME .
+d1.dailyincometraders.com CNAME .
 d1.stockmarketsummit.com CNAME .
 d1.sttdaily.com CNAME .
 d1.timsykes.com CNAME .
@@ -1105,6 +1153,7 @@ data.feelvaleo.com CNAME .
 data.ffffinance.org CNAME .
 data.germinateapps.com CNAME .
 data.getarchboard.app CNAME .
+data.getmedscout.com CNAME .
 data.getserica.com CNAME .
 data.highrollpoker.com CNAME .
 data.hill.com CNAME .
@@ -1123,6 +1172,7 @@ data.openprep.academy CNAME .
 data.optelity.app CNAME .
 data.phinite.ai CNAME .
 data.pokesearch.xyz CNAME .
+data.quick.bot CNAME .
 data.remix.is CNAME .
 data.rolo.g33kdev.com CNAME .
 data.routerplex.com CNAME .
@@ -1179,6 +1229,7 @@ dt.autotrack.com CNAME .
 dt.castr.com CNAME .
 dt.sendkit.dev CNAME .
 dt.trypost.it CNAME .
+dtv.cabinjam.com CNAME .
 dtwebproxy.drivetrain.ai CNAME .
 duck.codingcorner.dev CNAME .
 duck.duckling-ui.org CNAME .
@@ -1186,6 +1237,7 @@ duck.hyperlens.io CNAME .
 dugout.perfectnine.gg CNAME .
 dust.moonmap.ai CNAME .
 dxmx.myopl.net CNAME .
+dyn.heytale.com CNAME .
 e-dev.peptrics.com CNAME .
 e-np.coviu.com CNAME .
 e.002call.com CNAME .
@@ -1206,6 +1258,7 @@ e.acuppa.app CNAME .
 e.adagio.org CNAME .
 e.adal.sylph.ai CNAME .
 e.adalagent.ai CNAME .
+e.adios.dev CNAME .
 e.adixcode.com CNAME .
 e.adlume.co CNAME .
 e.aficiona.do CNAME .
@@ -1288,6 +1341,7 @@ e.atrix.ai CNAME .
 e.audit-hound.ai CNAME .
 e.authenticurban.com CNAME .
 e.autoclips.app CNAME .
+e.automax.ai CNAME .
 e.autova.io CNAME .
 e.av500.io CNAME .
 e.av8max.com CNAME .
@@ -1296,6 +1350,7 @@ e.aviramk.com CNAME .
 e.awardparty.app CNAME .
 e.awesomeflows.com CNAME .
 e.axiomwwl.com CNAME .
+e.axolotllabs.io CNAME .
 e.azeer.com CNAME .
 e.b-sharpe.com CNAME .
 e.b2bnews.co.nz CNAME .
@@ -1313,6 +1368,7 @@ e.beatster.app CNAME .
 e.becomeunstuck.app CNAME .
 e.beenseen.me CNAME .
 e.beithamikdash3.com CNAME .
+e.bestead.dev CNAME .
 e.bettermcat.com CNAME .
 e.bettersignshop.com CNAME .
 e.bibliotequita.cl CNAME .
@@ -1337,6 +1393,7 @@ e.bondieapp.com CNAME .
 e.bondterminal.com CNAME .
 e.bookclue.com CNAME .
 e.boosted.ai CNAME .
+e.bootloop.ai CNAME .
 e.boraspeak.com CNAME .
 e.boroughline.com CNAME .
 e.bossdetox.ing CNAME .
@@ -1349,6 +1406,7 @@ e.brainquest.live CNAME .
 e.budsgunshop.com CNAME .
 e.bullystick.com CNAME .
 e.buyr.com CNAME .
+e.byndcoffeebar.com CNAME .
 e.bytebox.co.jp CNAME .
 e.cactal.ai CNAME .
 e.cadence.credit CNAME .
@@ -1362,12 +1420,14 @@ e.capidados.com.br CNAME .
 e.captionator.tv CNAME .
 e.casebit.ai CNAME .
 e.casenode.ai CNAME .
+e.caseparts.com CNAME .
 e.cashback-now.com CNAME .
 e.catalogroute.com CNAME .
 e.catchagent.ai CNAME .
 e.cauz.ai CNAME .
 e.cavuno.com CNAME .
 e.cenba.com.ar CNAME .
+e.center.com CNAME .
 e.centlabspro.com CNAME .
 e.centroamaneseres.org CNAME .
 e.cereal-ai.com CNAME .
@@ -1399,6 +1459,7 @@ e.clovelly.ai CNAME .
 e.clubcourt.com.br CNAME .
 e.clublux.jp CNAME .
 e.clyro.com CNAME .
+e.coastalfuturist.com CNAME .
 e.cobacpns.id CNAME .
 e.codeblix.com CNAME .
 e.codeindex.ca CNAME .
@@ -1482,6 +1543,7 @@ e.dwellwell.studio CNAME .
 e.dynamodelay.com CNAME .
 e.easeandsettle.com CNAME .
 e.easyhomeschoolreporter.com CNAME .
+e.easyonlinefax.com CNAME .
 e.ebair.mn CNAME .
 e.ecopiatech.com CNAME .
 e.ecoplant.co CNAME .
@@ -1552,6 +1614,7 @@ e.freshstartinformation.org CNAME .
 e.frontshelf.io CNAME .
 e.frontsigns.com CNAME .
 e.fujisan.rent CNAME .
+e.fulbitoapp.site CNAME .
 e.fulcrumpro.com CNAME .
 e.fulltimeai.club CNAME .
 e.fumazhengquan.info CNAME .
@@ -1565,6 +1628,7 @@ e.gauntletai.com CNAME .
 e.geerecovery.com.au CNAME .
 e.gemifx.com CNAME .
 e.gently-ai.com CNAME .
+e.gesmetro.com CNAME .
 e.getabrain.ai CNAME .
 e.getbageled.tech CNAME .
 e.getbarbican.com CNAME .
@@ -1721,11 +1785,13 @@ e.landy.co.kr CNAME .
 e.larsenior.com CNAME .
 e.lastpack.com CNAME .
 e.lastsevendays.com CNAME .
+e.latcg.store CNAME .
 e.launch.et CNAME .
 e.leaderfactor.com CNAME .
 e.leadlooking.com CNAME .
 e.leadpoet.com CNAME .
 e.ledgertech.app CNAME .
+e.legisail.com CNAME .
 e.lemonslice.com CNAME .
 e.leocoat.com CNAME .
 e.leresearch.com CNAME .
@@ -1748,6 +1814,7 @@ e.locavana.com CNAME .
 e.logi-code.com CNAME .
 e.logicloftgames.com CNAME .
 e.logo-grabber.com CNAME .
+e.logofactory.ai CNAME .
 e.lolsketch.com CNAME .
 e.longevityathlete.com CNAME .
 e.loopwise.com CNAME .
@@ -1776,6 +1843,7 @@ e.marochub.app CNAME .
 e.masko.ai CNAME .
 e.masoga.com.py CNAME .
 e.mataaa.com CNAME .
+e.matchabyronbay.com CNAME .
 e.matchhub.nz CNAME .
 e.mavenagi.com CNAME .
 e.means.tv CNAME .
@@ -1789,6 +1857,7 @@ e.merchtitans.com CNAME .
 e.meritdraft.com CNAME .
 e.merlin.site CNAME .
 e.metrix.finance CNAME .
+e.midian.io CNAME .
 e.midnight.city CNAME .
 e.mila.gg CNAME .
 e.mileseeygolf.com CNAME .
@@ -1840,6 +1909,7 @@ e.nerdstickers.com.br CNAME .
 e.nest.credit CNAME .
 e.neume.chat CNAME .
 e.neurored.com CNAME .
+e.newlands.gg CNAME .
 e.newsreadeck.com CNAME .
 e.nexaofs.com CNAME .
 e.nexobrokers.es CNAME .
@@ -1921,6 +1991,7 @@ e.pingo.ai CNAME .
 e.pinkleap.social CNAME .
 e.pittdates.com CNAME .
 e.pivoters.com CNAME .
+e.pizzeriahorebs.shop CNAME .
 e.placarjiujitsu.com.br CNAME .
 e.planepicerie.com CNAME .
 e.platform.jacarandafinance.com.au CNAME .
@@ -1940,6 +2011,7 @@ e.polltrack.tw CNAME .
 e.polsia.com CNAME .
 e.ponmodoro.com CNAME .
 e.poplifephotobooth.com CNAME .
+e.portlandparkpassport.com CNAME .
 e.posedraw.com CNAME .
 e.potager.app CNAME .
 e.pourtoujours.ca CNAME .
@@ -1973,6 +2045,7 @@ e.qomoor.com CNAME .
 e.quantarc.ai CNAME .
 e.quantgrind.app CNAME .
 e.queplan.cl CNAME .
+e.quickcv.io CNAME .
 e.quickquiz.ai CNAME .
 e.qurangallery.com CNAME .
 e.rackcoach.com CNAME .
@@ -1994,6 +2067,7 @@ e.react.tv CNAME .
 e.readthefield.com CNAME .
 e.realestatephotoediting.com CNAME .
 e.receiptor.ca CNAME .
+e.recepcion24.com CNAME .
 e.redastrologer.com CNAME .
 e.reddgrow.ai CNAME .
 e.redpill.ai CNAME .
@@ -2070,6 +2144,7 @@ e.shilo.ai CNAME .
 e.shop.mixtapekings.com CNAME .
 e.shovel.one CNAME .
 e.shsatprep.com CNAME .
+e.sibillarocio.com CNAME .
 e.sidehaliyikama.com CNAME .
 e.sigmatenders.com CNAME .
 e.signetry.com.au CNAME .
@@ -2119,6 +2194,8 @@ e.splitmaadi.com CNAME .
 e.spokpay.com CNAME .
 e.sportpoolz.com CNAME .
 e.springbrand.ai CNAME .
+e.spyderbat.com CNAME .
+e.spypherx.pro CNAME .
 e.spywinads.com CNAME .
 e.stackhawk.com CNAME .
 e.stagebuilderpro.com CNAME .
@@ -2131,6 +2208,7 @@ e.statotec.com CNAME .
 e.stayhub.co.nz CNAME .
 e.stinthq.com CNAME .
 e.stitchmonkeys.com CNAME .
+e.stochasticsciences.com CNAME .
 e.stockintel.com CNAME .
 e.stockplus.app CNAME .
 e.stocktaper.com CNAME .
@@ -2159,7 +2237,9 @@ e.synq.cards CNAME .
 e.syntaxsuite.io CNAME .
 e.tabelacopa.com.br CNAME .
 e.takinaksava.rs CNAME .
+e.talensight.com CNAME .
 e.tallyquiz.app CNAME .
+e.taxpayerrelief.org CNAME .
 e.taxrise.com CNAME .
 e.tcgcurator.gg CNAME .
 e.teachshare.com CNAME .
@@ -2176,6 +2256,7 @@ e.tensyokuai.co.jp CNAME .
 e.teorical.com CNAME .
 e.terrabaseapp.com CNAME .
 e.testfol.io CNAME .
+e.texttotest.com CNAME .
 e.tf.patrimore.com CNAME .
 e.thebeloved.app CNAME .
 e.thebreadbutter.com CNAME .
@@ -2183,10 +2264,12 @@ e.thecatercore.com CNAME .
 e.thecheap.ai CNAME .
 e.thecomicscoop.com CNAME .
 e.thedaybreak.com CNAME .
+e.thejomoapp.com CNAME .
 e.thekeptyear.com CNAME .
 e.thenewboston.net CNAME .
 e.theoptimizer.io CNAME .
 e.theoutpost.ai CNAME .
+e.thepassive.app CNAME .
 e.theplayerstour.ca CNAME .
 e.therightretirementplan.com CNAME .
 e.theshortflix.com CNAME .
@@ -2194,6 +2277,7 @@ e.thewallstreetschool.com CNAME .
 e.thinkcat.in CNAME .
 e.thirdactmediadistribution.com CNAME .
 e.thrivetalk.com CNAME .
+e.tightknitclo.com CNAME .
 e.tika.im CNAME .
 e.tireget.com CNAME .
 e.tmad.app CNAME .
@@ -2222,6 +2306,7 @@ e.trustedtaxrelief.org CNAME .
 e.truth-edge.com CNAME .
 e.tryassistly.com CNAME .
 e.trybeachhead.com CNAME .
+e.trycleanplate.com CNAME .
 e.tryellmo.ai CNAME .
 e.tryellmo.com CNAME .
 e.tryfactoryos.com CNAME .
@@ -2237,6 +2322,7 @@ e.tryterra.co CNAME .
 e.tryvox.co CNAME .
 e.tuluilife.com CNAME .
 e.tuneupfitness.com CNAME .
+e.tunio.ai CNAME .
 e.tupelosmb.com CNAME .
 e.turbollm.dev CNAME .
 e.turnintocms.com CNAME .
@@ -2291,7 +2377,10 @@ e.voido.co.kr CNAME .
 e.volari.ai CNAME .
 e.votrixai.com CNAME .
 e.vowelmarks.com CNAME .
+e.voyslity.com CNAME .
 e.vtwindiagnostics.com CNAME .
+e.waconversiontracking.com CNAME .
+e.waios.app CNAME .
 e.wajo.ai CNAME .
 e.wanaka.app CNAME .
 e.wardenly.com CNAME .
@@ -2467,6 +2556,7 @@ event.buttery.recipes CNAME .
 event.solus.finance CNAME .
 events-staging.merciv.com CNAME .
 events.aianiart.com CNAME .
+events.aigio.ai CNAME .
 events.asnanlink.app CNAME .
 events.deephear.uk CNAME .
 events.dmitryrybalka.com CNAME .
@@ -2527,6 +2617,7 @@ f.alphafinance.com.au CNAME .
 f.anytrack.io CNAME .
 f.assetos.io CNAME .
 f.autobandit.com CNAME .
+f.autter.dev CNAME .
 f.avaliasolar.com.br CNAME .
 f.avtal.com CNAME .
 f.axon.racing CNAME .
@@ -2552,6 +2643,7 @@ f.complyjet.com CNAME .
 f.concretecatholic.com CNAME .
 f.crossbeam.com CNAME .
 f.datatorag.com CNAME .
+f.dataverses.io CNAME .
 f.deanzaproperties.com CNAME .
 f.defenseunicorns.com CNAME .
 f.dopartis.com CNAME .
@@ -2586,6 +2678,7 @@ f.harmoniceria.com CNAME .
 f.homeschool.fit CNAME .
 f.house730.com CNAME .
 f.hylo.so CNAME .
+f.iampebble.com CNAME .
 f.immigrable.com CNAME .
 f.infinite.dev CNAME .
 f.infino.ai CNAME .
@@ -2608,6 +2701,7 @@ f.limaresearch.com CNAME .
 f.limehawk.io CNAME .
 f.livewellandfully.com CNAME .
 f.lmk.today CNAME .
+f.localskills.sh CNAME .
 f.logia.live CNAME .
 f.losangelesapparel.net CNAME .
 f.luxuryescapes.capetown CNAME .
@@ -2621,6 +2715,7 @@ f.naia.shop CNAME .
 f.nativepet.com CNAME .
 f.nextclinic.com.au CNAME .
 f.nextplay.now CNAME .
+f.notarydepot.com CNAME .
 f.noteboxd.com CNAME .
 f.notoria.app CNAME .
 f.numedix.com.mx CNAME .
@@ -2699,6 +2794,7 @@ f.tryfootly.com CNAME .
 f.trytemelio.com CNAME .
 f.turboshop.cl CNAME .
 f.twogethr.us CNAME .
+f.tytonai.com CNAME .
 f.unblockedops.com CNAME .
 f.useinbox.email CNAME .
 f.usesheetz.com CNAME .
@@ -2711,12 +2807,15 @@ f.voxloom.in CNAME .
 f.vpptexas.com CNAME .
 f.welcometowhat.com CNAME .
 f.west.download CNAME .
+f.what-the-fridge.app CNAME .
+f.winston-agency.com CNAME .
 f.withchapter.com CNAME .
 f.woku.app CNAME .
 f.xpander.ai CNAME .
 f.yootopia.ai CNAME .
 f.zdrovia.ca CNAME .
 f.zedgi.app CNAME .
+f.zeroset.com CNAME .
 f.zivo.ai CNAME .
 f.zo.computer CNAME .
 f.zypper.com CNAME .
@@ -2737,6 +2836,7 @@ files.vidstudio.app CNAME .
 find.pixelwand.io CNAME .
 fizz.drinkproda.com CNAME .
 flagd.docketai.com CNAME .
+flags.activate.ar CNAME .
 flags.respond.io CNAME .
 float.scnz.digital CNAME .
 flock.cannypigeons.com CNAME .
@@ -2759,6 +2859,7 @@ fred.codexmas.com CNAME .
 friendly.myforreal.com CNAME .
 ftddp.rosters.dev CNAME .
 fuhgeddaboudit.cannoli.dev CNAME .
+fun.adorbs.fun CNAME .
 fun.allroadsto.com CNAME .
 fun.ochtagon.com CNAME .
 futeboldesabao.licitei.com.br CNAME .
@@ -2792,6 +2893,7 @@ g.builtgrid.com CNAME .
 g.c2consulting.io CNAME .
 g.capfluence.app CNAME .
 g.cardluma.net CNAME .
+g.cartog.io CNAME .
 g.cascadiajs.com CNAME .
 g.channelgraph.io CNAME .
 g.charhub.ai CNAME .
@@ -2819,6 +2921,7 @@ g.ericscottstudios.com CNAME .
 g.erpsuite.com.br CNAME .
 g.espotz.live CNAME .
 g.eureka.md CNAME .
+g.everydaysecurity.ai CNAME .
 g.fillmyclass.com CNAME .
 g.filmbulletin.sg CNAME .
 g.filmsupply.com CNAME .
@@ -2847,6 +2950,7 @@ g.gpus.io CNAME .
 g.gracely.io CNAME .
 g.greprules.io CNAME .
 g.habeas.ai CNAME .
+g.hackclub.com CNAME .
 g.hellozelo.com CNAME .
 g.hex.co CNAME .
 g.highlightai.com CNAME .
@@ -2910,10 +3014,12 @@ g.pulltrader.app CNAME .
 g.quill.com.br CNAME .
 g.radar.reveolabs.com CNAME .
 g.radialhq.ai CNAME .
+g.raphoon.com CNAME .
 g.ratewire.com CNAME .
 g.rayd.mx CNAME .
 g.readyto.talk CNAME .
 g.regfabric.com CNAME .
+g.remixie.app CNAME .
 g.rentradar.ai CNAME .
 g.restrecoverytampa.com CNAME .
 g.revealed.ai CNAME .
@@ -2928,6 +3034,7 @@ g.smith.wiki CNAME .
 g.soccer.town CNAME .
 g.socialfoodieapp.com CNAME .
 g.sogood.ai CNAME .
+g.solenne.life CNAME .
 g.sosaver.com CNAME .
 g.spicy.golf CNAME .
 g.splittyapp.com CNAME .
@@ -2936,6 +3043,7 @@ g.statmate.com.au CNAME .
 g.stormblastmag.com CNAME .
 g.superfocus.me CNAME .
 g.supernormal.com CNAME .
+g.superprep.io CNAME .
 g.talentosy.com CNAME .
 g.testpreppal.com CNAME .
 g.teyla.app CNAME .
@@ -2947,6 +3055,7 @@ g.thinkingraven.com CNAME .
 g.thundercompute.com CNAME .
 g.ticnow.cl CNAME .
 g.timetrakkr.com CNAME .
+g.topmail.so CNAME .
 g.topsend.com CNAME .
 g.tradetested.co.nz CNAME .
 g.triggerflo.app CNAME .
@@ -3004,6 +3113,7 @@ gjx.glipsy.com CNAME .
 gle.globalentrysooner.com CNAME .
 glhfdd.gapai.id CNAME .
 glitter.obsessedarchive.com CNAME .
+glow.veluabeauty.fr CNAME .
 gnikcart.session.services CNAME .
 go-ph.appz.cloud CNAME .
 go.cleverwait.com CNAME .
@@ -3065,6 +3175,7 @@ h.winsipedia.com CNAME .
 h1.paladinfeng.app CNAME .
 hamm.scalar.io CNAME .
 handshake.thekrazycouponlady.com CNAME .
+happy.vizupcommerce.com CNAME .
 haveit.cody.md CNAME .
 hd.headroom.theblank.club CNAME .
 hdr.happy-day.io CNAME .
@@ -3105,6 +3216,7 @@ her.herself-health.com CNAME .
 heram.yorion.io CNAME .
 herisson.lva.app CNAME .
 hermes.bloom.lotusdisability.com CNAME .
+hermes.migos.club CNAME .
 hermes.rezzyl.com CNAME .
 hewwo.nice-letters.com CNAME .
 hg.dyma.dev CNAME .
@@ -3209,6 +3321,7 @@ hustlxtiks.hustlx.com CNAME .
 hw.happierwork.com CNAME .
 hx.hertzphilippines.com CNAME .
 hx.systemhub.com CNAME .
+hyperspace.getspine.ai CNAME .
 i-us.iinkedsign.com CNAME .
 i-us.syngrafii.com CNAME .
 i.701x.io CNAME .
@@ -3235,10 +3348,12 @@ i.consentpro.com CNAME .
 i.cosmonaut-ai.com CNAME .
 i.crateshealth.com CNAME .
 i.deepswipe.app CNAME .
+i.delacour.co.nz CNAME .
 i.dfwdb.com CNAME .
 i.dinerosapp.com CNAME .
 i.drjud.com CNAME .
 i.drogueriabelen.com CNAME .
+i.ecobot.com CNAME .
 i.edwardangert.com CNAME .
 i.embedacal.com CNAME .
 i.embrnote.com CNAME .
@@ -3274,6 +3389,7 @@ i.peptideplace.net CNAME .
 i.perpforge.com CNAME .
 i.pinsflow.com CNAME .
 i.platform.connexionmobility.com CNAME .
+i.playnightmare.app CNAME .
 i.pneuma.club CNAME .
 i.production.hyperflow.global CNAME .
 i.professorjosesilveira.com CNAME .
@@ -3281,6 +3397,7 @@ i.pullreport.com CNAME .
 i.quilltr.com CNAME .
 i.qvcomer.com CNAME .
 i.rasumi.app CNAME .
+i.reflecto.dev CNAME .
 i.rescuespot.com CNAME .
 i.rewinding.com CNAME .
 i.rideskills.bike CNAME .
@@ -3361,6 +3478,7 @@ ingest.physicl.io CNAME .
 ingest.sendsawa.com CNAME .
 ingest.unifygtm.com CNAME .
 injest.thewishlist.pro CNAME .
+ink.graphixos.com CNAME .
 ink.lunarcana.app CNAME .
 insight.snapmonster.io CNAME .
 insight.summerworldltd.com CNAME .
@@ -3390,6 +3508,7 @@ ix-e.inerxia.co CNAME .
 ix.indexync.com CNAME .
 ix.qafiyah.com CNAME .
 ixd.dfwall.com CNAME .
+j.3alarmlabs.com CNAME .
 j.aba.dev CNAME .
 j.abbika.com CNAME .
 j.aboon.com CNAME .
@@ -3405,6 +3524,7 @@ j.bangkokpride.world CNAME .
 j.beforethebooth.com CNAME .
 j.bellevillesystems.com CNAME .
 j.blended-teaching.com CNAME .
+j.boltfox.net CNAME .
 j.calipxo.com CNAME .
 j.carebox.org CNAME .
 j.chevyphillip.tech CNAME .
@@ -3448,8 +3568,10 @@ j.inmindo.com CNAME .
 j.javiero.me CNAME .
 j.joinoasis.com CNAME .
 j.jordanmryyan.com CNAME .
+j.justmobile.ch CNAME .
 j.kanguroseguro.com CNAME .
 j.lairo.ai CNAME .
+j.land-stats.com CNAME .
 j.lens.thoughtindustries.com CNAME .
 j.lightfolio.com CNAME .
 j.limitlessgrowth.co CNAME .
@@ -3479,6 +3601,7 @@ j.novamusic.ai CNAME .
 j.nuancelabs.ai CNAME .
 j.okou.io CNAME .
 j.omnipanda.ai CNAME .
+j.omphalis.ai CNAME .
 j.ontora.com CNAME .
 j.ostraventures.com CNAME .
 j.partnertax.ai CNAME .
@@ -3550,11 +3673,13 @@ jk.bitsandletters.com CNAME .
 jkn.ity.ph CNAME .
 jmgq.creatorurls.com CNAME .
 jobs.traducciones247.com CNAME .
+jorb.myjobkeeper.com CNAME .
 js.minicart.com CNAME .
 js.minicartdev.com CNAME .
 jud.langlocker.com CNAME .
 jump.storyview.io CNAME .
 k-us.chattermill.com CNAME .
+k.abcn.com CNAME .
 k.actcon.net CNAME .
 k.adaptcycling.com CNAME .
 k.aerotalon.com CNAME .
@@ -3651,8 +3776,10 @@ k.ileafsolutions.com CNAME .
 k.inkloom.io CNAME .
 k.islandhub.io CNAME .
 k.it-jim.com CNAME .
+k.jellypod.ai CNAME .
 k.jellypod.com CNAME .
 k.jetpackworkflow.com CNAME .
+k.jmrcycling.com CNAME .
 k.juleeho.com CNAME .
 k.katasa.io CNAME .
 k.keen.social CNAME .
@@ -3732,6 +3859,7 @@ k.signglasses.com CNAME .
 k.silklashempire.com CNAME .
 k.smilejump.com CNAME .
 k.societyprotocol.io CNAME .
+k.sonazine.com CNAME .
 k.sonderguide.app CNAME .
 k.soso.sh CNAME .
 k.spicos.com CNAME .
@@ -3746,8 +3874,8 @@ k.sunbizdaily.com CNAME .
 k.superparent.io CNAME .
 k.teio.ai CNAME .
 k.telluridehomewatch.com CNAME .
+k.tendor.ai CNAME .
 k.text-my-wedding.com CNAME .
-k.thatsmyish.com CNAME .
 k.theatlasnetwork.ai CNAME .
 k.thedogwood.com CNAME .
 k.thehouse.game CNAME .
@@ -3760,6 +3888,7 @@ k.useproviso.com CNAME .
 k.userscape.com CNAME .
 k.utel.edu.mx CNAME .
 k.velanir.ai CNAME .
+k.velozerp.com CNAME .
 k.vemcon.com.br CNAME .
 k.vendingvillage.com CNAME .
 k.verzo.com.br CNAME .
@@ -3821,6 +3950,7 @@ l.remarkdown.org CNAME .
 l.ring.io CNAME .
 l.rizzgen.ai CNAME .
 l.secroles.com CNAME .
+l.stack-games.com CNAME .
 l.stackmonsters.com CNAME .
 laguna.tru.fit CNAME .
 lake.databis.io CNAME .
@@ -3864,6 +3994,7 @@ loki.bifrost.gg CNAME .
 loop.crowdcontrol.live CNAME .
 lov.ben-novak.com CNAME .
 love.indietool.io CNAME .
+love.qrdragon.com CNAME .
 lp-e.lynkperformance.com CNAME .
 lprp.pasalapagina.com CNAME .
 lq.liquidinteractive.ai CNAME .
@@ -3892,7 +4023,9 @@ m.antithesis.com CNAME .
 m.app.nutriscan360.com CNAME .
 m.aramabul.com CNAME .
 m.archera.ai CNAME .
+m.arenyx.io CNAME .
 m.auramusic.ai CNAME .
+m.aurorabackcountry.com CNAME .
 m.axiom.co CNAME .
 m.babechat.ai CNAME .
 m.backfront.com.br CNAME .
@@ -3904,10 +4037,12 @@ m.brickscan.com CNAME .
 m.bucketmate.app CNAME .
 m.budgeee.app CNAME .
 m.byochieng.com CNAME .
+m.calferry.com CNAME .
 m.campingsorted.com CNAME .
 m.capellidangelo.com CNAME .
 m.capzula.com CNAME .
 m.cardvex.app CNAME .
+m.cartograph.ai CNAME .
 m.casepay.com.br CNAME .
 m.chain305.com CNAME .
 m.cheaterbusting.com CNAME .
@@ -3941,6 +4076,7 @@ m.getheyyou.com CNAME .
 m.getkells.com CNAME .
 m.getpathpilot.com CNAME .
 m.getprosperapp.com CNAME .
+m.glasscanvas.io CNAME .
 m.go-ironclad.com CNAME .
 m.golovkohomes.com CNAME .
 m.gotribal.ai CNAME .
@@ -3977,6 +4113,7 @@ m.lotohub.com.br CNAME .
 m.lunchmoney.app CNAME .
 m.luxos.ai CNAME .
 m.lymo.jp CNAME .
+m.lyzastudio.com CNAME .
 m.machine.fun CNAME .
 m.magicmonkei.com CNAME .
 m.mahimai.ca CNAME .
@@ -4013,6 +4150,7 @@ m.numberhive.org CNAME .
 m.offlinejack.com CNAME .
 m.omniease.ai CNAME .
 m.orchetta.com CNAME .
+m.orderpitstop.com CNAME .
 m.pane.money CNAME .
 m.paramasticar.com CNAME .
 m.parsea.io CNAME .
@@ -4032,6 +4170,7 @@ m.proscai.com CNAME .
 m.publicsectornetwork.com CNAME .
 m.punchpass.com CNAME .
 m.radii.com.mx CNAME .
+m.rcraready.com CNAME .
 m.readeo.com CNAME .
 m.reflection.network CNAME .
 m.reloca.co CNAME .
@@ -4100,6 +4239,7 @@ magic.scalar.com CNAME .
 magic.sprinkle.com CNAME .
 mainpony.mirando.ai CNAME .
 maluma.schooltoolz.com CNAME .
+manage.pelvia.me CNAME .
 manage.restorativecouch.com CNAME .
 mango.heycounsel.com CNAME .
 mango.hifihub.ai CNAME .
@@ -4152,6 +4292,7 @@ mm.thestartupopportunity.com CNAME .
 mmx.icly.app CNAME .
 mochi.mirrorxyz.com CNAME .
 mok.datalabs24.com CNAME .
+moneyball.howviolenceworks.com CNAME .
 morning.fillapp.ai CNAME .
 mostwanted.fadymoheb.com CNAME .
 mp.hubloom.io CNAME .
@@ -4159,6 +4300,7 @@ mp.moaspick.com CNAME .
 mp.spinquest.com CNAME .
 mph.foxdavoid.com CNAME .
 mpt.melodicpal.ai CNAME .
+mrhowl.fusky.pet CNAME .
 mrp.co.ing CNAME .
 mrp.sendas.org CNAME .
 ms.crescentgarden.com CNAME .
@@ -4189,6 +4331,7 @@ n.agoraintel.com CNAME .
 n.alavon365.com CNAME .
 n.alizeai.co CNAME .
 n.alopoth.com CNAME .
+n.amvinaspa.com CNAME .
 n.annply.com CNAME .
 n.antimattrlabs.com CNAME .
 n.approveit.today CNAME .
@@ -4218,6 +4361,7 @@ n.chicagosc.com CNAME .
 n.cincottachemist.com.au CNAME .
 n.clubspons.app CNAME .
 n.conduitgaming.com CNAME .
+n.corporateshill.com CNAME .
 n.courtsapp.com CNAME .
 n.craftsing.com CNAME .
 n.dailypowers.com.au CNAME .
@@ -4225,6 +4369,7 @@ n.dealrush.ai CNAME .
 n.desenfreno.co CNAME .
 n.dev.dual7.ai CNAME .
 n.diffbeats.com CNAME .
+n.discolike.com CNAME .
 n.djrenkun.com.au CNAME .
 n.dog.directory CNAME .
 n.draw.tr CNAME .
@@ -4364,9 +4509,11 @@ n.stopover.cc CNAME .
 n.storista.io CNAME .
 n.sunday-spore.com CNAME .
 n.suraasa.com CNAME .
+n.sync.camera CNAME .
 n.tangent.place CNAME .
 n.tempo.new CNAME .
 n.temprr.trade CNAME .
+n.teotti.com CNAME .
 n.terrywhitechemmart.com.au CNAME .
 n.thedar.ai CNAME .
 n.thetuneapp.com CNAME .
@@ -4377,6 +4524,7 @@ n.upcheck.in CNAME .
 n.useclearday.com CNAME .
 n.useintegral.com CNAME .
 n.veniplatform.com CNAME .
+n.vericog.io CNAME .
 n.vers1ons.com CNAME .
 n.videoath.com CNAME .
 n.viralswipefile.com CNAME .
@@ -4414,6 +4562,7 @@ ntsh.taxfyle.com CNAME .
 numbers.osis.co CNAME .
 nunu.mrbenchman.com CNAME .
 nurim.pulse.syntopia.co.id CNAME .
+nx.nextgearfittingstudios.com CNAME .
 nx2458.vivident.xyz CNAME .
 o.bevyl.ai CNAME .
 o.brickbuilder.ai CNAME .
@@ -4423,6 +4572,7 @@ o.linewhale.com CNAME .
 o.lyvin.co CNAME .
 o.mosaicbook.design CNAME .
 o.osis.dev CNAME .
+o.pareidoliaapp.com CNAME .
 o.redbark.com CNAME .
 o.senro.ai CNAME .
 o.sillytea.com CNAME .
@@ -4437,6 +4587,7 @@ ob.pageplane.app CNAME .
 obiwan.noctisreader.app CNAME .
 obs.channelos.tv CNAME .
 obs.keshav.jp CNAME .
+obs.linchpin.com CNAME .
 obs.realengineer.dev CNAME .
 obs.trild.org CNAME .
 obs.witness.ai CNAME .
@@ -4469,6 +4620,7 @@ oop.wintry.io CNAME .
 opd.oplantia.com CNAME .
 oracle.nayansawyer.com CNAME .
 oracle.readquest.ai CNAME .
+orb.3degreesinc.com CNAME .
 orbit.mycoolhome.com.au CNAME .
 orbit.steinproduct.com CNAME .
 orthoascend.theartofbraces.com CNAME .
@@ -4484,6 +4636,7 @@ ox.rough.app CNAME .
 oz.geekpulp.co.nz CNAME .
 oz.inbloom.team CNAME .
 oz.locabulary.fun CNAME .
+p-assets.altbot.app CNAME .
 p-qa.optisigns.com CNAME .
 p-utils.trainwell.net CNAME .
 p.1ads.dev CNAME .
@@ -4505,6 +4658,7 @@ p.alinebrasil.beauty CNAME .
 p.allmcps.com CNAME .
 p.alowh.com CNAME .
 p.alphapilot.tech CNAME .
+p.altacg.com CNAME .
 p.amandocasa.com CNAME .
 p.amical.ai CNAME .
 p.ampify.app CNAME .
@@ -4519,7 +4673,9 @@ p.asia.storage CNAME .
 p.asoma.app CNAME .
 p.assetplan.cl CNAME .
 p.atip.ca CNAME .
+p.atlensa.com CNAME .
 p.aurascan.co CNAME .
+p.automate811.com CNAME .
 p.autoreelapp.com CNAME .
 p.autosnuevos.mx CNAME .
 p.ayso13.org CNAME .
@@ -4538,6 +4694,7 @@ p.bisecthosting.com CNAME .
 p.bithotel.io CNAME .
 p.bitscale.ai CNAME .
 p.bizora.ai CNAME .
+p.blackflag.design CNAME .
 p.blinkops.com CNAME .
 p.bloodbalancenow.com CNAME .
 p.blu.direct CNAME .
@@ -4574,6 +4731,7 @@ p.clinicalmatchme.com CNAME .
 p.clipflow.co CNAME .
 p.clipping.escape-labs.com CNAME .
 p.clobr.io CNAME .
+p.codeotter.io CNAME .
 p.coinstats.app CNAME .
 p.commert.com CNAME .
 p.compare24.net CNAME .
@@ -4641,6 +4799,7 @@ p.feesdesk.com CNAME .
 p.fencly.io CNAME .
 p.fightbot.app CNAME .
 p.finapartner.com CNAME .
+p.finxiety.com CNAME .
 p.fishtankworld.com CNAME .
 p.fleeto.com.ar CNAME .
 p.flightdeals.net CNAME .
@@ -4658,6 +4817,7 @@ p.getflippd.com CNAME .
 p.getloreo.com CNAME .
 p.getplug.ai CNAME .
 p.gingercontrol.com CNAME .
+p.glacierlens.com CNAME .
 p.goblinshelf.com CNAME .
 p.gohangtime.com CNAME .
 p.gotcha.md CNAME .
@@ -4780,6 +4940,7 @@ p.moneypickle.com CNAME .
 p.monolith.music CNAME .
 p.more-ai.net CNAME .
 p.mountthat.com CNAME .
+p.mpathic.dev CNAME .
 p.mple.ai CNAME .
 p.mtsurfaceprotectors.com CNAME .
 p.mubert.com CNAME .
@@ -4787,6 +4948,7 @@ p.musicacademy.org CNAME .
 p.mychat.is CNAME .
 p.mycond.com.br CNAME .
 p.myscpcare.com CNAME .
+p.mysterity.com CNAME .
 p.mystockpicker.co CNAME .
 p.name.com CNAME .
 p.nard.uk CNAME .
@@ -4800,6 +4962,7 @@ p.neuron.com CNAME .
 p.newlynamed.com CNAME .
 p.niknak.com CNAME .
 p.nodeops.xyz CNAME .
+p.nooks.bpmct.net CNAME .
 p.novabench.com CNAME .
 p.nowbookit.com CNAME .
 p.nphire.com CNAME .
@@ -4810,6 +4973,7 @@ p.ohmydividends.com CNAME .
 p.oneproduct.dev CNAME .
 p.openhunts.com CNAME .
 p.opstech.org CNAME .
+p.optiondata.io CNAME .
 p.orbitalfarmstead.com CNAME .
 p.ordify.ai CNAME .
 p.otakuu.app CNAME .
@@ -4899,6 +5063,7 @@ p.rwazi.com CNAME .
 p.saadm.com CNAME .
 p.salaryindex.ng CNAME .
 p.salesrevv.com CNAME .
+p.sancapro.com CNAME .
 p.sapienscare.com CNAME .
 p.sassguard.app CNAME .
 p.sauna.ai CNAME .
@@ -4919,6 +5084,7 @@ p.shams-almaarifa.iq CNAME .
 p.sharebills.app CNAME .
 p.sharedsmsinbox.com CNAME .
 p.shipdotnet.com CNAME .
+p.shopducky.com CNAME .
 p.shopney.co CNAME .
 p.shotsignalgolf.com CNAME .
 p.sifende.com.py CNAME .
@@ -4967,6 +5133,7 @@ p.superserve.ai CNAME .
 p.svc.berrybyte.net CNAME .
 p.swayformations.com CNAME .
 p.swebsy.com CNAME .
+p.switchboard.live CNAME .
 p.tastyvox.com CNAME .
 p.tealhealth.co CNAME .
 p.teamily.ai CNAME .
@@ -5005,7 +5172,9 @@ p.trufittalent.com CNAME .
 p.trusspayments.com CNAME .
 p.tryhamster.com CNAME .
 p.tryrefer.com CNAME .
+p.ts.app CNAME .
 p.tumomento.com CNAME .
+p.twinsunsolutions.com CNAME .
 p.twizl.com CNAME .
 p.ugc.escape-labs.com CNAME .
 p.ullatchi.in CNAME .
@@ -5021,6 +5190,7 @@ p.usestring.ai CNAME .
 p.vaas.live CNAME .
 p.vacatia.com CNAME .
 p.vault.fm CNAME .
+p.vela.nu CNAME .
 p.verdigris.co CNAME .
 p.veribreak.io CNAME .
 p.vestaboard.com CNAME .
@@ -5042,6 +5212,7 @@ p.wefunder.com CNAME .
 p.whautomate.com CNAME .
 p.widde.io CNAME .
 p.widgo.ai CNAME .
+p.wiidz.com CNAME .
 p.wishlane.net CNAME .
 p.withkaleo.com CNAME .
 p.wizer-training.com CNAME .
@@ -5052,6 +5223,7 @@ p.youleey.com CNAME .
 p.zachkrall.com CNAME .
 p.zenhome.ai CNAME .
 p.zenlyfinancial.com CNAME .
+p.zennopay.com CNAME .
 p.zephyphone.com CNAME .
 p.zivosports.tv CNAME .
 p.zuperpro.com CNAME .
@@ -5130,6 +5302,7 @@ ph.accrual.com CNAME .
 ph.aiirconsulting.com CNAME .
 ph.amdesign.solutions CNAME .
 ph.app.twinknowledge.com CNAME .
+ph.artspeedshop.com CNAME .
 ph.aspire.io CNAME .
 ph.atlt.in CNAME .
 ph.aweber.com CNAME .
@@ -5150,9 +5323,11 @@ ph.copado.bet CNAME .
 ph.crgverif.koa-dev.fr CNAME .
 ph.darkgrade.com CNAME .
 ph.dashboard.usestable.com CNAME .
+ph.designmania.io CNAME .
 ph.doc2lang.com CNAME .
 ph.elevatewith.com CNAME .
 ph.emurj.com CNAME .
+ph.enform.co CNAME .
 ph.etalasepro.com CNAME .
 ph.everesteer.ai CNAME .
 ph.evquotes.ca CNAME .
@@ -5174,6 +5349,7 @@ ph.gigstack.pro CNAME .
 ph.gohfd.com CNAME .
 ph.goldenhourpools.com CNAME .
 ph.guestpostwatch.com CNAME .
+ph.hellowriter.ai CNAME .
 ph.heychappie.com CNAME .
 ph.heyy.io CNAME .
 ph.hubble.com CNAME .
@@ -5200,6 +5376,7 @@ ph.maker.studio CNAME .
 ph.mandarinforge.com CNAME .
 ph.mandirvandana.com CNAME .
 ph.meetyourevie.com CNAME .
+ph.merze.io CNAME .
 ph.mexicanosendublin.com CNAME .
 ph.mixpeek.com CNAME .
 ph.moderngoodwitch.com CNAME .
@@ -5302,6 +5479,7 @@ phog.s.id CNAME .
 phog.simpla.club CNAME .
 php.capy.ai CNAME .
 php.djfindr.com CNAME .
+phprod.greenhausmanagement.com CNAME .
 phr.doppler.com CNAME .
 phreply.commandreopen.com CNAME .
 phrox.smartpsx.com CNAME .
@@ -5322,6 +5500,7 @@ pht.singee.site CNAME .
 pht.vetcove.com CNAME .
 phtd.policyden.com CNAME .
 phtp.triplesession.com CNAME .
+phtrack.proxyindustry.com CNAME .
 phx.domaloans.com CNAME .
 phz.zixianchen.com CNAME .
 pi.pikaicons.com CNAME .
@@ -5495,6 +5674,7 @@ pulse.wazapin.com CNAME .
 pulse.wisergoat.com CNAME .
 pulse.yannglt.com CNAME .
 pussy.myaisluts.com CNAME .
+pv.myinvite.in CNAME .
 pv.valkya.in CNAME .
 pv3beacon.priorityview.com CNAME .
 pwt.eve.legal CNAME .
@@ -5545,6 +5725,7 @@ r.amissa.com CNAME .
 r.amtdigital.com.au CNAME .
 r.annuities.net CNAME .
 r.any.market CNAME .
+r.anyfold.ai CNAME .
 r.apppricer.com CNAME .
 r.appy.ai CNAME .
 r.arisdetect.com.au CNAME .
@@ -5559,8 +5740,10 @@ r.axionquant.com CNAME .
 r.backlogshuffle.com CNAME .
 r.bar-savvy.com CNAME .
 r.basis1.tech CNAME .
+r.batwise.ai CNAME .
 r.benjaminrgregory.com CNAME .
 r.beyonders.studio CNAME .
+r.bft.llc CNAME .
 r.biblioscan.ai CNAME .
 r.bidsstack.com CNAME .
 r.blitzpanel.com CNAME .
@@ -5609,6 +5792,7 @@ r.desk-mate.ai CNAME .
 r.dgh42.com CNAME .
 r.digital8.com.au CNAME .
 r.docebo.com CNAME .
+r.domainsystems.us CNAME .
 r.doorkeep.co CNAME .
 r.doromind.com CNAME .
 r.dover.com CNAME .
@@ -5699,6 +5883,7 @@ r.joshuabooth.nz CNAME .
 r.kasava.dev CNAME .
 r.kazoom.ai CNAME .
 r.kickoff.sh CNAME .
+r.kikitoru.app CNAME .
 r.kindest.com CNAME .
 r.kissflow.com CNAME .
 r.kitmeechaihealth.com CNAME .
@@ -5732,6 +5917,7 @@ r.moodpalz.com CNAME .
 r.motthouse.com CNAME .
 r.multipeer.com CNAME .
 r.multipeer.sh CNAME .
+r.mydatatimeline.com CNAME .
 r.myhomecat.com CNAME .
 r.name-reason.com CNAME .
 r.ndaxdefence.com CNAME .
@@ -5750,6 +5936,7 @@ r.pantryclub.co.za CNAME .
 r.penieltech.com CNAME .
 r.perkifi.com CNAME .
 r.pineapplemusiclab.com CNAME .
+r.pixiedustpathfinder.com CNAME .
 r.planerange.com CNAME .
 r.planless.life CNAME .
 r.plasmolab.com CNAME .
@@ -5789,6 +5976,7 @@ r.roadshowstaffing.com CNAME .
 r.romegadigital.com CNAME .
 r.roomgen.art CNAME .
 r.rosterholdings.com CNAME .
+r.runconverge.com CNAME .
 r.sassy-dog.com CNAME .
 r.scaled.llc CNAME .
 r.scarce-resources.com CNAME .
@@ -5877,6 +6065,7 @@ re.clearly-ai.com CNAME .
 re.getdriive.com CNAME .
 re.playyy.ai CNAME .
 realtalk.talk2meapp.org CNAME .
+receipts.couponstackle.com CNAME .
 record.gethamyan.ir CNAME .
 reef.sharkwebsites.com CNAME .
 reflect.kombai.com CNAME .
@@ -5954,6 +6143,7 @@ relay.marketwurks.com CNAME .
 relay.mentormaam.in CNAME .
 relay.mevora.com CNAME .
 relay.mighty.coupons CNAME .
+relay.miosports.app CNAME .
 relay.muddlewise.com CNAME .
 relay.mundoasiatours.com CNAME .
 relay.nextpick.io CNAME .
@@ -5974,6 +6164,7 @@ relay.reedapt.com CNAME .
 relay.referlex.com CNAME .
 relay.refermate.com CNAME .
 relay.remotivated.com CNAME .
+relay.spidra.io CNAME .
 relay.stimpak.com CNAME .
 relay.sulihuli.com CNAME .
 relay.sweetjohnband.com CNAME .
@@ -5983,6 +6174,7 @@ relay.teleport.jp CNAME .
 relay.tendeta.io CNAME .
 relay.tickernerd.com CNAME .
 relay.toeflhq.dev CNAME .
+relay.tradedupe.com CNAME .
 relay.trivogame.com CNAME .
 relay.tryoutlayr.com CNAME .
 relay.vacayandco.com CNAME .
@@ -6000,6 +6192,7 @@ replay.sarasanalytics.com CNAME .
 report.kandememories.com CNAME .
 reporting.ghostai.one CNAME .
 repro.interactlabs.ai CNAME .
+resources.panel.net.au CNAME .
 rets.talentree.world CNAME .
 reverse-proxy.st3.codes CNAME .
 reverse.boomerangme.com CNAME .
@@ -6082,6 +6275,7 @@ s.bpmcalc.com CNAME .
 s.brandrap.com CNAME .
 s.bridgeus.co CNAME .
 s.build2go.com CNAME .
+s.bulkloads.com CNAME .
 s.bylinedocs.com CNAME .
 s.careersincreative.com CNAME .
 s.castform.com CNAME .
@@ -6151,6 +6345,7 @@ s.honorsociety.org CNAME .
 s.hookandbarrel.com CNAME .
 s.hotwatershop.co.nz CNAME .
 s.hypertools.so CNAME .
+s.insighthealth.ai CNAME .
 s.internode.ai CNAME .
 s.jobsupi.com CNAME .
 s.joindandelion.com CNAME .
@@ -6169,6 +6364,8 @@ s.loteperfecto.com CNAME .
 s.lsatjournal.com CNAME .
 s.ltw.org CNAME .
 s.mad-kitty.dev CNAME .
+s.madeezi.com CNAME .
+s.manusbio.com CNAME .
 s.mapstack.io CNAME .
 s.marazul.app CNAME .
 s.medleafdelivery.com CNAME .
@@ -6184,10 +6381,12 @@ s.new-wave.ai CNAME .
 s.nexlabs.co CNAME .
 s.nextdocs.io CNAME .
 s.nicelasers.com CNAME .
+s.nihilists.net CNAME .
 s.ninjasproxy.com CNAME .
 s.nopotions.com CNAME .
 s.northernbroadcasting.com CNAME .
 s.oceano-rentals.com CNAME .
+s.odav.io CNAME .
 s.oddr.ai CNAME .
 s.oddstudio.mx CNAME .
 s.omneky.com CNAME .
@@ -6198,11 +6397,14 @@ s.pitchghost.com CNAME .
 s.podmenu.app CNAME .
 s.posteagle.ai CNAME .
 s.preperc.com CNAME .
+s.preprod.secure.haventreebank.com CNAME .
 s.pressreacher.com CNAME .
+s.presta-max.com CNAME .
 s.promobrusque.com.br CNAME .
 s.quantbrasil.com.br CNAME .
 s.ramus.dev CNAME .
 s.reelang.com CNAME .
+s.reelang.fr CNAME .
 s.reengagehq.com CNAME .
 s.regie.ai CNAME .
 s.renamq.com CNAME .
@@ -6238,6 +6440,7 @@ s.solanadeads.com CNAME .
 s.sourcegraph.com CNAME .
 s.spacerrx.com CNAME .
 s.spectacularhotelviews.com CNAME .
+s.statflip.app CNAME .
 s.stet.sh CNAME .
 s.stillnovel.com CNAME .
 s.streamable.run CNAME .
@@ -6261,6 +6464,7 @@ s.therentflow.com CNAME .
 s.tikitaco.technology CNAME .
 s.tlfapparel.com CNAME .
 s.trainfarren.com CNAME .
+s.tranquil.healthcare CNAME .
 s.transcribee.io CNAME .
 s.treasury.sh CNAME .
 s.trovescore.com CNAME .
@@ -6268,6 +6472,7 @@ s.trymira.com CNAME .
 s.tryvinci.com CNAME .
 s.turboesim.com CNAME .
 s.twiceme.com CNAME .
+s.uat.secure.haventreebank.com CNAME .
 s.usebrief.com CNAME .
 s.vaultaire.app CNAME .
 s.veeras.com.br CNAME .
@@ -6301,6 +6506,7 @@ sb.lestas.jp CNAME .
 sc.homekeepr.co CNAME .
 science.decisiondeskhq.com CNAME .
 science.verialabs.com CNAME .
+scripts.autopal.top CNAME .
 sd-staging.summon.dev CNAME .
 sd.happyliving.lat CNAME .
 sdk-a.service-now.com CNAME .
@@ -6359,6 +6565,7 @@ sm.allaccessmover.com CNAME .
 sm.buddandcompany.com CNAME .
 sm.dth.com CNAME .
 snoopy.tryzimp.com CNAME .
+snout.mentorhog.com CNAME .
 sonar.juliensauctions.com CNAME .
 sonic.1chat.com CNAME .
 sonic.beautysociety.com CNAME .
@@ -6417,6 +6624,7 @@ sub.letshang.co CNAME .
 sup.wrld.tech CNAME .
 support.recallhaven.com CNAME .
 surveillance-van.hocdi.link CNAME .
+suspiscious-cactus.setsail.ca CNAME .
 svc.capycontent.xyz CNAME .
 svc.devcatalog.com CNAME .
 svp.draftedos.com CNAME .
@@ -6431,6 +6639,7 @@ sync.reeve.pet CNAME .
 sync.trueroyalties.com CNAME .
 sync.vulntracker.io CNAME .
 sys.fuolio.com CNAME .
+sz.seezo.io CNAME .
 t-fb.fregeau.builders CNAME .
 t-p.usereplier.com CNAME .
 t-staging.planemugs.com CNAME .
@@ -6455,6 +6664,7 @@ t.advisnetwork.com CNAME .
 t.aerosim.io CNAME .
 t.affolder.dev CNAME .
 t.afnizarnur.com CNAME .
+t.aftercheck.app CNAME .
 t.aftermarkets.in CNAME .
 t.agentcard.sh CNAME .
 t.agenticcoding.school CNAME .
@@ -6483,10 +6693,12 @@ t.amaid.co CNAME .
 t.amandeeps.net CNAME .
 t.amika.dev CNAME .
 t.amirahnasihah.my CNAME .
+t.amperecreativegroup.com CNAME .
 t.amumtomum.com CNAME .
 t.anapan.ai CNAME .
 t.anarlog.so CNAME .
 t.angelfireskiandride.com CNAME .
+t.angelsearch.io CNAME .
 t.aninix.com CNAME .
 t.anitya.space CNAME .
 t.ankigammon.com CNAME .
@@ -6510,6 +6722,8 @@ t.argopeptides.com CNAME .
 t.arjunmahableshwarkar.com CNAME .
 t.ark-stem.com CNAME .
 t.arkmedia.org CNAME .
+t.artifactreview.com CNAME .
+t.artyphonic.com CNAME .
 t.arulvalananto.fyi CNAME .
 t.askallchat.com CNAME .
 t.askbenny.ca CNAME .
@@ -6535,6 +6749,7 @@ t.axissaunas.com CNAME .
 t.axonixtools.com CNAME .
 t.axospeptides.com CNAME .
 t.bakeprofit.com CNAME .
+t.balitrekkingexploration.com CNAME .
 t.bambooks.ai CNAME .
 t.bankercr.com CNAME .
 t.baronimoveis.com.br CNAME .
@@ -6571,6 +6786,7 @@ t.bizscout.com CNAME .
 t.bjjnotes.app CNAME .
 t.blastoffagency.com CNAME .
 t.bleon.net CNAME .
+t.blindcast.dev CNAME .
 t.blink.new CNAME .
 t.blitzcribe.com CNAME .
 t.blockbenchworkshop.com CNAME .
@@ -6666,6 +6882,7 @@ t.codebhaav.in CNAME .
 t.codevelocity.academy CNAME .
 t.cognovo.expert CNAME .
 t.cohley.com CNAME .
+t.colleenreiland.com CNAME .
 t.college-find.com CNAME .
 t.comfy.org CNAME .
 t.commentguard.io CNAME .
@@ -6695,6 +6912,7 @@ t.costcompass.cc CNAME .
 t.cottamsskishops.com CNAME .
 t.cozyclay.org CNAME .
 t.cozycoloring.org CNAME .
+t.cp-church.org CNAME .
 t.craftulator.com CNAME .
 t.credibila.com CNAME .
 t.crieseudoguinho.com CNAME .
@@ -6799,6 +7017,7 @@ t.elebean.com CNAME .
 t.eleicoes.dev CNAME .
 t.elorah.app CNAME .
 t.elouan.xyz CNAME .
+t.emailgic.com CNAME .
 t.emeral.cl CNAME .
 t.emergentai.ca CNAME .
 t.emuholidayhire.com.au CNAME .
@@ -6825,6 +7044,7 @@ t.eventory.ai CNAME .
 t.everpurple.kr CNAME .
 t.eversource.app CNAME .
 t.evidence.studio CNAME .
+t.exhibithub.com CNAME .
 t.exodus-translations.ff0000.cz CNAME .
 t.experthire.ai CNAME .
 t.exportnet.ca CNAME .
@@ -6880,6 +7100,7 @@ t.forgewaygolf.com CNAME .
 t.fortuna.pe CNAME .
 t.fortunefoes.com CNAME .
 t.foundframe.com CNAME .
+t.fountain-bio.com CNAME .
 t.fountain.com CNAME .
 t.foxstorex.com CNAME .
 t.fragranxe.com CNAME .
@@ -6898,6 +7119,7 @@ t.funclickgames.com CNAME .
 t.furfinder.cc CNAME .
 t.fusehealth.com CNAME .
 t.futtem.com CNAME .
+t.futureofnycdesign.com CNAME .
 t.fuzzyfoundry.com CNAME .
 t.gammix.ai CNAME .
 t.garmentsystem.com CNAME .
@@ -6955,6 +7177,7 @@ t.guaqai.me CNAME .
 t.guarubor.com.br CNAME .
 t.gutsy.so CNAME .
 t.gwarchive.xyz CNAME .
+t.gymcreatives.com CNAME .
 t.hackayork.com CNAME .
 t.hagicode.com CNAME .
 t.halovoice.app CNAME .
@@ -7029,9 +7252,11 @@ t.itsyourap.dev CNAME .
 t.iuspro.com CNAME .
 t.jadejuris.com.br CNAME .
 t.jalapeno.info CNAME .
+t.jawar.om CNAME .
 t.jede.io CNAME .
 t.jetpacglobal.com CNAME .
 t.jibhop.com CNAME .
+t.joinfountain.health CNAME .
 t.joinjolly.com CNAME .
 t.joinsmartschool.com CNAME .
 t.joovoice.com CNAME .
@@ -7051,6 +7276,7 @@ t.kanishksachdev.com CNAME .
 t.kanzyschool.com CNAME .
 t.karbeam.com CNAME .
 t.karmnetra.com CNAME .
+t.keepupai.co CNAME .
 t.kelimetostu.com CNAME .
 t.keyhook.com CNAME .
 t.kidswriting.ai CNAME .
@@ -7068,11 +7294,14 @@ t.knoott.com CNAME .
 t.knowable.ca CNAME .
 t.knowkancer.com CNAME .
 t.knowyourcompany.ai CNAME .
+t.knuble.com CNAME .
 t.kokoai.im CNAME .
 t.kompyutah.com CNAME .
 t.kono.gg CNAME .
 t.kowica.com CNAME .
 t.kpopphotocard.com CNAME .
+t.kurio.health CNAME .
+t.kwilo.ai CNAME .
 t.kyro.app CNAME .
 t.l.wizards.foundation CNAME .
 t.labelme.io CNAME .
@@ -7111,6 +7340,7 @@ t.litecodetechnologies.com CNAME .
 t.litepages.dev CNAME .
 t.lithic.com CNAME .
 t.littlebank.io CNAME .
+t.littlechef.co CNAME .
 t.littlelegends.app CNAME .
 t.littlesurprise.app CNAME .
 t.livecue.net CNAME .
@@ -7120,6 +7350,7 @@ t.loamrideconditions.com CNAME .
 t.localprospects.ai CNAME .
 t.locklab.co CNAME .
 t.logitrack.live CNAME .
+t.loraverse.io CNAME .
 t.loschagualos.org CNAME .
 t.lost.ie CNAME .
 t.lostandfound.io CNAME .
@@ -7150,6 +7381,7 @@ t.manifestme.me CNAME .
 t.mantra.gonewx.com CNAME .
 t.maple.inc CNAME .
 t.mapninja.io CNAME .
+t.marbleblueprint.com CNAME .
 t.marbleheaddata.org CNAME .
 t.maringanaplanta.com.br CNAME .
 t.marketbyorder.com CNAME .
@@ -7177,11 +7409,14 @@ t.meetmaev.com CNAME .
 t.mekongcommunication.vn CNAME .
 t.mektub.app CNAME .
 t.melasfunerals.com CNAME .
+t.mem0docs.xyz CNAME .
 t.memax.app CNAME .
 t.membase.so CNAME .
 t.members.shunpachi.jp CNAME .
+t.mentormarg.com CNAME .
 t.meowocr.com CNAME .
 t.merena.com CNAME .
+t.merklescience.com CNAME .
 t.merugifting.com CNAME .
 t.metservice.com CNAME .
 t.meuofx.com CNAME .
@@ -7189,12 +7424,14 @@ t.mewsek.com CNAME .
 t.michaelliendo.com CNAME .
 t.mijome.com CNAME .
 t.milegadolatam.com CNAME .
+t.mindfulcircle.org CNAME .
 t.minimalmockups.com CNAME .
 t.minutecryptic.com CNAME .
 t.mira-hr.com CNAME .
 t.mirra.my CNAME .
 t.missoulatonight.com CNAME .
 t.misteriosdaalma.com CNAME .
+t.mithilagrihudyog.com CNAME .
 t.mitra.run CNAME .
 t.miyu-ai.chat CNAME .
 t.mizuhr.com CNAME .
@@ -7265,8 +7502,10 @@ t.nilco-int.com CNAME .
 t.njav.fun CNAME .
 t.noblecasca.com CNAME .
 t.noclick.com CNAME .
+t.nolaforecast.org CNAME .
 t.nomici.ai CNAME .
 t.nontia.com CNAME .
+t.nosepickersanonymous.org CNAME .
 t.notah.ai CNAME .
 t.nothingbutflows.com CNAME .
 t.novawords.app CNAME .
@@ -7300,6 +7539,7 @@ t.ontreasure.com CNAME .
 t.onvid.ai CNAME .
 t.open-sam.com CNAME .
 t.openfactor.ai CNAME .
+t.openforfounders.info CNAME .
 t.openfret.com CNAME .
 t.openings.gg CNAME .
 t.opentools.fun CNAME .
@@ -7343,6 +7583,7 @@ t.pastedl.com CNAME .
 t.path42.com.br CNAME .
 t.patterai.app CNAME .
 t.patternflow.work CNAME .
+t.pausepray.app CNAME .
 t.pausly.ai CNAME .
 t.pawfectappointments.com CNAME .
 t.payerprice.com CNAME .
@@ -7351,6 +7592,7 @@ t.pazi.ai CNAME .
 t.pdblowers.com CNAME .
 t.pdfcourt.com CNAME .
 t.peakmap.today CNAME .
+t.peakpte.com CNAME .
 t.pedalbro.com CNAME .
 t.peec.ai CNAME .
 t.peelaway.io CNAME .
@@ -7395,7 +7637,9 @@ t.polishperfect.co CNAME .
 t.pollwork.us CNAME .
 t.poppinpress.com CNAME .
 t.porchivo.com CNAME .
+t.porradanutra.com CNAME .
 t.porta.cr CNAME .
+t.postlever.com CNAME .
 t.postzen.dev CNAME .
 t.posx.io CNAME .
 t.practicingtheway.org CNAME .
@@ -7418,6 +7662,7 @@ t.progressa.com CNAME .
 t.projectias.in CNAME .
 t.propelcollective.io CNAME .
 t.proplab.app CNAME .
+t.propscan.cr CNAME .
 t.propt.global CNAME .
 t.proquiro.com CNAME .
 t.prosperaloans.co.za CNAME .
@@ -7445,8 +7690,10 @@ t.rabot.us CNAME .
 t.radheshyamdas.com CNAME .
 t.radiustech.xyz CNAME .
 t.radmyk.com CNAME .
+t.rallypt.app CNAME .
 t.ramain.ai CNAME .
 t.randomwheelpicker.com CNAME .
+t.ranked.hk CNAME .
 t.ras.sh CNAME .
 t.rateupdate.io CNAME .
 t.ravennotes.app CNAME .
@@ -7462,6 +7709,7 @@ t.rebutl.io CNAME .
 t.recrutyx.com CNAME .
 t.redlift.it CNAME .
 t.reducezip.com CNAME .
+t.redvilla.tech CNAME .
 t.reelmagicapp.com CNAME .
 t.refera.com CNAME .
 t.refocusai.com CNAME .
@@ -7469,6 +7717,7 @@ t.reframedinsiders.com CNAME .
 t.relioncharging.com CNAME .
 t.remantis.com CNAME .
 t.removify.com CNAME .
+t.remplirpdf.fr CNAME .
 t.remstersleep.com CNAME .
 t.renatarabuha.com CNAME .
 t.rendercv.com CNAME .
@@ -7484,6 +7733,7 @@ t.resumejudge.com CNAME .
 t.retain.so CNAME .
 t.retrobrick.net CNAME .
 t.reviews-api.net CNAME .
+t.revmusic.com CNAME .
 t.rezzrv.com CNAME .
 t.ridekick.ai CNAME .
 t.rideready.app CNAME .
@@ -7492,6 +7742,7 @@ t.rigoris.io CNAME .
 t.rinleaf.com CNAME .
 t.risebots.io CNAME .
 t.rixx.app CNAME .
+t.rnetwork.live CNAME .
 t.roboratings.com CNAME .
 t.robowrite.ai CNAME .
 t.rocketlanguages.com CNAME .
@@ -7509,6 +7760,7 @@ t.royalegolfvacations.com CNAME .
 t.rubychat.app CNAME .
 t.ruhuaidj.com CNAME .
 t.rumble-video.download CNAME .
+t.runo.app CNAME .
 t.rvpme.com CNAME .
 t.ryanfitzpatrick.io CNAME .
 t.s2h9.dev CNAME .
@@ -7571,6 +7823,7 @@ t.shunkakinoki.com CNAME .
 t.shuttleflow.ph CNAME .
 t.siainvestimentos.com.br CNAME .
 t.sichang.xyz CNAME .
+t.sidebet.club CNAME .
 t.sideboard.gg CNAME .
 t.sifr.studio CNAME .
 t.sigmabrowser.com CNAME .
@@ -7602,8 +7855,10 @@ t.softlinkglobal.net CNAME .
 t.solainsurance.com CNAME .
 t.solar-monitor.app CNAME .
 t.soleiaskin.com CNAME .
+t.solomontax.ai CNAME .
 t.solvely.ai CNAME .
 t.sonmay.ru CNAME .
+t.soosh.io CNAME .
 t.soulstation.club CNAME .
 t.soundchecklive.io CNAME .
 t.sourclip.com CNAME .
@@ -7650,6 +7905,7 @@ t.studienkollegprep.com CNAME .
 t.studybucky.com CNAME .
 t.sugarfit.com CNAME .
 t.summation.com CNAME .
+t.summertimechi.guide CNAME .
 t.sundaynamaste.com CNAME .
 t.superebook.ai CNAME .
 t.supplyco.ai CNAME .
@@ -7667,7 +7923,9 @@ t.symmetrysauna.com CNAME .
 t.synnaxlabs.com CNAME .
 t.synoptiv.io CNAME .
 t.tabi.over40web.club CNAME .
+t.tacticaltarot.com CNAME .
 t.tagadapay.io CNAME .
+t.tagium.app CNAME .
 t.taihoadon.online CNAME .
 t.taksa.app CNAME .
 t.takumisushicwb.com.br CNAME .
@@ -7699,6 +7957,7 @@ t.tentacle.live CNAME .
 t.termplus.com.au CNAME .
 t.texassolarandroofingpros.com CNAME .
 t.text2latex.com CNAME .
+t.textdood.com CNAME .
 t.thaimoctra.vn CNAME .
 t.the-stock-swap.com CNAME .
 t.theaicmo.com CNAME .
@@ -7724,6 +7983,7 @@ t.tibiadozero.com.br CNAME .
 t.tickettimeline.com CNAME .
 t.tinyslowlife.com CNAME .
 t.tinytimes.co CNAME .
+t.tinyworks.io CNAME .
 t.tirejets.com CNAME .
 t.tldhut.com CNAME .
 t.toku.com CNAME .
@@ -7754,6 +8014,7 @@ t.trustedtv.com CNAME .
 t.truthwall.co CNAME .
 t.truxx.ai CNAME .
 t.tryascent.gg CNAME .
+t.trybackhouse.com CNAME .
 t.tryblend.ai CNAME .
 t.tryboiledpeanuts.com CNAME .
 t.trycook.ai CNAME .
@@ -7826,10 +8087,12 @@ t.vetalingo.com CNAME .
 t.vettingvault.com CNAME .
 t.vibelets.ai CNAME .
 t.vibes.game CNAME .
+t.vidastral.com CNAME .
 t.videoselz.com CNAME .
 t.vidtoanki.com CNAME .
 t.vietkitchenteahouse.com CNAME .
 t.viewington.com CNAME .
+t.vimu.dev CNAME .
 t.vireact.io CNAME .
 t.virtuaclinic.cl CNAME .
 t.visibletrader.com CNAME .
@@ -7840,6 +8103,7 @@ t.vitsky.art CNAME .
 t.vivoire.app CNAME .
 t.vivora.ai CNAME .
 t.vocal.solutions CNAME .
+t.vocara.live CNAME .
 t.voloai.co CNAME .
 t.voltsupplements.com CNAME .
 t.voqalize.com CNAME .
@@ -7869,6 +8133,7 @@ t.withautopilot.com CNAME .
 t.withjumpseat.com CNAME .
 t.wizardperks.com CNAME .
 t.wizecode.com.br CNAME .
+t.wmegle.com CNAME .
 t.wolfroots.com CNAME .
 t.womsy.app CNAME .
 t.woncards.com CNAME .
@@ -7887,6 +8152,7 @@ t.yachtly.com.sg CNAME .
 t.yapoli.com CNAME .
 t.yehia.tech CNAME .
 t.youarq.com CNAME .
+t.yours.jewelry CNAME .
 t.youth-job.ca CNAME .
 t.youtubesummaryapp.com CNAME .
 t.yuanapp.ai CNAME .
@@ -7915,6 +8181,7 @@ tailwind.collinpfeifer.dev CNAME .
 tak.kaojai.ai CNAME .
 take.misakistudio.io CNAME .
 takib.ghareeb.app CNAME .
+talk2me-t.grovelab.co CNAME .
 tamandua.rota.ninja CNAME .
 tapi.marthaia.com CNAME .
 taprph.tradearena.app CNAME .
@@ -7952,6 +8219,7 @@ this.theindianfirecalculator.com CNAME .
 thm.myprogressphotos.com CNAME .
 thp.jenni.ai CNAME .
 throughput.studystash.com CNAME .
+ticker.omnigenceam.com CNAME .
 tics.filefinity.com CNAME .
 tics.patentext.com CNAME .
 tide.gulfsider.com CNAME .
@@ -8012,6 +8280,7 @@ trace.dev.scoutehs.com CNAME .
 traces-dev.hirednow.ai CNAME .
 traces.hirednow.ai CNAME .
 track.brreakfree.com CNAME .
+track.openlotus.io CNAME .
 track.useinspect.com CNAME .
 track2.gonzoproxy.com CNAME .
 tracking.fotoscomia.com CNAME .
@@ -8040,6 +8309,7 @@ tt.albacore.ca CNAME .
 tt.alldeals.com CNAME .
 tt.brandexpand.ai CNAME .
 tt.constructity.com CNAME .
+tt.dser.io CNAME .
 tt.mythesis.ai CNAME .
 tta.ali2woo.com CNAME .
 ttt.tomexch.me CNAME .
@@ -8098,6 +8368,7 @@ ux.upfloai.com CNAME .
 ux.yr10.comeseeclay.app CNAME .
 uxp.atendo.cloud CNAME .
 v-an.reelshow.com CNAME .
+v-free.bettermen.io CNAME .
 v.5thdev.ai CNAME .
 v.addcal.co CNAME .
 v.adswipefile.com CNAME .
@@ -8150,6 +8421,7 @@ v.etchexpress.ai CNAME .
 v.evalumo.com CNAME .
 v.everyferry.com CNAME .
 v.facturia.mx CNAME .
+v.famus.si CNAME .
 v.firstquote.ai CNAME .
 v.fractional.engineer CNAME .
 v.frizerly.com CNAME .
@@ -8157,6 +8429,7 @@ v.fugo.ai CNAME .
 v.gamediscover.co CNAME .
 v.gearlendr.com CNAME .
 v.geobrowser.io CNAME .
+v.getovi.in CNAME .
 v.gimmecat.gg CNAME .
 v.gincana.app CNAME .
 v.givework.dev CNAME .
@@ -8177,6 +8450,7 @@ v.hyperfocus.in CNAME .
 v.ialex.com.ar CNAME .
 v.ibssusa.com CNAME .
 v.imperfectnostalgia.com CNAME .
+v.instantimpact.io CNAME .
 v.interviewstep.io CNAME .
 v.inthread.ai CNAME .
 v.investkaar.com CNAME .
@@ -8206,6 +8480,7 @@ v.manafoil.com CNAME .
 v.mappa.ai CNAME .
 v.mcpbinder.com CNAME .
 v.mentiohunt.com CNAME .
+v.merlinrouting.com CNAME .
 v.micah.chat CNAME .
 v.mindfort.ai CNAME .
 v.moonin.ai CNAME .
@@ -8217,6 +8492,7 @@ v.nettify.no CNAME .
 v.newtonhq.com CNAME .
 v.neyrio.com CNAME .
 v.nixlabs.com.au CNAME .
+v.nobuzz.io CNAME .
 v.novvel.co CNAME .
 v.octohog.com CNAME .
 v.offlineprotocol.com CNAME .
@@ -8230,6 +8506,7 @@ v.owm.ai CNAME .
 v.pabilisis.com CNAME .
 v.parairnos.com.co CNAME .
 v.paxcount.com CNAME .
+v.pay2gpt.com CNAME .
 v.paymentevolution.com CNAME .
 v.peptidesetup.com CNAME .
 v.personos.ai CNAME .
@@ -8288,6 +8565,7 @@ v.translatemanga.net CNAME .
 v.trybounty.ai CNAME .
 v.tsqbillboard.com CNAME .
 v.tuffnerds.net CNAME .
+v.tweakr.app CNAME .
 v.udemie.study CNAME .
 v.umeloans.com.au CNAME .
 v.uniquel.io CNAME .
@@ -8310,6 +8588,7 @@ v.yankx.com CNAME .
 v.ybor.ai CNAME .
 v.zanode.co.za CNAME .
 v.zerocode.zone CNAME .
+v.zoysoftware.com CNAME .
 v.zupay.in CNAME .
 validate-app.activory.com CNAME .
 var.elmohq.com CNAME .
@@ -8345,6 +8624,7 @@ w.appaloosa.tech CNAME .
 w.appybara.org CNAME .
 w.cheqq.ai CNAME .
 w.feltbound.com CNAME .
+w.getlitsaber.com CNAME .
 w.gu-api.com CNAME .
 w.leadobras.com CNAME .
 w.limenauth.dev CNAME .
@@ -8363,6 +8643,7 @@ walrus.watchful.co.nz CNAME .
 walterwhite.lat.vishwa.xyz CNAME .
 waph.waltz.team CNAME .
 wat.thocstock.com CNAME .
+watcher.earthone.io CNAME .
 wav.vedicastro.bot CNAME .
 web.radinai.com CNAME .
 web.theultimategamemaster.com CNAME .
@@ -8378,6 +8659,7 @@ weyland.g2xchange.com CNAME .
 wire.contadia.com CNAME .
 wire.tributi.com CNAME .
 wired.trg.fyi CNAME .
+wood.ellmtree.ai CNAME .
 woof.chill-dogs.com CNAME .
 wp.presspanel.net CNAME .
 wren.humtale.com CNAME .
@@ -8406,8 +8688,10 @@ x.faradaycompute.com CNAME .
 x.frameworkseo.com CNAME .
 x.genviz.ai CNAME .
 x.getpanta.com CNAME .
+x.getwrappedhealth.com CNAME .
 x.handlehub.app CNAME .
 x.hellomosey.com CNAME .
+x.intheloop.care CNAME .
 x.jimstoppani.com CNAME .
 x.nimbleway.com CNAME .
 x.observepoint.com CNAME .
@@ -8415,6 +8699,8 @@ x.pooltables.nyc CNAME .
 x.queryhippo.com CNAME .
 x.sanitypress.dev CNAME .
 x.shutout.app CNAME .
+x.suluh.my.id CNAME .
+x.tonepilot.app CNAME .
 x.twillot.com CNAME .
 x.winni.in CNAME .
 x.xenom.global CNAME .
@@ -8430,6 +8716,7 @@ xtra.minhng.info CNAME .
 xvf.reelanalytics.net CNAME .
 xy.cardbase.io CNAME .
 xy.miritmo.fitness CNAME .
+xyz.chara.social CNAME .
 xyz.confidotech.com CNAME .
 xyz.figandbloom.com CNAME .
 xyzz.amazecommerce.com CNAME .
@@ -8462,6 +8749,7 @@ z.3gi.cl CNAME .
 z.7minuteshousedeals.com CNAME .
 z.9apes.com CNAME .
 z.actualreality.tech CNAME .
+z.addtocalendarlab.com CNAME .
 z.aiproducthouse.com CNAME .
 z.algorithma.com CNAME .
 z.allegoryink.com CNAME .
@@ -8504,11 +8792,15 @@ z.ccmpedidoonline.com.br CNAME .
 z.celpippracticetest.com CNAME .
 z.chainsawteam.com CNAME .
 z.chord.fm CNAME .
+z.chrisbuyshomeskc.com CNAME .
+z.chrisbuyshomesseattle.com CNAME .
 z.clipwing.pro CNAME .
 z.collectionforauckland.nz CNAME .
 z.commonlaws.ai CNAME .
 z.concoursmontreal.ca CNAME .
+z.coris.ai CNAME .
 z.creator.kitchen CNAME .
+z.crystalknows.com CNAME .
 z.csoplatform.africa CNAME .
 z.darwiny.ai CNAME .
 z.datadisco.com CNAME .
@@ -8528,6 +8820,7 @@ z.edwyn.app CNAME .
 z.ensemble-lab.com CNAME .
 z.enzuzo.com CNAME .
 z.equipt1.com CNAME .
+z.etherea.casa CNAME .
 z.ezbooks.lk CNAME .
 z.ezflow.my CNAME .
 z.fastwombat.com CNAME .
@@ -8552,6 +8845,7 @@ z.goodnurse.com CNAME .
 z.gorila.vip CNAME .
 z.grabone.co.nz CNAME .
 z.hackersidekick.com CNAME .
+z.halfcourt.team CNAME .
 z.handoff.ai CNAME .
 z.heyhumm.ai CNAME .
 z.housebff.com CNAME .
@@ -8611,16 +8905,20 @@ z.pickup.ph CNAME .
 z.planyourpackage.com CNAME .
 z.playchoosetwo.com CNAME .
 z.playclout.app CNAME .
+z.playerpulseapp.com CNAME .
 z.polished.ad CNAME .
 z.premierlacrosseleague.com CNAME .
 z.printgen.ai CNAME .
 z.probed.chat CNAME .
+z.propsense.ai CNAME .
 z.protectmysound.com CNAME .
+z.qrdeal.co CNAME .
 z.quarterlyiq.com CNAME .
 z.quecomi.com CNAME .
 z.redbirdagents.com CNAME .
 z.relational-ai.app CNAME .
 z.repackify.com CNAME .
+z.replikatech.com CNAME .
 z.rethink.charity CNAME .
 z.revoco.ai CNAME .
 z.rewritetoday.com CNAME .
@@ -8653,11 +8951,13 @@ z.superdayai.com CNAME .
 z.surveysparrow.com CNAME .
 z.talisman.xyz CNAME .
 z.taskless.io CNAME .
+z.tesouro.com CNAME .
 z.testnear.org CNAME .
 z.thehoncho.app CNAME .
 z.thehopp.com CNAME .
 z.thelabna.com CNAME .
 z.theportalgames.com CNAME .
+z.titanx.io CNAME .
 z.tokimonki.com CNAME .
 z.topo.io CNAME .
 z.traderspost.io CNAME .
@@ -8678,6 +8978,7 @@ z.weed.com CNAME .
 z.whiterabbit.group CNAME .
 z.wideframe.com CNAME .
 z.winecompanion.com.au CNAME .
+z.wingeat.com CNAME .
 z.withcharcoal.com CNAME .
 z.woven.ai CNAME .
 z.writingmate.ai CNAME .
@@ -8693,6 +8994,7 @@ zelie.ofmodel.agency CNAME .
 zenph.fusioncyber.co CNAME .
 zero.georgeshao.com CNAME .
 zeta.coppertab.com CNAME .
+zh.vehiclevalueanalysis.com CNAME .
 zoo.replai.now CNAME .
 zoom.airhorn.ai CNAME .
 zp.inokastudio.com CNAME .
@@ -8800,14 +9102,17 @@ a.oha.futbol CNAME .
 a.onside.sh CNAME .
 a.openmentor.io CNAME .
 a.orklys.com CNAME .
+a.paidskills.gg CNAME .
 a.perptools.ai CNAME .
 a.pippipirate.nl CNAME .
 a.pitwall.plusminushalf.com CNAME .
 a.playlistpro.pro CNAME .
 a.polinexclient.com CNAME .
 a.polystro.com CNAME .
+a.pricefox.app CNAME .
 a.privategravity.com CNAME .
 a.produktly.com CNAME .
+a.qare.fr CNAME .
 a.recallrisk.com CNAME .
 a.recibo.pt CNAME .
 a.rehabguru.com CNAME .
@@ -8861,6 +9166,7 @@ aapi.getteamy.com CNAME .
 ab.junipero.ai CNAME .
 abc.airazpisi.eu CNAME .
 abc.anomiq.io CNAME .
+abc.capnationalite.fr CNAME .
 abc.electrifyme.net CNAME .
 abc.mindscout.app CNAME .
 abc.mmgp.com CNAME .
@@ -8874,6 +9180,7 @@ ahp.wioclinic.com CNAME .
 ai.nuuri.co.uk CNAME .
 aike-api.aetherx.ai CNAME .
 ail.driveshark.com.ua CNAME .
+akasha.nahida.im CNAME .
 al.compareaprice.co.uk CNAME .
 ale.vitamy.app CNAME .
 all.billiepay.me CNAME .
@@ -8912,10 +9219,12 @@ ananas.le-chauffe-eau.fr CNAME .
 anatics.jerryharim.com CNAME .
 anuncios.schroniskosmakow.app CNAME .
 anytcs.aquilapp.com CNAME .
+anytcs.sharing-data.fr CNAME .
 ap.insan-jamad.com CNAME .
 ap.labeless.com CNAME .
 ap.playability.gg CNAME .
 ap.zee-verse.com CNAME .
+ap3.kinnu.xyz CNAME .
 apex.zaiko.io CNAME .
 aph.roomie.cafe CNAME .
 api-data.talent2event.com CNAME .
@@ -8943,6 +9252,7 @@ app-a.upyourtv.com CNAME .
 app-data.halvyn.app CNAME .
 app-rp.dimacon.io CNAME .
 app.bluepeterattractionsmap.co.uk CNAME .
+app.fitcutter.com CNAME .
 app.flashcard.page CNAME .
 app.ivelum.com CNAME .
 app.leadmycrew.in CNAME .
@@ -8958,6 +9268,7 @@ app.vivesti.dk CNAME .
 app.yaptcards.com CNAME .
 app.yolkweb.org CNAME .
 appdata.emorli.com CNAME .
+appdata.jannis.app CNAME .
 appi.torrseeker.com CNAME .
 appsph.game1.ai CNAME .
 appt.beconform.be CNAME .
@@ -9022,6 +9333,7 @@ b.cooperaiq.com CNAME .
 b.danielprindii.com CNAME .
 b.dev.neho.me CNAME .
 b.dobrywykonawca.pl CNAME .
+b.doloop.cc CNAME .
 b.dora.work CNAME .
 b.douce.live CNAME .
 b.droply.com CNAME .
@@ -9180,6 +9492,7 @@ buoys.hadenn.com CNAME .
 buzz.stayingbee.com CNAME .
 bye.minilog.dev CNAME .
 c.arabicdesign.ai CNAME .
+c.cartrust.pt CNAME .
 c.clarahealth.ch CNAME .
 c.coachess.net CNAME .
 c.cybedefend.com CNAME .
@@ -9199,6 +9512,7 @@ c.vizflash.ai CNAME .
 c1.countrol.app CNAME .
 ca.senna.ai CNAME .
 cabinet.open-keychain.com CNAME .
+canopy.3dtrees.earth CNAME .
 canvas.fab-art.co CNAME .
 cappybara.sandschi.xyz CNAME .
 caramelos.cuadrado.com.ar CNAME .
@@ -9269,6 +9583,7 @@ curious.psync.club CNAME .
 current.getjuicy.app CNAME .
 custom.bnsaed.com CNAME .
 customervr1.fastrental.co CNAME .
+custos.lotio.pl CNAME .
 cx.lupa.art CNAME .
 d.1office.in CNAME .
 d.7dreams.uk CNAME .
@@ -9346,6 +9661,7 @@ d.intellyse.com CNAME .
 d.kappersbaan.nl CNAME .
 d.kasklaar.nl CNAME .
 d.kazisafi.ke CNAME .
+d.khonlabs.com CNAME .
 d.kivolet.com CNAME .
 d.krbase.pl CNAME .
 d.leetpilot.com CNAME .
@@ -9382,6 +9698,7 @@ d.paytopia.ai CNAME .
 d.penflow.dev CNAME .
 d.pentest.fyi CNAME .
 d.petroleumprice.ng CNAME .
+d.pifre.no CNAME .
 d.places.nu CNAME .
 d.platform.team CNAME .
 d.posy.co CNAME .
@@ -9392,9 +9709,11 @@ d.productjobsanywhere.com CNAME .
 d.proudpuzzle.com CNAME .
 d.prowlo.com CNAME .
 d.proxidize.com CNAME .
+d.prysmial.com CNAME .
 d.qualityscreener.io CNAME .
 d.quso.ai CNAME .
 d.r1sk.co.uk CNAME .
+d.recalibrationlabs.com CNAME .
 d.registercheck.de CNAME .
 d.remofirst.com CNAME .
 d.repan.ch CNAME .
@@ -9485,6 +9804,7 @@ developer.invoisje.my CNAME .
 dfa.dalo.tech CNAME .
 dfa.dalofamilyapps.com CNAME .
 dh.koopje.com CNAME .
+dh.ofertamaximo.com CNAME .
 dh.rabaismax.com CNAME .
 dh.rabattmax.com CNAME .
 di.el-fondo.com CNAME .
@@ -9521,6 +9841,7 @@ e.activesg-uat.gov.sg CNAME .
 e.activesg-vapt.gov.sg CNAME .
 e.activesg.gov.sg CNAME .
 e.adjunto.pt CNAME .
+e.afficheexpert.com CNAME .
 e.affiliationlist.com CNAME .
 e.affirmationsflow.com CNAME .
 e.agentforall.co.il CNAME .
@@ -9604,9 +9925,12 @@ e.bluemenu.io CNAME .
 e.bluprint.co.il CNAME .
 e.boekhouder.nl CNAME .
 e.bohm.cloud CNAME .
+e.boltis.app CNAME .
+e.bondilines.com CNAME .
 e.bookapp.se CNAME .
 e.bopedia.se CNAME .
 e.boredhoard.com CNAME .
+e.boxyard.dev CNAME .
 e.bpmnstudio.com CNAME .
 e.brandgate.dev CNAME .
 e.bricksense.app CNAME .
@@ -9619,12 +9943,14 @@ e.buildoodle.com CNAME .
 e.buildrep.pt CNAME .
 e.builtformars.com CNAME .
 e.bunaroba.ch CNAME .
+e.bunifuyouths.org CNAME .
 e.bunzy.io CNAME .
 e.camtable.app CNAME .
 e.carmy.ai CNAME .
 e.caspersobczyk.dk CNAME .
 e.caveman.so CNAME .
 e.celerbrand.com CNAME .
+e.certifdiag.fr CNAME .
 e.certifiedstrategic.com CNAME .
 e.ceuxdavant.fr CNAME .
 e.cfdwchmurze.pl CNAME .
@@ -9638,6 +9964,7 @@ e.choisir-ma-creche.com CNAME .
 e.chytryvyber.cz CNAME .
 e.cijferpeil.nl CNAME .
 e.clasicamadrid.com CNAME .
+e.classiccards.app CNAME .
 e.clearlightinfrarotkabinen.de CNAME .
 e.clearlightsaunas.co CNAME .
 e.clearlightsaunas.co.uk CNAME .
@@ -9685,6 +10012,7 @@ e.dotthouse.ai CNAME .
 e.dpeboost.fr CNAME .
 e.draggen.io CNAME .
 e.drifti.app CNAME .
+e.drinkmori.co.uk CNAME .
 e.drivex.ge CNAME .
 e.drukflink.nl CNAME .
 e.duckurity.com CNAME .
@@ -9724,6 +10052,7 @@ e.fajna.clinic CNAME .
 e.fajna.dev CNAME .
 e.falemi.hr CNAME .
 e.fansgram.com CNAME .
+e.farmfair.ie CNAME .
 e.fastdebrief.com CNAME .
 e.fastdictate.com CNAME .
 e.fasthaus.ae CNAME .
@@ -9782,6 +10111,7 @@ e.getseen.win CNAME .
 e.gettankly.app CNAME .
 e.giftingasong.com CNAME .
 e.gladkokken.no CNAME .
+e.glooh.co CNAME .
 e.gobob.xyz CNAME .
 e.gofokus.com CNAME .
 e.goielts.ai CNAME .
@@ -9802,6 +10132,7 @@ e.hagaloqta.com CNAME .
 e.halftimefc.app CNAME .
 e.halpaz.com CNAME .
 e.handpay.sa CNAME .
+e.harda.az CNAME .
 e.hausamann.ch CNAME .
 e.hayokra.co.il CNAME .
 e.healmind.care CNAME .
@@ -9820,6 +10151,7 @@ e.hmd.digital CNAME .
 e.horseup.de CNAME .
 e.hostante.com CNAME .
 e.hostless.cloud CNAME .
+e.hotel-lifepalace.hr CNAME .
 e.hotel-notabene.pl CNAME .
 e.hr.software CNAME .
 e.hub.xyz CNAME .
@@ -9850,6 +10182,7 @@ e.inspec.design CNAME .
 e.intervy.ai CNAME .
 e.inve.events CNAME .
 e.inveon.ai CNAME .
+e.invoicehubapp.com CNAME .
 e.irisjournal.app CNAME .
 e.izi-devis.net CNAME .
 e.jazzcat.com CNAME .
@@ -9866,6 +10199,7 @@ e.jovoapp.com CNAME .
 e.jtl-cloud.com CNAME .
 e.jumpstartai.co.il CNAME .
 e.kainora.lt CNAME .
+e.kairopost.com CNAME .
 e.kalnoky.ro CNAME .
 e.kammerjaeger-becker.com CNAME .
 e.kammerjaeger-brandt.com CNAME .
@@ -9875,12 +10209,14 @@ e.kammerjaeger-wagner.com CNAME .
 e.kanjihub.com CNAME .
 e.karinlundin.com CNAME .
 e.katso.ai CNAME .
+e.keiros.io CNAME .
 e.kepai.hu CNAME .
 e.kernldigital.com CNAME .
 e.ketmo.art CNAME .
 e.kinoapp.eu CNAME .
 e.kirke.social CNAME .
 e.kkrll.com CNAME .
+e.kloff.app CNAME .
 e.kodecar.cz CNAME .
 e.kohai.co CNAME .
 e.kolvria.com CNAME .
@@ -9939,10 +10275,12 @@ e.mapieceelec.com CNAME .
 e.mapit.nl CNAME .
 e.mapsurvey.org CNAME .
 e.marionettejs.com CNAME .
+e.markaroo.co.uk CNAME .
 e.markbajerski.com CNAME .
 e.matcha.fm CNAME .
 e.mathsdb.com CNAME .
 e.matle.io CNAME .
+e.medicalplacement.be CNAME .
 e.megaco.xyz CNAME .
 e.membel.com CNAME .
 e.memebo.at CNAME .
@@ -9977,6 +10315,7 @@ e.muvi.video CNAME .
 e.my-roommate.app CNAME .
 e.myall.com.br CNAME .
 e.mybet.com CNAME .
+e.myflipit.live CNAME .
 e.mygojo.et CNAME .
 e.myherald.io CNAME .
 e.mylink.bg CNAME .
@@ -9985,6 +10324,7 @@ e.mysanta.co CNAME .
 e.mythaiapp.com CNAME .
 e.myudda.cloud CNAME .
 e.naapy.app CNAME .
+e.nademeta.com CNAME .
 e.nativeteams.com CNAME .
 e.naturvibes.de CNAME .
 e.navira.coach CNAME .
@@ -10025,8 +10365,10 @@ e.optioms.com CNAME .
 e.orderli.com CNAME .
 e.osektutu.space CNAME .
 e.osige.exchange CNAME .
+e.osium.tech CNAME .
 e.osoolerp.com CNAME .
 e.own.casa CNAME .
+e.ownward.in CNAME .
 e.pacecraft.ru CNAME .
 e.paintroom.io CNAME .
 e.pancake.ai CNAME .
@@ -10034,6 +10376,7 @@ e.papertrader.app CNAME .
 e.partyup.ee CNAME .
 e.paszkacentrum.hu CNAME .
 e.paysight.dev CNAME .
+e.pdfghost.com CNAME .
 e.pdkef.com CNAME .
 e.peachify.ai CNAME .
 e.pendule-divin-oui-non.fr CNAME .
@@ -10042,6 +10385,7 @@ e.perdeleacasa.ro CNAME .
 e.perpex.co CNAME .
 e.perspectask.com CNAME .
 e.pesha.app CNAME .
+e.petite-jerusalem.fr CNAME .
 e.petrolpal.co.uk CNAME .
 e.phase0.com CNAME .
 e.phospeak.com CNAME .
@@ -10064,13 +10408,16 @@ e.podigee.dev CNAME .
 e.pokelin.fr CNAME .
 e.pokeshield.nl CNAME .
 e.polskieziarno.pl CNAME .
+e.pomari.eu CNAME .
 e.pop.work CNAME .
+e.popmerch.com CNAME .
 e.portfoliometrics.net CNAME .
 e.postcat.me CNAME .
 e.practice-english.com CNAME .
 e.prepmatter.com CNAME .
 e.priceprobe.co.uk CNAME .
 e.pricewiseinsulation.com.au CNAME .
+e.primalglowcosmetics.com CNAME .
 e.printai.es CNAME .
 e.pro-tour.es CNAME .
 e.procommen.to CNAME .
@@ -10080,6 +10427,7 @@ e.publishagain.com CNAME .
 e.publishq.com CNAME .
 e.pulsify.tech CNAME .
 e.pulze.io CNAME .
+e.pywa.cloud CNAME .
 e.q5orgmaps.com CNAME .
 e.qikby.com CNAME .
 e.qollab.xyz CNAME .
@@ -10105,6 +10453,7 @@ e.renocommand.co.uk CNAME .
 e.renters.hostante.pl CNAME .
 e.replyreply.pro CNAME .
 e.resilienceofman.com CNAME .
+e.revealu.org CNAME .
 e.revieplus.com CNAME .
 e.reyda.ai CNAME .
 e.rigside.app CNAME .
@@ -10141,6 +10490,7 @@ e.shoefresh.eu CNAME .
 e.shopin1.com CNAME .
 e.shopyourfeed.com CNAME .
 e.silueta.rs CNAME .
+e.simple-transfer.com CNAME .
 e.sinesi.ai CNAME .
 e.sinkoangi.hu CNAME .
 e.sisyf.com CNAME .
@@ -10222,6 +10572,7 @@ e.talktofit.app CNAME .
 e.tamracapital.sa CNAME .
 e.tavaegle.lv CNAME .
 e.tc-crew.de CNAME .
+e.tcgcompare.dk CNAME .
 e.tenetindustries.com CNAME .
 e.terra-lab.ai CNAME .
 e.testado.cz CNAME .
@@ -10281,7 +10632,10 @@ e.upapp.uk CNAME .
 e.usavitamines.com.ua CNAME .
 e.usepippin.com CNAME .
 e.useswitchboard.chat CNAME .
+e.utsavy.in CNAME .
 e.vaccineo.fr CNAME .
+e.vaccineready.app CNAME .
+e.valdemird.com CNAME .
 e.valpashotels.com CNAME .
 e.valueengineering.dk CNAME .
 e.vancad.com CNAME .
@@ -10351,6 +10705,7 @@ echo.eminmuhammadi.com CNAME .
 echo.starwars-noj.fr CNAME .
 edge.adihitcapella.com CNAME .
 edge.alexandria.live CNAME .
+edge.bilagpilot.no CNAME .
 edge.bjorvand.ai CNAME .
 edge.catamane.com CNAME .
 edge.distr.sh CNAME .
@@ -10490,6 +10845,7 @@ f.chinasearch.co.uk CNAME .
 f.ciesla.com.pl CNAME .
 f.climamatch.com CNAME .
 f.convertnative.com CNAME .
+f.crv4all.co.nz CNAME .
 f.damin.de CNAME .
 f.datapublica.dk CNAME .
 f.dedoc.co CNAME .
@@ -10577,12 +10933,14 @@ f.tailoredcv.ai CNAME .
 f.taito.ai CNAME .
 f.theagenticdatacompany.com CNAME .
 f.themysapp.com CNAME .
+f.theorema.ai CNAME .
 f.tilune.fr CNAME .
 f.tmanorth.com CNAME .
 f.tradingwizard.ai CNAME .
 f.unaudited.com.au CNAME .
 f.vanderwaardart.com CNAME .
 f.vaskeladden.no CNAME .
+f.vesslr.com CNAME .
 f.vigideep.com CNAME .
 f.vreauconstatator.ro CNAME .
 f.waalaxy.ai CNAME .
@@ -10620,12 +10978,14 @@ floops.sooper.app CNAME .
 flow.alchera.tech CNAME .
 flow.blazemc.app CNAME .
 flow.studiohub.in CNAME .
+flow.velyonlabs.com CNAME .
 fluorine.autoremov.com CNAME .
 fluss.garcon-studios.ch CNAME .
 flux.noblessebraila.ro CNAME .
 food.rebels-stuttgart.com CNAME .
 foradada.balerial-apps.com CNAME .
 forge.swipify.fr CNAME .
+form-submissions.stacktape.com CNAME .
 fr.examcademy.com CNAME .
 france.paraglidingmarket.com CNAME .
 fre.beastbadminton.com CNAME .
@@ -10636,6 +10996,7 @@ fruit.ohyeh.io CNAME .
 fsociety.marketingengineers.nl CNAME .
 fst.latouretpetit.link CNAME .
 ft.lenses.io CNAME .
+fuli.tixify.app CNAME .
 furbgke.privaspeech.com CNAME .
 future.meinmimo.de CNAME .
 fx.foxych.gg CNAME .
@@ -10647,6 +11008,7 @@ g.aero-2.de CNAME .
 g.aethyn.io CNAME .
 g.agrinow.com CNAME .
 g.aikogroup.ai CNAME .
+g.ailabs.de CNAME .
 g.allmatics.com CNAME .
 g.angebots-meister.de CNAME .
 g.app.myfittio.com CNAME .
@@ -10712,6 +11074,7 @@ g.metasteps.com CNAME .
 g.mindday.com CNAME .
 g.mindpillar.com CNAME .
 g.molecula.cz CNAME .
+g.monpetitbistro.com CNAME .
 g.moqtail.dev CNAME .
 g.movieo.me CNAME .
 g.neo.kids CNAME .
@@ -10859,6 +11222,7 @@ hey.reliefsapp.com CNAME .
 hey.theorycraft-trading.ai CNAME .
 hey.tucu.app CNAME .
 hg.dzsat.org CNAME .
+hi.aicertified.nl CNAME .
 hi.hilads.live CNAME .
 hihihaha.targimlodejsztuki.pl CNAME .
 hive.honeygummies.fr CNAME .
@@ -10893,6 +11257,7 @@ hog.vuffeli.dk CNAME .
 hoggie.phantomhelix.com CNAME .
 hoggy.muzikantenbank.net CNAME .
 hogpost.headofscience.fr CNAME .
+hogpost.ilianazz.com CNAME .
 hogpost.kadrella.com CNAME .
 hogpost.unlimitedmessaging.app CNAME .
 horse.pyllow.com CNAME .
@@ -10919,6 +11284,7 @@ hub.staging.mytownrocks.dev CNAME .
 hub.staterion.com CNAME .
 hub.universalnovelscraper.com CNAME .
 hub.vibecheck-live.com CNAME .
+hub.yootraffic.com CNAME .
 hub.zamis.com.ua CNAME .
 hub.zenproxy.io CNAME .
 hub.zevenportas.com.br CNAME .
@@ -10988,6 +11354,7 @@ i.trackly.com.ng CNAME .
 i.trailercentret.dk CNAME .
 i.tryvestor.com CNAME .
 i.turnavo.com CNAME .
+i.utyls.com CNAME .
 i.vandersteegen.be CNAME .
 i.vestuves.lt CNAME .
 i.wiretap.phyxgames.com CNAME .
@@ -11029,9 +11396,11 @@ insights.centerevents.one CNAME .
 insights.enlyze.com CNAME .
 insights.tickets-japan.com CNAME .
 int.captivation-app.com CNAME .
+intelligence.kitchenknows.app CNAME .
 internal.1850.no CNAME .
 internal.extenshi.io CNAME .
 internal.praxis-jadore.de CNAME .
+internal.propertyportal.ai CNAME .
 internal.xn--hnger-sra.dk CNAME .
 intertool.xyzdownloader.xyz CNAME .
 intt.arde.global CNAME .
@@ -11146,6 +11515,7 @@ j.tunnelhq.com CNAME .
 j.twentyone.gg CNAME .
 j.ukmodelshops.co.uk CNAME .
 j.valenceai.app CNAME .
+j.vandme.co.uk CNAME .
 j.vapaus.io CNAME .
 j.venezuelateayuda.com CNAME .
 j.wemob.io CNAME .
@@ -11154,6 +11524,7 @@ j.zapt.ai CNAME .
 j.zebora.io CNAME .
 j.ztorage.se CNAME .
 jerzyk.celpal.net CNAME .
+jg.juegardos.net CNAME .
 jg.prompt2cad.com CNAME .
 ji7ugh6u.stategraph.com CNAME .
 jla.jumalink.com CNAME .
@@ -11182,6 +11553,7 @@ k.brixongroup.com CNAME .
 k.broadley-speaking.com CNAME .
 k.cable.energy CNAME .
 k.cadssistant.com CNAME .
+k.caplo.ai CNAME .
 k.casatacolors.com CNAME .
 k.chattermill.com CNAME .
 k.checkvin.eu CNAME .
@@ -11214,6 +11586,7 @@ k.foodie.ma CNAME .
 k.freshclaim.io CNAME .
 k.frly.com.au CNAME .
 k.fxempire.com CNAME .
+k.gaffer.team CNAME .
 k.gotmoves.com CNAME .
 k.grassrootsgateway.com CNAME .
 k.gurusup.com CNAME .
@@ -11237,6 +11610,7 @@ k.khorala.com CNAME .
 k.kiimu.at CNAME .
 k.kimiko.app CNAME .
 k.knowthywithin.com CNAME .
+k.kontier.eu CNAME .
 k.kotoba.lt CNAME .
 k.kristabourgeois.com CNAME .
 k.krito.be CNAME .
@@ -11245,6 +11619,7 @@ k.lift-2.co.uk CNAME .
 k.loudbox.io CNAME .
 k.mailcoach.app CNAME .
 k.makina.finance CNAME .
+k.marlo.immo CNAME .
 k.matekstream.hu CNAME .
 k.mcdle.net CNAME .
 k.mistertrip.de CNAME .
@@ -11262,6 +11637,7 @@ k.parkmindfree.com CNAME .
 k.parts-iq.nl CNAME .
 k.pathdigital.de CNAME .
 k.perimattic.com CNAME .
+k.petitpanda.io CNAME .
 k.pitpath.net CNAME .
 k.politikdle.sk CNAME .
 k.proteindatabase.de CNAME .
@@ -11303,6 +11679,7 @@ k.upti.my CNAME .
 k.userfold.com CNAME .
 k.virano.app CNAME .
 k.vocevem.com CNAME .
+k.waschengel.de CNAME .
 k.willos.de CNAME .
 k.wirely.com.au CNAME .
 k.wordsalvo.com CNAME .
@@ -11354,6 +11731,7 @@ leaf.anatole.wiki CNAME .
 legday.synergyperformance.fr CNAME .
 lemongrass.candle.st CNAME .
 lens.aluqa.pro CNAME .
+lens.brandloupe.com CNAME .
 lens.coldiq.com CNAME .
 lens.uxsolutions.co.uk CNAME .
 leo.lobsite.com CNAME .
@@ -11473,6 +11851,8 @@ m.playstopify.com CNAME .
 m.podravkaagri.xolvi.com CNAME .
 m.postspark.app CNAME .
 m.profound.ly CNAME .
+m.prompted.sh CNAME .
+m.proveg.org CNAME .
 m.realytics.com CNAME .
 m.rebdi.pl CNAME .
 m.recitesoftware.com.au CNAME .
@@ -11514,6 +11894,7 @@ m.tsavaro.com CNAME .
 m.typetogether.com CNAME .
 m.ultrabyte.ch CNAME .
 m.unepetiteferme.com CNAME .
+m.unikt.fr CNAME .
 m.unium.tech CNAME .
 m.vagabondbase.com CNAME .
 m.viagoshop.com CNAME .
@@ -11552,11 +11933,14 @@ medias.island-hop.com CNAME .
 meeple.thegamegoods.com CNAME .
 meeseeks.doogle.gg CNAME .
 meow.amplitudes.me CNAME .
+merakli.pctoplamarehberi.com CNAME .
 mesure.ecorp-agency.com CNAME .
 mesure.labelleentree.com CNAME .
 mesure.onfireasso.fr CNAME .
 meta.playboard.gg CNAME .
+metr.centuroglobal.com CNAME .
 metrics.cosmohub.pic.es CNAME .
+metrics.quantumdigital.website CNAME .
 metrics.rbxscams.org CNAME .
 metrics.royz.dev CNAME .
 metrics.vanrouteai.com CNAME .
@@ -11590,6 +11974,7 @@ mtuj.pairal.co CNAME .
 muninn.parmind.com CNAME .
 muninn.studs.gg CNAME .
 muruga.isolate.video CNAME .
+muzyka.sladowo.pl CNAME .
 mv.meeveem.com CNAME .
 my.adrio.ai CNAME .
 my.dexdia.com CNAME .
@@ -11665,6 +12050,7 @@ n.letsjelly.com CNAME .
 n.lightupgifts.com CNAME .
 n.luminalabs.sh CNAME .
 n.mail.edtalk.eu CNAME .
+n.memodio-app.com CNAME .
 n.minns.ai CNAME .
 n.mixwiththemasters.com CNAME .
 n.mojadula.si CNAME .
@@ -11733,6 +12119,7 @@ n.trystique.ai CNAME .
 n.udogames.com CNAME .
 n.useomnireach.com CNAME .
 n.wearefeel.com CNAME .
+n.wilhelmsen.com CNAME .
 n.wordle.lol CNAME .
 n.wordle.one CNAME .
 n.wordlehoy.es CNAME .
@@ -11794,6 +12181,7 @@ ost.pillow-j.com CNAME .
 ourico-carteiro.hapi.pt CNAME .
 owispa.mityaf.com CNAME .
 owl.campz.app CNAME .
+p-app.stormzaak.nl CNAME .
 p-h.oplog.io CNAME .
 p-landing.sopio.ai CNAME .
 p-proxy.ftm.lv CNAME .
@@ -11811,6 +12199,7 @@ p.adcyma.com CNAME .
 p.adventofterraform.com CNAME .
 p.aegisplane.com CNAME .
 p.aeoix.com CNAME .
+p.agencytech.co.uk CNAME .
 p.agentbarn.dev CNAME .
 p.airplan.be CNAME .
 p.aishamasjid.org.uk CNAME .
@@ -11830,6 +12219,7 @@ p.anytrade.ai CNAME .
 p.aphex.co CNAME .
 p.app.aliasfleet.com CNAME .
 p.appyl.ai CNAME .
+p.arcla.com CNAME .
 p.arcticcoliving.com CNAME .
 p.area360.uk CNAME .
 p.arlemi.pl CNAME .
@@ -11841,6 +12231,9 @@ p.bas.software CNAME .
 p.batach.io CNAME .
 p.baustellenbanner24.com CNAME .
 p.beebole.com CNAME .
+p.beganovic.org CNAME .
+p.better.email CNAME .
+p.bettwanzenweg.de CNAME .
 p.bigeval.com CNAME .
 p.bigsack.ch CNAME .
 p.biventia.com CNAME .
@@ -11893,6 +12286,7 @@ p.deadringer.app CNAME .
 p.deuspower.to CNAME .
 p.dev-academy.com CNAME .
 p.diab.et CNAME .
+p.dimension.io CNAME .
 p.directimo.com CNAME .
 p.discordanalytics.xyz CNAME .
 p.diyai.io CNAME .
@@ -11919,6 +12313,7 @@ p.finban.io CNAME .
 p.find.london CNAME .
 p.findify.nl CNAME .
 p.findwaha.com CNAME .
+p.finvoice.co.il CNAME .
 p.firmenbuch.ai CNAME .
 p.fitupclinic.pl CNAME .
 p.flocon.co.uk CNAME .
@@ -11937,6 +12332,7 @@ p.gastrodomus.it CNAME .
 p.gear-hub.ro CNAME .
 p.geileweine.de CNAME .
 p.georaf.com CNAME .
+p.get-ita.de CNAME .
 p.getaltera.com CNAME .
 p.getanomalie.com CNAME .
 p.getaperi.com CNAME .
@@ -11977,11 +12373,13 @@ p.kennzeichenking.de CNAME .
 p.kfz.de CNAME .
 p.kirikiri.it CNAME .
 p.klara.do CNAME .
+p.klavi.eu CNAME .
 p.kneat.com CNAME .
 p.kofluence.com CNAME .
 p.koilog.moe CNAME .
 p.koji.so CNAME .
 p.kovanacademy.com CNAME .
+p.kurniawan.au CNAME .
 p.kyaora.fr CNAME .
 p.kyzostudios.com CNAME .
 p.leadraum.com CNAME .
@@ -11993,6 +12391,7 @@ p.lernaido.de CNAME .
 p.lifechaingers.com CNAME .
 p.lightworthgallery.com CNAME .
 p.locationscout.net CNAME .
+p.logseal.io CNAME .
 p.logviewer.io CNAME .
 p.ltrmnt.com CNAME .
 p.lunch.hr CNAME .
@@ -12002,6 +12401,7 @@ p.mangadownloader.cat CNAME .
 p.maps.dog CNAME .
 p.mathema.me CNAME .
 p.matilda-edu.com CNAME .
+p.mawazo.ca CNAME .
 p.maxfusion.ai CNAME .
 p.mcrwl.auction CNAME .
 p.mechasys.ca CNAME .
@@ -12038,6 +12438,7 @@ p.nuvraxis.com CNAME .
 p.nyangapay.com CNAME .
 p.observador.pt CNAME .
 p.oddsworth.net CNAME .
+p.odliv.cz CNAME .
 p.odorremovalexperts.net CNAME .
 p.odystoria.fr CNAME .
 p.offbeat.amsterdam CNAME .
@@ -12052,6 +12453,7 @@ p.ownlyreal.ai CNAME .
 p.palen-adr.eu CNAME .
 p.pandapilot.app CNAME .
 p.papyra.ai CNAME .
+p.parksafe.hu CNAME .
 p.parsewise.ai CNAME .
 p.pawpaddock.co.uk CNAME .
 p.pcstyle.dev CNAME .
@@ -12084,6 +12486,7 @@ p.pygmalion.chat CNAME .
 p.qirtaas.io CNAME .
 p.quantumcalcgpt.com CNAME .
 p.quikqr.app CNAME .
+p.racketstories.com CNAME .
 p.racketwiki.org CNAME .
 p.ralf-berg.de CNAME .
 p.rapidupsell.com CNAME .
@@ -12243,6 +12646,7 @@ percy.pivale.co CNAME .
 perf.workstar.me CNAME .
 persimmon.a5labs.com CNAME .
 peu.manuelgruber.com CNAME .
+peu.powerbeat.ai CNAME .
 pg-ingest.playgrids.app CNAME .
 pg.frontly.store CNAME .
 pg.justvingo.com CNAME .
@@ -12255,6 +12659,7 @@ pgt.superreach.ai CNAME .
 ph-eu.oliverhardman.com CNAME .
 ph-mrp.vu.city CNAME .
 ph-prod.storyo.ai CNAME .
+ph-proxy.paace.cc CNAME .
 ph-reverse-proxy.finaloop.com CNAME .
 ph-shop.lightinderm.com CNAME .
 ph-staging.storyo.ai CNAME .
@@ -12273,6 +12678,7 @@ ph.certifisc.be CNAME .
 ph.charcuteria.de CNAME .
 ph.clipstake.com CNAME .
 ph.dataqualitysense.com CNAME .
+ph.dev.hexjobs.it CNAME .
 ph.dr-karl-academy.de CNAME .
 ph.empreintedudesert.com CNAME .
 ph.eu.mintlify.com CNAME .
@@ -12354,6 +12760,7 @@ phealth.glassdollar.com CNAME .
 phevents-dev.atlasbyelements.com CNAME .
 phevents.atlashxm.com CNAME .
 phevents.faable.com CNAME .
+phg.drova.com CNAME .
 phg.innovorder.fr CNAME .
 phg.numidatech.com CNAME .
 phg.schilder-schreiber.de CNAME .
@@ -12442,6 +12849,7 @@ post.santehpoliv.com CNAME .
 post.youth-af.com CNAME .
 postal-rprox.ticombo.com CNAME .
 posthg.baseelerp.com CNAME .
+posthog-a.agaton.ai CNAME .
 posthog.codehelp.in CNAME .
 posthog.emlid.com CNAME .
 posthog.luqueee.dev CNAME .
@@ -12491,6 +12899,7 @@ psthg.amnesty.nl CNAME .
 psthg.brightspeech.co.uk CNAME .
 psthg.capgo.app CNAME .
 psthg.dalonic.com CNAME .
+psthg.evenstance.com CNAME .
 psthg.getlevell.com CNAME .
 psthg.partypeople.world CNAME .
 psthgeu.reduzer.tech CNAME .
@@ -12615,6 +13024,7 @@ r.himoose.com CNAME .
 r.hnl-fakebet.com CNAME .
 r.icarsoft-france.fr CNAME .
 r.insiderlist.com CNAME .
+r.invoid.vision CNAME .
 r.ionhour.com CNAME .
 r.japanmedassist.com CNAME .
 r.joincruit.com CNAME .
@@ -12654,6 +13064,7 @@ r.moldboxer.com CNAME .
 r.monhistoireenbd.fr CNAME .
 r.monmotors.com CNAME .
 r.mrktmanager.com CNAME .
+r.muuvment.com CNAME .
 r.nai-izgodno.com CNAME .
 r.naquada.tech CNAME .
 r.nelisa.com CNAME .
@@ -12684,6 +13095,7 @@ r.qurannotate.com CNAME .
 r.ramblefix.com CNAME .
 r.rampfy.com CNAME .
 r.rconfig.com CNAME .
+r.reguardian.eu CNAME .
 r.remi.legal CNAME .
 r.rentcupid.com CNAME .
 r.repp.ly CNAME .
@@ -12696,6 +13108,7 @@ r.roboticsmap.ai CNAME .
 r.routemaps.pl CNAME .
 r.ruc.pt CNAME .
 r.safetybits.io CNAME .
+r.saidoulger.com CNAME .
 r.shaarp.ai CNAME .
 r.siteinabox.nl CNAME .
 r.smart-fox.ch CNAME .
@@ -12723,6 +13136,7 @@ r.vatis.tech CNAME .
 r.viforia.com CNAME .
 r.visa-indonesia.com CNAME .
 r.vojtechpavelka.com CNAME .
+r.vouw.com CNAME .
 r.warmr.app CNAME .
 r.whitebird.immo CNAME .
 r.wiiseto.com CNAME .
@@ -12735,6 +13149,7 @@ re.aimani.de CNAME .
 reading.komento.moe CNAME .
 relais.bipbus.ca CNAME .
 relais.boostacote.app CNAME .
+relais.goodvibesacademie.com CNAME .
 relay.alice.tech CNAME .
 relay.artdecoded.app CNAME .
 relay.atelierguard.com CNAME .
@@ -12753,10 +13168,12 @@ relay.floxis.tech CNAME .
 relay.getblocker.app CNAME .
 relay.ghostnote.jp.net CNAME .
 relay.hacksnap.live CNAME .
+relay.hemyat.com CNAME .
 relay.heyturbine.com CNAME .
 relay.leandroestrella.com CNAME .
 relay.lenks.ai CNAME .
 relay.liars-dice.club CNAME .
+relay.lisa-recruiter.com CNAME .
 relay.lookatmy.ai CNAME .
 relay.madar.vado.sa CNAME .
 relay.megatech.ua CNAME .
@@ -12836,6 +13253,7 @@ rq.staging.labtab.app CNAME .
 rsb-p.topsport.lt CNAME .
 rtty.rotion.eu CNAME .
 ruta.luxio.es CNAME .
+rx.escapadaconencanto.es CNAME .
 rx.receiptor.ai CNAME .
 rx8.kantinarxis.gr CNAME .
 s.5sterne.net CNAME .
@@ -12858,6 +13276,7 @@ s.bookvoice.gr CNAME .
 s.botyard.io CNAME .
 s.brand360.sk CNAME .
 s.budgero.app CNAME .
+s.carbackground.ai CNAME .
 s.chrononlabs.net CNAME .
 s.citygroup.ba CNAME .
 s.clinilabs.co.uk CNAME .
@@ -12876,6 +13295,7 @@ s.ducat.money CNAME .
 s.dypsis.ai CNAME .
 s.ebp.gg CNAME .
 s.edunext.ro CNAME .
+s.electricchipmunks.com CNAME .
 s.enlogicenergy.com CNAME .
 s.evernu.co.uk CNAME .
 s.farmtrade.app CNAME .
@@ -12943,6 +13363,7 @@ s.podifai.com CNAME .
 s.popul8.app CNAME .
 s.poweredbysous.com CNAME .
 s.projectsscout.com CNAME .
+s.promptscout.app CNAME .
 s.pubgstatistics.com CNAME .
 s.pyzit.com CNAME .
 s.quantizepay.com CNAME .
@@ -12957,6 +13378,7 @@ s.saltra.es CNAME .
 s.schoolratings.co.uk CNAME .
 s.securityscientist.net CNAME .
 s.seedlord.com CNAME .
+s.serre-chevalier.taxi CNAME .
 s.shareholders.dk CNAME .
 s.sitespin.app CNAME .
 s.slkmobility.com CNAME .
@@ -12977,6 +13399,7 @@ s.tinloof.com CNAME .
 s.tokchart.com CNAME .
 s.trackdrop.com CNAME .
 s.trekhunt.com CNAME .
+s.tributly.io CNAME .
 s.trustelectricheating.co.uk CNAME .
 s.uskill.fr CNAME .
 s.verylongname.uno CNAME .
@@ -12991,6 +13414,7 @@ s.xamate.de CNAME .
 s.xn--biltvttnacka-kcb.se CNAME .
 s.yummigo.fr CNAME .
 s7.nadoswap.com CNAME .
+sa-edge.romantech.net CNAME .
 sa.shiplink.se CNAME .
 safe.tradesafe.no CNAME .
 sail.qa.yachtchartersuite.com CNAME .
@@ -13033,6 +13457,7 @@ sine.ioannis.ro CNAME .
 sink.uhealth.lt CNAME .
 sink.upcoming.health CNAME .
 site.agilepainrelief.com CNAME .
+site.techwalk.io CNAME .
 site.viing.com CNAME .
 sjp.sromojibi.com CNAME .
 slay-divergence.schn3pp3.de CNAME .
@@ -13045,6 +13470,7 @@ sonic.uppsalafurry.se CNAME .
 soup.johnwhiles.com CNAME .
 sp.meteroid.com CNAME .
 sp.pagepilot.ai CNAME .
+spam-e.h.ki CNAME .
 spark.optimonk.com CNAME .
 spikey.iman.wien CNAME .
 spiky.kerubi.org CNAME .
@@ -13083,6 +13509,7 @@ stats.praxishud.com CNAME .
 stats.scandroid.app CNAME .
 stats.upplft.com CNAME .
 std.youlk.co CNAME .
+steering.steerlab.ai CNAME .
 stg.wrpmouldings.co.uk CNAME .
 store.voltx-store.com CNAME .
 stream.journie.ai CNAME .
@@ -13110,6 +13537,7 @@ sync.timeleft.com CNAME .
 sys.magalu.cloud CNAME .
 system.trailwise.io CNAME .
 szn.bang.honzaa.cz CNAME .
+t-backoffice-dev.paidlyinteractive.com CNAME .
 t-backoffice.paidlyinteractive.com CNAME .
 t-prod.thecoolcatclub.com CNAME .
 t-staging.champagne-arnaud-beaufort-fils.fr CNAME .
@@ -13135,6 +13563,7 @@ t.agent.spot CNAME .
 t.agentaos.ai CNAME .
 t.ageospatial.com CNAME .
 t.agiftofhappiness.com CNAME .
+t.agoroam.com CNAME .
 t.agrimercati.it CNAME .
 t.ahorrogasolina.es CNAME .
 t.aibobscstewa.com CNAME .
@@ -13150,6 +13579,7 @@ t.alfredmeeting.com CNAME .
 t.aliant.fr CNAME .
 t.allai.digital CNAME .
 t.almapdf.com CNAME .
+t.amadeni.ai CNAME .
 t.amcs.to CNAME .
 t.amigovet.net CNAME .
 t.amperry.com CNAME .
@@ -13175,6 +13605,7 @@ t.ark-fid.ch CNAME .
 t.arrhub.ro CNAME .
 t.asaferrisk.com CNAME .
 t.asciitool.com CNAME .
+t.asoul.love CNAME .
 t.astrokairos.app CNAME .
 t.astrozodiac.info CNAME .
 t.atlas-dev4.dev CNAME .
@@ -13184,6 +13615,7 @@ t.atuleshwardham.com CNAME .
 t.audiobiblia.net CNAME .
 t.audiotovtt.com CNAME .
 t.auritrack.com CNAME .
+t.autoclaw.sh CNAME .
 t.automo.build CNAME .
 t.autoping.xyz CNAME .
 t.autozeszyt.pl CNAME .
@@ -13192,9 +13624,11 @@ t.avido.es CNAME .
 t.avocat.gatsia.com CNAME .
 t.aworld.cloud CNAME .
 t.axicloud.io CNAME .
+t.axiomat.ai CNAME .
 t.aylesburyairporttransfers.co.uk CNAME .
 t.ayse-meren.de CNAME .
 t.aytwin.ai CNAME .
+t.bagou.co CNAME .
 t.bali-visum.de CNAME .
 t.balint.blog CNAME .
 t.bbe-insider.com CNAME .
@@ -13210,6 +13644,7 @@ t.berlin-sessions.com CNAME .
 t.besidehealth.org CNAME .
 t.bethelware.com CNAME .
 t.bibleos.net CNAME .
+t.bidni.co.uk CNAME .
 t.biggeo.com CNAME .
 t.bilalcodes.dev CNAME .
 t.bind.rugby CNAME .
@@ -13218,12 +13653,14 @@ t.biomebliss.app CNAME .
 t.biopharmservices.com CNAME .
 t.biro.mu CNAME .
 t.bischof-snowboards.com CNAME .
+t.biwizz.ro CNAME .
 t.blackforestmagic.de CNAME .
 t.blazebot.app CNAME .
 t.blitzrugby.com CNAME .
 t.blockwars.games CNAME .
 t.bloomnow.me CNAME .
 t.boatrules.com CNAME .
+t.bondedmatter.com.au CNAME .
 t.bookengo.com CNAME .
 t.boxd.sh CNAME .
 t.bradshaw.cloud CNAME .
@@ -13274,6 +13711,7 @@ t.club-coaster.app CNAME .
 t.clubaffili.com CNAME .
 t.coachlife.com CNAME .
 t.code-maze.com CNAME .
+t.competitortracker.io CNAME .
 t.compliancerealtor.com CNAME .
 t.compliedai.com CNAME .
 t.concertje.be CNAME .
@@ -13309,6 +13747,7 @@ t.dawahnigeria.com CNAME .
 t.dcmaker.pl CNAME .
 t.dealburn.fr CNAME .
 t.debetonboorder.nl CNAME .
+t.deckrun.com CNAME .
 t.decky-ai.com CNAME .
 t.declick.app CNAME .
 t.deeplead.io CNAME .
@@ -13338,6 +13777,7 @@ t.dominikbuilds.com CNAME .
 t.domirosario.com CNAME .
 t.domometr.pl CNAME .
 t.doyourfootball.com CNAME .
+t.drawcharts.xyz CNAME .
 t.driftendrive.nl CNAME .
 t.drimmly.com CNAME .
 t.dtenebris.ru CNAME .
@@ -13386,13 +13826,16 @@ t.fakkir.ma CNAME .
 t.familypledge.app CNAME .
 t.familytrainingpremium.com CNAME .
 t.fancyhire.co CNAME .
+t.fanta-ai.it CNAME .
 t.fanta-brain.com CNAME .
 t.fantaiq.it CNAME .
 t.fastlytics.app CNAME .
 t.federated.directory CNAME .
+t.felicare.fr CNAME .
 t.felix-feuerwerk.ch CNAME .
 t.festivalhistorik.dk CNAME .
 t.fetchpet.au CNAME .
+t.filebot.dev CNAME .
 t.filestar.com CNAME .
 t.filledwall.com CNAME .
 t.fillway.cz CNAME .
@@ -13429,6 +13872,7 @@ t.funderpro.com CNAME .
 t.funeralhrm.com CNAME .
 t.funkey.be CNAME .
 t.furansugonoken.com CNAME .
+t.fwrto.com CNAME .
 t.fysioscout.com CNAME .
 t.gachalist.com CNAME .
 t.gainbenelux.com CNAME .
@@ -13468,6 +13912,8 @@ t.gostickme.co CNAME .
 t.gostickme.com CNAME .
 t.gotova.pl CNAME .
 t.gotrailed.co.uk CNAME .
+t.grandprixpicks.com CNAME .
+t.grandsumotournament.com CNAME .
 t.grofer.app CNAME .
 t.grofer.efosa.so CNAME .
 t.growapps.ai CNAME .
@@ -13475,6 +13921,7 @@ t.growthdesk.nl CNAME .
 t.gtmatiq.com CNAME .
 t.guardsquare.com CNAME .
 t.gumi.lv CNAME .
+t.gutgraph.com CNAME .
 t.hacklab.so CNAME .
 t.hail.so CNAME .
 t.halalgo.it CNAME .
@@ -13484,12 +13931,14 @@ t.hangrio.app CNAME .
 t.hapshealth.com CNAME .
 t.hatchr.in CNAME .
 t.hce.international CNAME .
+t.heatalgo.app CNAME .
 t.heatalgo.com CNAME .
 t.heavytrack.app CNAME .
 t.helrig.com CNAME .
 t.heymenus.com CNAME .
 t.hf-hjortespring.dk CNAME .
 t.hi-desk.de CNAME .
+t.hiimmehdi.com CNAME .
 t.hippodoc.fr CNAME .
 t.hirevoice.com CNAME .
 t.hissefy.com CNAME .
@@ -13499,6 +13948,7 @@ t.hosanna.live CNAME .
 t.houseofdecant.com CNAME .
 t.how2.ski CNAME .
 t.hubert.ai CNAME .
+t.hubrix.bg CNAME .
 t.human.expert CNAME .
 t.hyperionai.dev CNAME .
 t.hyqbank.com CNAME .
@@ -13523,6 +13973,8 @@ t.invoicing.proradius.co CNAME .
 t.iqdoc.ai CNAME .
 t.ironflock.com CNAME .
 t.iso26262.academy CNAME .
+t.ispect.se CNAME .
+t.istudio.fit CNAME .
 t.iswatersafetodrink.in CNAME .
 t.iwoszapar.com CNAME .
 t.jaapelst.nl CNAME .
@@ -13540,6 +13992,7 @@ t.judolytics.com CNAME .
 t.juhaszkerites.hu CNAME .
 t.jumpstart-uk.com CNAME .
 t.juststeveking.com CNAME .
+t.k-i.dk CNAME .
 t.kabalah.it CNAME .
 t.kadroda.com CNAME .
 t.kairos-ai.co CNAME .
@@ -13568,6 +14021,7 @@ t.kiesbeter.app CNAME .
 t.kinkd.store CNAME .
 t.kinkoza.com CNAME .
 t.kirimemail.app CNAME .
+t.kitchn.io CNAME .
 t.klab-berlin.com CNAME .
 t.klairia.com CNAME .
 t.klamarli.rs CNAME .
@@ -13659,14 +14113,17 @@ t.marlohealth.com CNAME .
 t.marlu.ai CNAME .
 t.marvoyex.fr CNAME .
 t.masat.ro CNAME .
+t.matixthemathclub.com CNAME .
 t.matterworks.co.uk CNAME .
 t.maxs.im CNAME .
 t.measesoran.com CNAME .
 t.medlyai.com CNAME .
+t.meeaayu.com CNAME .
 t.meilisearch.com CNAME .
 t.mellovy.com CNAME .
 t.melonga.com CNAME .
 t.melotte.consulting CNAME .
+t.mena-ai.pt CNAME .
 t.menlo.ai CNAME .
 t.mensula.io CNAME .
 t.mentalway.pl CNAME .
@@ -13734,6 +14191,7 @@ t.notis.ai CNAME .
 t.novacloud-hosting.com CNAME .
 t.nover.app CNAME .
 t.nsltatil.com CNAME .
+t.nuteawellness.com CNAME .
 t.nygb.org CNAME .
 t.officina.it CNAME .
 t.ogimalearn.com CNAME .
@@ -13741,6 +14199,7 @@ t.okworkperson.com CNAME .
 t.olekaleksander.dev CNAME .
 t.olilo.co.uk CNAME .
 t.omiid.me CNAME .
+t.omnichannel.cx CNAME .
 t.onesyntax.com CNAME .
 t.ongogreen.com CNAME .
 t.onslowness.com CNAME .
@@ -13784,11 +14243,13 @@ t.personalitytest.io CNAME .
 t.pesupaikka.fi CNAME .
 t.petavia.app CNAME .
 t.pezani.com CNAME .
+t.phorkit.com CNAME .
 t.pingastudios.com CNAME .
 t.pingaura.ai CNAME .
 t.piql.com CNAME .
 t.pizzagpt.it CNAME .
 t.placker.com CNAME .
+t.plantime.io CNAME .
 t.platforms.ninja CNAME .
 t.playcocola.com CNAME .
 t.playdailywars.com CNAME .
@@ -13828,6 +14289,7 @@ t.projuktiteam.com CNAME .
 t.promazliky.eu CNAME .
 t.promptradar.nl CNAME .
 t.propertly.io CNAME .
+t.propetica.com CNAME .
 t.providerqms.com.au CNAME .
 t.pull.page CNAME .
 t.pulsmedica.ro CNAME .
@@ -13907,6 +14369,7 @@ t.sav-haus.ro CNAME .
 t.scaletozen.com CNAME .
 t.schematik.io CNAME .
 t.schwa.me CNAME .
+t.scoop-science.com CNAME .
 t.scops.ai CNAME .
 t.scorelayer.live CNAME .
 t.searchcrucible.com CNAME .
@@ -13920,6 +14383,7 @@ t.senseiai.ai CNAME .
 t.seozilla.ai CNAME .
 t.shareofask.com CNAME .
 t.sharingknowledge.today CNAME .
+t.shenoai.ir CNAME .
 t.shipbetterui.com CNAME .
 t.shipflow.tn CNAME .
 t.shipnative.app CNAME .
@@ -13934,6 +14398,7 @@ t.sikora.software CNAME .
 t.simplyplastics.com CNAME .
 t.sitediaryai.com CNAME .
 t.skateparks.gr CNAME .
+t.skillmeup.co CNAME .
 t.skillroute.com.ua CNAME .
 t.skillstake.dev CNAME .
 t.skinsauna.gg CNAME .
@@ -13955,8 +14420,11 @@ t.sonatique.co CNAME .
 t.songish.co.il CNAME .
 t.soulfiremc.com CNAME .
 t.sowopanels.com CNAME .
+t.space-agent.ai CNAME .
 t.spacebring.com CNAME .
 t.spasanna.com CNAME .
+t.spawnpost.com CNAME .
+t.speaker-splitter.com CNAME .
 t.speakwell.io CNAME .
 t.spectrle.games CNAME .
 t.sprachschule.org CNAME .
@@ -13965,6 +14433,7 @@ t.spun.es CNAME .
 t.sqauds.com CNAME .
 t.squar.io CNAME .
 t.stabondar.com CNAME .
+t.stackmatch.online CNAME .
 t.staging.kowiki.com CNAME .
 t.stampet.com CNAME .
 t.standappcomedy.com CNAME .
@@ -13973,15 +14442,18 @@ t.stashhubapp.com CNAME .
 t.stationaryengineparts.com CNAME .
 t.statustick.com CNAME .
 t.stepworks.co CNAME .
+t.stillpuzzle.com CNAME .
 t.stivisto.com CNAME .
 t.stoabuild.com CNAME .
 t.storique.ai CNAME .
 t.streamgen.cc CNAME .
 t.stridist.com CNAME .
 t.stroomprijs.com CNAME .
+t.structuro.eu CNAME .
 t.student-insurance.com CNAME .
 t.studiocountdown.com CNAME .
 t.study-abroad.org CNAME .
+t.studycheetah.com CNAME .
 t.studygpt.io CNAME .
 t.substanceoflight.com CNAME .
 t.successupplies.nl CNAME .
@@ -13990,6 +14462,7 @@ t.sumissura.com CNAME .
 t.summumodels.com CNAME .
 t.sunrisenieruchomosci.pl CNAME .
 t.superiortype.com CNAME .
+t.surveyrock.com CNAME .
 t.susupaa.com CNAME .
 t.svc.unify.cloud CNAME .
 t.svvalkenswaard.nl CNAME .
@@ -14008,6 +14481,7 @@ t.tapr.ch CNAME .
 t.tapselo.com CNAME .
 t.taxkit.in CNAME .
 t.teamnixus.com CNAME .
+t.tech-vantage.de CNAME .
 t.techeco.sidaliassoul.com CNAME .
 t.techkarmic.com CNAME .
 t.techsagelabs.in CNAME .
@@ -14046,9 +14520,11 @@ t.trainguessr.com CNAME .
 t.transitrouter.my CNAME .
 t.treasuresquare.co.uk CNAME .
 t.trenchbet.com CNAME .
+t.trenerzien.sk CNAME .
 t.treningmaturalny.pl CNAME .
 t.tripgo.com CNAME .
 t.trivelagame.com CNAME .
+t.trokit.app CNAME .
 t.truefathom.com CNAME .
 t.trueforex.in CNAME .
 t.trustditto.com CNAME .
@@ -14060,6 +14536,7 @@ t.tryhirly.com CNAME .
 t.tryjobshift.com CNAME .
 t.tshmanager.hu CNAME .
 t.tsumi.gg CNAME .
+t.tuaregsai.com CNAME .
 t.turnozo.com CNAME .
 t.tv2reg.digital CNAME .
 t.tweenvest.com CNAME .
@@ -14190,6 +14667,7 @@ tee.golfglobegame.com CNAME .
 tel.maintmaster.com CNAME .
 tel.orbitapp.se CNAME .
 telemetry.omni-clm.com CNAME .
+tell.embranch.ai CNAME .
 tell.reignlogic.co.uk CNAME .
 tesoro.sprawdzamnumer.pl CNAME .
 tessevents.trytesserae.com CNAME .
@@ -14285,6 +14763,7 @@ usage.trygateai.com CNAME .
 usage.xonoko.com CNAME .
 usages-rp.copi-vtc.com CNAME .
 user.costory.io CNAME .
+usr.griefworks.com CNAME .
 uvid.foto-albumi.net CNAME .
 uvula.mingleville.net CNAME .
 uwvbjygwjlrebsot.fynovalabs.com CNAME .
@@ -14322,6 +14801,8 @@ v.chatobserver.com CNAME .
 v.claper.co CNAME .
 v.coauthor.thesify.ai CNAME .
 v.cocoduro.de CNAME .
+v.comfyballs.se CNAME .
+v.credotjs.de CNAME .
 v.croni.app CNAME .
 v.dipio.ai CNAME .
 v.divezy.com CNAME .
@@ -14391,6 +14872,7 @@ v.otami.fr CNAME .
 v.otsokarvinen.fi CNAME .
 v.overmindlab.ai CNAME .
 v.paperla.com CNAME .
+v.patxiai.com CNAME .
 v.pawlies.de CNAME .
 v.picashot.co CNAME .
 v.pipeops.info CNAME .
@@ -14505,6 +14987,7 @@ waph-devtest.waltz.team CNAME .
 watch.porac.net CNAME .
 watch.wonderbatch.coffee CNAME .
 wave.dentalpro.mu CNAME .
+wave.yieldy.io CNAME .
 web-monitor.mpsv.cz CNAME .
 web.garesmart.com CNAME .
 web.insightgap.com CNAME .
@@ -14561,6 +15044,7 @@ x9.souk.to CNAME .
 xd.tropdom.pl CNAME .
 xo.kegelkip.app CNAME .
 xx.telepong.com CNAME .
+xyz.frisino.com CNAME .
 xyz.relevoo.com CNAME .
 xyz.shopradar.me CNAME .
 y.autoclaro.de CNAME .
@@ -14582,6 +15066,7 @@ z.agood.com CNAME .
 z.agriland.ie CNAME .
 z.ai11plus.co.uk CNAME .
 z.aibrush.co CNAME .
+z.allgoodtones.com CNAME .
 z.altrady.com CNAME .
 z.arcticpenguins.cloud CNAME .
 z.ardion.io CNAME .
@@ -14612,6 +15097,7 @@ z.fakturaonline.cz CNAME .
 z.fakturaonline.sk CNAME .
 z.fantastic.jobs CNAME .
 z.farmclick.gr CNAME .
+z.fireharp.com CNAME .
 z.fireplugins.com CNAME .
 z.frontdesk-app.com CNAME .
 z.funnellab.com CNAME .
@@ -14620,7 +15106,9 @@ z.globalvacuumpresses.com CNAME .
 z.grandvoyage.com CNAME .
 z.grizzlyware.com CNAME .
 z.havvi.sk CNAME .
+z.heisthq.com CNAME .
 z.homeedcompanion.com CNAME .
+z.honestgrad.com CNAME .
 z.honu-bijoux.com CNAME .
 z.iberialabs.eu CNAME .
 z.igy.org.il CNAME .
@@ -14661,6 +15149,7 @@ z.pathfindercharts.com CNAME .
 z.pigget.app CNAME .
 z.pinakin.me.uk CNAME .
 z.plekio.nl CNAME .
+z.pmrcunha.com CNAME .
 z.podego.com CNAME .
 z.quiki.io CNAME .
 z.quilt-yard.design CNAME .
@@ -14676,6 +15165,7 @@ z.smashsounds.ch CNAME .
 z.soinvited.com CNAME .
 z.solstice.rs CNAME .
 z.sonaverse.ai CNAME .
+z.soonly.pro CNAME .
 z.spikasolutions.com CNAME .
 z.spykertym.cz CNAME .
 z.superwoman.co.il CNAME .
@@ -14692,6 +15182,7 @@ z.ulvi.ai CNAME .
 z.unmarker.it CNAME .
 z.usebeamup.com CNAME .
 z.usegraftly.com CNAME .
+z.vasthavm.com CNAME .
 z.verve.coach CNAME .
 z.vibecoder.tech CNAME .
 z.vibly.tv CNAME .

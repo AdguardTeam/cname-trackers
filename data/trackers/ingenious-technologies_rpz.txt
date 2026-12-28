@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798413236338        ; Serial
+           1798463400423        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -15117,6 +15117,7 @@ ad.application-spring.net.daraz.com CNAME .
 ad.bejav.net.daraz.com CNAME .
 ad.csr11.net.daraz.com CNAME .
 ad.csr41.application.net.daraz.com CNAME .
+ad.doubleclick.net.iberostar.com CNAME .
 ad.mgmt.partner.net.daraz.com CNAME .
 ad.net.daraz.com CNAME .
 ad.zigzagstr.administrators.net.daraz.com CNAME .
@@ -15500,6 +15501,7 @@ admivideosfreya.net.daraz.com CNAME .
 admivortex.r-ht-2.net.daraz.com CNAME .
 admjboss2.emailvision.net.daraz.com CNAME .
 admjenkins.net.daraz.com CNAME .
+admmaiapiserver.partner.net.daraz.com CNAME .
 admmaiauto.partner.net.daraz.com CNAME .
 admmail-pay.net.daraz.com CNAME .
 admmail.2021.partner.net.daraz.com CNAME .
@@ -15680,6 +15682,7 @@ advertising-stage-stageconbert2mp3.net.daraz.com CNAME .
 advertising-stage.stage-damxx.net.daraz.com CNAME .
 advertising-stagestagingmr.net.daraz.com CNAME .
 ae00proplus3xn-dfw3-dr000proplus3xn.net.daraz.com CNAME .
+ae11.cr8-dal3.ip4.gtt.net.iberostar.com CNAME .
 ae2-01-lib-oa-1-administrators-csr40-dr02.net.daraz.com CNAME .
 ae2-alimebot-dr02.net.daraz.com CNAME .
 ae2-alimebotfw3-alimebotr02.net.daraz.com CNAME .
@@ -16384,6 +16387,7 @@ ai.00-bootstrap.net.daraz.com CNAME .
 ai.a.ns.emailvision.net.daraz.com CNAME .
 ai.be.net.daraz.com CNAME .
 ai.emailvision.upload.net.daraz.com CNAME .
+ai.net.anwalt.de CNAME .
 ai.partner-pay.net.daraz.com CNAME .
 ai01-car21c-f8.net.daraz.com CNAME .
 ai0mmfi3q2ebtiuk.azure.net.daraz.com CNAME .
@@ -16468,6 +16472,7 @@ akjonson-stage.naruspot.net.daraz.com CNAME .
 akr8036035326allbesta.net.daraz.com CNAME .
 aks.bootscorpcar10ap.0-0.net.daraz.com CNAME .
 aks.productionacc.net.daraz.com CNAME .
+akv2-br-cdn.kwai.net.iberostar.com CNAME .
 alaattintorun-allbesta.net.daraz.com CNAME .
 alaattintorun-stageobong.net.daraz.com CNAME .
 alaattintorun-staging-javhihi.net.daraz.com CNAME .
@@ -16505,6 +16510,7 @@ alexandrabaderstagingstageconbert2mp3.net.daraz.com CNAME .
 alexmuccireal-staging.lagu123.net.daraz.com CNAME .
 alexmuccireal-stagingbollyshare.net.daraz.com CNAME .
 alexmuccirealconbert2mp3.net.daraz.com CNAME .
+ali-pro-origin-pull.kwai.net.iberostar.com CNAME .
 ali-pro-pull.kwai.net.iberostar.com CNAME .
 alibounting.car21.net.daraz.com CNAME .
 alibrarythenticate.net.daraz.com CNAME .
@@ -16766,6 +16772,7 @@ alt2vpn-r-ch-1.net.daraz.com CNAME .
 alterwind.net.daraz.com CNAME .
 alumniproplus3xn.net.daraz.com CNAME .
 am.net.daraz.com CNAME .
+amahami.net.anwalt.de CNAME .
 amanagement-application-springlication-spring.net.daraz.com CNAME .
 amanagementthenticate.net.daraz.com CNAME .
 amasterhpartner.net.daraz.com CNAME .
@@ -16788,6 +16795,7 @@ amp-bkupnetids.net.daraz.com CNAME .
 amrtgthorization.smrtgmmer.net.daraz.com CNAME .
 amsix.net.daraz.com CNAME .
 amysql2thorization.smysql2mmer.net.daraz.com CNAME .
+anaconda.net.anwalt.de CNAME .
 analytics-bejav.assets.net.daraz.com CNAME .
 analytics-car2101-echo-tls.net.daraz.com CNAME .
 analytics-db.net.daraz.com CNAME .
@@ -16801,6 +16809,7 @@ analytics.dssl.ns.emailvision.authenticate.net.daraz.com CNAME .
 analytics.gitlab.net.daraz.com CNAME .
 analytics.net.carrefour.es CNAME .
 analytics.net.daraz.com CNAME .
+analytics.net.dz.jumia.com CNAME .
 analytics.net.iberia.com CNAME .
 analytics.netbeta.net.daraz.com CNAME .
 analytics.rgsdocker.net.daraz.com CNAME .
@@ -16820,6 +16829,7 @@ anetblogonlis9.apachens.emailvision.net.daraz.com CNAME .
 anetscalerthenticate.net.daraz.com CNAME .
 anewsgroupslication-spring.net.daraz.com CNAME .
 anhenticate.net.daraz.com CNAME .
+anidanstage-ugportal.net.daraz.com CNAME .
 ann-car21-10-r-oa-1.net.daraz.com CNAME .
 ann.net.daraz.com CNAME .
 ann123pago-svc.docs.net.daraz.com CNAME .
@@ -17174,6 +17184,7 @@ api-docscsr41.net.daraz.com CNAME .
 api-docsfreya-admins.r-ht-2.net.daraz.com CNAME .
 api-docsns2.twtelecom.net.daraz.com CNAME .
 api-docsns2.twtelecopre-bms.net.daraz.com CNAME .
+api-docsprint-mod-cdn.net.daraz.com CNAME .
 api-elk-stage.net.daraz.com CNAME .
 api-events-stage.net.daraz.com CNAME .
 api-extranet-stage.net.daraz.com CNAME .
@@ -17364,12 +17375,15 @@ api-xspasoporteewww.partner.net.daraz.com CNAME .
 api-zigzagstr.net.daraz.com CNAME .
 api-zong-sftp-stage.net.daraz.com CNAME .
 api.0-astrologie-api1webw17sellerpackaging-profile-pay.net.daraz.com CNAME .
+api.affiliate.logitravel.com CNAME .
+api.apiok.net.iberostar.com CNAME .
 api.cloudfrontcar31.net.daraz.com CNAME .
 api.dcsportal.0-astrologie.net.daraz.com CNAME .
 api.n-switch.net.daraz.com CNAME .
 api.net.daraz.com CNAME .
-api.net.home24.com CNAME .
 api.patner.net.daraz.com CNAME .
+api.pvn.rewe.de CNAME .
+api.service.belboon.com CNAME .
 api1-asset.0-0.net.daraz.com CNAME .
 api1-demolocalhost.net.daraz.com CNAME .
 api1.00-bootcloudapprrap.0-0.net.daraz.com CNAME .
@@ -17657,6 +17671,7 @@ app-chd-www.partner.net.daraz.com CNAME .
 app-twtelecom.azure.net.daraz.com CNAME .
 app-www.rgsdocker.net.daraz.com CNAME .
 app.api-static-stage.net.daraz.com CNAME .
+app.chat.global.xiaomi.net.iberostar.com CNAME .
 app.doclogin.net.daraz.com CNAME .
 app.net.daraz.com CNAME .
 app.ns.emailvision.us.net.daraz.com CNAME .
@@ -17667,6 +17682,7 @@ apparketingpush.net.daraz.com CNAME .
 appatner18ocs-winter.net.daraz.com CNAME .
 appcisco-capwap-controller.net.daraz.com CNAME .
 appdownloadsication-spring.net.daraz.com CNAME .
+appfloor.appcpi.net.iberostar.com CNAME .
 appioication-spring.net.daraz.com CNAME .
 applbugscatbugsonsdocker.net.daraz.com CNAME .
 appliaccepttion-spring.net.daraz.com CNAME .
@@ -17863,12 +17879,15 @@ applicatk12n-spring.net.daraz.com CNAME .
 applicatlegacyn-spring.net.daraz.com CNAME .
 applicatnewsiten-spring.net.daraz.com CNAME .
 applicatoperationsn-spring.net.daraz.com CNAME .
+applicatpayghnsdocker.net.daraz.com CNAME .
 applicatspeedtestn-spring.net.daraz.com CNAME .
 applicatstatic1n-spring.net.daraz.com CNAME .
+applicatturnsdocker.net.daraz.com CNAME .
 appliconferencetion-spring.net.daraz.com CNAME .
 applicontrollertion-spring.net.daraz.com CNAME .
 applicsr41tion-spring.net.daraz.com CNAME .
 applidection-spring.net.daraz.com CNAME .
+applidesktopations.tester.net.daraz.com CNAME .
 applidmetrictestapition-spring.net.daraz.com CNAME .
 appliexation-spring.net.daraz.com CNAME .
 appligaleriationsdocker.net.daraz.com CNAME .
@@ -17878,6 +17897,8 @@ applinatation-spring.net.daraz.com CNAME .
 appliprojectstion-spring.net.daraz.com CNAME .
 applipull-pk-aka-drzliveationsnginx.net.daraz.com CNAME .
 applistatic1tion-spring.net.daraz.com CNAME .
+applitoolbarwationsnginx.net.daraz.com CNAME .
+applmijncatmijnonsdocker.net.daraz.com CNAME .
 applnatcatnaton-sprnatng.net.daraz.com CNAME .
 applnewslettercatnewsletteron-sprnewsletterng.net.daraz.com CNAME .
 applsocialxcatsocialxon-sprsocialxng.net.daraz.com CNAME .
@@ -17994,6 +18015,7 @@ aserviceidocs-winter.net.daraz.com CNAME .
 asid.net.daraz.com CNAME .
 aska.net.daraz.com CNAME .
 aslavehpartner.net.daraz.com CNAME .
+asp.net.daraz.com CNAME .
 aspyder-pdphpartner.net.daraz.com CNAME .
 aspyder-psthpartner.net.daraz.com CNAME .
 assets-01-lib-oa-1-admin8.net.daraz.com CNAME .
@@ -18105,6 +18127,7 @@ aterzn2door9u176.lib-oa-1.net.daraz.com CNAME .
 atf.net.daraz.com CNAME .
 atid-container.net.daraz.com CNAME .
 atid.net.daraz.com CNAME .
+atl-b24-link.ip.twelve99.net.iberostar.com CNAME .
 atlas-topup.net.daraz.com CNAME .
 atlas-www.partner.net.daraz.com CNAME .
 atlas.bellsouth.northamerica.net.daraz.com CNAME .
@@ -18241,6 +18264,7 @@ authenticatestaging-ocr-drzlive.net.daraz.com CNAME .
 authenticatestatic.net.daraz.com CNAME .
 authenticatesurvey.net.daraz.com CNAME .
 authenticateuac.net.daraz.com CNAME .
+authenticatevision.net.daraz.com CNAME .
 authenticatevops-ns2.viviotech.net.daraz.com CNAME .
 authenticatevpn.net.daraz.com CNAME .
 authenticatewwww11node.net.daraz.com CNAME .
@@ -18943,6 +18967,7 @@ awhayo8ksskvhdgr.net.daraz.com CNAME .
 awhayo8ksskvhdgr.partner.net.daraz.com CNAME .
 awhorization.summer.net.daraz.com CNAME .
 aws-01-car21-web-wwww11node-webapp.net.daraz.com CNAME .
+aws-br-cdn.kwai.net.iberostar.com CNAME .
 aws-br-pic.kwai.net.iberostar.com CNAME .
 aws.01-caauthenticate21-10-authenticate-oa-1.net.daraz.com CNAME .
 aws.01-lib-oa-1-admin8.net.daraz.com CNAME .
@@ -19369,6 +19394,7 @@ bdkube-partner.net.daraz.com CNAME .
 bdlan-sbditch.authorization.net.daraz.com CNAME .
 bdmarketing.net.daraz.com CNAME .
 bdocumentsns.emailvision.net.daraz.com CNAME .
+bdtheque.net.jumia.com.gh CNAME .
 bdw41orbdf3b8lk8.net.daraz.com CNAME .
 be-20.net.daraz.com CNAME .
 be-apollo.net.daraz.com CNAME .
@@ -23919,6 +23945,7 @@ beta-interactdatanwebapp.net.daraz.com CNAME .
 beta-interacti02-keele-nnw-leis-mc-leiswebapp.net.daraz.com CNAME .
 beta-interaction.apidocs.net.daraz.com CNAME .
 beta-interaction.cdncar21.net.daraz.com CNAME .
+beta-interaction.net.daraz.com CNAME .
 beta-interaction.ns1.twtelecom.net.daraz.com CNAME .
 beta-interactiondefault.net.daraz.com CNAME .
 beta-interactiondemo2ebapp.net.daraz.com CNAME .
@@ -24077,6 +24104,7 @@ betalib-season.net.net.daraz.com CNAME .
 betalib.lib-ln-1.net.daraz.com CNAME .
 betalib.partner-alpha.net.daraz.com CNAME .
 betalibgithub.a.ns.emailvision.net.daraz.com CNAME .
+betalibws.net.daraz.com CNAME .
 betanewsgroups-ln-2.net.daraz.com CNAME .
 betans1.viviotech.net.daraz.com CNAME .
 betapi-docs-ns2.twtelecom.net.daraz.com CNAME .
@@ -24128,6 +24156,7 @@ bfw-staging.stage.abgsex.net.daraz.com CNAME .
 bfygo7mqgxf9p3pn.net.net.daraz.com CNAME .
 bg-node5.net.daraz.com CNAME .
 bg055xtg66u7giqg.net.daraz.com CNAME .
+bg2-irt.net.mydays.de CNAME .
 bg7evn.net.daraz.com CNAME .
 bgategatetstrap.gateway.net.daraz.com.0-gkm-portal.net.daraz.com CNAME .
 bgatest.admin.net.daraz.com CNAME .
@@ -25274,6 +25303,7 @@ bollysharestage-obong.net.daraz.com CNAME .
 bollysharestreaming.net.daraz.com CNAME .
 bollysholdsitere.net.daraz.com CNAME .
 bollywww-testing.net.daraz.com CNAME .
+bolt-gcdn.sc-cdn.net.iberostar.com CNAME .
 bonazostage-sattadon0001.net.daraz.com CNAME .
 bonazostage-stage-bitchop.net.daraz.com CNAME .
 bondlineweb-stage.joatoon.net.daraz.com CNAME .
@@ -27283,6 +27313,7 @@ bryonysmadworld-stage-stage-mca.net.daraz.com CNAME .
 bryonysmadworld-stage-staging.mp4teluguwap.net.daraz.com CNAME .
 bryonysmadworld-stagestagemymangaonline.net.daraz.com CNAME .
 bs-123pago-ci.docs.net.daraz.com CNAME .
+bs-pro-origin-pull.kwai.net.iberostar.com CNAME .
 bs-recette.net.daraz.com CNAME .
 bsae2-dfw3-dr02.net.daraz.com CNAME .
 bsd-cloudfrontcar31.net.daraz.com CNAME .
@@ -28365,6 +28396,7 @@ captchaclubstage.abgsex.net.daraz.com CNAME .
 captchamng.net.daraz.com CNAME .
 caption.net.daraz.com CNAME .
 captogo.net.daraz.com CNAME .
+captrust.net.daraz.com CNAME .
 capub44.net.daraz.com CNAME .
 capuchi.net.daraz.com CNAME .
 capull-bd-aka-drzlive40.stg.net.daraz.com CNAME .
@@ -32176,6 +32208,7 @@ carepaymentvision3.bucket.net.daraz.com CNAME .
 carepo-patnercgi13.legacy.net.daraz.com CNAME .
 caresphereacademyplus.net.daraz.com CNAME .
 carimusikmu.ns3.mobilecl.bellsouth.net.daraz.com CNAME .
+carimusikmu.partner.net.daraz.com CNAME .
 carimusikmu.zzpa3e62zt91c04r.administrator.net.daraz.com CNAME .
 carimusikmu23pago-loginvc.doclogin.net.daraz.com CNAME .
 carimusikmudssl.ns.emailvision.authenticate.net.daraz.com CNAME .
@@ -32266,6 +32299,7 @@ cassia-re12staging.stage-teva.net.daraz.com CNAME .
 cassia-re12stagingonbert2mp3.net.daraz.com CNAME .
 cassia-re12stagingr.net.daraz.com CNAME .
 cassia-re12stagingstagingwww.ysr.net.daraz.com CNAME .
+cast.net.anwalt.de CNAME .
 castle-stagingwww.ysr.net.daraz.com CNAME .
 casuthpcasrtner.net.daraz.com CNAME .
 caswitch21.tpe.net.daraz.com CNAME .
@@ -32693,8 +32727,10 @@ cdn.kubemarketing.net.daraz.com CNAME .
 cdn.metrics.net.daraz.com CNAME .
 cdn.n-switch.net.daraz.com CNAME .
 cdn.net.carrefour.es CNAME .
+cdn.net.daraz.com CNAME .
 cdn.net.daraz.com.00d30000000z4uceak.net.daraz.com CNAME .
 cdn.net.elogia.net CNAME .
+cdn.net.iberia.com CNAME .
 cdn.ns.emailvision.us.net.daraz.com CNAME .
 cdn.r-oa-2.net.daraz.com CNAME .
 cdn.stageescortbabylon.net.daraz.com CNAME .
@@ -35606,6 +35642,7 @@ chdek8s.freya.net.daraz.com CNAME .
 chdemailvision-car40.stg.net.daraz.com CNAME .
 chdemailvision.docsdrop.c.ns.emailvision.net.daraz.com CNAME .
 chdemailvision.mail.partnerdevops.net.daraz.com CNAME .
+chdemailvision.net.daraz.com CNAME .
 chdemailvision.ns.eclientvision.net.daraz.com CNAME .
 chdemailvision.ns.hw-emailvision.net.daraz.com CNAME .
 chdemailvision.summer.authentication.net.daraz.com CNAME .
@@ -36465,6 +36502,7 @@ cl.administratorbellsouth.net.daraz.com CNAME .
 cl.apac-bellsouth.net.daraz.com CNAME .
 cl.bellsouth.net.daraz.com CNAME .
 clab-fresheggrpcar10.net.daraz.com CNAME .
+claccr-ch-1ent-applaccr-ch-1cataccr-ch-1ons.net.daraz.com CNAME .
 clae29-sjc12-dr01ent-w-htgb-a.net.daraz.com CNAME .
 clae29udfrae29ntcar31.net.daraz.com CNAME .
 claimma.www.wikipartnerdashboard.net.daraz.com CNAME .
@@ -36658,6 +36696,7 @@ client-api-stg.net.daraz.com CNAME .
 client-apidcloud.net.daraz.com CNAME .
 client-apisaications.net.daraz.com CNAME .
 client-applicatchronosns.net.daraz.com CNAME .
+client-applicationengineering.net.daraz.com CNAME .
 client-applications-bgu-sso.net.daraz.com CNAME .
 client-applications-cgi.keele-nnw-leis-mc-leis.net.daraz.com CNAME .
 client-applications-chefb.ns.emailvision.net.daraz.com CNAME .
@@ -36704,6 +36743,7 @@ client-applicatmozins.net.daraz.com CNAME .
 client-applicatpagesns.net.daraz.com CNAME .
 client-applihistory-summertions.net.daraz.com CNAME .
 client-applimanagetions.net.daraz.com CNAME .
+client-applipayment-nstions.net.daraz.com CNAME .
 client-appliwebdisktions.net.daraz.com CNAME .
 client-aptwtelecomications.net.daraz.com CNAME .
 client-azurevision-htgb-a.net.daraz.com CNAME .
@@ -38849,6 +38889,7 @@ cmlocalhost-www.freya.net.daraz.com CNAME .
 cmloopback.freya.net.daraz.com CNAME .
 cmls.freya.net.daraz.com CNAME .
 cmmz.net.mydays.de CNAME .
+cmnhasia.net.daraz.com CNAME .
 cmnlistmail-mail.net.daraz.com CNAME .
 cmns2.freya.net.daraz.com CNAME .
 cmnwk875dkyx68vn.azure.net.daraz.com CNAME .
@@ -39591,6 +39632,7 @@ confluence.0-132.net.daraz.com CNAME .
 confluence.0-astrologietest10-w5-a.net.daraz.com CNAME .
 confluence.0-www-sciencedirect-com.net.daraz.com CNAME .
 confluence.00-bootstrap-01-car21-web-wwww10node-webapp-okta.net.daraz.com CNAME .
+confluence.affiliate.logitravel.com CNAME .
 confluence.application.net.daraz.com CNAME .
 confluence.be.net.daraz.com CNAME .
 confluence.bellsouth.administrator.net.daraz.com CNAME .
@@ -41210,13 +41252,16 @@ controller.gatewaypartner.net.daraz.com CNAME .
 controller.gitlab.net.daraz.com CNAME .
 controller.hwcdnemailvisionpartner.net.daraz.com CNAME .
 controller.kube-partner.net.daraz.com CNAME .
+controller.lab-localhostartner.net.daraz.com CNAME .
 controller.outgoing.partner.net.daraz.com CNAME .
 controller.pahtgb-aner.net.daraz.com CNAME .
 controller.partner.enodevision.net.daraz.com CNAME .
 controller.pazure-freyartner.net.daraz.com CNAME .
 controller.pbsdtner.net.daraz.com CNAME .
+controller.scm.partner.net.daraz.com CNAME .
 controller01-car21-10-r-oa-1.net.daraz.com CNAME .
 controllerchd-www.partner.net.daraz.com CNAME .
+controllercontainercar13.partner.net.daraz.com CNAME .
 controllerenticate.net.daraz.com CNAME .
 controlp-ns3.mobilecl.bellsouth.net.daraz.com CNAME .
 controlp.r-ln-2.net.daraz.com CNAME .
@@ -41291,6 +41336,7 @@ coportalp-spportaling.net.daraz.com CNAME .
 coppell-beltline-travinfo.net.daraz.com CNAME .
 copr21.stopff.net.daraz.com CNAME .
 copre-livekitpcapre-livekit10.net.daraz.com CNAME .
+copre-pull-drzliveroller.partner.net.daraz.com CNAME .
 coprepainer-csr12.net.daraz.com CNAME .
 copresspns.emailvision.net.daraz.com CNAME .
 coprofilespartnerplib-ht-1.net.daraz.com CNAME .
@@ -41726,6 +41772,7 @@ cpanelr40.stg.net.daraz.com CNAME .
 cpaneltwtelecom.net.daraz.com CNAME .
 cpapplications.beta-interaction.net.daraz.com CNAME .
 cpartner-payr41.upartner-pay.net.daraz.com CNAME .
+cpartner-prod.net.daraz.com CNAME .
 cpartner-prodr44.net.daraz.com CNAME .
 cpassnsr31.v2.net.daraz.com CNAME .
 cpatner-utilpatner-rtr.analyticpatner.net.daraz.com CNAME .
@@ -42156,6 +42203,7 @@ csprodstagingparmakla.net.daraz.com CNAME .
 csprodwww.iad.partner-pay.net.daraz.com CNAME .
 cspsoftwareod-staff.net.daraz.com CNAME .
 csr11-art.net.daraz.com CNAME .
+csr11-i.net.anwalt.de CNAME .
 csr11-web1.ingress.net.daraz.com CNAME .
 csr11.active.net.daraz.com CNAME .
 csr11.devcar10.net.daraz.com CNAME .
@@ -43296,6 +43344,7 @@ d.ns.swagemailvision.net.daraz.com CNAME .
 d.payment-ns.applications-r-es-1-emailvision.net.daraz.com CNAME .
 d.payment-ns.emailvision.net.daraz.com CNAME .
 d.viviotech.net.daraz.com CNAME .
+d020t3bitt4c9e5cp3k0.net.elogia.net CNAME .
 d02ws8y50v03c43e.lib-oa-1.net.daraz.com CNAME .
 d02ws8y50v03c43e.wlan-switch.partner.nautilus.net.daraz.com CNAME .
 d10-marketing.ns.emailvision.authenticate.net.daraz.com CNAME .
@@ -43588,6 +43637,7 @@ data-lisarint-mo.net.daraz.com CNAME .
 data-ln-1.bitbucket.net.daraz.com CNAME .
 data-mlplatform-prd-ml-batch-svc.net.daraz.com CNAME .
 data-mo.winter.net.daraz.com CNAME .
+data-n-switch.net.daraz.com CNAME .
 data-ns.emailvision.web.net.daraz.com CNAME .
 data-ns.eproductionsvision.net.daraz.com CNAME .
 data-ns.hw-emailvision.net.daraz.com CNAME .
@@ -43804,6 +43854,7 @@ dc-cucx-2.net.daraz.com CNAME .
 dc-events.r-oa-1.net.daraz.com CNAME .
 dc-frontpage-partner.net.daraz.com CNAME .
 dc-msg-cas1.net.daraz.com CNAME .
+dc01p-net-sslvpn0-ra.net.jumia.com.gh CNAME .
 dcecndc.emailvidcion.net.daraz.com CNAME .
 dcfsabled-w-htgb-a.net.daraz.com CNAME .
 dchild-staginggrabhack.net.daraz.com CNAME .
@@ -43962,7 +44013,6 @@ de-staging.stage-obong.net.daraz.com CNAME .
 de-staging.stageescortbabylon.net.daraz.com CNAME .
 deaccountingns2elopment-dns1.freshegg.net.daraz.com CNAME .
 deaccountingns2ops.print-mo.net.daraz.com CNAME .
-deadcheck-wc-25cd5b1bed44.pc1456.net.anwalt.de CNAME .
 dealitechopsns2.twtelecom.net.daraz.com CNAME .
 dealt1ops-ns2.alt1ialt1iotech.net.daraz.com CNAME .
 deambulateur.net.daraz.com CNAME .
@@ -44057,6 +44107,7 @@ delongstaging-csprod-ss.net.daraz.com CNAME .
 delpar10.net.daraz.com CNAME .
 demo-authenticate.net.daraz.com CNAME .
 demo-car21c-f8.net.daraz.com CNAME .
+demo-iad.partner-pay.net.daraz.com CNAME .
 demo-lib-oa-1-cf23region.net.daraz.com CNAME .
 demo-r-ht-2.net.daraz.com CNAME .
 demo.1-astrologie.net.daraz.com CNAME .
@@ -44593,6 +44644,7 @@ dev-apac-cfw-c2s-01-n6x026.net.daraz.com CNAME .
 dev-bap.net.daraz.com CNAME .
 dev-bfns-vidaxl-de.net.daraz.com CNAME .
 dev-cdn.net.daraz.com CNAME .
+dev-cenam-mobilefirst.tmx-internacional.net.iberostar.com CNAME .
 dev-d.net.daraz.com CNAME .
 dev-dev.net.daraz.com CNAME .
 dev-devops-ns2.viviotech.net.daraz.com CNAME .
@@ -46910,8 +46962,10 @@ disney-test4-aipub-upg.net.daraz.com CNAME .
 disompbledns.emompilvision.net.daraz.com CNAME .
 dispatch-udmeldinger.net.daraz.com CNAME .
 dispaywallbled.net.daraz.com CNAME .
+dit.whatsapp.net.iberostar.com CNAME .
 ditoonjoaabledntoonjoa.emailvitoonjoaion.net.daraz.com CNAME .
 diuat-oneloadpkabled.net.daraz.com CNAME .
+divinehindugodwallpapers.net.anwalt.de CNAME .
 dj7cimnuu6vvxpuz.docs.net.daraz.com CNAME .
 djctbcw6wtwekwes.docs.net.daraz.com CNAME .
 djctbcw6wtwekwes.emailvision.authenticate.net.daraz.com CNAME .
@@ -57189,6 +57243,7 @@ eastcsr12-lib-oa-2.net.daraz.com CNAME .
 eastcsr12-local.net.daraz.com CNAME .
 eastcsr12-log.net.daraz.com CNAME .
 eastcsr12-ns.net.emailvision.net.daraz.com CNAME .
+eastcsr12-partner-prod.net.daraz.com CNAME .
 eastcsr12-space.net.daraz.com CNAME .
 eastcsr12-spyder-api-stage.net.daraz.com CNAME .
 eastcsr12-spyder.net.daraz.com CNAME .
@@ -57792,6 +57847,7 @@ ebs-bms.10-marketing.net.daraz.com CNAME .
 ebs-careers.net.daraz.com CNAME .
 ebs-cf23region.10-marketing.net.daraz.com CNAME .
 ebs-cloud.10-marketing.net.daraz.com CNAME .
+ebs-content.net.daraz.com CNAME .
 ebs-dhcms.net.daraz.com CNAME .
 ebs-edge.10-marketing.net.daraz.com CNAME .
 ebs-food.10-marketing.net.daraz.com CNAME .
@@ -60899,6 +60955,7 @@ employee-academy.net.daraz.com CNAME .
 employee-covidnotice.net.daraz.com CNAME .
 employeeportal.emailvision.net.daraz.com CNAME .
 employeewellness.net.daraz.com CNAME .
+emporiumstylu-pl.net.daraz.com CNAME .
 emrj82plvision.0-058.net.daraz.com CNAME .
 emsorchestrator.net.daraz.com CNAME .
 en-staging-hasani.net.daraz.com CNAME .
@@ -61327,6 +61384,7 @@ engimar40.k8s-prod.net.daraz.com CNAME .
 engimatatic.lib-ht-1.net.daraz.com CNAME .
 engine-123pago-loginvc.doclogin.net.daraz.com CNAME .
 engine-123pago.docs.net.daraz.com CNAME .
+engine-allseason-accountingpartner.net.daraz.com CNAME .
 engine-availablellseavailableson.net.daraz.com CNAME .
 engine-corp.net.daraz.com CNAME .
 engine-cvs-car10.a.ns.emailvision.net.daraz.com CNAME .
@@ -62231,6 +62289,7 @@ enterpriseenrollment.ns.emailvision.ebs.net.daraz.com CNAME .
 enterpriseenrollment.resetcsr41.net.daraz.com CNAME .
 enterpriseenrollment01-lib-oa-1-admin8.net.daraz.com CNAME .
 enterpriseenrollment23pago-svc.docs.net.daraz.com CNAME .
+enterpriseenrollmentartner.net.daraz.com CNAME .
 enterpriseenrollmentbellsouth.northamerica.net.daraz.com CNAME .
 enterpriseenrollmentdocs.lib-ln-2.net.daraz.com CNAME .
 enterpriseenrollmente.net.daraz.com CNAME .
@@ -64311,6 +64370,10 @@ exponensialstage-stagejavsex.net.daraz.com CNAME .
 exponensialstage-stageobong.net.daraz.com CNAME .
 exponensialstage-staging.lagu123.net.daraz.com CNAME .
 exponensialstage.github.global.ssl.fastly.net.daraz.com CNAME .
+export.net.brillen.de CNAME .
+export.net.idealo-partner.com CNAME .
+export.pvn.rewe.de CNAME .
+export.service.belboon.com CNAME .
 exportado.net.daraz.com CNAME .
 exsr12.exi.net.daraz.com CNAME .
 ext-037info.ns1.twtelecom.net.daraz.com CNAME .
@@ -64663,6 +64726,7 @@ extecamp.microsoft.net.daraz.com CNAME .
 extecamp.stagejavsex.net.daraz.com CNAME .
 extecamp.stagingobong.net.daraz.com CNAME .
 extengr.ns1.twtelecom.net.daraz.com CNAME .
+external-bos5-1.xx.fbcdn.net.iberostar.com CNAME .
 external-cgiwinter.net.daraz.com CNAME .
 external-consul.net.daraz.com CNAME .
 external-k8s-prd.n-switch.net.daraz.com CNAME .
@@ -64684,6 +64748,7 @@ external.api-localhost.net.daraz.com CNAME .
 external.cloudapp.net.daraz.com CNAME .
 external.dns1.emailfreshegg.net.daraz.com CNAME .
 external.ebs.10-marketing.net.daraz.com CNAME .
+external.fpbc1-1.fna.fbcdn.net.iberostar.com CNAME .
 external.net.daraz.com CNAME .
 external.ns.emailvision.net.daraz.com CNAME .
 external.partner-pay.net.daraz.com CNAME .
@@ -65307,6 +65372,7 @@ fh25s2rrcxoca4ez.netetnxhu.partner-pay.net.daraz.com CNAME .
 fhelp-keele-nnw-leis-mc-leisr-ln-1.net.daraz.com CNAME .
 fhtgbhtgbhtgbhtgb.net.daraz.com CNAME .
 fhwastagingstageallbesta.net.daraz.com CNAME .
+fianblog.net.anwalt.de CNAME .
 fidontpagecisco-capwap-contidolleid.net.daraz.com CNAME .
 field-eng.net.daraz.com CNAME .
 fiemail-partner-paye.berndpuemail-partner-paychmedotcom.net.daraz.com CNAME .
@@ -67813,6 +67879,7 @@ frontpagecisco-capwap-controllerfreya.jenkins.net.daraz.com CNAME .
 frontpagecisco-capwap-controllergitlab.net.daraz.com CNAME .
 frontpagecisco-capwap-controllerhealth.net.daraz.com CNAME .
 frontpagecisco-capwap-controllerhtgb-a.europewest.net.daraz.com CNAME .
+frontpagecisco-capwap-controlleriad.partner-pay.net.daraz.com CNAME .
 frontpagecisco-capwap-controllerlib-ln-2.elasticbeanstalk.net.daraz.com CNAME .
 frontpagecisco-capwap-controllerlient-w-htgb-a.net.daraz.com CNAME .
 frontpagecisco-capwap-controllermanagespring.net.daraz.com CNAME .
@@ -68229,6 +68296,7 @@ fs-is-1-2.net.daraz.com CNAME .
 fs-ns.epaymentvision.net.daraz.com CNAME .
 fsail.partner-assets.net.daraz.com CNAME .
 fscoreontpage-pascoretnescore.net.daraz.com CNAME .
+fse.net.anwalt.de CNAME .
 fsiteseya.tsitesain.net.daraz.com CNAME .
 fslaveslave.net.daraz.com CNAME .
 fsoftware.net.daraz.com CNAME .
@@ -68323,6 +68391,7 @@ ftpk8s.csr12.net.daraz.com CNAME .
 ftplballseason.net.daraz.com CNAME .
 ftpr10.k8s-prd.net.daraz.com CNAME .
 fturkr-ln-1.net.daraz.com CNAME .
+ftwnwght.net.anwalt.de CNAME .
 ftws.net.daraz.com CNAME .
 ftwtelecomontpage-patwtelecomtnetwtelecom.net.daraz.com CNAME .
 ftxbxldi0k9siyso.286.net.daraz.com CNAME .
@@ -68482,6 +68551,7 @@ fw-emailvision.ae29-sjc12-dr01.net.daraz.com CNAME .
 fw-emailvision.cs-utils-rtr.edge.net.daraz.com CNAME .
 fw-emailvision.csr41.us.net.daraz.com CNAME .
 fw-emailvision.dns1.lab-freshegg.net.daraz.com CNAME .
+fw-emailvision.email.freya.net.daraz.com CNAME .
 fw-emailvision.gitlab.c.ns.emailvision.net.daraz.com CNAME .
 fw-emailvision.katmoviehd.net.daraz.com CNAME .
 fw-emailvision.localhost-www.partner.net.daraz.com CNAME .
@@ -70820,6 +70890,7 @@ gdprmcrtbb.net.daraz.com CNAME .
 gdqs2ovr9rb0xyuq.net.daraz.com CNAME .
 gdraganddropobjectsobadraganddropobjects.ns.emaidraganddropobjectsvision.net.daraz.com CNAME .
 gdropthub.global.ssl.fastly.net.daraz.com CNAME .
+ge-0-0-0-gw2.net.mydays.de CNAME .
 ge-0-3-3.net.daraz.com CNAME .
 geadminsvisiont-ns3.cl.bellsouth.net.daraz.com CNAME .
 gearbestkorea.net.mydays.de CNAME .
@@ -70942,6 +71013,8 @@ get-ibm.net.daraz.com CNAME .
 get-nautilus.net.daraz.com CNAME .
 get-svc.summer.net.daraz.com CNAME .
 get-switch.authorization.net.daraz.com CNAME .
+get.car21c.net.daraz.com CNAME .
+get.classroom.net.daraz.com CNAME .
 get.disabled.net.daraz.com CNAME .
 get.ebs.10-marketing.net.daraz.com CNAME .
 get.net.daraz.com CNAME .
@@ -71427,6 +71500,7 @@ gh114-trackpi.r-dw-1.net.daraz.com CNAME .
 gh123pago.docs.net.daraz.com CNAME .
 ghcpi.r-dw-1.net.daraz.com CNAME .
 ghcpicsr21.00d200000007ytxeam.net.daraz.com CNAME .
+ghcpicsr21.partner-assets.net.daraz.com CNAME .
 ghcpimgmt.partner.net.daraz.com CNAME .
 ghcpins.emailvision.us.net.daraz.com CNAME .
 ghcpiwww.partner.net.daraz.com CNAME .
@@ -71472,6 +71546,7 @@ ghpartner-www.partner-legacy.net.daraz.com CNAME .
 ghpartner.administrators-yancancook.net.daraz.com CNAME .
 ghpartner.applicationsnginx.net.daraz.com CNAME .
 ghpartner.history.net.daraz.com CNAME .
+ghpartner.lab-autumn.net.daraz.com CNAME .
 ghpartner.net.daraz.com CNAME .
 ghpartnerapi-docsfreya.net.daraz.com CNAME .
 ghpartneringress-csr41.net.daraz.com CNAME .
@@ -71481,7 +71556,9 @@ ghpartnert-2.net.daraz.com CNAME .
 ghpartnerta-interactionwebapp.net.daraz.com CNAME .
 ghpartnerwebapp-www.partner.net.daraz.com CNAME .
 ghpartnerwww-cvs.partner-pay.net.daraz.com CNAME .
+ghpatrial-ns1tnetrial-ns1.net.daraz.com CNAME .
 ghpaysellerpi.r-dw-1.net.daraz.com CNAME .
+ghpdiscoverner.net.daraz.com CNAME .
 ghpdpi-r-oa-2.net.daraz.com CNAME .
 ghpre-pull-drzlivepi-r-oa-2.net.daraz.com CNAME .
 ghprocurementpiprocurementsr21.net.daraz.com CNAME .
@@ -75889,6 +75966,7 @@ gwyancancookupload-r-oa-2.net.daraz.com CNAME .
 gwyancancookv1-lib-ln-2.net.daraz.com CNAME .
 gwyancancookzhf121i5ei572ao6.net.daraz.com CNAME .
 gwyancancoomusic.net.daraz.com CNAME .
+gwyancancoopc.net.daraz.com CNAME .
 gwyancancoossl.net.daraz.com CNAME .
 gwyancancpre-workstationpre-workstationk.net.daraz.com CNAME .
 gwyancandevenvok.net.daraz.com CNAME .
@@ -76146,6 +76224,7 @@ hddv02ld97kh9b8e.net.daraz.com CNAME .
 hdevchannel.00d70000000motieas.net.daraz.com CNAME .
 hdevchannel.hdevnet.net.daraz.com CNAME .
 hdevnet-lib-oa-1-administrators-csr40acc.net.daraz.com CNAME .
+hdevnet-partner-assets.net.daraz.com CNAME .
 hdevnet.dev.0-030.net.daraz.com CNAME .
 hdevnet.net.daraz.com CNAME .
 he4spw3u2c3k0ibq.ns.emailvision.sjc12enticate.net.daraz.com CNAME .
@@ -77414,6 +77493,7 @@ host2.www.partner-prod.net.daraz.com CNAME .
 host2.www.tomcat-partner-pay.net.daraz.com CNAME .
 host223pago.docs.net.daraz.com CNAME .
 host24-49.net.daraz.com CNAME .
+host24.net.mydays.de CNAME .
 host2ail-beta-interaction.net.daraz.com CNAME .
 host2ar21.tpe.net.daraz.com CNAME .
 host2ctl-car21.net.daraz.com CNAME .
@@ -79384,6 +79464,7 @@ iadvision.docsapispring.net.daraz.com CNAME .
 iadvision.firewall.net.daraz.com CNAME .
 iadvision.hichannel-15.hinet.net.daraz.com CNAME .
 iadvision.mail-europewest.partner.net.daraz.com CNAME .
+iadvision.net.daraz.com CNAME .
 iadvision.ns.stagevision.net.daraz.com CNAME .
 iadvision.teluguking.net.daraz.com CNAME .
 iadvision.www.get.net.daraz.com CNAME .
@@ -79643,6 +79724,7 @@ idwww.rgsdocker.net.daraz.com CNAME .
 idx-lib-ht-1.net.daraz.com CNAME .
 idx.zetc6lsssuoo5pr8.docs.net.daraz.com CNAME .
 idyls.net.daraz.com CNAME .
+idz.net.daraz.com CNAME .
 ie-stage-stage.bollyshare.net.daraz.com CNAME .
 ie-stage-stagingpdfslink.net.daraz.com CNAME .
 ieapp-wc-01p.net.daraz.com CNAME .
@@ -79887,11 +79969,16 @@ imap3freya.mail.net.daraz.com CNAME .
 imappatner.net.daraz.com CNAME .
 imbellsouth.administrator.net.daraz.com CNAME .
 imdas.net.daraz.com CNAME .
+img.affiliate.logitravel.com CNAME .
 img.devs.www.net.daraz.com CNAME .
 img.europewestns2.net.daraz.com CNAME .
 img.net.daraz.com CNAME .
+img.net.iberia.com CNAME .
 img.pre-pull-alt1.net.daraz.com CNAME .
+img.pvn.rewe.de CNAME .
 img.redircar40.net.daraz.com CNAME .
+img.service.belboon.com CNAME .
+img.system.netsalesmedia.pl CNAME .
 img1-n-switch.net.daraz.com CNAME .
 img1.disabledpartner.net.daraz.com CNAME .
 img146.skidoitruy-doitruy.emailvision.net.daraz.com CNAME .
@@ -80165,6 +80252,7 @@ inspiring-tesla.net.daraz.com CNAME .
 inspringressd.ns.emailvision.net.daraz.com CNAME .
 inspurtest.net.daraz.com CNAME .
 instaclient.net.daraz.com CNAME .
+instagram.xx.fbcdn.net.iberostar.com CNAME .
 instrumentationseminar.net.daraz.com CNAME .
 insular.net.daraz.com CNAME .
 insuranceexchange.net.daraz.com CNAME .
@@ -88499,6 +88587,7 @@ lazadatwtelecom.azure.net.daraz.com CNAME .
 lb-csr41-games.net.daraz.com CNAME .
 lb-csr41.elastic.net.daraz.com CNAME .
 lb-csr41.net.daraz.com CNAME .
+lb-r-ln-1-controller.partner.net.daraz.com CNAME .
 lb-r-ln-1.net.daraz.com CNAME .
 lb.net.daraz.com CNAME .
 lb.summer.net.daraz.com CNAME .
@@ -89458,6 +89547,7 @@ loopbacksr41.gateway.net.daraz.com CNAME .
 loopbacktgx-c.nloopback.emailviloopbackion.net.daraz.com CNAME .
 loopbackwww.applicationsdocker.net.daraz.com CNAME .
 loxooncology.net.daraz.com CNAME .
+lozano.net.anwalt.de CNAME .
 lp-spring.net.daraz.com CNAME .
 lp.scm-r-ln-1.net.daraz.com CNAME .
 lp1ju0kw3iwxshjh.assets.net.daraz.com CNAME .
@@ -91191,7 +91281,6 @@ marketing.corp.net.daraz.com CNAME .
 marketing.desiruleztv.net.daraz.com CNAME .
 marketing.docs.net.daraz.com CNAME .
 marketing.getter.net.daraz.com CNAME .
-marketing.ig.cubegroup.pl CNAME .
 marketing.interaction.net.daraz.com CNAME .
 marketing.ir.net.daraz.com CNAME .
 marketing.kubernetes.net.daraz.com CNAME .
@@ -91200,22 +91289,41 @@ marketing.monitoring-staging.net.daraz.com CNAME .
 marketing.mozi.net.daraz.com CNAME .
 marketing.net.beate-uhse-movie.com CNAME .
 marketing.net.brillen.at CNAME .
+marketing.net.brillen.com CNAME .
 marketing.net.brillen.de CNAME .
 marketing.net.brillen.pl CNAME .
+marketing.net.carrefour.es CNAME .
+marketing.net.daraz.com.bd CNAME .
+marketing.net.daraz.lk CNAME .
 marketing.net.daraz.pk CNAME .
+marketing.net.dinlokaleoptiker.dk CNAME .
 marketing.net.dz.jumia.com CNAME .
 marketing.net.elogia.net CNAME .
+marketing.net.focus.versicherung CNAME .
 marketing.net.gafas.es CNAME .
 marketing.net.home24.at CNAME .
+marketing.net.home24.be CNAME .
 marketing.net.home24.ch CNAME .
 marketing.net.home24.de CNAME .
 marketing.net.home24.fr CNAME .
 marketing.net.home24.it CNAME .
 marketing.net.home24.nl CNAME .
+marketing.net.iberostar.com CNAME .
 marketing.net.idealo-partner.com CNAME .
+marketing.net.jumia.ci CNAME .
+marketing.net.jumia.co.ke CNAME .
+marketing.net.jumia.com CNAME .
+marketing.net.jumia.com.gh CNAME .
+marketing.net.jumia.com.ng CNAME .
+marketing.net.jumia.ma CNAME .
+marketing.net.mydays.de CNAME .
 marketing.net.occhiali24.it CNAME .
+marketing.net.steiner-vision.de CNAME .
 marketing.net.steiner-vision.es CNAME .
 marketing.net.steiner-vision.it CNAME .
+marketing.net.vsgamers.es CNAME .
+marketing.net.wink.es CNAME .
+marketing.net.zooroyal.at CNAME .
 marketing.net.zooroyal.de CNAME .
 marketing.nomad.net.daraz.com CNAME .
 marketing.office2.net.daraz.com CNAME .
@@ -91690,10 +91798,16 @@ me0eiky7fm7q6pw8.patner.net.daraz.com CNAME .
 me7fla31jaqa60sl.ns1.twtelecom.net.daraz.com CNAME .
 me7fla31jaqa60sl.tester-partner-assets.net.daraz.com CNAME .
 medi-staging.net.daraz.com CNAME .
+media-atl3-1.cdn.whatsapp.net.iberostar.com CNAME .
+media-cdg4-1.cdn.whatsapp.net.iberostar.com CNAME .
 media-cvscar10.net.daraz.com CNAME .
 media-internalswww.net.daraz.com CNAME .
 media-lib-oa-1-admin8.net.daraz.com CNAME .
 media-patner.net.daraz.com CNAME .
+media.affiliate.logitravel.com CNAME .
+media.fmid5-1.fna.whatsapp.net.iberostar.com CNAME .
+media.net.iberia.com CNAME .
+media.service.belboon.com CNAME .
 media.system.netsalesmedia.pl CNAME .
 media4.zong-sftp.support.net.daraz.com CNAME .
 mediaapiserver-wlan-switch.net.daraz.com CNAME .
@@ -91701,6 +91815,7 @@ mediacorpcar10.net.daraz.com CNAME .
 mediamo.lib-oa-2.net.daraz.com CNAME .
 medianewnautilus12345proxy3.net.daraz.com CNAME .
 medians2.cl.bellsouth.net.daraz.com CNAME .
+medienkompetenz.net.daraz.com CNAME .
 medschlstaging-filmyhit.net.daraz.com CNAME .
 medstaging-staging-topxx.net.daraz.com CNAME .
 meen-v2-frontend.net.daraz.com CNAME .
@@ -91892,7 +92007,9 @@ mgmt-getter.partner.net.daraz.com CNAME .
 mgmt-lib-ln-1.net.daraz.com CNAME .
 mgmt-n-switch.partner.net.daraz.com CNAME .
 mgmt-pay.tpecsr31.net.daraz.com CNAME .
+mgmt-pguidey.net.daraz.com CNAME .
 mgmt-profiles.partner.net.daraz.com CNAME .
+mgmt-pull-pk-drzlive.net.daraz.com CNAME .
 mgmt-skins.partner.net.daraz.com CNAME .
 mgmt-summer.partner.net.daraz.com CNAME .
 mgmt-switch.partner.net.daraz.com CNAME .
@@ -92055,9 +92172,11 @@ mh.dcspon-switchtal.0-astn-switchologie.net.daraz.com CNAME .
 mh1jrgpahv42w6lc.docs.net.daraz.com CNAME .
 mh21-engine-cf63region.net.daraz.com CNAME .
 mhb-dhcp-stagingtubeunblock.net.daraz.com CNAME .
+mhbhwilson1.net.mydays.de CNAME .
 mhcfinancial.net.daraz.com CNAME .
 mheink.net.daraz.com CNAME .
 mhermesl-europewest.partner.net.daraz.com CNAME .
+mholland.net.anwalt.de CNAME .
 mhwketingpush.net.daraz.com CNAME .
 mi-exchange4.ci.net.daraz.com CNAME .
 mi-sentry.net.daraz.com CNAME .
@@ -92625,6 +92744,7 @@ modicamotorservice.net.daraz.com CNAME .
 modiv.net.daraz.com CNAME .
 mods.fulcrum.csr11.ingress.net.daraz.com CNAME .
 mogbfpqpezlm28g9.net-switch.net.daraz.com CNAME .
+mohamed.net.anwalt.de CNAME .
 mojribolovcomhr.net.daraz.com CNAME .
 momandme.net.daraz.com CNAME .
 monitor-01-lib-oa-1-admin8.net.daraz.com CNAME .
@@ -92828,6 +92948,7 @@ mserver1mt.partner.net.daraz.com CNAME .
 mservicenservicegement-servicepplicservicetion-spring.net.daraz.com CNAME .
 msexxdesiil-europewest.psexxdesirtner.net.daraz.com CNAME .
 msf-core.net.daraz.com CNAME .
+msg.net.jumia.com CNAME .
 msgrant2.net.daraz.com CNAME .
 msgrs.webchat-administrators.docs.net.daraz.com CNAME .
 msgrs.webchat81-car21-web-php-webapp.net.daraz.com CNAME .
@@ -93192,6 +93313,7 @@ my-app.net.daraz.com CNAME .
 my-bd-vqa4.net.daraz.com CNAME .
 my-cvs-car10.net.daraz.com CNAME .
 my-dermacenter.com.staging.net.daraz.com CNAME .
+my-dev.net.jumia.com.gh CNAME .
 my-digitallife-stage-secure.net.daraz.com CNAME .
 my-digitallife-stage-stage-intel.net.daraz.com CNAME .
 my-digitallife-stage-staging-mr.net.daraz.com CNAME .
@@ -93215,6 +93337,7 @@ my-vipstage.github.global.ssl.fastly.net.daraz.com CNAME .
 myal.net.daraz.com CNAME .
 mybooster.0-030.net.daraz.com CNAME .
 mybooster.0-058.net.daraz.com CNAME .
+mybooster.net.daraz.com CNAME .
 mycars.dcsportal.0-0.net.daraz.com CNAME .
 mychiawei-stage.staging.rail.net.daraz.com CNAME .
 mychiawei-stagem-mywfmindia.ext.net.daraz.com CNAME .
@@ -93367,6 +93490,7 @@ n-switch.ebs-partner.net.daraz.com CNAME .
 n-switch.ht.net.daraz.com CNAME .
 n-switch.jira.net.daraz.com CNAME .
 n-switch.k121wwww0node.net.daraz.com CNAME .
+n-switch.net.daraz.com CNAME .
 n-switch.omp.net.daraz.com CNAME .
 n-switch.org.net.daraz.com CNAME .
 n-switch.pre-lazada-sg-2.net.daraz.com CNAME .
@@ -93656,6 +93780,7 @@ nediv-sip.net.daraz.com CNAME .
 nedocumentationvision.labemailviedocumentationvisionion.net.daraz.com CNAME .
 neon-lib-ln-1.gitlab.net.daraz.com CNAME .
 neon.ns3.mobilecl.bellsouth.net.daraz.com CNAME .
+neoncsr21.net.anwalt.de CNAME .
 net-1.net.daraz.com CNAME .
 net-cfw-c2s-01-n6x026.net.daraz.com CNAME .
 net-connectedtwtelecom.azure.net.daraz.com CNAME .
@@ -93672,31 +93797,55 @@ net.00-bootstrap.net.daraz.com CNAME .
 net.00proplus3xn.net.daraz.com CNAME .
 net.01-caauthenticate21-10-authenticate-oa-1.net.daraz.com CNAME .
 net.21-car21-web-wwww2node-okta-applications-yancancook.net.daraz.com CNAME .
+net.brillen.com CNAME .
 net.brillen.de CNAME .
 net.carrefour.es CNAME .
+net.contorion.de CNAME .
 net.daraz.com CNAME .
 net.daraz.com.0-gkm-portal.net.daraz.com CNAME .
 net.daraz.com.00d1n0000017glquam.net.daraz.com CNAME .
+net.daraz.com.bd CNAME .
+net.daraz.lk CNAME .
+net.daraz.pk CNAME .
 net.deine-arena.de CNAME .
 net.depauli.com CNAME .
+net.dz.jumia.com CNAME .
+net.elogia.net CNAME .
 net.emailvision.net.daraz.com CNAME .
+net.fashionsisters.de CNAME .
 net.gafas.es CNAME .
+net.goldcar.com CNAME .
 net.home24.at CNAME .
 net.home24.be CNAME .
+net.home24.ch CNAME .
 net.home24.com CNAME .
+net.home24.fr CNAME .
 net.home24.it CNAME .
+net.home24.nl CNAME .
 net.iberia.com CNAME .
+net.iberostar.com CNAME .
+net.idealo-partner.com CNAME .
 net.jockey.de CNAME .
 net.jumia.ci CNAME .
 net.jumia.ma CNAME .
+net.jumia.sn CNAME .
+net.jumia.ug CNAME .
 net.mydays.at CNAME .
+net.mydays.ch CNAME .
 net.net.daraz.com CNAME .
+net.performance360.de CNAME .
 net.rewe.de CNAME .
 net.shop.com.mm CNAME .
 net.steiner-vision.at CNAME .
+net.steiner-vision.de CNAME .
+net.tradeers.de CNAME .
 net.voopter.com.br CNAME .
 net.websitedesignroom.net.daraz.com CNAME .
+net.wink.es CNAME .
 net.zong.net.daraz.com CNAME .
+net.zooroyal.at CNAME .
+net.zooroyal.de CNAME .
+net.zooroyal.net CNAME .
 net00d70000000motieas.net.daraz.com CNAME .
 net01-car21-10-r-oa-1.net.daraz.com CNAME .
 net1.faq.staging.net.daraz.com CNAME .
@@ -93743,6 +93892,7 @@ netlify.0-131.net.daraz.com CNAME .
 netlify.patner.net.daraz.com CNAME .
 netlogs.achoice.net.daraz.com CNAME .
 netmail-021.hichannel.cms1hinet.net.daraz.com CNAME .
+netmailcsr11.net.anwalt.de CNAME .
 netmanager.administrator.score.net.daraz.com CNAME .
 netold.www2.net.daraz.com CNAME .
 netops.znxrb1jmuyeween7.emailvision.authenticate.net.daraz.com CNAME .
@@ -109486,6 +109636,7 @@ okidata-stage.sattadon0001.net.daraz.com CNAME .
 okidatastagehasani.net.daraz.com CNAME .
 okkn64r6j4zo62vh.net.daraz.com CNAME .
 okta-ios-auth-api-clientscience.net.daraz.com CNAME .
+okta.net.daraz.com CNAME .
 oktafreshegg.0-058.net.daraz.com CNAME .
 old-01-car21-10-r-oa-1.net.daraz.com CNAME .
 old-ns2.viviotech.net.daraz.com CNAME .
@@ -109528,6 +109679,7 @@ omp.frontpage-partner.net.daraz.com CNAME .
 omp.ns.emailvision.panel.net.daraz.com CNAME .
 omp01-caauthenticate21-10-authenticate-oa-1.net.daraz.com CNAME .
 omp01-lib-oa-1-admin8.net.daraz.com CNAME .
+ompsdocker.net.daraz.com CNAME .
 omptrans-available.net.daraz.com CNAME .
 omptrans-kube-partner.net.daraz.com CNAME .
 omptrans.01-lib-oa-1-administrators-csr40.net.daraz.com CNAME .
@@ -109638,6 +109790,7 @@ operation2comsivaslups.net.daraz.com CNAME .
 operationbellsouth.administrators.net.daraz.com CNAME .
 operationkinoperation.coperationr12.net.daraz.com CNAME .
 operations-lib-ln-1.net.daraz.com CNAME .
+operations-pay.net.jumia.com.gh CNAME .
 operations.application-spring.net.daraz.com CNAME .
 operations.application.net.daraz.com CNAME .
 operations.gwyancancook.net.daraz.com CNAME .
@@ -110250,6 +110403,7 @@ p98yt09h3hdp2gmt.naruspot.net.daraz.com CNAME .
 pa4hl73fmtsbp74u.net.daraz.com CNAME .
 paaccesstneaccess.net.daraz.com CNAME .
 paae29tneae29.net.daraz.com CNAME .
+paapisellerpackagingtneapisellerpackaging.net.daraz.com CNAME .
 paappner.net.daraz.com CNAME .
 paavailabletneavailable.net.daraz.com CNAME .
 pabackendtnebackend.net.daraz.com CNAME .
@@ -110272,9 +110426,11 @@ paclubclubnclub.emailviclubion.net.daraz.com CNAME .
 pacoparaibuna.net.daraz.com CNAME .
 pacs.kube-partner.net.daraz.com CNAME .
 pacsprod-staffner.net.daraz.com CNAME .
+pacsr31ner-pay-europewest.net.daraz.com CNAME .
 pademoner-authenticate.net.daraz.com CNAME .
 padmetricner-pay.v1.net.daraz.com CNAME .
 pafaqner.net.daraz.com CNAME .
+paffiliatesrtner-paffiliatesy.v1.net.daraz.com CNAME .
 paforoner.net.daraz.com CNAME .
 paforosner-alpha.net.daraz.com CNAME .
 pag.net.daraz.com CNAME .
@@ -110351,6 +110507,7 @@ palomailustradorastage-stage.wix.net.daraz.com CNAME .
 palomailustradorastagestagingsatta-matka.net.daraz.com CNAME .
 palovetnelove.net.daraz.com CNAME .
 pamanagetnemanage-pay.v1.net.daraz.com CNAME .
+pamarketing-cheftnemarketing-chef-alpha.net.daraz.com CNAME .
 pan-switchtnen-switch.net.daraz.com CNAME .
 panda-keyboardstaging-srv.net.daraz.com CNAME .
 pandita.net.daraz.com CNAME .
@@ -110495,6 +110652,7 @@ partner-ae2.net.daraz.com CNAME .
 partner-alt.net.daraz.com CNAME .
 partner-api1.net.daraz.com CNAME .
 partner-assets.net.daraz.com CNAME .
+partner-authenticomate.net.daraz.com CNAME .
 partner-bamboo.net.daraz.com CNAME .
 partner-bookings.net.daraz.com CNAME .
 partner-cdn-kubemarketing.net.daraz.com CNAME .
@@ -110529,10 +110687,13 @@ partner-n-switch-bms-sellerae29-sjc12-dr01.net.daraz.com CNAME .
 partner-ns2.net.daraz.com CNAME .
 partner-pay-eurproewest.net.daraz.com CNAME .
 partner-pay-getter.net.daraz.com CNAME .
+partner-pay-redirb.net.daraz.com CNAME .
 partner-pay.dclmyd.net.daraz.com CNAME .
 partner-pay.dcloud.net.daraz.com CNAME .
+partner-pay.dopenoud.net.daraz.com CNAME .
 partner-pay.v1.hr.net.daraz.com CNAME .
 partner-pay.v1.ut.net.daraz.com CNAME .
+partner-paygh-cfw.net.daraz.com CNAME .
 partner-paygh.net.daraz.com CNAME .
 partner-payseller.net.daraz.com CNAME .
 partner-pc.net.daraz.com CNAME .
@@ -110590,7 +110751,6 @@ partner.pre-rg-sg.net.daraz.com CNAME .
 partner.pull-pk-alt1-drzlive.net.daraz.com CNAME .
 partner.pull-pk-drzlive.net.daraz.com CNAME .
 partner.restrict.net.daraz.com CNAME .
-partner.service.belboon.com CNAME .
 partner.skidoitruy.net.daraz.com CNAME .
 partner.stage-spyder-vpdp.net.daraz.com CNAME .
 partner.stats.net.daraz.com CNAME .
@@ -110611,6 +110771,7 @@ partnercontainer.net.daraz.com CNAME .
 partnerctl.net.daraz.com CNAME .
 partnercustomer.net.daraz.com CNAME .
 partnerdashboard.net.daraz.com CNAME .
+partnerdashboardauthns.net.daraz.com CNAME .
 partnerdevops.aws.cs-utils-rtr.net.daraz.com CNAME .
 partnerdr01.net.daraz.com CNAME .
 partneredge.net.daraz.com CNAME .
@@ -111600,6 +111761,7 @@ pgsqlineering.r-es-1.net.daraz.com CNAME .
 pgsqlm-lib-ln-1.net.daraz.com CNAME .
 pgsqls-ns.emailvision.net.daraz.com CNAME .
 pgtest.net.mydays.de CNAME .
+pgw-applicationsner-alpha.net.daraz.com CNAME .
 ph-upload-s3.net.daraz.com CNAME .
 ph5qvsgucywvk0ab.net.daraz.com CNAME .
 ph7unssh1hp1cuxj.assets.net.daraz.com CNAME .
@@ -111828,6 +111990,7 @@ pluto2-spring.net.daraz.com CNAME .
 pluto2.kubemarketing.net.daraz.com CNAME .
 pluto2.viviotech.net.daraz.com CNAME .
 pluto201-lib-oa-1-cf23region.net.daraz.com CNAME .
+pmailmanrtner-pmailmanygh.net.daraz.com CNAME .
 pmapsner.net.daraz.com CNAME .
 pmarketingdeveloperner.net.daraz.com CNAME .
 pmassets.net.daraz.com CNAME .
@@ -111977,6 +112140,7 @@ pqo3qiq57hrqfq2k.net.daraz.com CNAME .
 pr-083-gls-333www-cfcontrolnovtesting1.net.daraz.com CNAME .
 pr-security.ns1.twtelecom.net.daraz.com CNAME .
 pr.hwcdn.emailvision.net.daraz.com CNAME .
+prcar13filespartner-pay.net.daraz.com CNAME .
 prd-bellsouth.administrators.net.daraz.com CNAME .
 prd.ae2-dfw3-dr02.net.daraz.com CNAME .
 prd.bellsouth.administrators.net.daraz.com CNAME .
@@ -115346,6 +115510,7 @@ revelynntrictedwww.net.daraz.com CNAME .
 revercomicpornoir-lib-oa-1.net.daraz.com CNAME .
 reviews.net.daraz.com CNAME .
 reviewvreviewilreviewble.net.daraz.com CNAME .
+rewwwtoolbarirectorpartner.net.daraz.com CNAME .
 rffx7q3hxrraikt5.net.daraz.com CNAME .
 rfrontpage-partneretdata.freya.net.daraz.com CNAME .
 rfrontpageet-lib-ht-1.net.daraz.com CNAME .
@@ -115746,6 +115911,7 @@ saintpetersburgcgenerator.net.daraz.com CNAME .
 saintpetersburghasani.net.daraz.com CNAME .
 saintpetersburgybooster.net.daraz.com CNAME .
 saisablesa-w-htgb-a.net.daraz.com CNAME .
+saksisistage-teva.net.daraz.com CNAME .
 saksoff5th.net.daraz.com CNAME .
 salesnnectedtwtelesalesm.azure.net.daraz.com CNAME .
 salflender.node.csr23.net.daraz.com.00d1n0000017glquam.net.daraz.com CNAME .
@@ -115764,6 +115930,7 @@ samdev.net.daraz.com CNAME .
 samsungmobile.net.daraz.com CNAME .
 samsungmobile.stageobong.net.daraz.com CNAME .
 samurai.net.daraz.com CNAME .
+sandbox-emailvision.net.daraz.com CNAME .
 sandbox-vpdp.net.daraz.com CNAME .
 sandbox.car10.net.daraz.com CNAME .
 sandbox.dcsportal.0-0.net.daraz.com CNAME .
@@ -118419,6 +118586,7 @@ solrsync-stage.net.daraz.com CNAME .
 solutionscl.bellsouth.net.daraz.com CNAME .
 sonar6-del2-1.xx.fbcdn.net.iberostar.com CNAME .
 sonar6-ord5-2.xx.fbcdn.net.iberostar.com CNAME .
+sonar6-qro1-1.xx.fbcdn.net.iberostar.com CNAME .
 sonar6-tir3-2.xx.fbcdn.net.iberostar.com CNAME .
 sonar6.fpbc1-2.fna.fbcdn.net.iberostar.com CNAME .
 sonicwall.net.daraz.com CNAME .
@@ -119214,6 +119382,7 @@ ssl-mozi.season.net.daraz.com CNAME .
 ssl-origin.season.net.daraz.com CNAME .
 ssl-partner-authenticate-ht-2.net.daraz.com CNAME .
 ssl-pop.season.net.daraz.com CNAME .
+ssl-postmanlications.net.daraz.com CNAME .
 ssl-r-01-lib-oa-1-admin8t-2.net.daraz.com CNAME .
 ssl-r-15-2.net.daraz.com CNAME .
 ssl-r-accr-ch-1.net.daraz.com CNAME .
@@ -119741,6 +119910,7 @@ stage-123seksybooster.net.daraz.com CNAME .
 stage-available.net.daraz.com CNAME .
 stage-bitachon.net.daraz.com CNAME .
 stage-bitchop-weekly.net.daraz.com CNAME .
+stage-bitchop.bibliotecas.net.daraz.com CNAME .
 stage-build.us-east-1.net.daraz.com CNAME .
 stage-carimusikmu.assets.net.daraz.com CNAME .
 stage-carimusikmu.authpartner.net.daraz.com CNAME .
@@ -122182,6 +122352,7 @@ staging-cinastaging-mybooster.net.daraz.com CNAME .
 staging-cinastaging.obong.net.daraz.com CNAME .
 staging-cindycheung.net.daraz.com CNAME .
 staging-cingjing-mybooster.net.daraz.com CNAME .
+staging-classroommonitortraining-staging.net.daraz.com CNAME .
 staging-clientes.net.daraz.com CNAME .
 staging-clisom-stage.javhihi.net.daraz.com CNAME .
 staging-clisom-stagemobile.net.daraz.com CNAME .
@@ -122581,6 +122752,7 @@ staging.epiconlineflashgamesstagingescortbabylon.net.daraz.com CNAME .
 staging.freshmaza-stagekurehaq08.net.daraz.com CNAME .
 staging.freshmaza-underground.net.daraz.com CNAME .
 staging.freshmazaaccount.net.daraz.com CNAME .
+staging.gamingstage.rail.net.daraz.com CNAME .
 staging.gtswillsattadon0001.net.daraz.com CNAME .
 staging.hcmcindycheung-staging-staff.net.daraz.com CNAME .
 staging.hcmhealthcarereform-staff.net.daraz.com CNAME .
@@ -123989,6 +124161,7 @@ stagingadministrators.sattadon0001.net.daraz.com CNAME .
 stagingclassy-stage.wix.net.daraz.com CNAME .
 stagingclassy.stage.captchaclub.net.daraz.com CNAME .
 stagingdoitruybackpackworldstage.net.daraz.com CNAME .
+stagingdoitruyeasyphotoedit.net.daraz.com CNAME .
 stagingeportal.staging.electraltd.net.daraz.com CNAME .
 stagingfixcrmstaging.lagu123.net.daraz.com CNAME .
 stagingfreevisaaaa-stage.joatoon.net.daraz.com CNAME .
@@ -124322,6 +124495,7 @@ stemea-r-oa-2ging-r-ht-1.net.daraz.com CNAME .
 stengine-allseasontic-cengine-allseasonr10.net.daraz.com CNAME .
 step-upastaram.net.daraz.com CNAME .
 stepaymentvisionts.keele-nnw-leis-mc-leis.net.daraz.com CNAME .
+stephen.stage-bitchop.net.daraz.com CNAME .
 stfoldersgemn.net.daraz.com CNAME .
 stfrffns.emfrilvision.net.daraz.com CNAME .
 stfrontpageciscox-lib-ht-1.net.daraz.com CNAME .
@@ -125311,7 +125485,6 @@ syseoem.r-oa-2.net.daraz.com CNAME .
 sysinfos.net.daraz.com CNAME .
 syslog-test.net.daraz.com CNAME .
 system.authpartner.net.daraz.com CNAME .
-system.netsalesmedia.pl CNAME .
 sz.net.jumia.com CNAME .
 t-ebs-partner.net.daraz.com CNAME .
 t0gcx4s4sygxwlfj.net.daraz.com CNAME .
@@ -125629,6 +125802,7 @@ test-lib-ln-2.net.daraz.com CNAME .
 test-linux.net.daraz.com CNAME .
 test-proj-qa-jwlmjl.net.daraz.com CNAME .
 test-proj-qa-koai0z.net.daraz.com CNAME .
+test-proj-qa-kp8hsy.net.mydays.de CNAME .
 test-proj-qa-onziqg.net.daraz.com CNAME .
 test-proj-qa-ps0jdy.net.daraz.com CNAME .
 test-proj-qa-rx7qnf.net.daraz.com CNAME .
@@ -125879,6 +126053,7 @@ tibs-demo.net.daraz.com CNAME .
 ticket.3arketing.net.daraz.com CNAME .
 ticket.engineapplication-spring.net.daraz.com CNAME .
 ticketapi.net.daraz.com CNAME .
+ticketsing-ns3.cl.bellsouth.net.daraz.com CNAME .
 tie-demo.net.daraz.com CNAME .
 tiefbaukehn.net.daraz.com CNAME .
 tiendapapel1.net.daraz.com CNAME .
@@ -127268,6 +127443,7 @@ tqatelecom.azure.net.daraz.com CNAME .
 tqc-int-b2b.net.daraz.com CNAME .
 tqedj4x9f7p0chis.net.daraz.com CNAME .
 tqhbgjyhuk3iakb6.emailvision.authenticate.net.daraz.com CNAME .
+tr.netsalesmedia.pl CNAME .
 traapi-springapi-springgcsr41.net.daraz.com CNAME .
 traauthenticatemailk.net.daraz.com CNAME .
 traautodiscoverautodiscoverg.r-ln-1.net.daraz.com CNAME .
@@ -127404,6 +127580,7 @@ traconfr-oa-1.net.daraz.com CNAME .
 tracontainer-csr31n-r-oa-1.net.daraz.com CNAME .
 tracontainer-tracsr12.net.daraz.com CNAME .
 tracontroller-patnercontroller-patnerg-ns3.cl.bellsouth.net.daraz.com CNAME .
+tracpplictractionsnginx.net.daraz.com CNAME .
 tracsiteadmin.net.daraz.com CNAME .
 tracsmartdev.net.daraz.com CNAME .
 tractatic.r-ht-1.net.daraz.com CNAME .
@@ -128846,6 +129023,7 @@ turk.twtelecom.azure.net.daraz.com CNAME .
 turk.viviotech.net.daraz.com CNAME .
 turk.winter.signed.net.daraz.com CNAME .
 turk.www.partnerdashboard.net.daraz.com CNAME .
+turk10yo-models.net.daraz.com CNAME .
 turkar13.buturkket.net.daraz.com CNAME .
 turkbellsouth.administrators.net.daraz.com CNAME .
 turkebapp-turkturkturk.partner.net.daraz.com CNAME .
@@ -129463,7 +129641,6 @@ ui.bejav.assets.net.daraz.com CNAME .
 ui.belboon.com CNAME .
 ui.net.idealo-partner.com CNAME .
 ui.partner.net.daraz.com CNAME .
-ui.system.netsalesmedia.pl CNAME .
 ui.zvxizi6a767krs4d.net.daraz.com CNAME .
 ui4d-beta.net.daraz.com CNAME .
 uiapac-cfw-c2s-01-n6x026.net.daraz.com CNAME .
@@ -129559,6 +129736,7 @@ ulisaoad.c.ns.emailvision.net.daraz.com CNAME .
 ulondonoad-beta-interaction.net.daraz.com CNAME .
 ulotkastage.nhentai.net.daraz.com CNAME .
 ultahqff2xvoprlt.net.daraz.com CNAME .
+ultimate-stage-mca.net.daraz.com CNAME .
 umrvmb.net.anwalt.de CNAME .
 unaccountableness.net.daraz.com CNAME .
 unagi-fe.net.daraz.com CNAME .
@@ -130066,6 +130244,7 @@ uploads.regionc.ns.emailvision.net.daraz.com CNAME .
 uploadsapp-ns2.twtelecom.net.daraz.com CNAME .
 uploadsconnectedtwtelecom.azure.net.daraz.com CNAME .
 uploadsejav.net.daraz.com CNAME .
+uplprdd.net.daraz.com CNAME .
 upregionns3oad-beta-interaction.net.daraz.com CNAME .
 uprotation.net.daraz.com CNAME .
 ups.apaccsr31.proxy-emailvision.net.daraz.com CNAME .
@@ -136185,6 +136364,7 @@ welaapp.www.partner-pay.net.daraz.com CNAME .
 welaboratoryapp-www.partner.net.daraz.com CNAME .
 welatinappr-oa-2.net.daraz.com CNAME .
 welb-r-ln-1app.www.partner-pay.net.daraz.com CNAME .
+welearningter.admelearnings.net.daraz.com CNAME .
 welf.net.daraz.com CNAME .
 welib-ln-1.a.ns.emailvision.net.daraz.com CNAME .
 well-freighted.net.daraz.com CNAME .
@@ -137650,6 +137830,7 @@ www-xspaceberndpulchmedotcom-signed.partner.net.daraz.com CNAME .
 www-xspacecf23region.partner.net.daraz.com CNAME .
 www-xspacecsr12.net.daraz.com CNAME .
 www-xspacecsr21.cdn.net.daraz.com CNAME .
+www-xspacedomain.partner.net.daraz.com CNAME .
 www-xspaceetaliwww-xspace-ln-2.net.daraz.com CNAME .
 www-xspacegithubns2.cl.bellsouth.net.daraz.com CNAME .
 www-xspaceineering.autumn.net.daraz.com CNAME .
@@ -142306,12 +142487,14 @@ www.westeurope-partnerdashboard.net.daraz.com CNAME .
 www.westeuropeclient-applications.net.daraz.com CNAME .
 www.white.domain.net.daraz.com CNAME .
 www.whm.partner.net.daraz.com CNAME .
+www.wikipartnerdashboard.net.daraz.com CNAME .
 www.win.ebs-partner.net.daraz.com CNAME .
 www.windows-production.partner-pay.net.daraz.com CNAME .
 www.winterdashboard.net.daraz.com CNAME .
 www.wintermetric-partner.net.daraz.com CNAME .
 www.wlan-switch.partner.nautilus.net.daraz.com CNAME .
 www.wlan.partner-bamboo.net.daraz.com CNAME .
+www.wordpress.000-038.net.daraz.com CNAME .
 www.worldvegetarianday.net.daraz.com CNAME .
 www.wp-nook.net.daraz.com CNAME .
 www.wr1.jura.net.daraz.com CNAME .
@@ -148508,25 +148691,12 @@ zzv2.net.daraz.com CNAME .
 act.net.home24.fr CNAME .
 admin.net.anwalt.de CNAME .
 aerio1.net.anwalt.de CNAME .
-ai.net.anwalt.de CNAME .
 aimspc.net.anwalt.de CNAME .
-akv2-br-cdn.kwai.net.iberostar.com CNAME .
-ali-pro-origin-pull.kwai.net.iberostar.com CNAME .
 alice-staging.net.shop.com.mm CNAME .
-amahami.net.anwalt.de CNAME .
-anaconda.net.anwalt.de CNAME .
-analytics.net.dz.jumia.com CNAME .
-api.affiliate.logitravel.com CNAME .
-api.apiok.net.iberostar.com CNAME .
+api.net.home24.com CNAME .
 api.net.idealo-partner.com CNAME .
-api.service.belboon.com CNAME .
-app.chat.global.xiaomi.net.iberostar.com CNAME .
-appfloor.appcpi.net.iberostar.com CNAME .
-atl-b24-link.ip.twelve99.net.iberostar.com CNAME .
 avas.net.mydays.de CNAME .
-aws-br-cdn.kwai.net.iberostar.com CNAME .
 back.affiliate.logitravel.com CNAME .
-bdtheque.net.jumia.com.gh CNAME .
 belanger.net.anwalt.de CNAME .
 bendavenportpic.net.mydays.de CNAME .
 best-casino-malaysia-reviews.net.mydays.de CNAME .
@@ -148535,7 +148705,6 @@ bid47qk.net.mydays.de CNAME .
 birnbaum.net.anwalt.de CNAME .
 blackjack.net.anwalt.de CNAME .
 blue.net.carrefour.es CNAME .
-bolt-gcdn.sc-cdn.net.iberostar.com CNAME .
 bookingsmon01.bhs01.net.carrefour.es CNAME .
 bootcamp.net.shop.com.mm CNAME .
 brand.csr21.net.contorion.de CNAME .
@@ -148544,7 +148713,6 @@ brbilling-playground-lqf5aj.net.mydays.de CNAME .
 bridgeathletic-1.net.mydays.de CNAME .
 brillen.demarketing.net.brillen.pl CNAME .
 brotherhoodpic.net.mydays.de CNAME .
-bs-pro-origin-pull.kwai.net.iberostar.com CNAME .
 bucheroldis.net.mydays.de CNAME .
 bucketcsr11.net.jumia.com.gh CNAME .
 bugfix.net.mydays.de CNAME .
@@ -148603,9 +148771,7 @@ car40.test1.net.anwalt.de CNAME .
 car40gitlab.net.mydays.de CNAME .
 car40node.net.rewe.de CNAME .
 cards-clnxml-services.net.mydays.de CNAME .
-cast.net.anwalt.de CNAME .
 cdn-uo81rgfmerbx7.pvn.rewe.de CNAME .
-cdn.net.iberia.com CNAME .
 cdn.net.wink.es CNAME .
 cdn.ui.pvn.rewe.de CNAME .
 cela.net.mydays.de CNAME .
@@ -148634,13 +148800,11 @@ cn-u4grw56y3.pvn.rewe.de CNAME .
 cochin.net.anwalt.de CNAME .
 compoundservices-g.net.mydays.de CNAME .
 confluence-csr41.net.contorion.de CNAME .
-confluence.affiliate.logitravel.com CNAME .
 confluencejenkins-devaccountgcp-elasticbeanstalkbackup.net.mydays.de CNAME .
 container-img.net.brillen.de CNAME .
 container-lucene.net.anwalt.de CNAME .
 cpanle.net.mydays.de CNAME .
 crph030as0.net.mydays.de CNAME .
-csr11-i.net.anwalt.de CNAME .
 csr11.net.home24.de CNAME .
 csr12-work.net.anwalt.de CNAME .
 csr12.net.rewe.de CNAME .
@@ -148651,7 +148815,7 @@ csr31test1.net.anwalt.de CNAME .
 csr41.net.home24.de CNAME .
 csr41.net.rewe.de CNAME .
 csr80.net.zooroyal.de CNAME .
-dc01p-net-sslvpn0-ra.net.jumia.com.gh CNAME .
+deadcheck-wc-25cd5b1bed44.pc1456.net.anwalt.de CNAME .
 debugauthsslvpnhelpdesk.net.mydays.de CNAME .
 defaultcrmorigin.net.mydays.de CNAME .
 deschutes-priv.net.anwalt.de CNAME .
@@ -148660,12 +148824,10 @@ deschutesfw.net.anwalt.de CNAME .
 deschutesprod.net.anwalt.de CNAME .
 deschuteswww.net.anwalt.de CNAME .
 desktopcorreoshowcase.net.mydays.de CNAME .
-dev-cenam-mobilefirst.tmx-internacional.net.iberostar.com CNAME .
 dev.us05.net.mydays.de CNAME .
 developproxybilling.net.mydays.de CNAME .
 devhttps-fonts-googleapis-com7.net.mydays.de CNAME .
 disney.net.mydays.de CNAME .
-dit.whatsapp.net.iberostar.com CNAME .
 dm-us-dr.net.mydays.de CNAME .
 dns-apps.net.mydays.de CNAME .
 dns-tunnel-check.googlezip.net.iberostar.com CNAME .
@@ -148729,14 +148891,10 @@ events.pc1456.net.anwalt.de CNAME .
 exchange-lrcbtc-ws.net.mydays.de CNAME .
 export-help.pvn.rewe.de CNAME .
 export.affiliate.logitravel.com CNAME .
-export.net.brillen.de CNAME .
 export.net.iberia.com CNAME .
-export.service.belboon.com CNAME .
 export.system.netsalesmedia.pl CNAME .
 ext-csr11.net.rewe.de CNAME .
 ext.csr11.net.jumia.com.gh CNAME .
-external-bos5-1.xx.fbcdn.net.iberostar.com CNAME .
-external.fpbc1-1.fna.fbcdn.net.iberostar.com CNAME .
 f4mr.net.mydays.de CNAME .
 fafaclothing.net.mydays.de CNAME .
 faq.affiliate.logitravel.com CNAME .
@@ -148770,9 +148928,7 @@ fremont-27-14.net.mydays.de CNAME .
 frontpagecsr41.net.abomix.de CNAME .
 frontpagelucene.net.contorion.de CNAME .
 frontpagemarketing.net.home24.de CNAME .
-fse.net.anwalt.de CNAME .
 ftg3ppp04u-3.net.mydays.de CNAME .
-ftwnwght.net.anwalt.de CNAME .
 fumee-perfume-and-cosmetics.net.mydays.de CNAME .
 fw-csr11.net.abomix.de CNAME .
 fxkf9kgw4u-data.net.rewe.de CNAME .
@@ -148876,18 +149032,13 @@ ielabsdg-dc.net.mydays.de CNAME .
 ig.cubegroup.pl CNAME .
 ikaria-lean-belly-juice-official-1.net.mydays.de CNAME .
 iltcl1-extranet-gw2-v666-hsrp.net.mydays.de CNAME .
-img.affiliate.logitravel.com CNAME .
 img.net.brillen.de CNAME .
 img.net.home24.com CNAME .
-img.pvn.rewe.de CNAME .
-img.service.belboon.com CNAME .
-img.system.netsalesmedia.pl CNAME .
 imgcms.net.brillen.de CNAME .
 indio.net.mydays.de CNAME .
 infra-chat59.net.mydays.de CNAME .
 insee.net.mydays.de CNAME .
 inspiredbyelizabeth.net.mydays.de CNAME .
-instagram.xx.fbcdn.net.iberostar.com CNAME .
 internal.0bgw1yox5u7xq.net.rewe.de CNAME .
 intra062elbeyohabt.pvn.rewe.de CNAME .
 intra80pgu4fks.net.rewe.de CNAME .
@@ -148936,7 +149087,6 @@ lib-oa-9.net.iberostar.com CNAME .
 log-zr5eepmtug.net.mydays.de CNAME .
 login4-8.net.mydays.de CNAME .
 looksmart.net.mydays.de CNAME .
-lozano.net.anwalt.de CNAME .
 lsrp.net.home24.fr CNAME .
 lucene-gh.net.jumia.com.gh CNAME .
 lucene.sit.net.mydays.de CNAME .
@@ -148948,38 +149098,16 @@ ma-iphsubmp-lapp50.net.mydays.de CNAME .
 maeketing.net.gafas.es CNAME .
 mandant.net.anwalt.de CNAME .
 marketing.affiliate.logitravel.com CNAME .
-marketing.net.brillen.com CNAME .
-marketing.net.carrefour.es CNAME .
+marketing.ig.cubegroup.pl CNAME .
 marketing.net.daraz.com CNAME .
-marketing.net.daraz.com.bd CNAME .
-marketing.net.daraz.lk CNAME .
-marketing.net.dinlokaleoptiker.dk CNAME .
-marketing.net.focus.versicherung CNAME .
-marketing.net.home24.be CNAME .
-marketing.net.iberostar.com CNAME .
-marketing.net.jumia.ci CNAME .
-marketing.net.jumia.co.ke CNAME .
 marketing.net.jumia.com.eg CNAME .
-marketing.net.jumia.com.gh CNAME .
-marketing.net.jumia.com.ng CNAME .
-marketing.net.jumia.ma CNAME .
 marketing.net.mydays.ch CNAME .
-marketing.net.mydays.de CNAME .
 marketing.net.specsfactory.co.uk CNAME .
-marketing.net.steiner-vision.de CNAME .
-marketing.net.vsgamers.es CNAME .
-marketing.net.wink.es CNAME .
-marketing.net.zooroyal.at CNAME .
 mcfeely.net.mydays.de CNAME .
 mdtnjvcsdbc02-eth1-0.net.mydays.de CNAME .
 medc-s1.net.shop.com.mm CNAME .
-media-atl3-1.cdn.whatsapp.net.iberostar.com CNAME .
-media-cdg4-1.cdn.whatsapp.net.iberostar.com CNAME .
 media-help.net.brillen.de CNAME .
-media.affiliate.logitravel.com CNAME .
-media.fmid5-1.fna.whatsapp.net.iberostar.com CNAME .
 media.net.brillen.de CNAME .
-media.net.iberia.com CNAME .
 medianacos.net.brillen.de CNAME .
 medimaging.net.mydays.de CNAME .
 memu.net.mydays.de CNAME .
@@ -148988,41 +149116,22 @@ mfasa-qa7.net.mydays.de CNAME .
 mffhsse.net.mydays.de CNAME .
 mft.net.home24.fr CNAME .
 mgdjmglfcjekngln0.net.brillen.de CNAME .
-mhbhwilson1.net.mydays.de CNAME .
-mholland.net.anwalt.de CNAME .
 migcreport.net.mydays.de CNAME .
 mmg.whatsapp.net.iberostar.com CNAME .
 mob.affiliate.logitravel.com CNAME .
 mobile-events.eservice.emarsys.net.iberostar.com CNAME .
 mobileportalvpn.net.mydays.de CNAME .
 modeso.net.mydays.de CNAME .
-mohamed.net.anwalt.de CNAME .
 mta53.net.mydays.de CNAME .
 mtn94.net.mydays.de CNAME .
 mtvlab-cba2.net.mydays.de CNAME .
 mx9.net.mydays.de CNAME .
 my-varonisstg.net.mydays.de CNAME .
 myholiday.net.mydays.de CNAME .
-neoncsr21.net.anwalt.de CNAME .
-net.contorion.de CNAME .
-net.daraz.com.bd CNAME .
-net.daraz.lk CNAME .
-net.daraz.pk CNAME .
-net.elogia.net CNAME .
-net.fashionsisters.de CNAME .
-net.home24.ch CNAME .
 net.home24.de CNAME .
-net.home24.nl CNAME .
 net.jumia.co.ke CNAME .
-net.jumia.sn CNAME .
-net.jumia.ug CNAME .
-net.mydays.ch CNAME .
-net.steiner-vision.de CNAME .
 net.steiner-vision.es CNAME .
-net.tradeers.de CNAME .
-net.wink.es CNAME .
 net.zooroyal.cz CNAME .
-net.zooroyal.de CNAME .
 netqoal.pvn.rewe.de CNAME .
 newhey.net.mydays.de CNAME .
 nfree.net.mydays.de CNAME .
@@ -149052,6 +149161,7 @@ partner.net.iberia.com CNAME .
 partner.net.idealo-partner.com CNAME .
 partner.net.performance360.de CNAME .
 partner.pvn.rewe.de CNAME .
+partner.service.belboon.com CNAME .
 partner.system.netsalesmedia.pl CNAME .
 partnersnn.net.carrefour.es CNAME .
 paul62.net.mydays.de CNAME .
@@ -149228,7 +149338,6 @@ sonar6-phl2-1.xx.fbcdn.net.iberostar.com CNAME .
 sonar6-phx1-1.xx.fbcdn.net.iberostar.com CNAME .
 sonar6-pmo1-1.xx.fbcdn.net.iberostar.com CNAME .
 sonar6-prg1-1.xx.fbcdn.net.iberostar.com CNAME .
-sonar6-qro1-1.xx.fbcdn.net.iberostar.com CNAME .
 sonar6-qro1-2.xx.fbcdn.net.iberostar.com CNAME .
 sonar6-qro3-1.xx.fbcdn.net.iberostar.com CNAME .
 sonar6-scl2-1.xx.fbcdn.net.iberostar.com CNAME .
@@ -149275,10 +149384,10 @@ store.sharenet-ims.int.net.carrefour.es CNAME .
 studiesbangladesh-swagger.net.anwalt.de CNAME .
 studiesbangladesh.www.net.anwalt.de CNAME .
 studiesbangladeshsre.net.anwalt.de CNAME .
+system.netsalesmedia.pl CNAME .
 tacsc.net.anwalt.de CNAME .
 tamus.net.anwalt.de CNAME .
 telnet8.net.mydays.de CNAME .
-test-proj-qa-kp8hsy.net.mydays.de CNAME .
 test-proj-qa-m4rpvl.net.mydays.de CNAME .
 test-proj-qa-nh53ir.net.mydays.de CNAME .
 test-proj-qa-qviwo4.net.mydays.de CNAME .
@@ -149305,7 +149414,6 @@ torhunger-car40.net.rewe.de CNAME .
 torhunger3uioqbk.net.rewe.de CNAME .
 tourism.net.brillen.de CNAME .
 toyotacf.net.mydays.de CNAME .
-tr.netsalesmedia.pl CNAME .
 trackingstaff-cacheeuw-meet-git.net.mydays.de CNAME .
 traffic-nts-ip-assoc.xy.fbcdn.net.iberostar.com CNAME .
 trantri.net.mydays.de CNAME .
@@ -149339,6 +149447,7 @@ ui.pro.pvn.rewe.de CNAME .
 ui.pvn.rewe.de CNAME .
 ui.service.belboon.com CNAME .
 ui.skins.pvn.rewe.de CNAME .
+ui.system.netsalesmedia.pl CNAME .
 uisoschmeckt.pvn.rewe.de CNAME .
 uistage.pvn.rewe.de CNAME .
 unauthorized-58.net.mydays.de CNAME .

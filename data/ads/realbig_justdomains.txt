@@ -2,6 +2,7 @@
 # Company name: RealBig
 a.rb-ya.ru
 a.resr.ru
+a.ridd.ru
 ad.choicy.org
 any.realbig.media
 elpushnot.com

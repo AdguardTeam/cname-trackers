@@ -478,7 +478,6 @@
 ||octopus.evobend.com^
 ||octopus.hans-hornberger.de^
 ||octopus.katrinebrandborg.dk^
-||orangutan.equaliteam.com^
 ||orangutan.renovare.org^
 ||orca.overbold.co^
 ||ostrich.getschools.org^

@@ -537,6 +537,7 @@
     * gdvup.customers.edgetag.io
     * geguj.customers.edgetag.io
     * gepni.customers.edgetag.io
+    * gezkg.customers.edgetag.io
     * gezvg.customers.edgetag.io
     * gfdru.customers.edgetag.io
     * gfmmo.customers.edgetag.io
@@ -618,6 +619,7 @@
     * haakz.customers.edgetag.io
     * haqbh.customers.edgetag.io
     * hasqg.customers.edgetag.io
+    * hbazq.customers.edgetag.io
     * hbhdi.customers.edgetag.io
     * hblcr.customers.edgetag.io
     * hbnqg.customers.edgetag.io
@@ -923,6 +925,7 @@
     * ktibk.customers.edgetag.io
     * ktlrv.customers.edgetag.io
     * kuifc.customers.edgetag.io
+    * kulqc.customers.edgetag.io
     * kvkik.customers.edgetag.io
     * kvolo.customers.edgetag.io
     * kvqhi.customers.edgetag.io
@@ -1476,6 +1479,7 @@
     * rhsmp.customers.edgetag.io
     * rhvlk.customers.edgetag.io
     * ridve.customers.edgetag.io
+    * rieej.customers.edgetag.io
     * rihiv.customers.edgetag.io
     * riueq.customers.edgetag.io
     * rjdhg.customers.edgetag.io
@@ -2719,6 +2723,7 @@
     * wnxrl.eat.attntags.com
     * wpjzg.eat.attntags.com
     * wprhk.eat.attntags.com
+    * wqmyy.eat.attntags.com
     * wqqwg.eat.attntags.com
     * wrllp.eat.attntags.com
     * wsqbs.eat.attntags.com
@@ -3221,6 +3226,7 @@
 | aknfo.karenkane.com | customers.xray-superpixel.com |
 | albdg.smartassproducts.net | customers.xray-superpixel.com |
 | amige.seasidefuneral.com | customers.xray-superpixel.com |
+| amueq.jadenterprises.org | customers.xray-superpixel.com |
 | aqkng.traciemartyn.com | customers.xray-superpixel.com |
 | arvim.monkeywrenchutah.com | customers.xray-superpixel.com |
 | atjsq.ironhorsevineyards.com | customers.xray-superpixel.com |
@@ -4025,6 +4031,7 @@
 | bpeez.bikeathletic.com | fallback.attntags.com |
 | bpipf.hatheaven.com | fallback.attntags.com |
 | bpjdk.werenotreallystrangers.com | fallback.attntags.com |
+| bpmuh.missionandtrade.com | fallback.attntags.com |
 | bqfdp.stringsandsol.com | fallback.attntags.com |
 | bqgab.rainbowshops.com | fallback.attntags.com |
 | bqjco.simon.com | fallback.attntags.com |
@@ -5427,7 +5434,6 @@
 | vzpma.ultimatetattoosupply.com | fallback.attntags.com |
 | vzudz.itshot.com | fallback.attntags.com |
 | vzzun.boxlunch.com | fallback.attntags.com |
-| www.trailberg.com | fallback.attntags.com |
 | zannv.wearfigs.com | fallback.attntags.com |
 | zbekg.backinthesaddle.com | fallback.attntags.com |
 | zbmre.pitbarrelcooker.com | fallback.attntags.com |
@@ -5726,6 +5732,7 @@
 | gdvup.altrroot.com | gdvup.customers.edgetag.io |
 | geguj.jackstillman.com.au | geguj.customers.edgetag.io |
 | gepni.maxandlily.com | gepni.customers.edgetag.io |
+| gezkg.sokolovelaw.com | gezkg.customers.edgetag.io |
 | gezvg.wildhawk.co | gezvg.customers.edgetag.io |
 | gfdru.diarrablu.com | gfdru.customers.edgetag.io |
 | gfmmo.steponefoods.com | gfmmo.customers.edgetag.io |
@@ -5843,6 +5850,7 @@
 | haakz.shopaspengreen.com | haakz.customers.edgetag.io |
 | haqbh.puravidabracelets.com | haqbh.customers.edgetag.io |
 | hasqg.swarm.com | hasqg.customers.edgetag.io |
+| hbazq.livesans.com | hbazq.customers.edgetag.io |
 | hbhdi.wiser-reviews.com | hbhdi.customers.edgetag.io |
 | hblcr.plug.tech | hblcr.customers.edgetag.io |
 | hbmjq.sunbum.com | hbmjq.eat.attntags.com |
@@ -6268,6 +6276,7 @@
 | ktibk.gymreapers.com | ktibk.customers.edgetag.io |
 | ktlrv.hotelcollection.no | ktlrv.customers.edgetag.io |
 | kuifc.altrx.com | kuifc.customers.edgetag.io |
+| kulqc.highlinewellness.com | kulqc.customers.edgetag.io |
 | kvcdk.childrens-ministry-deals.com | kvcdk.eat.attntags.com |
 | kvkik.pelacase.com | kvkik.customers.edgetag.io |
 | kvolo.sokolovelaw.com | kvolo.customers.edgetag.io |
@@ -7037,6 +7046,7 @@
 | rhsmp.allgooddaze.com | rhsmp.customers.edgetag.io |
 | rhvlk.trinaturk.com | rhvlk.customers.edgetag.io |
 | ridve.simmsfishing.com | ridve.customers.edgetag.io |
+| rieej.artemistakeoff.com | rieej.customers.edgetag.io |
 | rihiv.lumindrops.co | rihiv.customers.edgetag.io |
 | riueq.pomegranate.com | riueq.customers.edgetag.io |
 | rjbcm.wearejude.com | rjbcm.eat.attntags.com |
@@ -7634,6 +7644,7 @@
 | wnxrl.whiteoakpastures.com | wnxrl.eat.attntags.com |
 | wpjzg.boynemountain.com | wpjzg.eat.attntags.com |
 | wprhk.fosteredcollection.com | wprhk.eat.attntags.com |
+| wqmyy.soultrain.net.au | wqmyy.eat.attntags.com |
 | wqqwg.threadwallets.ca | wqqwg.eat.attntags.com |
 | wrllp.rockymountainoils.com | wrllp.eat.attntags.com |
 | wsqbs.kickit.net | wsqbs.eat.attntags.com |

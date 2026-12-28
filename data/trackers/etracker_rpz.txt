@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798405723046        ; Serial
+           1798457593124        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -135,6 +135,7 @@ et.spirularin-hf.de CNAME .
 et.trendvoice.ai CNAME .
 et.university-of-labour.de CNAME .
 et.vbvorpommern.de CNAME .
+et.woodmark.de CNAME .
 et.xenbyte.com CNAME .
 etd.ganiran.de CNAME .
 etd.gynokadin.de CNAME .
@@ -222,6 +223,7 @@ met.werkstatt-betrieb.de CNAME .
 meter.rhinobag.de CNAME .
 metrics.bauwerk.de CNAME .
 metrics.cannamedical.com CNAME .
+metrics.click-solutions.de CNAME .
 metrics.cnag.de CNAME .
 metrics.die-bibel.de CNAME .
 metrics.ehl.de CNAME .

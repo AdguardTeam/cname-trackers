@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798405723046        ; Serial
+           1798458956271        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -363,6 +363,7 @@ content.bank.ikano CNAME .
 content.bankoncit.com CNAME .
 content.benefitsaccess.org CNAME .
 content.berluti.com CNAME .
+content.bgl.lu CNAME .
 content.biggerbooks.com CNAME .
 content.billdomain.com CNAME .
 content.billsupport.com CNAME .
@@ -1144,6 +1145,7 @@ rmetrix.superbid.net CNAME .
 rmscheck.sbifxt.co.jp CNAME .
 rqt-cdna.paymentncb.cofidis.fr CNAME .
 rqt-cl-cdna.ecommerce.cofidis.it CNAME .
+rqt-services-tmx.cofidis.cz CNAME .
 rs.pay.com CNAME .
 rsx.afterpay.com CNAME .
 rt.wisecartapp.com CNAME .

@@ -114,6 +114,7 @@
     * adconclave.fs-eu.ak-is2.net
     * adconclave.fs.ak-is2.net
     * adconclave.rtb-eu-v4.ak-is2.net
+    * adconclave.ui.ak-is2.net
     * adconclave.xml-eu-v4.ak-is2.net
     * adconclave.xml-v4.ak-is2.net
     * adconclave.xml.ak-is2.net
@@ -154,6 +155,7 @@
     * adexpressmarketing.xml-eu-v4.ak-is2.net
     * adexpressmarketing.xml-v4.ak-is2.net
     * adexpressmarketing.xml.ak-is2.net
+    * adexpressmarketing.xs.ak-is2.net
     * adflores.fs.ak-is2.net
     * adflores.rtb-uswest.ak-is2.net
     * adflores.ui.ak-is2.net
@@ -219,6 +221,7 @@
     * admeridianads.xml-v4.ak-is2.net
     * admeridianads.xml.ak-is2.net
     * admeridianads.xs.ak-is2.net
+    * admeridianopenrtb.xs.ak-is2.net
     * admetherearly.xml.ak-is2.net
     * admida.fs-eu.ak-is2.net
     * admida.fs.ak-is2.net
@@ -268,6 +271,7 @@
     * adoptimix.xml-eu.ak-is2.net
     * adoptimix.xml-v4.ak-is2.net
     * adoptimix.xml.ak-is2.net
+    * adoptimix.xs.ak-is2.net
     * adora.fs.ak-is2.net
     * adora.rtb-eu-v4.ak-is2.net
     * adora.rtb-eu.ak-is2.net
@@ -313,7 +317,6 @@
     * adright.aui.ak-is2.net
     * adright.fs-eu.ak-is2.net
     * adright.fs.ak-is2.net
-    * adright.rtb-xs.ak-is2.net
     * adright.ui.ak-is2.net
     * adright.wp.ak-is2.net
     * adright.xml-eu-v4.ak-is2.net
@@ -635,6 +638,7 @@
     * appmonsta.xml-eu.ak-is2.net
     * appmonsta.xml-v4.ak-is2.net
     * appmonsta.xml.ak-is2.net
+    * appmonsta.xs.ak-is2.net
     * appnerve.rtb-xs.ak-is2.net
     * appocean.cpm.ak-is2.net
     * appocean.rtb-apac.ak-is2.net
@@ -758,6 +762,7 @@
     * bidderads.xml.ak-is2.net
     * bidderads.xs.ak-is2.net
     * bidmetrix.rtb-as-useast.ak-is2.net
+    * bidmetrix.rtb-xs.ak-is2.net
     * bidmonetize.xml.ak-is2.net
     * bidmyqps.xs.ak-is2.net
     * bidqon.rtb-useast-v4.ak-is2.net
@@ -849,7 +854,7 @@
     * branchdsp.win-uswest.ak-is2.net
     * brightmountainads.cpm.ak-is2.net
     * brightmountainads.rtb-eu.ak-is2.net
-    * brightmountainads.xs.ak-is2.net
+    * brightmountainads.xml.ak-is2.net
     * buhomedia.rtb-xs.ak-is2.net
     * busyads.ui.ak-is2.net
     * bvsrv.wp.ak-is2.net
@@ -902,7 +907,6 @@
     * chocolateplatform.rtb-uswest-v4.ak-is2.net
     * chocolateplatform.rtb-uswest.ak-is2.net
     * chocolateplatform.ui.ak-is2.net
-    * citybid.xs.ak-is2.net
     * clearbidtechnologies.fs-eu.ak-is2.net
     * clearbidtechnologies.fs.ak-is2.net
     * clearbidtechnologies.ui.ak-is2.net
@@ -1278,7 +1282,6 @@
     * flurryad.xml-eu.ak-is2.net
     * flurryad.xml-v4.ak-is2.net
     * flurryad.xml.ak-is2.net
-    * flurryad.xs.ak-is2.net
     * fmlabsonline.cpm.ak-is2.net
     * fmlabsonline.fs-eu.ak-is2.net
     * fmlabsonline.fs.ak-is2.net
@@ -1331,6 +1334,7 @@
     * frequency.xml-v4.ak-is2.net
     * frequency.xml.ak-is2.net
     * frequency.xs.ak-is2.net
+    * fusionforcex.ui.ak-is2.net
     * fusionforcex.xs.ak-is2.net
     * fw.ui.ak-is2.net
     * gammae.rtb-as-useast.ak-is2.net
@@ -1420,7 +1424,6 @@
     * icyads.fs.ak-is2.net
     * icyads.ui.ak-is2.net
     * icyads.wp.ak-is2.net
-    * icyads.xml.ak-is2.net
     * icyads.xs.ak-is2.net
     * idcactivate.rtb-as-useast.ak-is2.net
     * impchkdsp.rtb-xs.ak-is2.net
@@ -1511,6 +1514,7 @@
     * jotterads.xs.ak-is2.net
     * joytech.xml-v4.ak-is2.net
     * joytech.xs.ak-is2.net
+    * keekooads.xs.ak-is2.net
     * keenkale.rtb-uswest.ak-is2.net
     * keenkale.ui.ak-is2.net
     * kellartv.xs.ak-is2.net
@@ -1874,7 +1878,6 @@
     * popmonetizer.fs.ak-is2.net
     * popmonetizer.ui.ak-is2.net
     * popmonetizer.xml.ak-is2.net
-    * popmonetizer.xs.ak-is2.net
     * poprtb.fs.ak-is2.net
     * poprtb.ui.ak-is2.net
     * poprtb.xml.ak-is2.net
@@ -1882,7 +1885,6 @@
     * poprtbcom.fs.ak-is2.net
     * poprtbcom.ui.ak-is2.net
     * poprtbcom.xml.ak-is2.net
-    * poprtbcom.xs.ak-is2.net
     * popsgg.fs-eu.ak-is2.net
     * popsgg.fs.ak-is2.net
     * popsgg.ui.ak-is2.net
@@ -2548,6 +2550,7 @@
     * voisetech.rtb-uswest-v4.ak-is2.net
     * voisetech.rtb-uswest.ak-is2.net
     * voisetech.rtb-xs.ak-is2.net
+    * voisetech.ui.ak-is2.net
     * voisetech.xs.ak-is2.net
     * vokut.fs-eu.ak-is2.net
     * vokut.fs.ak-is2.net
@@ -2563,7 +2566,6 @@
     * vuukle.rtb-uswest-v4.ak-is2.net
     * vuukle.rtb-xs.ak-is2.net
     * vuukle.ui.ak-is2.net
-    * vuukle.xs.ak-is2.net
     * waardex.click-apac.ak-is2.net
     * waardex.click-eu.ak-is2.net
     * waardex.cpm.ak-is2.net
@@ -2890,6 +2892,7 @@
 | cpm.smoads.com | 1.cpm.ak-is2.net |
 | cpm.smoads.com | 1.cpm.ak-is2.net |
 | cpm.strongmetrics.io | 1.cpm.ak-is2.net |
+| cpm.strongmetrics.io | 1.cpm.ak-is2.net |
 | cpm.theardent.group | 1.cpm.ak-is2.net |
 | cpm.theardent.group | 1.cpm.ak-is2.net |
 | cpm.thecdn.site | 1.cpm.ak-is2.net |
@@ -2967,6 +2970,7 @@
 | xml-eu-v4.9versemedia.com | 9versemedia.xml-eu-v4.ak-is2.net |
 | xml-v4.9versemedia.com | 9versemedia.xml-v4.ak-is2.net |
 | static.9versemedia.com | 9versemedia.xs.ak-is2.net |
+| dsp-static.nativeads.com | a1499.dscg2.akamai.net |
 | static-rtb.adksrv.com | a1499.dscg2.akamai.net |
 | static-rtb.datacygnal.io | a1499.dscg2.akamai.net |
 | static-rtb.pulsefintech.net | a1499.dscg2.akamai.net |
@@ -2975,6 +2979,7 @@
 | static-rtb.webtradingspot.com | a1499.dscg2.akamai.net |
 | static-rtb2.adpix.online | a1499.dscg2.akamai.net |
 | static-rtb2.adpluto.com | a1499.dscg2.akamai.net |
+| static-rtb2.adright.co | a1499.dscg2.akamai.net |
 | static-rtb2.advantagedsp.com | a1499.dscg2.akamai.net |
 | static-rtb2.affinity.net | a1499.dscg2.akamai.net |
 | static-rtb2.afkwa.com | a1499.dscg2.akamai.net |
@@ -3033,6 +3038,7 @@
 | static-rtb2.vuukle.net | a1499.dscg2.akamai.net |
 | static-rtb2.wearethepoint.com | a1499.dscg2.akamai.net |
 | static-rtb2.wecall-server.com | a1499.dscg2.akamai.net |
+| static-rtb2.xlayer.iqviadigital.com | a1499.dscg2.akamai.net |
 | static-rtb2.yeesshh.com | a1499.dscg2.akamai.net |
 | static-rtb2.yieldradius.io | a1499.dscg2.akamai.net |
 | static-rtb2.yumunmedia.com | a1499.dscg2.akamai.net |
@@ -3052,6 +3058,7 @@
 | static.152media.cloud | a550.dscg2.akamai.net |
 | static.9versemedia.com | a550.dscg2.akamai.net |
 | static.a1.0network.com | a550.dscg2.akamai.net |
+| static.acedigitalads.com | a550.dscg2.akamai.net |
 | static.acertb.com | a550.dscg2.akamai.net |
 | static.ad-maven.com | a550.dscg2.akamai.net |
 | static.ad.iadxchange.com | a550.dscg2.akamai.net |
@@ -3143,9 +3150,11 @@
 | static.boffoadsapi.com | a550.dscg2.akamai.net |
 | static.boffoadsfeeds.com | a550.dscg2.akamai.net |
 | static.boldthrives.com | a550.dscg2.akamai.net |
+| static.brightmountainads.com | a550.dscg2.akamai.net |
 | static.cachegorilla.com | a550.dscg2.akamai.net |
 | static.cerineas.com | a550.dscg2.akamai.net |
 | static.chaoticinteractions.com | a550.dscg2.akamai.net |
+| static.city-bid.com | a550.dscg2.akamai.net |
 | static.clears-bid.com | a550.dscg2.akamai.net |
 | static.clickmi.net | a550.dscg2.akamai.net |
 | static.clickvoraads.com | a550.dscg2.akamai.net |
@@ -3198,6 +3207,7 @@
 | static.fidgiant.com | a550.dscg2.akamai.net |
 | static.fidgiantback.com | a550.dscg2.akamai.net |
 | static.fidmakr.com | a550.dscg2.akamai.net |
+| static.flurryad.com | a550.dscg2.akamai.net |
 | static.fmlabsonline.com | a550.dscg2.akamai.net |
 | static.foremedia.net | a550.dscg2.akamai.net |
 | static.freevpnplanet.com | a550.dscg2.akamai.net |
@@ -3247,6 +3257,7 @@
 | static.kunvertads.com | a550.dscg2.akamai.net |
 | static.kuratedigital.com | a550.dscg2.akamai.net |
 | static.landingpaged.com | a550.dscg2.akamai.net |
+| static.leoback.com | a550.dscg2.akamai.net |
 | static.liftmyads.com | a550.dscg2.akamai.net |
 | static.lowsshehasnom.org | a550.dscg2.akamai.net |
 | static.lthroughthesum.org | a550.dscg2.akamai.net |
@@ -3285,12 +3296,16 @@
 | static.pixelpluses.com | a550.dscg2.akamai.net |
 | static.plarimoplus.com | a550.dscg2.akamai.net |
 | static.plariplus.com | a550.dscg2.akamai.net |
+| static.popmonetizer.com | a550.dscg2.akamai.net |
+| static.poprtb.com | a550.dscg2.akamai.net |
+| static.poprtb.pro | a550.dscg2.akamai.net |
 | static.pops.gg | a550.dscg2.akamai.net |
 | static.popxml.com | a550.dscg2.akamai.net |
 | static.position-bid.com | a550.dscg2.akamai.net |
 | static.pressize.com | a550.dscg2.akamai.net |
 | static.pressizeteam.com | a550.dscg2.akamai.net |
 | static.prime-bid.com | a550.dscg2.akamai.net |
+| static.prince-bid.com | a550.dscg2.akamai.net |
 | static.programmaticnexus.com | a550.dscg2.akamai.net |
 | static.pronivydigital.com | a550.dscg2.akamai.net |
 | static.pshb.me | a550.dscg2.akamai.net |
@@ -3359,6 +3374,7 @@
 | static.time-bid.com | a550.dscg2.akamai.net |
 | static.tionhesaidnd.org | a550.dscg2.akamai.net |
 | static.tonceandthereed.com | a550.dscg2.akamai.net |
+| static.topclickpick.com | a550.dscg2.akamai.net |
 | static.topdealad.com | a550.dscg2.akamai.net |
 | static.topsolutionsmedia.com | a550.dscg2.akamai.net |
 | static.toro-bid.com | a550.dscg2.akamai.net |
@@ -3367,6 +3383,7 @@
 | static.trinytymedia.com | a550.dscg2.akamai.net |
 | static.tris.com | a550.dscg2.akamai.net |
 | static.tshipanditlasted.org | a550.dscg2.akamai.net |
+| static.tyroo.com | a550.dscg2.akamai.net |
 | static.ultrads.net | a550.dscg2.akamai.net |
 | static.undandroun.com | a550.dscg2.akamai.net |
 | static.unibots.in | a550.dscg2.akamai.net |
@@ -3380,6 +3397,7 @@
 | static.vistarsagency.com | a550.dscg2.akamai.net |
 | static.voisetech.com | a550.dscg2.akamai.net |
 | static.vokutads.com | a550.dscg2.akamai.net |
+| static.vuukle.net | a550.dscg2.akamai.net |
 | static.wawayftertheyh.org | a550.dscg2.akamai.net |
 | static.webfindi.com | a550.dscg2.akamai.net |
 | static.webmedxml.com | a550.dscg2.akamai.net |
@@ -3401,6 +3419,7 @@
 | static.yrelationsan.org | a550.dscg2.akamai.net |
 | static.zaimads.com | a550.dscg2.akamai.net |
 | static.zentrixads.com | a550.dscg2.akamai.net |
+| static.zenvuedigital.com | a550.dscg2.akamai.net |
 | static.zeusadx.com | a550.dscg2.akamai.net |
 | static.zng.com | a550.dscg2.akamai.net |
 | static.zorka.agency | a550.dscg2.akamai.net |
@@ -3489,6 +3508,7 @@
 | filter-eu.adconclave.com | adconclave.fs-eu.ak-is2.net |
 | filter.adconclave.com | adconclave.fs.ak-is2.net |
 | rtb-eu-v4.adconclave.com | adconclave.rtb-eu-v4.ak-is2.net |
+| login.adconclave.com | adconclave.ui.ak-is2.net |
 | xml-eu-v4.adconclave.com | adconclave.xml-eu-v4.ak-is2.net |
 | xml-v4.adconclave.com | adconclave.xml-v4.ak-is2.net |
 | xml.adconclave.com | adconclave.xml.ak-is2.net |
@@ -3538,6 +3558,7 @@
 | xml-eu-v4.adexpressmarketing.com | adexpressmarketing.xml-eu-v4.ak-is2.net |
 | xml-v4.adexpressmarketing.com | adexpressmarketing.xml-v4.ak-is2.net |
 | xml.adexpressmarketing.com | adexpressmarketing.xml.ak-is2.net |
+| static.adexpressmarketing.com | adexpressmarketing.xs.ak-is2.net |
 | filter.adflores.com | adflores.fs.ak-is2.net |
 | rtb-uswest.adflores.com | adflores.rtb-uswest.ak-is2.net |
 | login.adflores.com | adflores.ui.ak-is2.net |
@@ -3603,6 +3624,7 @@
 | xml1-v4.admeridianads.com | admeridianads.xml-v4.ak-is2.net |
 | xml1.admeridianads.com | admeridianads.xml.ak-is2.net |
 | static.admeridianads.com | admeridianads.xs.ak-is2.net |
+| static.admeridianopenrtb.com | admeridianopenrtb.xs.ak-is2.net |
 | xml.admetherearly.com | admetherearly.xml.ak-is2.net |
 | filter-eu.admidainsight.com | admida.fs-eu.ak-is2.net |
 | filter.admidainsight.com | admida.fs.ak-is2.net |
@@ -3655,6 +3677,7 @@
 | xml-eu.adoptimix.com | adoptimix.xml-eu.ak-is2.net |
 | xml-v4.adoptimix.com | adoptimix.xml-v4.ak-is2.net |
 | xml.adoptimix.com | adoptimix.xml.ak-is2.net |
+| static.adoptimix.com | adoptimix.xs.ak-is2.net |
 | filter.adora.network | adora.fs.ak-is2.net |
 | rtb-eu-v4.adora.network | adora.rtb-eu-v4.ak-is2.net |
 | rtb-eu.adora.network | adora.rtb-eu.ak-is2.net |
@@ -3713,7 +3736,6 @@
 | filter.srvqk3.com | adright.fs.ak-is2.net |
 | filter.srvqk4.com | adright.fs.ak-is2.net |
 | my.adright.co | adright.fs.ak-is2.net |
-| static-rtb2.adright.co | adright.rtb-xs.ak-is2.net |
 | login.adright.com | adright.ui.ak-is2.net |
 | push.adright.co | adright.wp.ak-is2.net |
 | xml-eu-v4.fstsrv9.com | adright.xml-eu-v4.ak-is2.net |
@@ -3748,6 +3770,7 @@
 | static.srqck1.com | adright.xs.ak-is2.net |
 | static.srvqk.com | adright.xs.ak-is2.net |
 | static.srvqk2.com | adright.xs.ak-is2.net |
+| static.srvqk4.com | adright.xs.ak-is2.net |
 | xml-eu-v4.srvglc.com | adrightglc.xml-eu-v4.ak-is2.net |
 | xml-v4.glcsrv.com | adrightglc.xml-v4.ak-is2.net |
 | xml-v4.srvglc.com | adrightglc.xml-v4.ak-is2.net |
@@ -3986,6 +4009,7 @@
 | tq.hintcore-grid.info | adventurefeeds.fs.ak-is2.net |
 | tq.hypercast-shop.online | adventurefeeds.fs.ak-is2.net |
 | tq.icdsoap-1.online | adventurefeeds.fs.ak-is2.net |
+| tq.icdsoap-2.online | adventurefeeds.fs.ak-is2.net |
 | tq.icdsoap-3.online | adventurefeeds.fs.ak-is2.net |
 | tq.icdsoap-4.online | adventurefeeds.fs.ak-is2.net |
 | tq.incs-xa.online | adventurefeeds.fs.ak-is2.net |
@@ -4302,6 +4326,7 @@
 | xml-eu.svdva-g.online | adventurefeeds.xml-eu.ak-is2.net |
 | xml-eu.synccasheagle.pro | adventurefeeds.xml-eu.ak-is2.net |
 | xml-eu.techmintrain.online | adventurefeeds.xml-eu.ak-is2.net |
+| xml-eu.tigerlab.online | adventurefeeds.xml-eu.ak-is2.net |
 | xml-eu.trabinec.online | adventurefeeds.xml-eu.ak-is2.net |
 | xml-eu.traderedstream.info | adventurefeeds.xml-eu.ak-is2.net |
 | xml-eu.turn-d3fe.pro | adventurefeeds.xml-eu.ak-is2.net |
@@ -4535,6 +4560,7 @@
 | xml.minutelight-1.online | adventurefeeds.xml.ak-is2.net |
 | xml.moon-zoom.info | adventurefeeds.xml.ak-is2.net |
 | xml.moonpink-shop.online | adventurefeeds.xml.ak-is2.net |
+| xml.nanopro-node.online | adventurefeeds.xml.ak-is2.net |
 | xml.nodeant-link.online | adventurefeeds.xml.ak-is2.net |
 | xml.ocean-7d56.info | adventurefeeds.xml.ak-is2.net |
 | xml.orbitmacro-site.online | adventurefeeds.xml.ak-is2.net |
@@ -4552,6 +4578,7 @@
 | xml.rapidhypercart.pro | adventurefeeds.xml.ak-is2.net |
 | xml.riseskydove.online | adventurefeeds.xml.ak-is2.net |
 | xml.riverlight-app.info | adventurefeeds.xml.ak-is2.net |
+| xml.rockblack-room.online | adventurefeeds.xml.ak-is2.net |
 | xml.rollcore.online | adventurefeeds.xml.ak-is2.net |
 | xml.route-code.online | adventurefeeds.xml.ak-is2.net |
 | xml.sdausa.online | adventurefeeds.xml.ak-is2.net |
@@ -4807,6 +4834,7 @@
 | xml-eu.appmonsta.ai | appmonsta.xml-eu.ak-is2.net |
 | xml-v4.appmonsta.ai | appmonsta.xml-v4.ak-is2.net |
 | xml.appmonsta.ai | appmonsta.xml.ak-is2.net |
+| static.appmonsta.ai | appmonsta.xs.ak-is2.net |
 | static-rtb2.appnerve.com | appnerve.rtb-xs.ak-is2.net |
 | cpm.appocean.media | appocean.cpm.ak-is2.net |
 | rtb-apac.appocean.media | appocean.rtb-apac.ak-is2.net |
@@ -4931,6 +4959,7 @@
 | static-display.bidderads.com | bidderads.xs.ak-is2.net |
 | static.bidderads.com | bidderads.xs.ak-is2.net |
 | rtb2-useast.bidmetrix.ai | bidmetrix.rtb-as-useast.ak-is2.net |
+| static-rtb2.bidmetrix.ai | bidmetrix.rtb-xs.ak-is2.net |
 | xml.bidmonetize.com | bidmonetize.xml.ak-is2.net |
 | static.bidmyqps.xyz | bidmyqps.xs.ak-is2.net |
 | rtb-useast-v4.bidqon.com | bidqon.rtb-useast-v4.ak-is2.net |
@@ -5043,7 +5072,7 @@
 | win-rtb2-uswest.branchdsp.io | branchdsp.win-uswest.ak-is2.net |
 | cpm.brightmountainads.com | brightmountainads.cpm.ak-is2.net |
 | rtb-eu.brightmountainads.com | brightmountainads.rtb-eu.ak-is2.net |
-| static.brightmountainads.com | brightmountainads.xs.ak-is2.net |
+| xml.brightmountainads.com | brightmountainads.xml.ak-is2.net |
 | static-rtb2.buhomedia.com | buhomedia.rtb-xs.ak-is2.net |
 | login.busyads.com | busyads.ui.ak-is2.net |
 | push.bvsrv.com | bvsrv.wp.ak-is2.net |
@@ -5096,7 +5125,6 @@
 | rtb-uswest-v4.chocolateplatform.com | chocolateplatform.rtb-uswest-v4.ak-is2.net |
 | rtb-uswest.chocolateplatform.com | chocolateplatform.rtb-uswest.ak-is2.net |
 | login.chocolateplatform.com | chocolateplatform.ui.ak-is2.net |
-| static.city-bid.com | citybid.xs.ak-is2.net |
 | filter-eu.clearbidtechnologies.com | clearbidtechnologies.fs-eu.ak-is2.net |
 | filter.clearbidtechnologies.com | clearbidtechnologies.fs.ak-is2.net |
 | login.clearbidtechnologies.com | clearbidtechnologies.ui.ak-is2.net |
@@ -5180,6 +5208,7 @@
 | rtb2-uswest.convergeselect.net | convergeselect.rtb-as-uswest.ak-is2.net |
 | rtb-eu.convergeselect.com | convergeselect.rtb-eu.ak-is2.net |
 | rtb-eu.convergeselect.net | convergeselect.rtb-eu.ak-is2.net |
+| rtb-useast.convergeselect.com | convergeselect.rtb-useast.ak-is2.net |
 | rtb-useast.convergeselect.net | convergeselect.rtb-useast.ak-is2.net |
 | rtb-uswest.convergeselect.net | convergeselect.rtb-uswest.ak-is2.net |
 | static-rtb2.convergeselect.net | convergeselect.rtb-xs.ak-is2.net |
@@ -5589,7 +5618,6 @@
 | xml-eu.flurryad.com | flurryad.xml-eu.ak-is2.net |
 | xml-v4.flurryad.com | flurryad.xml-v4.ak-is2.net |
 | xml.flurryad.com | flurryad.xml.ak-is2.net |
-| static.flurryad.com | flurryad.xs.ak-is2.net |
 | cpm.fmlabsonline.com | fmlabsonline.cpm.ak-is2.net |
 | filter-eu.fmlabsonline.com | fmlabsonline.fs-eu.ak-is2.net |
 | filter.fmlabsonline.com | fmlabsonline.fs.ak-is2.net |
@@ -5642,6 +5670,7 @@
 | xml-v4.frequency33media.com | frequency.xml-v4.ak-is2.net |
 | xml.frequency33media.com | frequency.xml.ak-is2.net |
 | static.frequency33media.com | frequency.xs.ak-is2.net |
+| login.fusionforcex.com | fusionforcex.ui.ak-is2.net |
 | static.fusionforcex.com | fusionforcex.xs.ak-is2.net |
 | login.fw.tv | fw.ui.ak-is2.net |
 | rtb2-useast.gammae.com | gammae.rtb-as-useast.ak-is2.net |
@@ -5752,7 +5781,6 @@
 | filter.icyads.com | icyads.fs.ak-is2.net |
 | login.icyads.com | icyads.ui.ak-is2.net |
 | push.icyads.com | icyads.wp.ak-is2.net |
-| xml.icyads.com | icyads.xml.ak-is2.net |
 | static.icyads.com | icyads.xs.ak-is2.net |
 | rtb2-useast.idcactivate.com | idcactivate.rtb-as-useast.ak-is2.net |
 | static-rtb2.impchkdsp.com | impchkdsp.rtb-xs.ak-is2.net |
@@ -5843,6 +5871,7 @@
 | static.jotterads.com | jotterads.xs.ak-is2.net |
 | xml-v4.joytech.us | joytech.xml-v4.ak-is2.net |
 | static.joytech.us | joytech.xs.ak-is2.net |
+| static.keekooads.in | keekooads.xs.ak-is2.net |
 | rtb-uswest.keenkale.com | keenkale.rtb-uswest.ak-is2.net |
 | login.keenkale.com | keenkale.ui.ak-is2.net |
 | static.kellartv.com | kellartv.xs.ak-is2.net |
@@ -5896,10 +5925,10 @@
 | xml.landingpaged.com | landingpaged.xml.ak-is2.net |
 | static.landingpaged.com | landingpaged.xs.ak-is2.net |
 | static.junplatdirect.com | leoback.xs.ak-is2.net |
-| static.leoback.com | leoback.xs.ak-is2.net |
 | login.junnifytech.com | leoyard.aui.ak-is2.net |
 | filter.leoback.com | leoyard.fs.ak-is2.net |
 | filter.leoyard.com | leoyard.fs.ak-is2.net |
+| login.junni-team.com | leoyard.ui.ak-is2.net |
 | login.junnifyteam.com | leoyard.ui.ak-is2.net |
 | login.leoback.com | leoyard.ui.ak-is2.net |
 | login.leoyard.com | leoyard.ui.ak-is2.net |
@@ -6288,7 +6317,6 @@
 | login.popmonetizer.com | popmonetizer.ui.ak-is2.net |
 | xml.popmonetizer.com | popmonetizer.xml.ak-is2.net |
 | xml.popmonetizer.net | popmonetizer.xml.ak-is2.net |
-| static.popmonetizer.com | popmonetizer.xs.ak-is2.net |
 | filter.poprtb.pro | poprtb.fs.ak-is2.net |
 | login.poprtb.pro | poprtb.ui.ak-is2.net |
 | xml.poprtb.pro | poprtb.xml.ak-is2.net |
@@ -6296,7 +6324,6 @@
 | filter.poprtb.com | poprtbcom.fs.ak-is2.net |
 | login.poprtb.com | poprtbcom.ui.ak-is2.net |
 | xml.poprtb.com | poprtbcom.xml.ak-is2.net |
-| static.poprtb.com | poprtbcom.xs.ak-is2.net |
 | filter-eu.pops.gg | popsgg.fs-eu.ak-is2.net |
 | filter.pops.gg | popsgg.fs.ak-is2.net |
 | login.pops.gg | popsgg.ui.ak-is2.net |
@@ -7049,6 +7076,7 @@
 | rtb-uswest-v4.voisetech.com | voisetech.rtb-uswest-v4.ak-is2.net |
 | rtb-uswest.voisetech.com | voisetech.rtb-uswest.ak-is2.net |
 | static-rtb2.voisetech.com | voisetech.rtb-xs.ak-is2.net |
+| login.voisetech.com | voisetech.ui.ak-is2.net |
 | static.voisetech.com | voisetech.xs.ak-is2.net |
 | filter-eu.adokutcontextual.com | vokut.fs-eu.ak-is2.net |
 | filter.adokutcontextual.com | vokut.fs.ak-is2.net |
@@ -7066,7 +7094,6 @@
 | rtb-uswest-v4.vuukle.net | vuukle.rtb-uswest-v4.ak-is2.net |
 | static-rtb2.vuukle.net | vuukle.rtb-xs.ak-is2.net |
 | login.vuukle.net | vuukle.ui.ak-is2.net |
-| static.vuukle.net | vuukle.xs.ak-is2.net |
 | click-rtb2-apac.waardex.com | waardex.click-apac.ak-is2.net |
 | click-rtb2-eu.waardex.com | waardex.click-eu.ak-is2.net |
 | click-rtb2-eu.webtradingspot.com | waardex.click-eu.ak-is2.net |

@@ -3,7 +3,7 @@
 
 $TTL 300
 @    IN   SOA   localhost. root.localhost. (
-           1798410788235        ; Serial
+           1798457593124        ; Serial
                   604800        ; Refresh
                    86400        ; Retry
                   777600        ; Expire
@@ -115,6 +115,7 @@ cdn.ugopkl.com CNAME .
 cdn.uiopkl.com CNAME .
 cdn.ulesxbo.com CNAME .
 cdn.vcxzp.com CNAME .
+cdn.vehosw.com CNAME .
 cdn.verwh.com CNAME .
 cdn.vinit.cloud CNAME .
 cdn.viowrel.com CNAME .
@@ -609,7 +610,6 @@ octopus.clarify.us CNAME .
 octopus.evobend.com CNAME .
 octopus.hans-hornberger.de CNAME .
 octopus.katrinebrandborg.dk CNAME .
-orangutan.equaliteam.com CNAME .
 orangutan.renovare.org CNAME .
 orca.overbold.co CNAME .
 ostrich.getschools.org CNAME .
@@ -1037,6 +1037,7 @@ pa.firefox.com CNAME .
 pbs-bunny.receptivity.io CNAME .
 pbs.receptivity.io CNAME .
 qa-metrics.aspose.com CNAME .
+qa-metrics.groupdocs.com CNAME .
 sp.lenspk.com CNAME .
 sp.theladyshop.pk CNAME .
 ss.hokmnd.com CNAME .
@@ -1051,6 +1052,7 @@ sudoku25.rumbleapp.gg CNAME .
 sudoku30.rumbleapp.gg CNAME .
 sudoku34.rumbleapp.gg CNAME .
 sudoku35.rumbleapp.gg CNAME .
+sudoku5.rumbleapp.gg CNAME .
 thirty-good.lugg.com CNAME .
 ua.daito.io CNAME .
 video.adsninja.ca CNAME .
